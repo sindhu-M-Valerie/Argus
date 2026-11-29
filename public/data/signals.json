@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T20:30:13.719Z",
+  "generatedAt": "2026-11-29T07:52:00.123Z",
   "windowDays": 7,
   "endDate": "2026-11-29",
   "collectedDays": 7,
@@ -7,12 +7,12 @@
     {
       "theme": "fraud-impersonation",
       "label": "Fraud & Impersonation",
-      "totalArticles": 135,
+      "totalArticles": 136,
       "distinctSources": 5,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -67,
-      "reason": "Last 3 days averaged 9.0/day vs 27.0/day before.",
+      "changePercent": -65,
+      "reason": "Last 3 days averaged 9.3/day vs 27.0/day before.",
       "daily": [
         {
           "date": "2026-11-23",
@@ -36,11 +36,11 @@
         },
         {
           "date": "2026-11-28",
-          "count": 7
+          "count": 6
         },
         {
           "date": "2026-11-29",
-          "count": 1
+          "count": 3
         }
       ],
       "topArticles": [
@@ -113,12 +113,12 @@
     {
       "theme": "cybersecurity",
       "label": "Cybersecurity",
-      "totalArticles": 133,
+      "totalArticles": 135,
       "distinctSources": 3,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -43,
-      "reason": "Last 3 days averaged 13.3/day vs 23.3/day before.",
+      "changePercent": -40,
+      "reason": "Last 3 days averaged 14.0/day vs 23.3/day before.",
       "daily": [
         {
           "date": "2026-11-23",
@@ -142,11 +142,11 @@
         },
         {
           "date": "2026-11-28",
-          "count": 8
+          "count": 9
         },
         {
           "date": "2026-11-29",
-          "count": 0
+          "count": 1
         }
       ],
       "topArticles": [
@@ -219,12 +219,12 @@
     {
       "theme": "dangerous-misinformation",
       "label": "Dangerous Misinformation",
-      "totalArticles": 79,
+      "totalArticles": 81,
       "distinctSources": 4,
       "highRiskArticles": 0,
       "trend": "Stable",
-      "changePercent": -18,
-      "reason": "Last 3 days averaged 10.0/day vs 12.3/day before.",
+      "changePercent": -13,
+      "reason": "Last 3 days averaged 10.7/day vs 12.3/day before.",
       "daily": [
         {
           "date": "2026-11-23",
@@ -252,7 +252,7 @@
         },
         {
           "date": "2026-11-29",
-          "count": 0
+          "count": 2
         }
       ],
       "topArticles": [
@@ -1033,6 +1033,64 @@
       ]
     },
     {
+      "theme": "human-exploitation",
+      "label": "Human Exploitation",
+      "totalArticles": 2,
+      "distinctSources": 2,
+      "highRiskArticles": 0,
+      "trend": "Low volume",
+      "changePercent": null,
+      "reason": "2 articles in 7 collected days.",
+      "daily": [
+        {
+          "date": "2026-11-23",
+          "count": 0
+        },
+        {
+          "date": "2026-11-24",
+          "count": 0
+        },
+        {
+          "date": "2026-11-25",
+          "count": 0
+        },
+        {
+          "date": "2026-11-26",
+          "count": 1
+        },
+        {
+          "date": "2026-11-27",
+          "count": 0
+        },
+        {
+          "date": "2026-11-28",
+          "count": 0
+        },
+        {
+          "date": "2026-11-29",
+          "count": 1
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "Cambodia workshop helps OFWs who faced trafficking and forced labor begin to heal - The Global Filipino Magazine",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc1BiSWtmd2ZzOVVtalpUWHdEMWhKVzhXMExNNVk3VVF0VF9zNVZDMkhTTjZHZWRYWEU1bjB3aUFSZ0ZCSFJNNkVfOTBnMUJUNGJ6VHhDZm93Z2pnbExTaTRkaE1jVTZQR2FZcndWdnlpdlZrR25HMmNJU0ltY000Z3Y1R2pVX05YZEpiaS16UDZaMURkV29fSGdPSWdiMjhhV1RyNnhTWEp1V2ltNjVPenc0WjJsN1JZSVcybQ?oc=5",
+          "source": "Google News • Human Exploitation Abuse",
+          "publishedAt": "2026-11-29T03:53:01.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "From Bangkok job promise to Myanmar cyber slavery: I4C warns against rampant social media recruitment scams - Malaysia Sun",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNlNaX3J3dDhjWVFZaVN2VDl2ZlBudG53VS0zT2pMM2ZrdUxJalNkWEpkdUFKX0hydHVnODJ0b3AwRjN1QjZJaG41UG9Qa2NnTHppMkhmR2swbks2ekMxZXpieDJKdzJDYmtkbjdQUi1tVWF6Sk42VVJ4OGxLMjZlYWtOeENySmptb1ZPc3hoQ2lBWnJDVFRXVWVuWVd1eGZ3aTFwWEppU3NVT1lZcnZkd0VNZHdtLWlLS0tuSDZMT25VNnowTE5hX2J6dHViY0plUExnbW1WbzdLNU13clF3ZGF3?oc=5",
+          "source": "Google News • Human Trafficking (South Asia)",
+          "publishedAt": "2026-11-26T08:59:00.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        }
+      ]
+    },
+    {
       "theme": "illegal-goods",
       "label": "Illegal Goods",
       "totalArticles": 2,
@@ -1149,18 +1207,18 @@
       ]
     },
     {
-      "theme": "human-exploitation",
-      "label": "Human Exploitation",
-      "totalArticles": 1,
-      "distinctSources": 1,
+      "theme": "violent-speech",
+      "label": "Violent Speech",
+      "totalArticles": 2,
+      "distinctSources": 2,
       "highRiskArticles": 0,
       "trend": "Low volume",
       "changePercent": null,
-      "reason": "1 article in 7 collected days.",
+      "reason": "2 articles in 7 collected days.",
       "daily": [
         {
           "date": "2026-11-23",
-          "count": 0
+          "count": 1
         },
         {
           "date": "2026-11-24",
@@ -1172,7 +1230,7 @@
         },
         {
           "date": "2026-11-26",
-          "count": 1
+          "count": 0
         },
         {
           "date": "2026-11-27",
@@ -1184,16 +1242,24 @@
         },
         {
           "date": "2026-11-29",
-          "count": 0
+          "count": 1
         }
       ],
       "topArticles": [
         {
-          "title": "From Bangkok job promise to Myanmar cyber slavery: I4C warns against rampant social media recruitment scams - Malaysia Sun",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNlNaX3J3dDhjWVFZaVN2VDl2ZlBudG53VS0zT2pMM2ZrdUxJalNkWEpkdUFKX0hydHVnODJ0b3AwRjN1QjZJaG41UG9Qa2NnTHppMkhmR2swbks2ekMxZXpieDJKdzJDYmtkbjdQUi1tVWF6Sk42VVJ4OGxLMjZlYWtOeENySmptb1ZPc3hoQ2lBWnJDVFRXVWVuWVd1eGZ3aTFwWEppU3NVT1lZcnZkd0VNZHdtLWlLS0tuSDZMT25VNnowTE5hX2J6dHViY0plUExnbW1WbzdLNU13clF3ZGF3?oc=5",
+          "title": "Plated for predators, powerless vs poachers! Inside the deadly trade threatening Zimbabwe’s pangolins - Herald.co.zw",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLU9xUU01OW44TWRRb2FITlF6c3IwVDNTLUQ3ZWZkYzh4OGIzWk5RUkpBX2o3UDk0dVl6SzBucVNmZW9SZzNmMVFsd3h4MnBvT21SYzUzWGJLcG9SdkJiamJnYnhpeVByWUNjRVE2d3pGMl9KN0M4ZHdtZ2gzbmJBblFxSWZ5TjZGb2l5U0YxbUNReVlKRjB4bmh2SXpoT0lDbW55TWFaTDlLS0JqcEtnQWtjOEpDcVFjYTRHWlJlUjlQTEVDRzZPb1JR?oc=5",
           "source": "Google News • Human Trafficking (South Asia)",
-          "publishedAt": "2026-11-26T08:59:00.000Z",
-          "riskScore": 52,
+          "publishedAt": "2026-11-28T22:30:28.000Z",
+          "riskScore": 44,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Anti-Hindu Hate Register flags 1,556 hateful comments, refers threats to Victoria Police - The Indian Sun",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQXFqajNPNG5JT1lyeDBhbGtSdEY0WEJoekVTeGJDZWZEVjF6MlJwTVJ4UkYxWmpQWHIzTnplMUlVSXFtc2xuWHVWNDFHQzFNcDZmYzZ6dXZ0bWplY2xfMUZrUnlpcWRtUmtDMjVILWZhdVd2NkY0SFUwbGNmX2hUbTFsS3pLdjBqaFp3Ym9Sa19YQjB5Yi03WU5Fc3U4WWF0am1zcDhIbjk0M1ZVUUQ1V1hmbG5BN1k2aTMwd2lfQURTV1d5QTlXWkl3?oc=5",
+          "source": "Google News • Online Hate (India)",
+          "publishedAt": "2026-11-23T04:18:52.000Z",
+          "riskScore": 44,
           "corroboratedBy": 1
         }
       ]
@@ -1244,56 +1310,6 @@
           "source": "Google News • Misinformation (India)",
           "publishedAt": "2026-11-27T09:11:43.000Z",
           "riskScore": 36,
-          "corroboratedBy": 1
-        }
-      ]
-    },
-    {
-      "theme": "violent-speech",
-      "label": "Violent Speech",
-      "totalArticles": 1,
-      "distinctSources": 1,
-      "highRiskArticles": 0,
-      "trend": "Low volume",
-      "changePercent": null,
-      "reason": "1 article in 7 collected days.",
-      "daily": [
-        {
-          "date": "2026-11-23",
-          "count": 1
-        },
-        {
-          "date": "2026-11-24",
-          "count": 0
-        },
-        {
-          "date": "2026-11-25",
-          "count": 0
-        },
-        {
-          "date": "2026-11-26",
-          "count": 0
-        },
-        {
-          "date": "2026-11-27",
-          "count": 0
-        },
-        {
-          "date": "2026-11-28",
-          "count": 0
-        },
-        {
-          "date": "2026-11-29",
-          "count": 0
-        }
-      ],
-      "topArticles": [
-        {
-          "title": "Anti-Hindu Hate Register flags 1,556 hateful comments, refers threats to Victoria Police - The Indian Sun",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQXFqajNPNG5JT1lyeDBhbGtSdEY0WEJoekVTeGJDZWZEVjF6MlJwTVJ4UkYxWmpQWHIzTnplMUlVSXFtc2xuWHVWNDFHQzFNcDZmYzZ6dXZ0bWplY2xfMUZrUnlpcWRtUmtDMjVILWZhdVd2NkY0SFUwbGNmX2hUbTFsS3pLdjBqaFp3Ym9Sa19YQjB5Yi03WU5Fc3U4WWF0am1zcDhIbjk0M1ZVUUQ1V1hmbG5BN1k2aTMwd2lfQURTV1d5QTlXWkl3?oc=5",
-          "source": "Google News • Online Hate (India)",
-          "publishedAt": "2026-11-23T04:18:52.000Z",
-          "riskScore": 44,
           "corroboratedBy": 1
         }
       ]

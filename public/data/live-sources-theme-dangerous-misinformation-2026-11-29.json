@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T20:25:42.693Z",
+  "generatedAt": "2026-11-29T07:47:07.724Z",
   "snapshot": true,
   "date": "2026-11-29",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 2
   },
-  "message": "No verified news was found for 2026-11-29 on dangerous-misinformation.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 72
+      "itemCount": 34
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,70 +30,70 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 62
+      "itemCount": 63
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 32
     },
     {
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 100
+      "itemCount": 50
     },
     {
       "label": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 37
+      "itemCount": 34
     },
     {
       "label": "Google News • Online Hate (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 36
+      "itemCount": 100
     },
     {
       "label": "Google News • Online Exploitation (India)",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 51
+      "itemCount": 50
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 23
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 33
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 33
+      "itemCount": 32
     },
     {
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 17
+      "itemCount": 78
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 24
+      "itemCount": 23
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 70
+      "itemCount": 21
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 65
+      "itemCount": 24
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 33
+      "itemCount": 80
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,36 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Fact Check: Russia’s Proposed Satellite Cooperation With Pakistan Is For Non-Military Use - Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9MQ3pCUFducGM1dXN4eXVtTzdmV3Y4a0stY0JwVzlSSF9nN21TaEZIMDQ2UEVrbnUzbzdz0gE7QVVfeXFMT0xDekJQV25wYzV1c3h5dW1PN2ZXdjhrSy1jQnBXOVJIX2c3bVNoRkgwNDZQRWtudTNvN3M?oc=5",
+      "snippet": "Fact Check: Russia’s Proposed Satellite Cooperation With Pakistan Is For Non-Military Use Howl.Link",
+      "publishedAt": "2026-11-29T06:55:40.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "‘Totally desperate, has PhD in lying’: BJP alleges Rahul spreading misinformation - The Tribune",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVlkxY2FnVDRkUzdIcTFReXFYZFNrXzZCRXZES3ZOSVh5ODd1MHJIZk9KR3BMSms4cEI1V0pNS1FHUnliLXIyaG1kNnZHZ0FBR2Y0MFh2WjR0aFFWVUtYQ2pJYTJ4bnVST2tHX3R5TlhMTnhISnVVOW5NbEdmcE9LQm9RUk9BbzFXeDBhOU1ELTljT1JuaFIycUdvdTNoYm5ma0t0Rjg4UEtzQnNuRmVNWlNPS0tYN0FxUVHSAb4BQVVfeXFMTkJESTdzcURCSG5Ka0pyUVJMMDBWWHFRWmFkMDR0YkJVUWp0QzNhWG9uSUFqclJsbndRV2tSeDA4elBPNlVKZGFWUFRuRFVnQ3pRNXBadVc5QWdoc3ZPRGtuamVRc09sRzVCUFJhcGR0bExtZGNRMk5naTRsblp4ekR1U0xVYUFyYnZYRzFrNnA2ZHpRU0M0eGcwM2FraTM5enVwT3oyTWFlM2czR1ZOWkNxWmNkUzltSzk4VmRuZw?oc=5",
+      "snippet": "‘Totally desperate, has PhD in lying’: BJP alleges Rahul spreading misinformation The Tribune",
+      "publishedAt": "2026-11-28T19:56:35.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
