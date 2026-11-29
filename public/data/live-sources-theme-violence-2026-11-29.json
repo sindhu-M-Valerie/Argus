@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:47:07.724Z",
+  "generatedAt": "2026-11-29T20:45:18.205Z",
   "snapshot": true,
   "date": "2026-11-29",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-11-29 on violence.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -37,21 +37,21 @@
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 79
     },
     {
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 50
+      "itemCount": 100
     },
     {
       "label": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 34
+      "itemCount": 37
     },
     {
       "label": "Google News • Online Hate (India)",
@@ -65,42 +65,42 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 50
+      "itemCount": 12
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 25
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 33
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 75
     },
     {
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 74
+      "itemCount": 73
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,28 +114,28 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 23
+      "itemCount": 24
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 21
+      "itemCount": 70
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 34
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 24
+      "itemCount": 18
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -149,7 +149,7 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 76
     },
     {
       "label": "Google News • Fraud and Impersonation",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Violence breaks out in Tirana during student-led protests on Independence Day - India Today - India Today",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZGpVUEREbnlyXzhWV19iR0dDV2lkamMxR2hOVHc2T3ZjOTNYeU5HTkl4OGYzektfUlB4eHNvR3pEdElaaWlXVzYzSDVTWDhWamFIWmFseld3Qy1WcGNlbmk2YlpoSTA2UUp4bXN5d2oxMDFqd1VCTFhhMlpnaXdoRTBzSDdVdWdIS1o4b3lCb2J1LXcta1ZvZWV3TjVFSU1CaW4xVXlseHhaVzNNbWxBUFhFX0pzYXhLMmxXWlVCOGEySVlQdjdHMnJ6ONIB0AFBVV95cUxNbHNYVDlzcEhxdERnN29RNkxZSzV4dXh3RHlKZ2RzY0Z0aWJscnljTHNPLW9hY3ZGUzdDX2x6WkZudlFYUEtWY2dVSkw3WlZzZExHWnVGTDdoWFhBNllYZTdFcXZfbElZZFZwcnQ0ZkdRQWlZZUJxUmtVTS1BUENQajB2NEM2M1lUNWdneDNLWW9wYjQ2Qk9WaHM2ZmctTkUtOVY0cUdYc3YtcnBoQmVUYmxmekE2bDVzM3NpSFkxV2UzSG5SUzAxNXVMSmZwZFFV?oc=5",
+      "snippet": "Violence breaks out in Tirana during student-led protests on Independence Day - India Today India Today",
+      "publishedAt": "2026-11-29T01:52:54.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "violence",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

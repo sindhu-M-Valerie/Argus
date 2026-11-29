@@ -1,23 +1,19 @@
 {
-  "generatedAt": "2026-11-29T07:52:00.123Z",
+  "generatedAt": "2026-11-29T20:49:56.298Z",
   "windowDays": 7,
-  "endDate": "2026-11-29",
+  "endDate": "2026-11-30",
   "collectedDays": 7,
   "data": [
     {
       "theme": "fraud-impersonation",
       "label": "Fraud & Impersonation",
-      "totalArticles": 136,
+      "totalArticles": 118,
       "distinctSources": 5,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -65,
-      "reason": "Last 3 days averaged 9.3/day vs 27.0/day before.",
+      "changePercent": -85,
+      "reason": "Last 3 days averaged 4.0/day vs 26.5/day before.",
       "daily": [
-        {
-          "date": "2026-11-23",
-          "count": 21
-        },
         {
           "date": "2026-11-24",
           "count": 21
@@ -40,7 +36,11 @@
         },
         {
           "date": "2026-11-29",
-          "count": 3
+          "count": 5
+        },
+        {
+          "date": "2026-11-30",
+          "count": 1
         }
       ],
       "topArticles": [
@@ -65,14 +65,6 @@
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTTNuM29HVlV2RGJYaGFQRURIemtvQUpWZjZidGVVOEhVZHgwemY4VnNCUXFVdlphR2tINWx4YXZvSDJIc3k3THRWQ2toSFFJZnBJZUFMcDRhQVRvTGxpY19ZUlNvZ1o5ZzZnWnpEZ0ZYT2dCOC1JeFVSYmZJaDJKQzBpaC1lVVgwSmNXUmhHTl9LMnJYbVFrXzd3NmJGYm40LTQ1Q0dDRkJCdEUtbElBcThRSG1lWFJEVkVYV3Zn?oc=5",
           "source": "Google News • Fraud and Impersonation",
           "publishedAt": "2026-11-24T14:48:34.000Z",
-          "riskScore": 60,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Sebi Warns Investors of WhatsApp Fraud, Impersonation Scams - Rediff MoneyWiz",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeWhEcWU5NEkzeHJoWk9FQXJWd2pscl9wMUw0elc2bk45cldlNUpGS1RiUHpxdjNLQUZ3U1I5bTlmcWp0LW1HT1hPbzUwaFp6bDBuR1dqcVRtTThjcE1jeHBRWmlEQ3VfZUZWOEVsaWZzQjdsUnoyVWdZY2J0TmRXNzVVVjdlQm5GUWU3RHE3NlQ5UWE1N29VZFkxU1k5eHhwUDQtbVk1Q2dpYllINDQ40gG0AUFVX3lxTE16MzZNS0hCUDhPM2g3cFJBNl9OcEl1RFRFcDYzT00ySFJSdkdHRTdiSUROZ1o1VUc4MUtBRklmMTdtSlRuTlZnNEFCekFIcnN2dVNUVzZzekpRV1NmaXVaWkpuRnl2ZllfZEQ3NGkyeUpqaFFxSWZ1YTRjaS1TTzJ2RE5DclJKdkJzXzQzZTNjeFNkVUpWSUtXUWFMMFhIZG0wR1cxQXRELUpDcXRjXzRDX2VzWg?oc=5",
-          "source": "Google News • Fraud and Impersonation",
-          "publishedAt": "2026-11-23T16:13:03.000Z",
           "riskScore": 60,
           "corroboratedBy": 1
         },
@@ -107,23 +99,27 @@
           "publishedAt": "2026-11-26T13:02:00.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
+        },
+        {
+          "title": "Love Scam Aur Dhokha OTT Release: Inside Sukesh Chandrashekhar’s Shocking Fraud Story, Plot, Streaming Details And More - The Sunday Guardian",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSVlYWVRQcUNBc29Mc3hWbkNXWGtSeldFc0h5aFZzX1YtY3B6QzlWcmpfZEJlenBGckFTOGFHc3dkVzIwSlk5dlV5eGxldzhqLVBoRU5KNldERkdLZDFnQnNQQnR2MEdTVTFFMDlrUG82ZU5HMWZBLUs1LVdPc1pwZl95bE1JMnNwblNrRHpiR3dHUTFIVHRnNi1WQkExRTlkZ1FqQ2ZoTWVGdzZIeDBkVGZnOEdxMG5JbjVKM091UGtxQXJHMGlENFdITHpKeWZFOTRGNlBYS2MyYXBMMUlhLWFjZFdEZjVtOGZXRTFLbVB3VzVzc2JCUnJqLTE1andxcFdvb3FiSVjSAYgCQVVfeXFMTklZWFlUUHFDQXNvTHN4Vm5DV1hrUnpXRXNIeWhWc19WLWNwekM5VnJqX2RCZXpwRnJBUzhhR3N3ZFcyMEpZOXZVeXhsZXc4ai1QaEVOSjZXREZHS2QxZ0JzUEJ0djBHU1UxRTA5a1BvNmVORzFmQS1LNS1XT3NacGZfeWxNSTJzcG5Ta0R6Ykd3R1ExSFR0ZzYtVkJBMUU5ZGdRakNmaE1lRnc2SHgwZFRmZzhHcTBuSW41SjNPdVBrcUFyRzBpRDRXSEx6SnlmRTk0RjZQWEtjMmFwTDFJYS1hY2RXRGY1bThmV0UxS21Qd1c1c3NiQlJyai0xNWp3cXBXb29xYklY?oc=5",
+          "source": "Google News • Fraud and Impersonation",
+          "publishedAt": "2026-11-26T08:52:03.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "cybersecurity",
       "label": "Cybersecurity",
-      "totalArticles": 135,
+      "totalArticles": 106,
       "distinctSources": 3,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -40,
-      "reason": "Last 3 days averaged 14.0/day vs 23.3/day before.",
+      "changePercent": -76,
+      "reason": "Last 3 days averaged 5.3/day vs 22.5/day before.",
       "daily": [
-        {
-          "date": "2026-11-23",
-          "count": 35
-        },
         {
           "date": "2026-11-24",
           "count": 20
@@ -146,15 +142,19 @@
         },
         {
           "date": "2026-11-29",
-          "count": 1
+          "count": 7
+        },
+        {
+          "date": "2026-11-30",
+          "count": 0
         }
       ],
       "topArticles": [
         {
-          "title": "Cleverbridge Confirms Hackers Stole Customer Card Numbers and CVV Codes in a Major Data Breach - CyberSecurityNews",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pbnd2bGVvTUJweHpiVURfRG16VEphdW5sOGpPbURZUVRzSDNweDNiWGNMUVRIVDJja2RrVktadFp4bHdSS3RFMU1JN0NwZVNBV191dEZEemJpWDRvSk1MYk1IZ0FTZ9IBa0FVX3lxTE8yQVRhOHVaQmxYRzVCOURMM1lCbHRtcG54V2hhVmpRTFlWdWlYUUNTSEdIRC0zalpsQ2YwZDhrUlU3aXg2VVFsWV9yaC03YzZhLTA4VXZPSkdqal82T3UxZ0RGRURGUkhJU2NZ?oc=5",
+          "title": "New Balance Japan Data Breach Exposes 3.74 Million Customer Records After KARTE Cyberattack - CyberSecurityNews",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aWW1HSmdEY3c1WnR4VkJxc1BMSVkyOVdSRjMyVmdLVW1ENzRXYUZjMFlnTUx4YU5BcURreERMdDE4RDd3Q3dXYk9ac25WU1RqS1U2S0xGSlEzcVpycFI1dmwtMjg5a3R3QUpWSNIBckFVX3lxTE1qUFdBUThfUlpvbXZZSUNBbUF0cy1nS2x2cGRzc043SUdNZzZPeDd5SFJyOU55TXhlLXhUSnhMSTdlVjFaMzBMX0I1ak1LNDBHZk1hTmxienF2eHM0ODljYVgzaWluN1VJUmVXQWFpNlFCUQ?oc=5",
           "source": "Google News • Cybersecurity Incidents",
-          "publishedAt": "2026-11-23T03:08:32.000Z",
+          "publishedAt": "2026-11-29T17:05:16.000Z",
           "riskScore": 56,
           "corroboratedBy": 1
         },
@@ -219,17 +219,13 @@
     {
       "theme": "dangerous-misinformation",
       "label": "Dangerous Misinformation",
-      "totalArticles": 81,
+      "totalArticles": 77,
       "distinctSources": 4,
       "highRiskArticles": 0,
-      "trend": "Stable",
-      "changePercent": -13,
-      "reason": "Last 3 days averaged 10.7/day vs 12.3/day before.",
+      "trend": "Falling",
+      "changePercent": -65,
+      "reason": "Last 3 days averaged 5.3/day vs 15.3/day before.",
       "daily": [
-        {
-          "date": "2026-11-23",
-          "count": 9
-        },
         {
           "date": "2026-11-24",
           "count": 14
@@ -252,7 +248,11 @@
         },
         {
           "date": "2026-11-29",
-          "count": 2
+          "count": 7
+        },
+        {
+          "date": "2026-11-30",
+          "count": 0
         }
       ],
       "topArticles": [
@@ -325,17 +325,13 @@
     {
       "theme": "sexual-exploitation",
       "label": "Sexual Exploitation",
-      "totalArticles": 40,
+      "totalArticles": 34,
       "distinctSources": 5,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -56,
-      "reason": "Last 3 days averaged 3.3/day vs 7.5/day before.",
+      "changePercent": -71,
+      "reason": "Last 3 days averaged 2.0/day vs 7.0/day before.",
       "daily": [
-        {
-          "date": "2026-11-23",
-          "count": 8
-        },
         {
           "date": "2026-11-24",
           "count": 9
@@ -358,6 +354,10 @@
         },
         {
           "date": "2026-11-29",
+          "count": 2
+        },
+        {
+          "date": "2026-11-30",
           "count": 0
         }
       ],
@@ -379,14 +379,6 @@
           "corroboratedBy": 1
         },
         {
-          "title": "Online Grooming, Sexual Exploitation Of Children Under Scanner As I4C Issues Cyber Safety Warning - ETV Bharat",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVHRTMXJteUNFZDJrY2YwZ1hGX3M1SFl3VGNJY2h4TDlEVHBHOXJFTm9BV3R3dUxjYldnUExSQ1JRaDZ3WVljSU50VmljTmhMcVQ3TUxScVRNQVhIZExaYmFIR2l5Vk11NldYckxSclZySUJ5Sm1yeDFtSEVheURsWmtsNHpHNHA5TGtGTlNrTDBLekNaTlhtRDBKWUNpaWJteWY1NlptUjNUTlprcklfNU5PcUt3VFdWclNOMWJGaUZEQ0g1MUMzVDVRVEZCNXFsRjRiZ1hicm9RdThldXVnddIB5gFBVV95cUxPSmYtYWp0TlQtMERSeEdmcnlHR2VWcUpHZFcwemItbUp1a0t5cmRoU2luY21jQ0l1c1Q5MW12Y05tZ1BEM0tZWTVheWxENTkzQ3lpRkdRTlE5N0YxS2ZCZWZ4ZDBQalJLekRNTmlqUkRTTmNXX0k3UkozMVhrUUpKYVB3eWNnZG1RcGNHdEZBYURNci1seWZMWDdqOEV3RG82dEwtdlFZUHg2VjhscUNDLWY0OWNYWHR1V1NnQzQtYzZBUDc3TWRqQk81bXo3VTdFRHFjY05SNjM0NHdwaEI3RTVMVHJ0Zw?oc=5",
-          "source": "Google News • Online Exploitation (India)",
-          "publishedAt": "2026-11-23T13:51:08.000Z",
-          "riskScore": 60,
-          "corroboratedBy": 1
-        },
-        {
           "title": "Lafayette man indicted on federal child exploitation charges - The Advocate",
           "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaXM0bHh5ODNIZDdFczcwRC1mWExiSzZxaHVNVk15OGJfdG5Lc2syZ3BMaGFiRXZQRWgxMlRwUV9MSXp0YUZTUmRoVEtwazJfdXB4UzZDZHp6OC1yeEdzTVJHeUltN3NpM3lHMmp0REI0LU9EY3lTQW5tbDRZUVFjSkcxY2dSX21CbE1fMHpJZ3dhT0JLWFRueTB0N0hYckZTZDN0MkQ1OHlYWFBPSWdFWEFoUU52dkI4NkVGUlhJTzQ1MDdHd25vekFaaUQ1UXhnaUZ2SWdIZ2FnaWF0ZEFsWWR6SGwwUTZ1TDNpY25vV3BVS2dnQ0sydA?oc=5",
           "source": "Google News • Sexual Exploitation Online",
@@ -403,20 +395,20 @@
           "corroboratedBy": 2
         },
         {
-          "title": "Johnson City man charged with sexual exploitation of a minor - Elizabethton Star",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlVPVHo2UUR0blhkcjhWc0xsbzhzWHREcm1VT3JrZmZHVzJaTWlSeDRoTDN1bHBXV0h4VUs0S292ZnpBQzZqWTlGTjJrMk9wNkhrdlB4YmdKZFlNeXpoWGlLZTNudFNLNzgwSXZ2SncwaUtFTTNidGRlZDNWOTF6d3RndDdQaHFRR1pZWVFaV2R4NTVMU1dQVl9LRHQ0NV82?oc=5",
-          "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-11-23T06:29:57.000Z",
-          "riskScore": 59,
-          "corroboratedBy": 2
+          "title": "UK Woman Urges Action Over ‘Epidemic’ of Drug-Facilitated Sexual Abuse - SSBCrack",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVWpsRjV5NS05WlQ1RnljWVhVS1dMdWl0NTBhYUUwMlE1dk02T0ktX3Nza2pKZ3ViSlZPRnJnVFFCaVppMVdLWkdBa1dRcHFCaUtuMjlRTmV3MkgxZUZxUHZxSFFJb0liY1V4cWduUll0YmdVNDJyd0RReWVDMXN0aXdib1JrbFQ2NXlKTk5yaFkxeklJTm9icFBwZw?oc=5",
+          "source": "Google News • Sexual Exploitation Online",
+          "publishedAt": "2026-11-29T11:22:16.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
         },
         {
-          "title": "Johnson City man charged with sexual exploitation of a minor - Elizabethton Star",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeVFrcWY1Nnd1NWNsSTZwRFBrM244eFY5dWl6VGlpeDd5dDVjakdiUjh5Y3ZNcUVnd2Z4NlU3Rnp0dGNMb3RkTnhlbkpJeE1nOXVhZUc1RVoxSTBMT1V6bnAwYUZKYl9Ha0lSelRGd08wN0U4RldNOUszZWJrT0ZsRXVTWTlqUXM0VU9ZWWdmZzBuN1RhUFM2RXo3NWJJcDhSbnJsdTlJXzRwdHpNQWlYSWhxSm9TNWJRY1VldmlZdkZ1VG5ISmdaMXd5QVF3bUVnUnV5RnN4UTVIQ21ndHJPNU1sX3ZTM0dEcThhTGJkSUo5VFE?oc=5",
+          "title": "DICT, Meta team up to fight scams, deepfakes, child exploitation - Technobaboy",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPejVydUUzRW9XMkM3Njl3N1Rabk93RVRPUUc3WHNRTmFPNFNmalZnNzVwN0RGTklrWXdxNFBMUnJYQzJBcGU4aFRPWV8wS0JCMDYxWTJFdXdrZlVDVXRTOHdRQ2Y5eXRuMkhFNWxYVTMxbDhXeTQ3REpvOWlrQkRFcXppQ3o1b0R2TGJ2Z0toVHhtN2lRX3F4dlUyWHhaeUlFYTNZ?oc=5",
           "source": "Google News • Sexual Exploitation Online",
-          "publishedAt": "2026-11-23T06:22:30.000Z",
-          "riskScore": 59,
-          "corroboratedBy": 2
+          "publishedAt": "2026-11-29T03:36:02.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
         },
         {
           "title": "UN Special Rapporteur to visit Botswana over child trafficking, sexual abuse concerns - The Eastleigh Voice",
@@ -425,23 +417,27 @@
           "publishedAt": "2026-11-28T11:26:32.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
+        },
+        {
+          "title": "Predator jailed for 14 years after grooming and sexually abusing girls online | ITV News - ITVX",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ2F3SnBJV1BJcHZkdjNQYXBZaWtUdTBJV1RvdEJNVUtNcllfQnVIcTFMZ1J4Q05EQWNZd3dVMGM4UFpPV3JpUEJwdzNFRUphQmJNRENTTEpHTkdXRldmVkZPMTdjSTY0ZWNWOUtDejA4bmExU0pmcEM4Y05Gc2k0enc0MHJ0VFdvLVlHemN3YzhjdFJtUzY0QUhJOTV0M3VWbnlRc0RqcWl6OFdfaE5FZW9XdlZlelNGbUo4WFY3ank?oc=5",
+          "source": "Google News • Online Exploitation (India)",
+          "publishedAt": "2026-11-28T10:52:02.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "tvec",
       "label": "Terrorist & Violent Extremist Content",
-      "totalArticles": 28,
+      "totalArticles": 29,
       "distinctSources": 4,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -71,
-      "reason": "Last 3 days averaged 1.7/day vs 5.8/day before.",
+      "changePercent": -79,
+      "reason": "Last 3 days averaged 1.3/day vs 6.3/day before.",
       "daily": [
-        {
-          "date": "2026-11-23",
-          "count": 0
-        },
         {
           "date": "2026-11-24",
           "count": 8
@@ -464,10 +460,22 @@
         },
         {
           "date": "2026-11-29",
+          "count": 1
+        },
+        {
+          "date": "2026-11-30",
           "count": 0
         }
       ],
       "topArticles": [
+        {
+          "title": "The “Terrorist” Misnomer: Rethinking Canada’s Response to Online Nihilistic Violent Extremism - NATO Association of Canada",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQjNzTWlQYlNYRWdZVlphVC02QndsdHRWU1FESEVZVDd6bnYyVjlXci1ieHNHOE9SVGw4d3VoelRiODZBUXFSWXk4Z1FDeGxZWjZMNWdaRzJlc2RTby1nTTJJek5DVHdvY3dPNjVBVGNGZ2o2aUlhV0FXcDlYV1lvX0c0Y2ZfT2g4V042SFV4b2M4aVJ2Tjg1YWtDZm5FeXhjRWhSWlIza2VxY0RQUEFHcDBKQ1V2eGNB?oc=5",
+          "source": "Google News • Dangerous Criminal Organizations",
+          "publishedAt": "2026-11-29T15:47:00.000Z",
+          "riskScore": 64,
+          "corroboratedBy": 1
+        },
         {
           "title": "Analysis of Far-Right Violence Extremism – October 2026 - Observatorio Terrorismo",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWUQycFZTUnBOTGMwTUV3bnUtLUNPY1gxRzctOTEtWlZPS25MV1BXSTdlQklyQW5ldXdrdEUtSzdmVjFiZEdlSm1ZeGdNVVBJQXRZRUNJSGRWTE95WDJpRUJFTk1RMEhnV3ExVC1WSDF1MGJuX1liLXV5VWtZUGc2QzNTdFdLdGRCVEZMSHhQOEJYbF9MMDZpejF2NWNVXzg?oc=5",
@@ -523,31 +531,19 @@
           "publishedAt": "2026-11-26T14:52:09.000Z",
           "riskScore": 56,
           "corroboratedBy": 1
-        },
-        {
-          "title": "12 terrorists killed by security forces in Pakistans Balochistan - Daily Excelsior",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWHB2TkV5YnF1YTIydXp0WnFwM0VudzJ6VUptMk0zaS1qRGJMNDBVUDdCSXFWRDdJS01pdTZPUmI5NnhPc0FsX2pETl93OTd2ZGYtbGJ2U0t5QzM0Vnp5c2V2NVZLWG0ySGlWRGJLa0tCSnFMUDZuYVlFNlNGeVBEUzJlYnNnblBJMV80WjdUYVBqZTFWTXU1d0liODLSAaABQVVfeXFMTkRQUk1xN01Ob2FQYlJoT0VYc0VxZ3lraTFHY2JGUmRkVEpCUlVLRkxUOElkemM5QjRIelEtbVltYVRUd3MyT2ZHb3FFcTV0Y1VVX3d0bEtqOHp5cjVmRlJDSjhWT3AzSFlFeU9xMmNfRHlBa3Z6X3BEdFZKRzZYNkRQQ202eUtUcUVXVFR0eFM2dXBOZklIR3F3cHpPeHZ3Qg?oc=5",
-          "source": "Google News • Misinformation (India)",
-          "publishedAt": "2026-11-26T07:36:21.000Z",
-          "riskScore": 56,
-          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "child-abuse-nudity",
       "label": "Child Abuse / Nudity",
-      "totalArticles": 26,
+      "totalArticles": 25,
       "distinctSources": 3,
       "highRiskArticles": 0,
-      "trend": "Rising",
-      "changePercent": 56,
-      "reason": "Last 3 days averaged 4.7/day vs 3.0/day before.",
+      "trend": "Falling",
+      "changePercent": -67,
+      "reason": "Last 3 days averaged 1.7/day vs 5.0/day before.",
       "daily": [
-        {
-          "date": "2026-11-23",
-          "count": 1
-        },
         {
           "date": "2026-11-24",
           "count": 5
@@ -570,6 +566,10 @@
         },
         {
           "date": "2026-11-29",
+          "count": 0
+        },
+        {
+          "date": "2026-11-30",
           "count": 0
         }
       ],
@@ -643,17 +643,13 @@
     {
       "theme": "violence",
       "label": "Violence",
-      "totalArticles": 21,
-      "distinctSources": 6,
+      "totalArticles": 20,
+      "distinctSources": 5,
       "highRiskArticles": 0,
-      "trend": "Stable",
-      "changePercent": -18,
-      "reason": "Last 3 days averaged 2.7/day vs 3.3/day before.",
+      "trend": "Falling",
+      "changePercent": -85,
+      "reason": "Last 3 days averaged 0.7/day vs 4.5/day before.",
       "daily": [
-        {
-          "date": "2026-11-23",
-          "count": 2
-        },
         {
           "date": "2026-11-24",
           "count": 4
@@ -676,6 +672,10 @@
         },
         {
           "date": "2026-11-29",
+          "count": 1
+        },
+        {
+          "date": "2026-11-30",
           "count": 0
         }
       ],
@@ -702,6 +702,14 @@
           "source": "Google News • Violence and Violent Crime",
           "publishedAt": "2026-11-24T14:18:29.000Z",
           "riskScore": 52,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Violence breaks out in Tirana during student-led protests on Independence Day - India Today - India Today",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZGpVUEREbnlyXzhWV19iR0dDV2lkamMxR2hOVHc2T3ZjOTNYeU5HTkl4OGYzektfUlB4eHNvR3pEdElaaWlXVzYzSDVTWDhWamFIWmFseld3Qy1WcGNlbmk2YlpoSTA2UUp4bXN5d2oxMDFqd1VCTFhhMlpnaXdoRTBzSDdVdWdIS1o4b3lCb2J1LXcta1ZvZWV3TjVFSU1CaW4xVXlseHhaVzNNbWxBUFhFX0pzYXhLMmxXWlVCOGEySVlQdjdHMnJ6ONIB0AFBVV95cUxNbHNYVDlzcEhxdERnN29RNkxZSzV4dXh3RHlKZ2RzY0Z0aWJscnljTHNPLW9hY3ZGUzdDX2x6WkZudlFYUEtWY2dVSkw3WlZzZExHWnVGTDdoWFhBNllYZTdFcXZfbElZZFZwcnQ0ZkdRQWlZZUJxUmtVTS1BUENQajB2NEM2M1lUNWdneDNLWW9wYjQ2Qk9WaHM2ZmctTkUtOVY0cUdYc3YtcnBoQmVUYmxmekE2bDVzM3NpSFkxV2UzSG5SUzAxNXVMSmZwZFFV?oc=5",
+          "source": "Google News • Fact Check (India)",
+          "publishedAt": "2026-11-29T01:52:54.000Z",
+          "riskScore": 48,
           "corroboratedBy": 1
         },
         {
@@ -735,14 +743,6 @@
           "publishedAt": "2026-11-27T15:36:54.000Z",
           "riskScore": 44,
           "corroboratedBy": 1
-        },
-        {
-          "title": "Calls for regulation of tech-facilitated sexual violence - RTE.ie",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbVdVQzhrS2xTWVloLVNkZnkyZlMzU1IwX1pnRERNcWtWOHRvUmhGNmt6TFhXcUh3WkJHV25xRHR5ZWlMYzFXRC1UVTZmcnRjNXJQRmVMQzMxeFpoQlNVZDJadE5Ga2RoS0JWblJWRERISVR3RlFEUXBtSGZjdnBXOTBGTWtSR2NTZlF4a1pRTXA3MzlJanlSaVdMX0E3NTRTbHI3ZG1YcXZqYTg?oc=5",
-          "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-11-27T13:44:17.000Z",
-          "riskScore": 44,
-          "corroboratedBy": 1
         }
       ]
     },
@@ -753,13 +753,9 @@
       "distinctSources": 4,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -67,
-      "reason": "Last 3 days averaged 1.0/day vs 3.0/day before.",
+      "changePercent": -79,
+      "reason": "Last 3 days averaged 0.7/day vs 3.3/day before.",
       "daily": [
-        {
-          "date": "2026-11-23",
-          "count": 0
-        },
         {
           "date": "2026-11-24",
           "count": 0
@@ -782,6 +778,10 @@
         },
         {
           "date": "2026-11-29",
+          "count": 0
+        },
+        {
+          "date": "2026-11-30",
           "count": 0
         }
       ],
@@ -855,17 +855,13 @@
     {
       "theme": "human-trafficking",
       "label": "Human Trafficking",
-      "totalArticles": 10,
+      "totalArticles": 9,
       "distinctSources": 4,
       "highRiskArticles": 0,
-      "trend": "Rising",
-      "changePercent": 33,
-      "reason": "Last 3 days averaged 1.7/day vs 1.3/day before.",
+      "trend": "Falling",
+      "changePercent": -83,
+      "reason": "Last 3 days averaged 0.3/day vs 2.0/day before.",
       "daily": [
-        {
-          "date": "2026-11-23",
-          "count": 1
-        },
         {
           "date": "2026-11-24",
           "count": 1
@@ -888,6 +884,10 @@
         },
         {
           "date": "2026-11-29",
+          "count": 0
+        },
+        {
+          "date": "2026-11-30",
           "count": 0
         }
       ],
@@ -961,17 +961,13 @@
     {
       "theme": "suicide-self-harm",
       "label": "Suicide / Self-Harm",
-      "totalArticles": 4,
+      "totalArticles": 6,
       "distinctSources": 1,
       "highRiskArticles": 0,
-      "trend": "Low volume",
-      "changePercent": null,
-      "reason": "4 articles in 7 collected days.",
+      "trend": "Rising",
+      "changePercent": 167,
+      "reason": "Last 3 days averaged 1.3/day vs 0.5/day before.",
       "daily": [
-        {
-          "date": "2026-11-23",
-          "count": 0
-        },
         {
           "date": "2026-11-24",
           "count": 1
@@ -994,10 +990,30 @@
         },
         {
           "date": "2026-11-29",
+          "count": 2
+        },
+        {
+          "date": "2026-11-30",
           "count": 0
         }
       ],
       "topArticles": [
+        {
+          "title": "Canadian former chef, who sold more than 1,000 'suicide kits' to people in dozens of countries to help the - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNV01KNkVMWE13M0VtUm8xb25HR3RNYXVNOE5fV19Kek1RcDJhRTY1eTI4b0lpVWg4dmg1S1ozT3pMOWxNSXBveGFUdzBkNEgzaEVoeXdiWFdJU0ZiRUttYXZ2QXBrZXpuR19MYnpGazdMQjBPZ0xNdW1xb0Z6MklFaTZiQWZxbVduNktoQWtIa2lWTlI3NU54TjZDRDNKZ0IzSWdxcGlUZUJ4VlRGVEI4YU9YWU9SY3MtMkVWbW9uWHVzUGdmazAzWF9CWWI1Ti1WWmpkY0NQQ1VHd1gyRHBiMW1jaC1yT1RUSDJUbzM1Tndyc0pEbkJBS3pIR3piOTllLUdxOTU4OWxCU1VfUmxyTC10Zm1PT3dQNGx2eWlIbm5CS3YyVDBIeTZ1Smphd0JCTmZ2d1o2NWlmRWxHWWVIdGpaWkpid9IBywJBVV95cUxNNU55dmluRnp1VVVFdHJudzFlVjhuUnJxODVHWm14MGVxUmJ2ODBYQ1Yta3RsZFh1QzgxVTFwcThKZnhvZDBlSjhaT0RPNjZHTm0tSWtadWMxR1ZJLVA0cXN2TDRiTHBHSGVaX1RlVWtCN3V2X21DM2hKejkzMzZlbUt5Y2R4MGZ3YmpWS3NNSW5ZUml5OEV1R1J4T042T3BuZzVzaUhhN2tvVWxvQnVKSExfR01TbDhSUkFqX2lYMFlScGxxQXplanVxbS1vQTRTVmtYb3RCLXVPdVB6UVFkWDBZV1p1NXQyVlNRNEJRbkJDYm1PUzV5NXg4U181N0thM281LVhBRVNiM2hRVGpTZHE5YUIwZ20xZVhKRXdhUEltQXg3bWlnVmpHMFNYNDN1ZmJaN0VGeGxIOG5qVFd2VThyZm9FMnhPd2xZ?oc=5",
+          "source": "Google News • Suicide and Self-Harm (India)",
+          "publishedAt": "2026-11-29T13:12:34.000Z",
+          "riskScore": 48,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Canadian former chef, who sold more than 1,000 'suicide kits' to people in dozens of countries to help the - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNNU55dmluRnp1VVVFdHJudzFlVjhuUnJxODVHWm14MGVxUmJ2ODBYQ1Yta3RsZFh1QzgxVTFwcThKZnhvZDBlSjhaT0RPNjZHTm0tSWtadWMxR1ZJLVA0cXN2TDRiTHBHSGVaX1RlVWtCN3V2X21DM2hKejkzMzZlbUt5Y2R4MGZ3YmpWS3NNSW5ZUml5OEV1R1J4T042T3BuZzVzaUhhN2tvVWxvQnVKSExfR01TbDhSUkFqX2lYMFlScGxxQXplanVxbS1vQTRTVmtYb3RCLXVPdVB6UVFkWDBZV1p1NXQyVlNRNEJRbkJDYm1PUzV5NXg4U181N0thM281LVhBRVNiM2hRVGpTZHE5YUIwZ20xZVhKRXdhUEltQXg3bWlnVmpHMFNYNDN1ZmJaN0VGeGxIOG5qVFd2VThyZm9FMnhPd2xZ0gHLAkFVX3lxTE01Tnl2aW5GenVVVUV0cm53MWVWOG5ScnE4NUdabXgwZXFSYnY4MFhDVi1rdGxkWHVDODFVMXBxOEpmeG9kMGVKOFpPRE82NkdObS1Ja1p1YzFHVkktUDRxc3ZMNGJMcEdIZVpfVGVVa0I3dXZfbUMzaEp6OTMzNmVtS3ljZHgwZndialZLc01JbllSaXk4RXVHUnhPTjZPcG5nNXNpSGE3a29VbG9CdUpITF9HTVNsOFJSQWpfaVgwWVJwbHFBemVqdXFtLW9BNFNWa1hvdEItdU91UHpRUWRYMFlXWnU1dDJWU1E0QlFuQkNibU9TNXk1eDhTXzU3S2EzbzUtWEFFU2IzaFFUalNkcTlhQjBnbTFlWEpFd2FQSW1BeDdtaWdWakcwU1g0M3VmYlo3RUZ4bEg4bmpUV3ZVOHJmb0UyeE93bFk?oc=5",
+          "source": "Google News • Suicide and Self-Harm (India)",
+          "publishedAt": "2026-11-29T13:12:00.000Z",
+          "riskScore": 48,
+          "corroboratedBy": 1
+        },
         {
           "title": "NIMHANS to host first international conference on suicide prevention - The Hindu",
           "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQV3RtQTMxUzN0LXNhM19FWjhweVMwTncycUJtXzBIajZHVWxnYW03M21IUHVuSlZSVEluWVMya3BOcGN0ckExdzhwQkZUX01XUFVvRHlsalN0X2hZN09qQzZvSTktOUUwbXRqU0ViNXUzQV95VEsyZjFhSkxXTEhJaVB1cjJIc3NmdE16eW9aMmhsMjJVRjJDYmduSnF3ZF92Y19VUFQ5STNhZDZYTTFMZkViRldwbFp3enJrZWNlYlk3eUdoSm5YWjk1SHV3TUIzYnJv0gHaAUFVX3lxTE5QNEpJWjVOeVZuUDFhZzJkanV6SWZldExiNXZqV2pGem95TGZfZ05PbzVFanh2SmpvalhNV0NEREtfVUU0SzRiX1BLY0V1bnpCWHpyREpZemlHOTBKcFpWdUdrakxqclNGSTF2Y0NUYTlIc3F5LWwzLXdncnl4Q25NRWlMejdPTGltcW5WSVF3XzJ3NTE4cUo2VG0tRE4yUFN6RU9hY1g0ZUZINGpXWW1MeTVmX0JFMEdXZDZxaDRZTVRLVXF0bWNXakd6eTI5Y0hnSHQtQjU4THpB?oc=5",
@@ -1043,10 +1059,6 @@
       "reason": "2 articles in 7 collected days.",
       "daily": [
         {
-          "date": "2026-11-23",
-          "count": 0
-        },
-        {
           "date": "2026-11-24",
           "count": 0
         },
@@ -1069,6 +1081,10 @@
         {
           "date": "2026-11-29",
           "count": 1
+        },
+        {
+          "date": "2026-11-30",
+          "count": 0
         }
       ],
       "topArticles": [
@@ -1091,64 +1107,6 @@
       ]
     },
     {
-      "theme": "illegal-goods",
-      "label": "Illegal Goods",
-      "totalArticles": 2,
-      "distinctSources": 1,
-      "highRiskArticles": 0,
-      "trend": "Low volume",
-      "changePercent": null,
-      "reason": "2 articles in 7 collected days.",
-      "daily": [
-        {
-          "date": "2026-11-23",
-          "count": 1
-        },
-        {
-          "date": "2026-11-24",
-          "count": 0
-        },
-        {
-          "date": "2026-11-25",
-          "count": 1
-        },
-        {
-          "date": "2026-11-26",
-          "count": 0
-        },
-        {
-          "date": "2026-11-27",
-          "count": 0
-        },
-        {
-          "date": "2026-11-28",
-          "count": 0
-        },
-        {
-          "date": "2026-11-29",
-          "count": 0
-        }
-      ],
-      "topArticles": [
-        {
-          "title": "Thailand to step up crackdown on drug trafficking, online scams and illegal business - The Star",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTmtOVUFDaXNUdlRVNllxWms5aFFMbnVsRy0wZW4zOWJ3NzNtSUk4ejJVbC1QQjRGdnJ0RFhfOFc4OEVEZklGdlpVeG0yYm5oTlRYU2NFY0FnZjBhaWJRUTRxZTU2cE1nbmlmODJnSWZQSzlDYXJTYmZfZTVscVdJUmY4LV93UmxMZ0JycFdPbTVyYXFiWml0cFNHdDNEUUZ5OFduVTZlTmFrYTJ0cTl4ZjZjU25LbVl4ZUVXa1RTa2F0bVF3VjhTMWJiZUM4LURmMndLMExDN0hBNUJNUWxz?oc=5",
-          "source": "Google News • Human Trafficking (South Asia)",
-          "publishedAt": "2026-11-25T12:21:00.000Z",
-          "riskScore": 40,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Vietnam scraps death penalty for drug trafficking - AsiaNews",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObDV5UE9ISFFycDhLVDU3aEItbFE3cXpUUE5vLWZ5WnJoRl9lakV6dW93cnVxYW5rMzYzNmdCTy1JdjVwbEM3Zmd1aTFhR3djS0V5SzdZZFRiUWpac29tZUhPcXRqOFRXQng2YmtiZC14TEF6N3lMcEQ4Q0IzcV9qeEE3ZFZuU2hWWXJBX2FxWmJvQ3NPMUNZbnUydC1DWVVMV0E?oc=5",
-          "source": "Google News • Human Trafficking (South Asia)",
-          "publishedAt": "2026-11-23T17:08:11.000Z",
-          "riskScore": 40,
-          "corroboratedBy": 1
-        }
-      ]
-    },
-    {
       "theme": "malware",
       "label": "Malware",
       "totalArticles": 2,
@@ -1159,10 +1117,6 @@
       "reason": "2 articles in 7 collected days.",
       "daily": [
         {
-          "date": "2026-11-23",
-          "count": 0
-        },
-        {
           "date": "2026-11-24",
           "count": 0
         },
@@ -1184,6 +1138,10 @@
         },
         {
           "date": "2026-11-29",
+          "count": 0
+        },
+        {
+          "date": "2026-11-30",
           "count": 0
         }
       ],
@@ -1207,26 +1165,22 @@
       ]
     },
     {
-      "theme": "violent-speech",
-      "label": "Violent Speech",
-      "totalArticles": 2,
-      "distinctSources": 2,
+      "theme": "illegal-goods",
+      "label": "Illegal Goods",
+      "totalArticles": 1,
+      "distinctSources": 1,
       "highRiskArticles": 0,
       "trend": "Low volume",
       "changePercent": null,
-      "reason": "2 articles in 7 collected days.",
+      "reason": "1 article in 7 collected days.",
       "daily": [
-        {
-          "date": "2026-11-23",
-          "count": 1
-        },
         {
           "date": "2026-11-24",
           "count": 0
         },
         {
           "date": "2026-11-25",
-          "count": 0
+          "count": 1
         },
         {
           "date": "2026-11-26",
@@ -1242,24 +1196,20 @@
         },
         {
           "date": "2026-11-29",
-          "count": 1
+          "count": 0
+        },
+        {
+          "date": "2026-11-30",
+          "count": 0
         }
       ],
       "topArticles": [
         {
-          "title": "Plated for predators, powerless vs poachers! Inside the deadly trade threatening Zimbabwe’s pangolins - Herald.co.zw",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLU9xUU01OW44TWRRb2FITlF6c3IwVDNTLUQ3ZWZkYzh4OGIzWk5RUkpBX2o3UDk0dVl6SzBucVNmZW9SZzNmMVFsd3h4MnBvT21SYzUzWGJLcG9SdkJiamJnYnhpeVByWUNjRVE2d3pGMl9KN0M4ZHdtZ2gzbmJBblFxSWZ5TjZGb2l5U0YxbUNReVlKRjB4bmh2SXpoT0lDbW55TWFaTDlLS0JqcEtnQWtjOEpDcVFjYTRHWlJlUjlQTEVDRzZPb1JR?oc=5",
+          "title": "Thailand to step up crackdown on drug trafficking, online scams and illegal business - The Star",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTmtOVUFDaXNUdlRVNllxWms5aFFMbnVsRy0wZW4zOWJ3NzNtSUk4ejJVbC1QQjRGdnJ0RFhfOFc4OEVEZklGdlpVeG0yYm5oTlRYU2NFY0FnZjBhaWJRUTRxZTU2cE1nbmlmODJnSWZQSzlDYXJTYmZfZTVscVdJUmY4LV93UmxMZ0JycFdPbTVyYXFiWml0cFNHdDNEUUZ5OFduVTZlTmFrYTJ0cTl4ZjZjU25LbVl4ZUVXa1RTa2F0bVF3VjhTMWJiZUM4LURmMndLMExDN0hBNUJNUWxz?oc=5",
           "source": "Google News • Human Trafficking (South Asia)",
-          "publishedAt": "2026-11-28T22:30:28.000Z",
-          "riskScore": 44,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Anti-Hindu Hate Register flags 1,556 hateful comments, refers threats to Victoria Police - The Indian Sun",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQXFqajNPNG5JT1lyeDBhbGtSdEY0WEJoekVTeGJDZWZEVjF6MlJwTVJ4UkYxWmpQWHIzTnplMUlVSXFtc2xuWHVWNDFHQzFNcDZmYzZ6dXZ0bWplY2xfMUZrUnlpcWRtUmtDMjVILWZhdVd2NkY0SFUwbGNmX2hUbTFsS3pLdjBqaFp3Ym9Sa19YQjB5Yi03WU5Fc3U4WWF0am1zcDhIbjk0M1ZVUUQ1V1hmbG5BN1k2aTMwd2lfQURTV1d5QTlXWkl3?oc=5",
-          "source": "Google News • Online Hate (India)",
-          "publishedAt": "2026-11-23T04:18:52.000Z",
-          "riskScore": 44,
+          "publishedAt": "2026-11-25T12:21:00.000Z",
+          "riskScore": 40,
           "corroboratedBy": 1
         }
       ]
@@ -1275,10 +1225,6 @@
       "reason": "1 article in 7 collected days.",
       "daily": [
         {
-          "date": "2026-11-23",
-          "count": 0
-        },
-        {
           "date": "2026-11-24",
           "count": 0
         },
@@ -1301,6 +1247,10 @@
         {
           "date": "2026-11-29",
           "count": 0
+        },
+        {
+          "date": "2026-11-30",
+          "count": 0
         }
       ],
       "topArticles": [
@@ -1315,19 +1265,15 @@
       ]
     },
     {
-      "theme": "dangerous-organizations",
-      "label": "Criminal & Dangerous Organizations",
-      "totalArticles": 0,
-      "distinctSources": 0,
+      "theme": "violent-speech",
+      "label": "Violent Speech",
+      "totalArticles": 1,
+      "distinctSources": 1,
       "highRiskArticles": 0,
       "trend": "Low volume",
       "changePercent": null,
-      "reason": "0 articles in 7 collected days.",
+      "reason": "1 article in 7 collected days.",
       "daily": [
-        {
-          "date": "2026-11-23",
-          "count": 0
-        },
         {
           "date": "2026-11-24",
           "count": 0
@@ -1350,6 +1296,60 @@
         },
         {
           "date": "2026-11-29",
+          "count": 1
+        },
+        {
+          "date": "2026-11-30",
+          "count": 0
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "Plated for predators, powerless vs poachers! Inside the deadly trade threatening Zimbabwe’s pangolins - Herald.co.zw",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLU9xUU01OW44TWRRb2FITlF6c3IwVDNTLUQ3ZWZkYzh4OGIzWk5RUkpBX2o3UDk0dVl6SzBucVNmZW9SZzNmMVFsd3h4MnBvT21SYzUzWGJLcG9SdkJiamJnYnhpeVByWUNjRVE2d3pGMl9KN0M4ZHdtZ2gzbmJBblFxSWZ5TjZGb2l5U0YxbUNReVlKRjB4bmh2SXpoT0lDbW55TWFaTDlLS0JqcEtnQWtjOEpDcVFjYTRHWlJlUjlQTEVDRzZPb1JR?oc=5",
+          "source": "Google News • Human Trafficking (South Asia)",
+          "publishedAt": "2026-11-28T22:30:28.000Z",
+          "riskScore": 44,
+          "corroboratedBy": 1
+        }
+      ]
+    },
+    {
+      "theme": "dangerous-organizations",
+      "label": "Criminal & Dangerous Organizations",
+      "totalArticles": 0,
+      "distinctSources": 0,
+      "highRiskArticles": 0,
+      "trend": "Low volume",
+      "changePercent": null,
+      "reason": "0 articles in 7 collected days.",
+      "daily": [
+        {
+          "date": "2026-11-24",
+          "count": 0
+        },
+        {
+          "date": "2026-11-25",
+          "count": 0
+        },
+        {
+          "date": "2026-11-26",
+          "count": 0
+        },
+        {
+          "date": "2026-11-27",
+          "count": 0
+        },
+        {
+          "date": "2026-11-28",
+          "count": 0
+        },
+        {
+          "date": "2026-11-29",
+          "count": 0
+        },
+        {
+          "date": "2026-11-30",
           "count": 0
         }
       ],
@@ -1366,10 +1366,6 @@
       "reason": "0 articles in 7 collected days.",
       "daily": [
         {
-          "date": "2026-11-23",
-          "count": 0
-        },
-        {
           "date": "2026-11-24",
           "count": 0
         },
@@ -1391,6 +1387,10 @@
         },
         {
           "date": "2026-11-29",
+          "count": 0
+        },
+        {
+          "date": "2026-11-30",
           "count": 0
         }
       ],
