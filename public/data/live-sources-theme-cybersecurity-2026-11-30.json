@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:45:18.205Z",
+  "generatedAt": "2026-11-30T08:48:33.550Z",
   "snapshot": true,
   "date": "2026-11-30",
   "filters": {
@@ -7,30 +7,30 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 11
   },
-  "message": "No verified news was found for 2026-11-30 on cybersecurity.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 34
+      "itemCount": 33
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
       "theme": "child-abuse-nudity",
       "type": "News",
       "status": "online",
-      "itemCount": 100
+      "itemCount": 33
     },
     {
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 63
+      "itemCount": 28
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -51,14 +51,14 @@
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 37
+      "itemCount": 100
     },
     {
       "label": "Google News • Online Hate (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 100
+      "itemCount": 38
     },
     {
       "label": "Google News • Online Exploitation (India)",
@@ -72,21 +72,21 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 25
+      "itemCount": 24
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 33
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 33
     },
     {
       "label": "Google News • Illegal Goods (India)",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 73
+      "itemCount": 74
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 24
+      "itemCount": 74
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 70
+      "itemCount": 24
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 18
+      "itemCount": 15
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -149,14 +149,14 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 74
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 80
+      "itemCount": 32
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,171 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Kenya eCitizen Data Breach - Hackers Reportedly Leak Identity Records of 32 Million Kenyans - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wSVRRcVBCMTNTZ0ZoNjdrSlZ3MERlZDEyNXZST3RzWUdqT0xEUlBWSVhTbkFHd2hBYm1odnViWGxqNFRuVmp3LUZDLTlqRndqTzA5VWdaZVFJeVAzMmlsVEdjOUc2NEhE0gFuQVVfeXFMTTJfY25oMEZwNlI5SHNzN3ZFYXlxQUFDemp0b1d1ZUR4WTh2aVVjaE1FbDZ1aEVXZF9lSnRGZHhFYmMxeFdXYVlVejh1ZHgyQ1pjSUxibFYwV0RBZzcwYXRkUnFxbE1uSzU1SzB1dHc?oc=5",
+      "snippet": "Kenya eCitizen Data Breach - Hackers Reportedly Leak Identity Records of 32 Million Kenyans CyberSecurityNews",
+      "publishedAt": "2026-11-30T05:09:33.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 56,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "New Balance Japan Data Breach Exposes 3.74 Million Customer Records After KARTE Cyberattack - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aWW1HSmdEY3c1WnR4VkJxc1BMSVkyOVdSRjMyVmdLVW1ENzRXYUZjMFlnTUx4YU5BcURreERMdDE4RDd3Q3dXYk9ac25WU1RqS1U2S0xGSlEzcVpycFI1dmwtMjg5a3R3QUpWSNIBckFVX3lxTE1qUFdBUThfUlpvbXZZSUNBbUF0cy1nS2x2cGRzc043SUdNZzZPeDd5SFJyOU55TXhlLXhUSnhMSTdlVjFaMzBMX0I1ak1LNDBHZk1hTmxienF2eHM0ODljYVgzaWluN1VJUmVXQWFpNlFCUQ?oc=5",
+      "snippet": "New Balance Japan Data Breach Exposes 3.74 Million Customer Records After KARTE Cyberattack CyberSecurityNews",
+      "publishedAt": "2026-11-30T02:08:56.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 56,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Government Strengthens Cybersecurity Measures to Protect Public Privacy Amid Rising Data Breach Incidents - 巴士的報",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSm9DdF8xTGlvOHpRUTVYNzVuQnc3enNFelc3dmlJR2RjSjM2SXBZdTBxRVN3MjRQTzNRcFdQTTdZb1VYcG5waU9VUU9ET3Rrb2JYMW5xMW42THpsR2R1MVFZQnJ1LUlIT2o4eldfcnJJMUxpV3MxazBQekg4VTBnT3h2UDRFaFJMV2JiaGNpV0NnT1g5RHU0dm9UR0VmbGJ6TFZaQVZXZEdPbHhUa0dHclB3aE5TdVNTTnctVlVYS2lsQUlYNVB4ZzdfNmQ4cGpZb1A4UkNYZm5CWFdBMWJmWW9WSWtlXzk5ek9RT3Nn?oc=5",
+      "snippet": "Government Strengthens Cybersecurity Measures to Protect Public Privacy Amid Rising Data Breach Incidents 巴士的報",
+      "publishedAt": "2026-11-30T07:28:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Rajya Sabha data breach? Hackers claim MPs' personal details, health records leaked - Mathrubhumi English",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZjhrazlWSnRnUlpGYTlrYU1tanVsa2w3TTJkX0xMWVJBLVVNdFZ2X3RmV0t5ZEtmWGxqX0FKeGQ5aXBYdWxYRllmTGdRaXNIaFBPOTRjSzB2NTFKUV8zVmdvNmc5dDFYeno0d1N3Z2NBdDF5SldLRmk5Ym9yUEVWcGZGZGlHemF1RTZkNnExUThGNkU1T0hyeEZWOUN5V2pDYjFRME91U2zSAagBQVVfeXFMTmY4a2s5Vkp0Z1JaRmE5a2FNbWp1bGtsN00yZF9MTFlSQS1VTXRWdl90ZldLeWRLZlhsal9BSnhkOWlwWHVsWEZZZkxnUWlzSGhQTzk0Y0swdjUxSlFfM1ZnbzZnOXQxWHp6NHdTd2djQXQxeUpXS0ZpOWJvclBFVnBmRmRpR3phdUU2ZDZxMVE4RjZFNU9IcnhGVjlDeVdqQ2IxUTBPdVNs?oc=5",
+      "snippet": "Rajya Sabha data breach? Hackers claim MPs' personal details, health records leaked Mathrubhumi English",
+      "publishedAt": "2026-11-30T05:33:37.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "CERT-In Warns Critical DIGIT Government Platform SQL Injection Flaw Could Expose Sensitive Records - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWnNqVGU1ZERndS1qQjEwaXdXTE9vZk03VG52cm9yVTc5RUs0c1J0M3V3TFVVREx5M1pHdTJlbHhQVlZfY2F0eEs2ZVdZakZ6anZfOHREUUpVQl9jSk9EYlEySHFuYXVfQmZ4b0NqMFUyY2Q0MWpjcUtvQkZhN29wZzc4cnfSAYoBQVVfeXFMUEZOSzBTekZwZHZGQ0lRT205TWtjOVZ0dFdaeXA1NFNTVm9wc2ZPbk5xQ05NZ1hKZHotM3RjLVpqcUFxZWJRc3pHWXFFaVNVdm1iTHhqWWxWbG1mUkNzbERvYXlnc3RMSEtTYWx5SnN2YlhBbFZ4UkR6RmpoNzF3bkR6YU9xN2FqMUtn?oc=5",
+      "snippet": "CERT-In Warns Critical DIGIT Government Platform SQL Injection Flaw Could Expose Sensitive Records CyberSecurityNews",
+      "publishedAt": "2026-11-30T05:23:56.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Decathlon Data Breach Exposes 137,535 Email, Phone Numbers, and Addresses - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wbVNKaHBFOFpTUjhNZ1NXM1lTU2ZaV2twM0QxRHdjTjRadHdaT256YUd5NzJaZnptZE9YNWgzRHpxZUJMbmp0Q090SFZQQnVFZFBRRUczYllmbTlCTU9Md2NB0gFnQVVfeXFMTTdvbDlZbE9ONkh4R0ZTSHRWMnQ4QjdoS21PN0JNYW5NdGRXVUNGcHlXdmdyd01lY09Yc0dRVjREbGdfRFVlaW1FN2pSUmE2RWVRdFhFam1PZmE0MnV2QVR1aGVvX2JURQ?oc=5",
+      "snippet": "Decathlon Data Breach Exposes 137,535 Email, Phone Numbers, and Addresses CyberSecurityNews",
+      "publishedAt": "2026-11-30T04:58:56.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Weekly Cybersecurity Newsletter: U.S. Air Force Cloud Breach, SAP Security Incident, 1Password Breach, and... - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PWHpyN1lQeUlKeE9sLTM3MEhkR1lMY0xEWUphM3ZaQkhYSzhlUXJoRjRxRzFOUndENXNBMGN5WXp4MWk0N05hcnI0cDRuQWx6aGRHQ1RfREY1UU9fRmU2dURiVjhmeDBxWHYtZ0lIdUs0Mzl0UW1r0gF8QVVfeXFMTy01NmY0UWFjUjFZOEZBMl8zQU5EWGhSRXE5ZG5vM0p5THVLYWg2LTRSZ0g1bHlhdjdWczFwc2JtS2JVSEE1QkFTTXliaG41bS1GbnVoUnpHaHRCS1RfOGZtaWdSVy1jQ2thcjJ3QzV5cjVYV1g5UGEzNlNCYQ?oc=5",
+      "snippet": "Weekly Cybersecurity Newsletter: U.S. Air Force Cloud Breach, SAP Security Incident, 1Password Breach, and... CyberSecurityNews",
+      "publishedAt": "2026-11-30T02:43:55.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "What Happens After a Phishing Attack? Explore Cybersecurity Learning at Amrita University - PW",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3hpRUxhOXBpUWVmU0RjQlhPWlpNb0VFRF9DYzB5MjU3LWM2S1dOM0VvcExpU1RwejZNaERVclY5cy1WemhYZ0lDVnVMZTZvUEhMSDgydEVGVVlSV0YzSlpvQk9LLS1QVFdVanZURUZQZW9LbUtCRWJwNUl5VXQ4NE9yaENMVkNpVVhQaWI0Q2hHUWZoYy1CNFFXVDVtN2x3a29ZSGVGaXZkMEhtNUV0ODhDWUdKN2xz?oc=5",
+      "snippet": "What Happens After a Phishing Attack? Explore Cybersecurity Learning at Amrita University PW",
+      "publishedAt": "2026-11-30T07:39:16.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Cyberattack exposes personal data of 190,000 crypto exchange users in 3 countries - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQV251cXVmOWllcW9OazdURnhZbmxhTENPX0JHM2h5WWp3MTREcWRWY1RneTk5ajRadzlXVWdNcjE3bVNWMGNSamFjV3RLUEtha2xqU0dvTkd0U2NvYXdRT0pzNXBEZmxiR0ZsQTg3UTVLZVU5aUFHN2FMNGt6MGRsX25wX0VkM2VBUEx1U3FaWm1sNFFOajJLd0ZrY1pGTXFlSkZSb2tsZXM2ZEVFLVcta05NUGxCaTEyTHhLMkt3cEtNY2lKUDkwNkJzY003UnB6RTI2M0xMOUlGVmp6TFNVZGhnQktZV2FwV1YxbXdTZ1BvZXMzN2fSAfsBQVVfeXFMTTQ3S3JILTBMaEMzVkM3bWdzdGd0Y1V0NG40NmFNUFRGSjRHRUNkU3dqeHE5NGwzSlBpWm11T25lNU90Szc2T2FPWENuQWc4a1RfbUlmc2JGMTU5dEw5d2hadDdWamtBZnJmTU1FOUtMYWJGeUxxMVlsbFBXd01zUmVjMlIwWk9YTTRzSGMtLVl2WFJCVVNkZXQ3VGE0enhvTHUzV0JnbHFFNUw4XzQyWG5nc2ZaVkZXVTBqLW0xVnFqQWJGbTZvRlgyVVhueWRiOWRtRTZiY2MyM01JbjhuRUxncWdDbXpyWVpyS3NMR3FRZlN5UDN4bm1xbzg?oc=5",
+      "snippet": "Cyberattack exposes personal data of 190,000 crypto exchange users in 3 countries The Times of India",
+      "publishedAt": "2026-11-30T04:11:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Turnitin Cyberattack: 7 Days On, No Data Findings - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSDlPOXgydXB6a0N2ajU4ZFg2OWxMV0s0N2NhbmctUl9GdGpiTG1EV0JDYnlMLXRFWEh0MzR4YS1QaWN3QUR5VWR6RXZmRU5VN3ZmU1UzUHRfa3M3Zy1FXzZzZkM1STU1bHVUdndoSzhHeDhlMnhxX0g1YmNtc2xKejdrRnYweWlxYjB1Z2I5UDBKUXBvU3NUb1YxM2Z0cENOeENJ?oc=5",
+      "snippet": "Turnitin Cyberattack: 7 Days On, No Data Findings shattered.io",
+      "publishedAt": "2026-11-30T04:08:20.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Cyber Security Authority investigates cyber incidents affecting Ghana’s financial sector - MyJoyOnline",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM1hXOGR3M1pSZzFSVDRHRWY2VkVObVpkQnNuMG1IN1d0NWpPV05wbXBqU2NMUjh4VjN4N01lbTFMRTkzOXpkZTAzcnZMaXVfOVBSckpoZGdUckpHRkRqMTFzVi12ZzkwRU5vSFFPbmt6U0xGMFd5QWMweS10dURnbWRkQi1hR0tzODZxa3A5dlFyYTZkTnR4eDRNU3JrVy1Nb0p6d3Z3QUFXZGNOTV9fOE9YSURteGc?oc=5",
+      "snippet": "Cyber Security Authority investigates cyber incidents affecting Ghana’s financial sector MyJoyOnline",
+      "publishedAt": "2026-11-29T21:29:27.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
