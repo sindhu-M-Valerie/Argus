@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T08:48:33.550Z",
+  "generatedAt": "2026-12-01T02:49:12.787Z",
   "snapshot": true,
   "date": "2026-11-30",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 11
+    "total": 22
   },
   "message": null,
   "sourceStatus": [
@@ -16,28 +16,28 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 33
+      "itemCount": 73
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
       "theme": "child-abuse-nudity",
       "type": "News",
       "status": "online",
-      "itemCount": 33
+      "itemCount": 31
     },
     {
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 28
+      "itemCount": 31
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 31
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -58,21 +58,21 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 38
+      "itemCount": 36
     },
     {
       "label": "Google News • Online Exploitation (India)",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 12
+      "itemCount": 51
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 24
+      "itemCount": 76
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -86,7 +86,7 @@
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 33
+      "itemCount": 31
     },
     {
       "label": "Google News • Illegal Goods (India)",
@@ -114,7 +114,7 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 74
+      "itemCount": 24
     },
     {
       "label": "Google News • Harassment and Bullying",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 15
+      "itemCount": 22
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -149,14 +149,14 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 74
+      "itemCount": 33
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 79
     },
     {
       "label": "PIB Fact Check",
@@ -207,6 +207,21 @@
       "provenance": "historical-archive",
       "feedTheme": "cybersecurity",
       "riskScore": 56,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "College Board Cyberattack: What SAT and AP Students Need to Know About the Data Breach - Aktualita.co",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYZzF6TmRuaHphckI5QUwyNGNZVjhfdElEVmVYQWRVcWIyRWdHdUZfcEFZRi1wZUtPV0JvNGVNSGp0N2oxUHJKYmEyRTJzREdVcndCOHdRX013XzRWRkVxZTR1LW1kd3FWTGNhMUJQYWJBWjRCM2dZUXZ6b3Ezdw?oc=5",
+      "snippet": "College Board Cyberattack: What SAT and AP Students Need to Know About the Data Breach Aktualita.co",
+      "publishedAt": "2026-11-30T12:43:41.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
       "confidence": "Medium",
       "severity": "Medium",
       "corroboratedBy": 1
@@ -287,6 +302,141 @@
       "corroboratedBy": 1
     },
     {
+      "title": "New Balance Japan data breach exposes up to 3.74 million customer records after KARTE cyberattack - Business Upturn",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSW9ObmZScjdmWXByX3pFY29pbTJtRk5ZbTYxajlsSEV1eExNRnJhc3lkMlBkLTA5YndIMWVZay1HWElmN2RER280clhlNXVsamQ1QV9UQ2hmSDJfbTYwRGg5Z0VzeFYyaWRYNHo4ODh6MGFyUUdDMDhhM1NRMFBGcWQ1cFNGQmowZkNZTWx3ZGtLZ3lCcGRiRmJBYlR3d1p6c1BTUVNsNllsXzNPWW5yWUlnQUZGN3k1OHNja2taTEJhRC1INEtMd2xDRDVYOXZRV1VHOEFyUjVfVm8?oc=5",
+      "snippet": "New Balance Japan data breach exposes up to 3.74 million customer records after KARTE cyberattack Business Upturn",
+      "publishedAt": "2026-11-29T19:19:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "UCHealth Notifies Individuals of Data Security Incident - UCHealth",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUFExclJ4cFJoemRHd092dkFtamVaZjhUb3phcF9jcmtPZC02WW5jUGtnYnBHQmlac1NpSEIzdXJENHdBMGpXRUUteTVrOFJBcFRKZUlfMTFGTDV5ek1pUm93U2hvckRYOXBkRzkwUFlVR2JndmxJSG5QYlRHemwwTVRMSHU2NFgycXRaR0NNS2d2OXM4M05ZdTJCSQ?oc=5",
+      "snippet": "UCHealth Notifies Individuals of Data Security Incident UCHealth",
+      "publishedAt": "2026-11-30T17:01:34.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Jagex Data Breach: Vital Steps to Secure Your Account - Techgenyz",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoMGtKdVdQV19BQ3IwTzd2M3hHZldSYmRMV1o3S1lTUFN1aFJ0VDFnVXZ5NlFhQmFGM1BYWFhHX0ZNb2ZYQWFuUXNxNmwxdmZkaDhpTWotVXVyOURYR0NxYTJFRG5wZ3g4?oc=5",
+      "snippet": "Jagex Data Breach: Vital Steps to Secure Your Account Techgenyz",
+      "publishedAt": "2026-11-30T16:14:51.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Hackers guessed one password to steal 190,000 customers' data - TheStreet",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc0NzQ09jMW80TnZ2SWkweTcxWEtFYUlfcjhSOHVPY0lGTGdkQVZhemhLeU9yZWZZc192WTBSTnpob1kwV3lKVHNnR1pid2VpVkxCaDRLZ1g3UjhkeGgwVGxRR2FmeHlhYW9kUTNXMHdmcWp5X0E1NzFLU2F3NE11TlFzV1N6eXFOS25vX1lzQjhQNWMzLVNVWC1zNTltREs3eUpj?oc=5",
+      "snippet": "Hackers guessed one password to steal 190,000 customers' data TheStreet",
+      "publishedAt": "2026-11-30T14:15:24.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "New Balance Japan data breach exposes millions of customer records - SC Media",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVzdwYzZ5NU1HZHN6ZHI5QWlUUWExU2pQeF93eWRmNXpHNTN5cWJqLWIzNDVOcm4td1pqWkZrMW9sVVNqSEZjR2ltRmt6VXFYdk1CdGJFZzZ4VEZIajdhOVBHZFhEaXdrOW1JcjRBajVQZGNqeF8wR1BtaFZ2cV9zeGtXUjV5M0tRQnZocTVWU0ZQSEpKTU8xUGhsRmU?oc=5",
+      "snippet": "New Balance Japan data breach exposes millions of customer records SC Media",
+      "publishedAt": "2026-11-30T13:44:24.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "CSA collaborates with BoG and banks to contain cybersecurity incidents, urges vigilances - Modern Ghana",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeG9yVFg1VUlKRGV3ejNadUNzMm9MWklzNDJzQ3YzT28zVUVEamdJaTcyc2lBU3FJOXNJSUlIdDV6c2hDdGpIN2ZGOFhtckhKYVhJemFDbkk1SUxhMzJad3UzSERSbktraUxSQnREVERaT2pvUVRuOEhTRlJxbGxDM1ZFR1ZBZDlxZlM3dmFvQzRoREc0NUHSAZYBQVVfeXFMT3hvclRYNVVJSkRld3ozWnVDczJvTFpJczQyc0N2M09vM1VFRGpnSWk3MnNpQVNxSTlzSUlJSHQ1enNoQ3RqSDdmRjhYbXJISmFYSXphQ25JNUlMYTMyWnd1M0hEUm5La2lMUkJ0RFREWk9qb1FUbjhIU0ZScWxsQzNWRUdWQWQ5cWZTN3Zhb0M0aERHNDVB?oc=5",
+      "snippet": "CSA collaborates with BoG and banks to contain cybersecurity incidents, urges vigilances Modern Ghana",
+      "publishedAt": "2026-11-30T11:30:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Cybersecurity News: Air Force Cloud breach, UK Pensions breach, College Board breach - CISO Series",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMHdwalZ1SEtoYW5WbDZEVnpXYk5VNUVtZUtPLXRwU2VMajZEVjZIaUZHZnRoLWYxeGhvQnZGaExkSXo1ZTBxWUVZcUs3TGtmVF9fcVlPd09VWFAxTy1hNmxtMldfTlRJSmhvX1lrZzdmTmdOQS1sSmRYTVZ1dndSbjNSR2pCQkQxc1gtbHEwM21YNE1GMWtmdWZ5YjFnYk1fNkFTS3hhV0k?oc=5",
+      "snippet": "Cybersecurity News: Air Force Cloud breach, UK Pensions breach, College Board breach CISO Series",
+      "publishedAt": "2026-11-30T11:00:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Why Is the Cybersecurity Market Becoming a Top Investment - openPR.com",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVVNyV283Yk1lQ1ZGclJJaHdoYWhBdlFRbThhX1g1WDFZblNNRDZ1cld5NnhfOUpFcFVveU5RTVp2dVZkQ0gwN3NWa1BTTnF6ZWRrc1JLOXdpR21ycTRQWUpydkNCeUhrdmczMXNHZ0lSSEk5WEU2dF9lYnExMkVVQmZzbWpCRnA2X3ExUDNFMkV2enRjX1Nxeg?oc=5",
+      "snippet": "Why Is the Cybersecurity Market Becoming a Top Investment openPR.com",
+      "publishedAt": "2026-11-30T10:56:27.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Crypto Exchange Buda Suffers Major Data Breach, Exposing Nearly 190,000 Users’ Details - CryptoNinjas",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFdtRU9LVFRyU3JrTUVCa3lVQ3p3bHkwS3RURGdsSWZfTWhzSjEzMENaZlZnbFp0WW1DcUhOTExZV3VhOFNKS2JjVkl2Y1ZNZHUwR0htdXQ0VUIzaWtlb0RHRm03anZOa0RFUXRKcVBjTTdtYm1ORmNsaUtjTjU3Z1Yza19fT3BkZWlaemlJQ0pMNktUX0JZUHlGZFQ5SW1fSWNkb3JCVk9mX3ZkdzlldmkxUDBEYnZlS3fSAb8BQVVfeXFMTVVPTWdRcl9ocTFoWVpWYUcwdUFSNWtOZkQybG9ILXIza1ZtZnI2NERFV2ZvNFBWbkdIaFY0bmFZUnFBTEtVNkJhLXlOenpOc1VlM3FadF9STGZWZFlCZUY1dEVENmtqTzVKQ2lFNDV4MGYzU09BMV9taFVlREZCTFhGTUt1bDZlQkJzWDZiTmVEblVETERZOTBjanBQZG1iY1RzQnQ4YTFlLU56OFlyN2hDUEVPeUlTd0lTWTZaTmc?oc=5",
+      "snippet": "Crypto Exchange Buda Suffers Major Data Breach, Exposing Nearly 190,000 Users’ Details CryptoNinjas",
+      "publishedAt": "2026-11-30T08:44:36.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "What Happens After a Phishing Attack? Explore Cybersecurity Learning at Amrita University - PW",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3hpRUxhOXBpUWVmU0RjQlhPWlpNb0VFRF9DYzB5MjU3LWM2S1dOM0VvcExpU1RwejZNaERVclY5cy1WemhYZ0lDVnVMZTZvUEhMSDgydEVGVVlSV0YzSlpvQk9LLS1QVFdVanZURUZQZW9LbUtCRWJwNUl5VXQ4NE9yaENMVkNpVVhQaWI0Q2hHUWZoYy1CNFFXVDVtN2x3a29ZSGVGaXZkMEhtNUV0ODhDWUdKN2xz?oc=5",
       "snippet": "What Happens After a Phishing Attack? Explore Cybersecurity Learning at Amrita University PW",
@@ -302,10 +452,10 @@
       "corroboratedBy": 1
     },
     {
-      "title": "Cyberattack exposes personal data of 190,000 crypto exchange users in 3 countries - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQV251cXVmOWllcW9OazdURnhZbmxhTENPX0JHM2h5WWp3MTREcWRWY1RneTk5ajRadzlXVWdNcjE3bVNWMGNSamFjV3RLUEtha2xqU0dvTkd0U2NvYXdRT0pzNXBEZmxiR0ZsQTg3UTVLZVU5aUFHN2FMNGt6MGRsX25wX0VkM2VBUEx1U3FaWm1sNFFOajJLd0ZrY1pGTXFlSkZSb2tsZXM2ZEVFLVcta05NUGxCaTEyTHhLMkt3cEtNY2lKUDkwNkJzY003UnB6RTI2M0xMOUlGVmp6TFNVZGhnQktZV2FwV1YxbXdTZ1BvZXMzN2fSAfsBQVVfeXFMTTQ3S3JILTBMaEMzVkM3bWdzdGd0Y1V0NG40NmFNUFRGSjRHRUNkU3dqeHE5NGwzSlBpWm11T25lNU90Szc2T2FPWENuQWc4a1RfbUlmc2JGMTU5dEw5d2hadDdWamtBZnJmTU1FOUtMYWJGeUxxMVlsbFBXd01zUmVjMlIwWk9YTTRzSGMtLVl2WFJCVVNkZXQ3VGE0enhvTHUzV0JnbHFFNUw4XzQyWG5nc2ZaVkZXVTBqLW0xVnFqQWJGbTZvRlgyVVhueWRiOWRtRTZiY2MyM01JbjhuRUxncWdDbXpyWVpyS3NMR3FRZlN5UDN4bm1xbzg?oc=5",
-      "snippet": "Cyberattack exposes personal data of 190,000 crypto exchange users in 3 countries The Times of India",
-      "publishedAt": "2026-11-30T04:11:00.000Z",
+      "title": "What does the US Air Force Cloud Platform hack teach Us - Cybersecurity Insiders",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdjBNcVcxZWU2SXRoSnpsdU9vLWpIZkFYUUxZc3pwTDltQWlER1RYTEs2QjRpUHhKVlBhdDN4VUZQUkQ0ZDJxS2FycHZiMXcwcTNFZDhCMVZ0ZVo4NGRINWFVYzZKb184UF91MHVWbXFBT2hmRTRUN3MyMklPME1BX3J1ZkRrbEVDdTNCZEpFSnlicjM4d3VuOE5iWQ?oc=5",
+      "snippet": "What does the US Air Force Cloud Platform hack teach Us Cybersecurity Insiders",
+      "publishedAt": "2026-11-30T06:16:40.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
@@ -320,7 +470,22 @@
       "title": "Turnitin Cyberattack: 7 Days On, No Data Findings - shattered.io",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSDlPOXgydXB6a0N2ajU4ZFg2OWxMV0s0N2NhbmctUl9GdGpiTG1EV0JDYnlMLXRFWEh0MzR4YS1QaWN3QUR5VWR6RXZmRU5VN3ZmU1UzUHRfa3M3Zy1FXzZzZkM1STU1bHVUdndoSzhHeDhlMnhxX0g1YmNtc2xKejdrRnYweWlxYjB1Z2I5UDBKUXBvU3NUb1YxM2Z0cENOeENJ?oc=5",
       "snippet": "Turnitin Cyberattack: 7 Days On, No Data Findings shattered.io",
-      "publishedAt": "2026-11-30T04:08:20.000Z",
+      "publishedAt": "2026-11-30T04:20:06.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Cyberattack exposes personal data of 190,000 crypto exchange users in 3 countries - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQV251cXVmOWllcW9OazdURnhZbmxhTENPX0JHM2h5WWp3MTREcWRWY1RneTk5ajRadzlXVWdNcjE3bVNWMGNSamFjV3RLUEtha2xqU0dvTkd0U2NvYXdRT0pzNXBEZmxiR0ZsQTg3UTVLZVU5aUFHN2FMNGt6MGRsX25wX0VkM2VBUEx1U3FaWm1sNFFOajJLd0ZrY1pGTXFlSkZSb2tsZXM2ZEVFLVcta05NUGxCaTEyTHhLMkt3cEtNY2lKUDkwNkJzY003UnB6RTI2M0xMOUlGVmp6TFNVZGhnQktZV2FwV1YxbXdTZ1BvZXMzN2fSAfsBQVVfeXFMTTQ3S3JILTBMaEMzVkM3bWdzdGd0Y1V0NG40NmFNUFRGSjRHRUNkU3dqeHE5NGwzSlBpWm11T25lNU90Szc2T2FPWENuQWc4a1RfbUlmc2JGMTU5dEw5d2hadDdWamtBZnJmTU1FOUtMYWJGeUxxMVlsbFBXd01zUmVjMlIwWk9YTTRzSGMtLVl2WFJCVVNkZXQ3VGE0enhvTHUzV0JnbHFFNUw4XzQyWG5nc2ZaVkZXVTBqLW0xVnFqQWJGbTZvRlgyVVhueWRiOWRtRTZiY2MyM01JbjhuRUxncWdDbXpyWVpyS3NMR3FRZlN5UDN4bm1xbzg?oc=5",
+      "snippet": "Cyberattack exposes personal data of 190,000 crypto exchange users in 3 countries The Times of India",
+      "publishedAt": "2026-11-30T04:11:00.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",

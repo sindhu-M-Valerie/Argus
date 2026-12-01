@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T08:48:33.550Z",
+  "generatedAt": "2026-12-01T02:49:12.787Z",
   "snapshot": true,
   "date": "2026-11-30",
   "filters": {
@@ -7,37 +7,37 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 2
   },
-  "message": "No verified news was found for 2026-11-30 on harassment-bullying.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 33
+      "itemCount": 73
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
       "theme": "child-abuse-nudity",
       "type": "News",
       "status": "online",
-      "itemCount": 33
+      "itemCount": 31
     },
     {
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 28
+      "itemCount": 31
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 31
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -58,21 +58,21 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 38
+      "itemCount": 36
     },
     {
       "label": "Google News • Online Exploitation (India)",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 12
+      "itemCount": 51
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 24
+      "itemCount": 76
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -86,7 +86,7 @@
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 33
+      "itemCount": 31
     },
     {
       "label": "Google News • Illegal Goods (India)",
@@ -114,7 +114,7 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 74
+      "itemCount": 24
     },
     {
       "label": "Google News • Harassment and Bullying",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 15
+      "itemCount": 22
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -149,14 +149,14 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 74
+      "itemCount": 33
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 79
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,36 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Help4U: How a Free, Anonymous Platform Helps Children Facing Online Abuse in Cyprus - POLITIS - To the point",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd3cwaXRaWjJIcDI4TmtvN0o5NFRqVjEtRld1UDJETlFpRjlNSUduWmxiR0MwMFVCQnhLSndOOVFGOExIMm9pYnlNOUE5Z1VJdllrZU02XzdtTEVLRkZVcHJTYlNZVDRMUjlSZ3BCejNEVm9NQjNHTXg2YjMtZzZ2UkJmYnlfMTJpb1Z3d2w3S2pteEFiaVlMbE1MQ0xmVHMtRlpWYTJ3OUN5VXI1SDlFRnp6T0xtMVBjb1JYcA?oc=5",
+      "snippet": "Help4U: How a Free, Anonymous Platform Helps Children Facing Online Abuse in Cyprus POLITIS - To the point",
+      "publishedAt": "2026-11-30T14:02:05.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "harassment-bullying",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "‘You are not alone’: Help4U offers anonymous help for children facing online abuse - Philenews",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTUFURE1WdUI2SjRXSnhZWks0UFY1eEpGcjBOaWlvVHJQX2xpOHRGZUMtcEZ1X0p3TXVBUm5uS1k5Y2VoaENLWEwySEs1YjBOcndwZXo1T2s1SU9qTkZkWlZNdGpvSk02RkZKZGc2ejVHUkpSOFJGVzRFc096dExHeEZScm5FeTJKekxEUV9Kem9RX2MxenI2LWVaX1ZfcTQ?oc=5",
+      "snippet": "‘You are not alone’: Help4U offers anonymous help for children facing online abuse Philenews",
+      "publishedAt": "2026-11-30T12:13:54.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "harassment-bullying",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
