@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:49:12.787Z",
+  "generatedAt": "2026-12-02T03:15:58.738Z",
   "snapshot": true,
   "date": "2026-12-01",
   "filters": {
@@ -7,44 +7,44 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 2
   },
-  "message": "No verified news was found for 2026-12-01 on tvec.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 73
+      "itemCount": 33
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
       "theme": "child-abuse-nudity",
       "type": "News",
-      "status": "online",
-      "itemCount": 31
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 31
+      "itemCount": 29
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 31
+      "itemCount": 29
     },
     {
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 100
+      "itemCount": 40
     },
     {
       "label": "Google News • Fact Check (India)",
@@ -58,49 +58,49 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 36
+      "itemCount": 35
     },
     {
       "label": "Google News • Online Exploitation (India)",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "online",
-      "itemCount": 51
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 29
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "online",
-      "itemCount": 33
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 31
+      "itemCount": 75
     },
     {
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 18
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 74
+      "itemCount": 75
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,28 +114,28 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 24
+      "itemCount": 75
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 24
+      "itemCount": 68
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "online",
-      "itemCount": 34
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 22
+      "itemCount": 76
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -149,14 +149,14 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 33
+      "itemCount": 32
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
-      "status": "online",
-      "itemCount": 79
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,36 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Fact-check: Manipulated video shows climate minister accusing Pakistan Army of terrorism - Geo News",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc3UwWFpVYWhGMnZoYzNsWXlpVE9kYlpxdVJrbnpCNnBxdHRTYU5oY2hsVVdzRGY5RG96OE0yQUZfU3cwbWs3dExXTW5TblZ3Yk4yM2FXRTVjTlk2ZFBYX1dvRUd4aERqMzB6MlFXSVVhMXNDV1hpX3ZveEtRSno2SVFHdENoS0FZYnBQZnlfcDRIcjRTZkpYMUVNLW9hcmVONklEQzZEdExEcThWbWlKYndrb0p4dWxCdlFWXw?oc=5",
+      "snippet": "Fact-check: Manipulated video shows climate minister accusing Pakistan Army of terrorism Geo News",
+      "publishedAt": "2026-12-01T13:29:50.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "The Com recruiter who helped train others to terrorize young girls jailed for 14 and a half years - Help Net Security",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdGRYdjQ2TkpGMDY2UnJaS2Izc3pRVjZLMUh5ZFNjZnVZeENZaGw4enJpTzNiUkZnQmNkckxBbnMzRGxYcTNNZ1J3QUpMYTJPZ0RhZ2lsZlRKWUM3cnBPVVdWTUVPa3BUbzdfZ2stbWpqd1VpWTltRUtCdUROeEhIeEdhcDdYZUZHZEE?oc=5",
+      "snippet": "The Com recruiter who helped train others to terrorize young girls jailed for 14 and a half years Help Net Security",
+      "publishedAt": "2026-12-01T13:53:58.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

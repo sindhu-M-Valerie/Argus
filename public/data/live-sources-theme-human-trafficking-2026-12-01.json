@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:49:12.787Z",
+  "generatedAt": "2026-12-02T03:15:58.738Z",
   "snapshot": true,
   "date": "2026-12-01",
   "filters": {
@@ -7,44 +7,44 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 6
   },
-  "message": "No verified news was found for 2026-12-01 on human-trafficking.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 73
+      "itemCount": 33
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
       "theme": "child-abuse-nudity",
       "type": "News",
-      "status": "online",
-      "itemCount": 31
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 31
+      "itemCount": 29
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 31
+      "itemCount": 29
     },
     {
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 100
+      "itemCount": 40
     },
     {
       "label": "Google News • Fact Check (India)",
@@ -58,49 +58,49 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 36
+      "itemCount": 35
     },
     {
       "label": "Google News • Online Exploitation (India)",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "online",
-      "itemCount": 51
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 29
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "online",
-      "itemCount": 33
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 31
+      "itemCount": 75
     },
     {
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 18
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 74
+      "itemCount": 75
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,28 +114,28 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 24
+      "itemCount": 75
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 24
+      "itemCount": 68
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "online",
-      "itemCount": 34
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 22
+      "itemCount": 76
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -149,14 +149,14 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 33
+      "itemCount": 32
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
-      "status": "online",
-      "itemCount": 79
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,96 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Bangladeshis Trafficked to Myanmar | Sold, traded and tortured | Bangladeshis Trapped in Cambodia Scam Centres - The Daily Star",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZGZjMGNmNmxhTWp0RnpvZnVGX19Kb0xXaDljaXBiX0NscjIwTkNldDFTNDY3bWxTTTgxWGFGTjBZN1Fwc2toTjF6UTg1akliWUg3ajVyNk5SVWU1SkVxekFwXzZob2Rmd3FGZHRYV3ROSVRNT2o5ZTdYYmlQZHJnSk5EQUxPS2Zkcmc?oc=5",
+      "snippet": "Bangladeshis Trafficked to Myanmar | Sold, traded and tortured | Bangladeshis Trapped in Cambodia Scam Centres The Daily Star",
+      "publishedAt": "2026-12-01T17:52:51.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "human-trafficking",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Digital tools fuel a new era of human trafficking, UN report reveals - The European Sting",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLWs4c1A4aFRGZjlxcjVCbVFKdHNHTXc5ckpBRlFPQnNSN1hSQlYybkdrWmNTZDk2YW4zQU00N0xDU3VIZVY4b0g4U3k3bTZ6QWJERXZ6S3lPZ1phdmFGRzJKajZUdU9SMXdzVU5KZHFvWFZCTVFsdElFckQyejBOM3k0bFZ1WXV0aFdaUk90S2ZyU0o3YkE0N2JuTXJIV3NBSlFMc0RJVUo?oc=5",
+      "snippet": "Digital tools fuel a new era of human trafficking, UN report reveals The European Sting",
+      "publishedAt": "2026-12-01T16:55:21.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "human-trafficking",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "\"Trapped Behind the Scam\": IOM Warns Trafficking Victims Are Being Forced into Scam Networks - International Organization for Migration",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb2VTZUVsb2p6Wjk3aXphc2tyMzI0ZVFlR3BLbEp4LTZoN0ZKLWJBMWg0OXNFWG1KcUdtZHhRMktXWGNXT09hanFQYmRsSkpRaWttQXo4b3pUUW9BblpLYXdUdEh2YTNVNFA0SHZNT3BsMkxNNFNBWTJ5UlN3UVVQeTNtZGh0akFXQ2hsMWFUVUZfWlhsa2oxM0ZtZmVET0dGTTVfZFBUNjc?oc=5",
+      "snippet": "\"Trapped Behind the Scam\": IOM Warns Trafficking Victims Are Being Forced into Scam Networks International Organization for Migration",
+      "publishedAt": "2026-12-01T07:55:52.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "human-trafficking",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Rescue efforts begin to save Filipinos trafficked to Russia - ucanews.com",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSXNaLTJkRUVLV1RtYk1pYnhObnBsd0FTM2tMd3A1aVdPbmFydGI4a2ZoVFlJREp1NnBkQVpTVHgzczBkSUlPdWhLVE1DNTRueXZpOElhMjE0dzVKSGhCQktFT3dyQWt4NUJ1R1B6MHpqTmEwdld4cnBGRHFFTElVLUkwTDNHcVpMU0ljNjViUWE3WmEzWjMwNnp30gGaAUFVX3lxTE9Jc1otMmRFRUtXVG1iTWlieE5ucGx3QVMza0x3cDVpV09uYXJ0YjhrZmhUWUlESnU2cGRBWlNUeDNzMGRJSU91aEtUTUM1NG55dmk4SWEyMTR3NUpIaEJCS0VPd3JBa3g1QnVHUHowempOYTB2V3hycEZEcUVMSVUtSTBMM0dxWkxTSWM2NWJRYTdaYTNaMzA2enc?oc=5",
+      "snippet": "Rescue efforts begin to save Filipinos trafficked to Russia ucanews.com",
+      "publishedAt": "2026-12-01T04:48:00.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "human-trafficking",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "UN agency urges stronger response to tech-enabled human trafficking - NST Online",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd1BsRnUxdDIxN0Y3LXBPX21yQ0NjYTRCaGNoZk1RS1VmTmV2X1NBQjAzNjFpZUlwWjZqRmlrNGxqUkxFbFpDNVo0MXZ0M19YaGdnZmk2SXo4U29BWGdpWkZkMWp4OUZ1RjVqVEtQa1Y5T2xUX0J4ekRoNVBMczQxUFhDemxPMUVTcVItaFA5N0p4TGtkN3FwZGRaZTRlR1hXaHlNOFIxaU4xNUZyRXRYaW0wa1Y5d9IBuwFBVV95cUxORnd3YUV0b3FuRVpyejkxSHcxdVFacWdWS2FxT1ZJYVBteGVMWDhKVEYxYmtmUVNRM21OMTdNYVNJWl9UNHlPZjY2R0Jvc0NpZ0R4MHZ5MVdWTEN2dHlWcjlWYVhzazU4ekhqczcycGhwWjZYZGdxSnZ0bzlNb3lDczNZQ0tXQnAydE5RNDhTNHhmaWlWTW9RQWtyckZtRDhyMXRCZWVDdC11Tm5KRy1pYnBJVkZjYXhjU0hB?oc=5",
+      "snippet": "UN agency urges stronger response to tech-enabled human trafficking NST Online",
+      "publishedAt": "2026-12-01T04:44:00.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "human-trafficking",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "UN report warns traffickers use AI and social media to lure victims into online scam compounds - The Eastleigh Voice",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSHB6aHdqc3g3WWxJQjEyN3lzeVNuMmhGaU1uV1VmZEtVS0VNWUFzaW1ENjQ5bEVUTzI0aDhJTXYzLUdQVl9sal9jX0JUNXpXMC0zZEVlRHladmhzRFFTVGtQc1hxZjVoUFZuaWt3TTM4Mkp4MDNyeHM5MC1XU2t0RGk0YUZYc05zZFlDd3hqUC1PU0k0U3BKd3FWNU9VY0tJZmRnbm1nSVdJelVrNWY4SU9JRllUdTFQVlUxWjl2M2ZsX0pYY3Z2d2NmTlpkTUotVlpoc1B0ejdEUQ?oc=5",
+      "snippet": "UN report warns traffickers use AI and social media to lure victims into online scam compounds The Eastleigh Voice",
+      "publishedAt": "2026-12-01T03:32:07.000Z",
+      "source": "Google News • Human Exploitation Abuse",
+      "theme": "human-trafficking",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-exploitation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

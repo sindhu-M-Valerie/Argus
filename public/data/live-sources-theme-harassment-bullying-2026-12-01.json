@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:49:12.787Z",
+  "generatedAt": "2026-12-02T03:15:58.738Z",
   "snapshot": true,
   "date": "2026-12-01",
   "filters": {
@@ -7,44 +7,44 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 2
   },
-  "message": "No verified news was found for 2026-12-01 on harassment-bullying.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 73
+      "itemCount": 33
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
       "theme": "child-abuse-nudity",
       "type": "News",
-      "status": "online",
-      "itemCount": 31
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 31
+      "itemCount": 29
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 31
+      "itemCount": 29
     },
     {
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 100
+      "itemCount": 40
     },
     {
       "label": "Google News • Fact Check (India)",
@@ -58,49 +58,49 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 36
+      "itemCount": 35
     },
     {
       "label": "Google News • Online Exploitation (India)",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "online",
-      "itemCount": 51
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 29
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "online",
-      "itemCount": 33
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 31
+      "itemCount": 75
     },
     {
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 18
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 74
+      "itemCount": 75
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,28 +114,28 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 24
+      "itemCount": 75
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 24
+      "itemCount": 68
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "online",
-      "itemCount": 34
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 22
+      "itemCount": 76
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -149,14 +149,14 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 33
+      "itemCount": 32
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
-      "status": "online",
-      "itemCount": 79
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,36 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Malatsi calls for stronger enforcement of anti-online abuse laws - South African Government News Agency",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeVM3azV1WHJ1OVU4TWNJM1VQdEotR1ZHMjBnM1Rhek5NZnF1LVRXdmd1Q05ZNTJUbTBtNTNGVUwzWDlCMUt1Vi13RGtqeF9vYXo2dTQzUGpWWExjN1NucmljR3VvRzBnOUV0SV9xQllxemhwVVE2UWJkZmtmVTRXNGlDdVpNMTlOZjVCY0swWkxIZTlXVWZ5OUUzVXY?oc=5",
+      "snippet": "Malatsi calls for stronger enforcement of anti-online abuse laws South African Government News Agency",
+      "publishedAt": "2026-12-01T13:15:38.000Z",
+      "source": "Google News • Harassment and Bullying",
+      "theme": "harassment-bullying",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "harassment-bullying",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Kiren Rijiju rejects Kharge's claims of MP intimidation ahead of Delimitation Bill vote | WATCH - Mathrubhumi English",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUl9XR3NodEkxRkNJcEhROTZITHdnc1hMTEVTVlNFVzljU2gxVklLOXBkRWUta0RscWN1R0hfSmpINlphR3o0XzNBZmpXVnN0RXN0ZXBEQnBRc2t6RzNPQkEwbzVESW9GazFfeVc3TXNSYUJCS0ZIOW1xR3pBc194VUxvOVpfcG9tVUo4aFhhMDJvQ0o4OXF6OUxRVmE3Rld6eU9vNFZic195a3ZYaFd0R0Y3U3LSAbQBQVVfeXFMUFJfV0dzaHRJMUZDSXBIUTk2SEx3Z3NYTExFU1ZTRVc5Y1NoMVZJSzlwZEVlLWtEbHFjdUdIX0pqSDZaYUd6NF8zQWZqV1ZzdEVzdGVwREJwUXNrekczT0JBMG81RElvRmsxX3lXN01zUmFCQktGSDltcUd6QXNfeFVMbzlaX3BvbVVKOGhYYTAyb0NKODlxejlMUVZhN0ZXenlPbzRWYnNfeWt2WGhXdEdGN1Ny?oc=5",
+      "snippet": "Kiren Rijiju rejects Kharge's claims of MP intimidation ahead of Delimitation Bill vote | WATCH Mathrubhumi English",
+      "publishedAt": "2026-12-01T06:55:42.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "harassment-bullying",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
