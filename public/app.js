@@ -682,9 +682,15 @@ async function loadAIPulseSnapshot() {
       // Allow browser caching for AI pulse data (less volatile than live feed)
       // This reduces server load and improves repeat visits
       const response = await fetch(snapshotUrl, { signal: controller.signal });
-      if (!response.ok) continue;
+      if (!response.ok) {
+        console.warn(`AI pulse response not OK for ${snapshotUrl}: ${response.status}`);
+        continue;
+      }
       const payload = await response.json();
-      if (!Array.isArray(payload.data)) continue;
+      if (!Array.isArray(payload.data)) {
+        console.warn(`AI pulse data is not an array for ${snapshotUrl}`);
+        continue;
+      }
 
       // Show all AI safety pulse cards, with links when available
       const pulseItems = payload.data.map((item) => ({
@@ -694,11 +700,18 @@ async function loadAIPulseSnapshot() {
         sourceTitle: item.sourceTitle,
         category: item.category
       }));
-      if (!pulseItems.length) continue;
+      
+      console.log(`AI pulse loaded: ${pulseItems.length} items from ${snapshotUrl}`);
+      
+      if (!pulseItems.length) {
+        console.warn(`No items found in ${snapshotUrl}`);
+        continue;
+      }
+      
       renderAIWatch(pulseItems);
       return;
     } catch (error) {
-      console.warn(`AI pulse snapshot unavailable: ${snapshotUrl}`);
+      console.warn(`AI pulse snapshot unavailable: ${snapshotUrl}`, error);
     } finally {
       clearTimeout(timeout);
     }
