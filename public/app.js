@@ -674,10 +674,14 @@ async function loadAIPulseSnapshot() {
 
   for (const snapshotUrl of snapshotUrls) {
     const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 8000);
+    // Set timeout to 30 minutes (1800000ms) for extended data fetching
+    // This allows sufficient time for data processing and network delays
+    const timeout = setTimeout(() => controller.abort(), 1800000);
 
     try {
-      const response = await fetch(snapshotUrl, { cache: "no-store", signal: controller.signal });
+      // Allow browser caching for AI pulse data (less volatile than live feed)
+      // This reduces server load and improves repeat visits
+      const response = await fetch(snapshotUrl, { signal: controller.signal });
       if (!response.ok) continue;
       const payload = await response.json();
       if (!Array.isArray(payload.data)) continue;
@@ -742,7 +746,8 @@ function initRefreshButton() {
   if (!refreshButton) return;
 
   refreshButton.addEventListener("click", () => {
-    loadAll();
+    // Load all data and AI pulse in parallel for better performance
+    Promise.all([loadAll(), loadAIPulseSnapshot()]);
   });
 }
 
