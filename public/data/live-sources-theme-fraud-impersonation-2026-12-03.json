@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:58:30.461Z",
+  "generatedAt": "2026-12-03T16:19:05.951Z",
   "snapshot": true,
   "date": "2026-12-03",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 4
+    "total": 9
   },
   "message": null,
   "sourceStatus": [
@@ -16,35 +16,35 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 33
+      "itemCount": 70
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
       "theme": "child-abuse-nudity",
       "type": "News",
       "status": "online",
-      "itemCount": 100
+      "itemCount": 33
     },
     {
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 63
+      "itemCount": 32
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 79
     },
     {
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 38
+      "itemCount": 100
     },
     {
       "label": "Google News • Fact Check (India)",
@@ -65,14 +65,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 17
+      "itemCount": 54
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -93,7 +93,7 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 15
+      "itemCount": 76
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -114,28 +114,28 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 28
+      "itemCount": 75
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 73
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 80
     },
     {
       "label": "PIB Fact Check",
@@ -171,16 +171,24 @@
       "type": "News",
       "status": "online",
       "itemCount": 0
-    },
-    {
-      "label": "GDELT Public News API",
-      "theme": "all",
-      "type": "News",
-      "status": "offline",
-      "itemCount": 0
     }
   ],
   "data": [
+    {
+      "title": "South Africa’s identity fraud rate jumps 37% as deepfake scams surge - thenational.co.za",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3N6NjY4aDBVWDRYV1lUZG9yQUNleDA3Sll1dnZsLWFKeGphYnZUVFlQRmt4MTdyeXo0bWlKZUt5bGE5TmVZR2E5SVZWd3lQSzZ0UEZMb1lQUlVISDEwQ09Eb3ktR2V6bmxtdTlqWVR4OG44QnU4WEdoQ0d4S2R6Tl9xeEJEMU9YRWc5VkNGTG9lcUpVV0RMR3F0QzA2aGQwUzhqYkl6Um9TbUt3RjMw?oc=5",
+      "snippet": "South Africa’s identity fraud rate jumps 37% as deepfake scams surge thenational.co.za",
+      "publishedAt": "2026-12-03T11:30:00.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 52,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
     {
       "title": "Hong Kong Regulators HKMA, SFC, Others Issue Warning on Rising Scams and Fraudulent Activities Due to Data Breaches - Crowdfund Insider",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWVlIZERJdnlwcHZwcWdpQVdWd3pVSkJNb2ZPVkNBd1ZGTWg5OEtXRmxDMWJWR3hBbmE3cks2WGliWnZ3MjY5T2JpTG42aS1HdnRydzM5bjRibV9MOVB0QW5mRjAxZzk5aTZHY0VlT0JJcTFNWjlKblh0ZW5scWpwamZXbTIyZ05YUmU3ZGNBcGUwU1pUMXRHc1NIV0UydWhISzA0c2ZLRjcxaFBZYzFTdFRNOURST1JfbTY0YTdDeW1VcEg1c0hPTk0xeHpTYWdydV9aVkhXM29tQmxxbUhRc1hUbVU4YjhWZHFKM3BsZlV3azhJ?oc=5",
@@ -212,6 +220,51 @@
       "corroboratedBy": 1
     },
     {
+      "title": "EU regulator calls on Meta to overhaul how it handles scam ads on Facebook and Instagram - Jacksonville Journal-Courier",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMEZLNU1STFB1WGo2SnVtVlRlZVVRMVlXM0F1R1JmOGlTV3VfeXM4WWpPR1dFN2pkMjR0TzRFWGVhSXhmZFNRSXJEZnZxMXAyLVlNNUwtVUVleDlXQy1IMnpVYjJYNjBXRFRIVnFIN2laMi1Qd2Z5Z1ZBeHZPZG9aZU5tV2JScGRETDdYWm9xN0RpeTU5anFyMTRSeWJrYjc3US1tSGJZc2tMUEZ2?oc=5",
+      "snippet": "EU regulator calls on Meta to overhaul how it handles scam ads on Facebook and Instagram Jacksonville Journal-Courier",
+      "publishedAt": "2026-12-03T16:07:54.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Meta rejects EU findings on scam advertisement risks - Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rTlZRZnZGSlp5Y3NTM01ldGlXTDBaODB4SGgxUDY3R3Z0MFI5VWUyVktuMHc0aDhyRVRzU0VtandyNG5mUTRPTmQ5THNMaFZGaFZWbDlFQVZDRTBiY3dlTmNLcDMtSk1oYjk5Uw?oc=5",
+      "snippet": "Meta rejects EU findings on scam advertisement risks Crypto Briefing",
+      "publishedAt": "2026-12-03T14:36:39.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "EU preliminarily finds Meta in breach of DSA over financial scam ads - MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONHlxdHQ3LUhjbWh0SGw5dFI0ejh4NGRTdExtWmw0UFc2bE05ZWUyRmJ0MDB4NGNiaVpZX19Jclh6ZVdndkt4SEJzcGpVZVE5WUNmLWxEVmMyOFBJS200aEJhbkk5bnlwUldhU2VTcTRnTnh6b3d5Q0d5SzBHWUJtaV9NN0swVUhqRG5GV05SRk5DNjg?oc=5",
+      "snippet": "EU preliminarily finds Meta in breach of DSA over financial scam ads MLQ.ai",
+      "publishedAt": "2026-12-03T11:26:15.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Crypto Scams Hit 32% of French Investors Who Track Holdings Daily - TradingView",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObFNGaTlINlVXRXpqaGNjNHlXcjdIeVN4WG1xLVdvVEVCMnFUdHd3S0hoLWdYWlVsbTJ0dE1mUUlhWHJrOTU1TF9CUWJGajNnVW9BODdWMjB3T2phUWpJRllrYXdRaDV3R3Fpb1hZamN1TXNjVFFKUnFNYV9OT3QxUXZqM19tejViUzhDMGNRcTJkb1dwU3J5SXdDUzVhUmJuRS1qNU5wUzkwTGQzMU9Dck5yc0RFUXNYdW1sTzdYaw?oc=5",
       "snippet": "Crypto Scams Hit 32% of French Investors Who Track Holdings Daily TradingView",
@@ -221,6 +274,21 @@
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Formitable incident: WhatsApp scam targets restaurant guests - KarloBag.eu",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZlRSX096QmxXZU9SbUFRUjR6RDB0NWNKYXpVTnJla25pTXZqOF9LM0tEejhtU3I0VjN2Z1lXSWxUelM5aGYwd2EtUk9WbTRwZXExX1RkY2UtRkFOcUVZWHVvUWM3aXFiNm9zWFcyT05RV1JxZTBQUHBDczV0Y3Bld3hLQXhYNXpNVDRTNFdkU1ZxSGFJSlZTSjI1aURZdE9OUWtGNHhWLW95bGVWV1lVUmp0ZE5YRmgzUHRWN0V3?oc=5",
+      "snippet": "Formitable incident: WhatsApp scam targets restaurant guests KarloBag.eu",
+      "publishedAt": "2026-12-03T02:38:20.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
       "riskScore": 44,
       "confidence": "Low",
       "severity": "Medium",

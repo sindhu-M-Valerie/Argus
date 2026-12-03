@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:58:30.461Z",
+  "generatedAt": "2026-12-03T16:19:05.951Z",
   "snapshot": true,
   "date": "2026-12-03",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 5
+    "total": 12
   },
   "message": null,
   "sourceStatus": [
@@ -16,35 +16,35 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 33
+      "itemCount": 70
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
       "theme": "child-abuse-nudity",
       "type": "News",
       "status": "online",
-      "itemCount": 100
+      "itemCount": 33
     },
     {
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 63
+      "itemCount": 32
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 79
     },
     {
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 38
+      "itemCount": 100
     },
     {
       "label": "Google News • Fact Check (India)",
@@ -65,14 +65,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 17
+      "itemCount": 54
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -93,7 +93,7 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 15
+      "itemCount": 76
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -114,28 +114,28 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 28
+      "itemCount": 75
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 73
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 80
     },
     {
       "label": "PIB Fact Check",
@@ -171,16 +171,24 @@
       "type": "News",
       "status": "online",
       "itemCount": 0
-    },
-    {
-      "label": "GDELT Public News API",
-      "theme": "all",
-      "type": "News",
-      "status": "offline",
-      "itemCount": 0
     }
   ],
   "data": [
+    {
+      "title": "Fact Check: UP CM Yogi Did Not Say That Gram Pradhan Elections Will Not Be Held, Deepfake Video Viral - Vishvas News Fact Check Hindi",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSlJRRFQ1eDBrLXBKb1pycV9iTUVFMjlORGZUOWJMMHF2QXkzNzlhRHBCOGhheWNiYlBIZHBjc3FGcVRPMndzXzdRZ3BuaDJvenduM0ZEY2VKXzNjUHliOFZuQjd1M01BZHE5N1RiNS0zbDd4dkwtU1JJb1JqLV82ZmkzVEIxQ2JQd25fTkhZM0lnX0dLaS1LeWtyTGRmUW9sajYtUVR2bmdXRHpsZHhobUtxOXIwSGtGTWxReUJtQ2J3R1RxNGh2ZG1Fb2kwd2JKZ3phSWRpdS1RS2hCUXc?oc=5",
+      "snippet": "Fact Check: UP CM Yogi Did Not Say That Gram Pradhan Elections Will Not Be Held, Deepfake Video Viral Vishvas News Fact Check Hindi",
+      "publishedAt": "2026-12-03T10:42:12.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
     {
       "title": "Fact Check: Virat Kohli Arrives In Lucknow For Rinku Singh And Priya Sarojs Wedding? Viral Video Creates Buzz - Free Press Journal",
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPV1B0ZkVzaGsyWHljczhyaG1uZGV5RkxvQnMxWG9RXzAxRnhJalBMM2xiN3I3MWdTbWk5YlJaclF0T0lpb25maldVY3lmSXBjbDRMZmRJRTJHUzZ2ekItZ3NISWh1ZzZWRF9rNkd4NXN4MkFfSF9Tb2ZSVEh3SDlEcFE4aDVLUGJIenlocWNhOV84bUZFX0RHX2xrcTdaRllhRDZ5QWlyQ3I1WWllZVNoMWdKRDl2ZHNHTkxubmJXbTJnQU1rV3prQU9oOGVYWEFvSFNrZnJZenRIdFlpSDVGbHk3elFuZ3NINENPbHRn0gHzAUFVX3lxTE9Ec0RZaTNrSmlkSWlvQ1daUnhYM3pqUFRYZXpPdzJhVHdReklMVDRTNW5Zb19BanFMM053YmVOZFZ2Vmw2MFQ1ZTYycWZzZnY5NzFyWGpaZFJZejdrQ1VRbW9wZ3lTUndDdUZBRWFwR3ZmNkpfVGI1QmNPQTJyQ01fREZVQ2FYUWFrUjVtWE9jeFpzQXBteExyVWVSS19rSkpHUDczVEE3ek91ZV9WQ0hNS21MWlI2UHhpTzJhcGlHZk0zNU1QcVN5VjctZTFyekpJdVFhemhNckEtdkI1eTEzdjdrcUN0V2E1RXlvS1g0RlhXWQ?oc=5",
@@ -212,6 +220,36 @@
       "corroboratedBy": 1
     },
     {
+      "title": "AI-manipulated video falsely claims Indian spokesperson announced Hasina's death - AFP Fact Check",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pT3ZtNFdRSWNrX0kyNVlvMVpkOEw4ZkxDV1hSRjBkbGx0dnZ0RVY3MjhtZkJJbDVKNUFabG1iN0c1ODRBR01IWnNkdlNCaWVXeWdEeENOODY?oc=5",
+      "snippet": "AI-manipulated video falsely claims Indian spokesperson announced Hasina's death AFP Fact Check",
+      "publishedAt": "2026-12-03T11:07:38.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: Video Of MPs Offering Namaz In Jordanian Parliament Falsely Shared As Being From Israel - Vishvas News Fact Check Hindi",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWjN2RkVCVWdSeUpoX0xuTmp2R2JpbDZQWkUxQVlyQ1pRRENfRURRckI1RVRGSlhKaXhVN25qQkJqeFhZYXplV2l6SHFXeEF6T3d5TTluaGoxS0tFNHBnQlNVbW5fTFBBbENNT1lWUGVJNkowNzNmQkpTTGxyMVBFd21SZ0QyYXc0QkFQTEhEejFaRGEwS3VDWlRsUmViN0pvM0I2blJGOGNubGNmZWlFZXd3cnM0bHNyVU1sWUFSa2hiS2JmeWZaOGNiWGs2V2JnMi1oVlpMZWM?oc=5",
+      "snippet": "Fact Check: Video Of MPs Offering Namaz In Jordanian Parliament Falsely Shared As Being From Israel Vishvas News Fact Check Hindi",
+      "publishedAt": "2026-12-03T10:42:12.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Unrelated videos spread online as Los Angeles floods - AFP Fact Check",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42MnczdnN3Rmwxa0pGZ3AwWW5RNnZiQy1HMkIwd2RBSzdsSnNfMlUwVXVlRnJENUk3TGRrYTA5T01JOU5HWXJ4eHR5Ym9BZzhrMUZMLXVsVlQ?oc=5",
       "snippet": "Unrelated videos spread online as Los Angeles floods AFP Fact Check",
@@ -222,6 +260,66 @@
       "provenance": "live-feed",
       "feedTheme": "dangerous-misinformation",
       "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact check: Did Klay Thompson and Angel Reese really go on a romantic date in France after his split with - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNb0EyUzktbzczTERiU0RyMEtpUHVTTjNrZi11S29abUQ3SHQ0Q2hZU0lfQXJvSzAyWW8yTV9xTV9nMlQ2N0NMbkpWZE9tY1ZyMlhMM2p2dU1rWFNybUlzYmxYdDRLdmZZUkwxMlJTcEZFWWYxS2FDRjVLWExCNWFwZThBcVlGQkRNTzVEX0Jrb0VEUXA0Um4wVEFSRk04Umc1Z0h6QVp1WlpOaTBHWVV5OHBwOWtyaklSam9vWTZ0ZC1uR3gxU1FyVlFnWWN1dGhKTzY1Tnlna0piY2tuTDhGRmV4NHU4X0lvMng5VVk2WTZBaXVuLXZ2Zm9VVjA5UFhVbHBFZ2F4QzZTM0pnbUJsMWVva1VMdFpTaWFnMDQ4UHNsSndOM3JtdVpUZjJBcHJTZkY40gG4AkFVX3lxTE1GcUVXSjYxelQ2ZE5RZzR2QVl1dnk1MWpydXp4LS1SS0xzRlBINEYzX3U5eTBkMHZTb0VocFA5WXo1MDRvWTN0Qk5xMGtvdnh1RDZCZTM0RjNlUXdBLVhfUDlyc1ZrM3dtTTNiQWRBNlh2cUxYa0Q3UXBGRTVZeUFiXzZCbWhZTjRoNDFMSzNIQk1kcndtcDBnVmRlVzNreWM1SV9TR2dBWUFmMXFzNDNZbno2aHJfb0h0VE1jN2FqcjFsNXhPbExlNi1ZUzhBQ3JDRHBIWVFpNlh4bzZ6OG1DeDJoZ19YR3YtWENXbHJxdmszeERESmFVNXFONzdhNUtjYy1zbldrODZZQ1Q1aTBtOUZWZ2tEa2tuYldVb1JvTWVYOHYxQTRVV2NpVHBKMXd4el9YMDJlSQ?oc=5",
+      "snippet": "Fact check: Did Klay Thompson and Angel Reese really go on a romantic date in France after his split with The Times of India",
+      "publishedAt": "2026-12-02T18:35:00.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "ISI, ISPR plan massive disinformation offensive against India ahead of 2027 assembly polls - Social News XYZ",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVEZQRU4tZVI3ZTRPcnpSVGxWUzdPTjZEVTdLNUpjcUNTT2c5U0h2WTEwSkRhVDdjZ29wNkZVREhfSDQ2aWpWRUpVTE1KbDhQS09ZMWNyMnk2X0tuNTVSZDFfTnM4WWJBRjYxYTd4RTN4Y1dwNDRUYWRCeTk1WE1lMl9rMm1MSnR0R09LSzM5bHJNOGZPZDR6dUw4ME1naGdDRF9Jd2NRNnBuNFEzS0hReVlHakRaMlV4cDJYSDZ5T1BwYWFNX1Q00gHHAUFVX3lxTE5URlBFTi1lUjdlNE9yelJUbFZTN09ONkRVN0s1SmNxQ1NPZzlTSHZZMTBKRGFUN2Nnb3A2RlVESF9INDZpalZFSlVMTUpsOFBLT1kxY3IyeTZfS241NVJkMV9OczhZYkFGNjFhN3hFM3hjV3A0NFRhZEJ5OTVYTWUyX2sybUxKdHRHT0tLMzlsck04Zk9kNHp1TDgwTWdoZ0NEX0l3Y1E2cG40UTNLSFF5WUdqRFoyVXhwMlhINnlPUHBhYU1fVDQ?oc=5",
+      "snippet": "ISI, ISPR plan massive disinformation offensive against India ahead of 2027 assembly polls Social News XYZ",
+      "publishedAt": "2026-12-03T15:46:30.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Rajasthan man calls businessman with fake news of son's accident, dupes him of Rs 93,000 - India Today",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbjYxM2dqM2trWmY3bHFrQ1RKeklLUUpWSGN6M0tURmMyZmZxX3dXMVRVaUxaZ3RKUE5Ed3FidlZIQWhaZmJQQ181TzZYWEk4Q25IX0VwakVaU0sxZlM3VmZCZF9qQTJqLUFlLWNXNTRhTW1XZ0c2UE9fTDVtZ1ZEeGFlLUZ4aFU0R1pjekhQSXFwUE1UMWVVVFZYc2IxaGdhQm1MLVcwLTVWZ2xYZXVHUnprdXhhU1pXSlR2NEE1aG9SbFRPR1Nza2VuRmZUYks4UFJHTFFBOWo5cVF6WWQ2dmc1a0t5YWNjZkx4bmwtaHFrZzlUdU1CRGZ30gH_AUFVX3lxTE5PLUJ4SldYQm8wSVBndExuMjJzREN0b29NY1hpMWs2aWZST0FSNlc5ck9rNzJfeWkwQ05GLS10eEdQUWU4NjVWcy1qS2k0aUNzMVpxOERrXzFTRGpnZFVxbUpPZkZkWHhERncyRjgzbi1paFVYZlVzc3JzUUpxQmcySWpMTGhrUGRNc2pGemQ0VWxpQTlnNUxNZjNhQ3JYb29HU1Z3bTlEdTNzRmNqZmE1X0pWVTJuX0hNREd6bUQxVWNuRlU2ajhQSGhXQ0VXYWx5MXkxVWx6VndJb0tkTVhwNDZpOGp2MGx5UnNsQm8tTVJId2l6dThQRV9GVmM2QQ?oc=5",
+      "snippet": "Rajasthan man calls businessman with fake news of son's accident, dupes him of Rs 93,000 India Today",
+      "publishedAt": "2026-12-03T14:35:14.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Misinformation harmful to individuals, society and state: Yasser - Amader Barta",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNjVWRURVOWYtd2x5TmJGU0gzTXdNQW9lZHNoWVIwNU04b3c2Y2p2WUhVRmxXOVhMN2hqVDEyb0trMXNkWkNjOFU1bGNIcTlLMFFvN21Tck1LWVJCTmpRS2YzMjltMy16Uzd6WF9aUE52bmVla3RzUmpLb0xZREdUaHpGbGJ5RXV6eENFYmY2WlFvUDd2NG5RZEpIdzJEXzVSWTQxNzhSSTM?oc=5",
+      "snippet": "Misinformation harmful to individuals, society and state: Yasser Amader Barta",
+      "publishedAt": "2026-12-03T11:57:29.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
       "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1

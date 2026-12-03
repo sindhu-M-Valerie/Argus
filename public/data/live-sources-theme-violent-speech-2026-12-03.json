@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:58:30.461Z",
+  "generatedAt": "2026-12-03T16:19:05.951Z",
   "snapshot": true,
   "date": "2026-12-03",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 3
+    "total": 4
   },
   "message": null,
   "sourceStatus": [
@@ -16,35 +16,35 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 33
+      "itemCount": 70
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
       "theme": "child-abuse-nudity",
       "type": "News",
       "status": "online",
-      "itemCount": 100
+      "itemCount": 33
     },
     {
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 63
+      "itemCount": 32
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 79
     },
     {
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 38
+      "itemCount": 100
     },
     {
       "label": "Google News • Fact Check (India)",
@@ -65,14 +65,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 17
+      "itemCount": 54
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -93,7 +93,7 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 15
+      "itemCount": 76
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -114,28 +114,28 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 28
+      "itemCount": 75
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 73
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 80
     },
     {
       "label": "PIB Fact Check",
@@ -171,16 +171,24 @@
       "type": "News",
       "status": "online",
       "itemCount": 0
-    },
-    {
-      "label": "GDELT Public News API",
-      "theme": "all",
-      "type": "News",
-      "status": "offline",
-      "itemCount": 0
     }
   ],
   "data": [
+    {
+      "title": "Karnataka High Court Quashes Hate Speech Case Over BJP Karnataka Post On Congress Manifesto - LawChakra",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWk5wbmhOcGxzbGl0bTQ5ZjZueGg5MDkyVUdITTVlWXBXWTB3V2NTVlMzNFNyVEtvSkxHY0NfYnBQTDVTTG9QaFNrbUZpNkxDT2xia1E4T280REpjYVFZWkhsSzI3WmNLSEt6TjI2QjROUjhmUmVBTk5meGRJWkNTU3BqODM?oc=5",
+      "snippet": "Karnataka High Court Quashes Hate Speech Case Over BJP Karnataka Post On Congress Manifesto LawChakra",
+      "publishedAt": "2026-12-03T10:49:05.000Z",
+      "source": "Google News • Online Hate (India)",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violent-speech",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
     {
       "title": "Hate crime in US: American man arrested for threats to Swaminarayan temple, restaurant owner - The Indian Express",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZW5zem12MXpENTJXcGFWQmF6WnFMUzc2VV92Z2lMQUJ6d2Z2d2Z2Yk1neFptUUxpejJSSldUNzhPZTNuRVdtcGRpYk1KcnlqVnZBekNLQm56WjVFc20xcHdSbF94NmFDWFJlbmVIX1lkQ3FYeXRFdVVsc19YMExrQi1yNFF5RjF3TG1kTDV5S3BPOUJuNC11cWhyWTBDaGNkcnp5YldoUDN4SW5pNjlYbFB5ZUhqRXVjdXBIelA0VGFpbDZDdUpQdmFqNF9YQXNxWlU00gHaAUFVX3lxTE1BVktyVVFCNlZoTlhBNVd5eEo1UEVaSVRKSXhBUndqYy1uQnIxQk5aY1NHeVFNNVVLRFBvSGNtQUU4WVhjd0tiVXd5a0lIT2NPazFrVFgzNm1GSjhjSDlKOWpoMUNpLUY4WEM4LUdfZXNPQ3hVOUhIQmVoZzZZMU0xNFdZNlhNUVRVTmVkMS05T1RtRE0xVzljdHdJTENMaHNsZkdGbThwOE5McEhwLUZEejd5VDlFT2dLWXRhajUyV1h0aUY5RlYwc2o2M0dMNjRvWHdYOVl3dTh3?oc=5",

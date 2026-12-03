@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:58:30.461Z",
+  "generatedAt": "2026-12-03T16:19:05.951Z",
   "snapshot": true,
   "date": "2026-12-03",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 29
+    "total": 61
   },
   "message": null,
   "sourceStatus": [
@@ -16,35 +16,35 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 33
+      "itemCount": 70
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
       "theme": "child-abuse-nudity",
       "type": "News",
       "status": "online",
-      "itemCount": 100
+      "itemCount": 33
     },
     {
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 63
+      "itemCount": 32
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 79
     },
     {
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 38
+      "itemCount": 100
     },
     {
       "label": "Google News • Fact Check (India)",
@@ -65,14 +65,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 17
+      "itemCount": 54
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -93,7 +93,7 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 15
+      "itemCount": 76
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -114,28 +114,28 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 28
+      "itemCount": 75
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 73
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 80
     },
     {
       "label": "PIB Fact Check",
@@ -171,16 +171,24 @@
       "type": "News",
       "status": "online",
       "itemCount": 0
-    },
-    {
-      "label": "GDELT Public News API",
-      "theme": "all",
-      "type": "News",
-      "status": "offline",
-      "itemCount": 0
     }
   ],
   "data": [
+    {
+      "title": "Fact Check: UP CM Yogi Did Not Say That Gram Pradhan Elections Will Not Be Held, Deepfake Video Viral - Vishvas News Fact Check Hindi",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSlJRRFQ1eDBrLXBKb1pycV9iTUVFMjlORGZUOWJMMHF2QXkzNzlhRHBCOGhheWNiYlBIZHBjc3FGcVRPMndzXzdRZ3BuaDJvenduM0ZEY2VKXzNjUHliOFZuQjd1M01BZHE5N1RiNS0zbDd4dkwtU1JJb1JqLV82ZmkzVEIxQ2JQd25fTkhZM0lnX0dLaS1LeWtyTGRmUW9sajYtUVR2bmdXRHpsZHhobUtxOXIwSGtGTWxReUJtQ2J3R1RxNGh2ZG1Fb2kwd2JKZ3phSWRpdS1RS2hCUXc?oc=5",
+      "snippet": "Fact Check: UP CM Yogi Did Not Say That Gram Pradhan Elections Will Not Be Held, Deepfake Video Viral Vishvas News Fact Check Hindi",
+      "publishedAt": "2026-12-03T10:42:12.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
     {
       "title": "Fact Check: Virat Kohli Arrives In Lucknow For Rinku Singh And Priya Sarojs Wedding? Viral Video Creates Buzz - Free Press Journal",
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPV1B0ZkVzaGsyWHljczhyaG1uZGV5RkxvQnMxWG9RXzAxRnhJalBMM2xiN3I3MWdTbWk5YlJaclF0T0lpb25maldVY3lmSXBjbDRMZmRJRTJHUzZ2ekItZ3NISWh1ZzZWRF9rNkd4NXN4MkFfSF9Tb2ZSVEh3SDlEcFE4aDVLUGJIenlocWNhOV84bUZFX0RHX2xrcTdaRllhRDZ5QWlyQ3I1WWllZVNoMWdKRDl2ZHNHTkxubmJXbTJnQU1rV3prQU9oOGVYWEFvSFNrZnJZenRIdFlpSDVGbHk3elFuZ3NINENPbHRn0gHzAUFVX3lxTE9Ec0RZaTNrSmlkSWlvQ1daUnhYM3pqUFRYZXpPdzJhVHdReklMVDRTNW5Zb19BanFMM053YmVOZFZ2Vmw2MFQ1ZTYycWZzZnY5NzFyWGpaZFJZejdrQ1VRbW9wZ3lTUndDdUZBRWFwR3ZmNkpfVGI1QmNPQTJyQ01fREZVQ2FYUWFrUjVtWE9jeFpzQXBteExyVWVSS19rSkpHUDczVEE3ek91ZV9WQ0hNS21MWlI2UHhpTzJhcGlHZk0zNU1QcVN5VjctZTFyekpJdVFhemhNckEtdkI1eTEzdjdrcUN0V2E1RXlvS1g0RlhXWQ?oc=5",
@@ -253,6 +261,81 @@
       "feedTheme": "dangerous-misinformation",
       "riskScore": 56,
       "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "South Africa’s identity fraud rate jumps 37% as deepfake scams surge - thenational.co.za",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3N6NjY4aDBVWDRYV1lUZG9yQUNleDA3Sll1dnZsLWFKeGphYnZUVFlQRmt4MTdyeXo0bWlKZUt5bGE5TmVZR2E5SVZWd3lQSzZ0UEZMb1lQUlVISDEwQ09Eb3ktR2V6bmxtdTlqWVR4OG44QnU4WEdoQ0d4S2R6Tl9xeEJEMU9YRWc5VkNGTG9lcUpVV0RMR3F0QzA2aGQwUzhqYkl6Um9TbUt3RjMw?oc=5",
+      "snippet": "South Africa’s identity fraud rate jumps 37% as deepfake scams surge thenational.co.za",
+      "publishedAt": "2026-12-03T11:30:00.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 52,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "AI-manipulated video falsely claims Indian spokesperson announced Hasina's death - AFP Fact Check",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pT3ZtNFdRSWNrX0kyNVlvMVpkOEw4ZkxDV1hSRjBkbGx0dnZ0RVY3MjhtZkJJbDVKNUFabG1iN0c1ODRBR01IWnNkdlNCaWVXeWdEeENOODY?oc=5",
+      "snippet": "AI-manipulated video falsely claims Indian spokesperson announced Hasina's death AFP Fact Check",
+      "publishedAt": "2026-12-03T11:07:38.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Pakistan says around 80 percent child abuse cases involve someone known, seeks joint action with tech platforms - Arab News PK",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdlNudEtHSFVKakNCOFVQbGFCVFNyeWxkWnFNVTNQMHpJdXlPemVQLXV4TElTU1ZqQ0RvRnI3UlJGSFM4LVlreUVtTkZTSWFaRFpRcHB3bXJGUkJ3S3VaaWlCLUV3bDIwX19fMFJJOExPZnZTRVIxcTBJZXp6X09iOGQ0QmNER2hGMXRlcWdSZDhRWFhoUV9kc2wxMnE4Qkp4c2tucVhQZU9DTktwXzJ6X0ZhN0FGSHlDay1icHlKZzBsRlQyTmJISmkwS01jR3RyR3Qxd05KeDdIc1ItNmJmWkt3TE1FUQ?oc=5",
+      "snippet": "Pakistan says around 80 percent child abuse cases involve someone known, seeks joint action with tech platforms Arab News PK",
+      "publishedAt": "2026-12-03T11:03:14.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: Video Of MPs Offering Namaz In Jordanian Parliament Falsely Shared As Being From Israel - Vishvas News Fact Check Hindi",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWjN2RkVCVWdSeUpoX0xuTmp2R2JpbDZQWkUxQVlyQ1pRRENfRURRckI1RVRGSlhKaXhVN25qQkJqeFhZYXplV2l6SHFXeEF6T3d5TTluaGoxS0tFNHBnQlNVbW5fTFBBbENNT1lWUGVJNkowNzNmQkpTTGxyMVBFd21SZ0QyYXc0QkFQTEhEejFaRGEwS3VDWlRsUmViN0pvM0I2blJGOGNubGNmZWlFZXd3cnM0bHNyVU1sWUFSa2hiS2JmeWZaOGNiWGs2V2JnMi1oVlpMZWM?oc=5",
+      "snippet": "Fact Check: Video Of MPs Offering Namaz In Jordanian Parliament Falsely Shared As Being From Israel Vishvas News Fact Check Hindi",
+      "publishedAt": "2026-12-03T10:42:12.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "One in 16 Pakistani Children Faces Technology-Enabled Sexual Abuse, IT Minister Warns - PhoneWorld",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQei1Lb0o5OHZvRlF4RGVGRjJuWjRrbU9ZRlc2NVBLUWZ6RjJsTVk4akYxQ0xmaHNDd0xvV1h0VFBLX0pEa29HQTZxbW5oa202cGQzVnFqa01rcUtvWFJTa2pwcVI5aXZGZ2JseVFFLWk3dWQyLVJQS0xERVFCcEhsVTZKVzZlVFlDY1J5LVhDbzVXTkty?oc=5",
+      "snippet": "One in 16 Pakistani Children Faces Technology-Enabled Sexual Abuse, IT Minister Warns PhoneWorld",
+      "publishedAt": "2026-12-03T09:51:03.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "sexual-exploitation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 52,
+      "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
     },
@@ -347,10 +430,100 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Fact check: Did Klay Thompson and Angel Reese really go on a romantic date in France after his split with - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNb0EyUzktbzczTERiU0RyMEtpUHVTTjNrZi11S29abUQ3SHQ0Q2hZU0lfQXJvSzAyWW8yTV9xTV9nMlQ2N0NMbkpWZE9tY1ZyMlhMM2p2dU1rWFNybUlzYmxYdDRLdmZZUkwxMlJTcEZFWWYxS2FDRjVLWExCNWFwZThBcVlGQkRNTzVEX0Jrb0VEUXA0Um4wVEFSRk04Umc1Z0h6QVp1WlpOaTBHWVV5OHBwOWtyaklSam9vWTZ0ZC1uR3gxU1FyVlFnWWN1dGhKTzY1Tnlna0piY2tuTDhGRmV4NHU4X0lvMng5VVk2WTZBaXVuLXZ2Zm9VVjA5UFhVbHBFZ2F4QzZTM0pnbUJsMWVva1VMdFpTaWFnMDQ4UHNsSndOM3JtdVpUZjJBcHJTZkY40gG4AkFVX3lxTE1GcUVXSjYxelQ2ZE5RZzR2QVl1dnk1MWpydXp4LS1SS0xzRlBINEYzX3U5eTBkMHZTb0VocFA5WXo1MDRvWTN0Qk5xMGtvdnh1RDZCZTM0RjNlUXdBLVhfUDlyc1ZrM3dtTTNiQWRBNlh2cUxYa0Q3UXBGRTVZeUFiXzZCbWhZTjRoNDFMSzNIQk1kcndtcDBnVmRlVzNreWM1SV9TR2dBWUFmMXFzNDNZbno2aHJfb0h0VE1jN2FqcjFsNXhPbExlNi1ZUzhBQ3JDRHBIWVFpNlh4bzZ6OG1DeDJoZ19YR3YtWENXbHJxdmszeERESmFVNXFONzdhNUtjYy1zbldrODZZQ1Q1aTBtOUZWZ2tEa2tuYldVb1JvTWVYOHYxQTRVV2NpVHBKMXd4el9YMDJlSQ?oc=5",
+      "snippet": "Fact check: Did Klay Thompson and Angel Reese really go on a romantic date in France after his split with The Times of India",
+      "publishedAt": "2026-12-02T18:35:00.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "ISI, ISPR plan massive disinformation offensive against India ahead of 2027 assembly polls - Social News XYZ",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVEZQRU4tZVI3ZTRPcnpSVGxWUzdPTjZEVTdLNUpjcUNTT2c5U0h2WTEwSkRhVDdjZ29wNkZVREhfSDQ2aWpWRUpVTE1KbDhQS09ZMWNyMnk2X0tuNTVSZDFfTnM4WWJBRjYxYTd4RTN4Y1dwNDRUYWRCeTk1WE1lMl9rMm1MSnR0R09LSzM5bHJNOGZPZDR6dUw4ME1naGdDRF9Jd2NRNnBuNFEzS0hReVlHakRaMlV4cDJYSDZ5T1BwYWFNX1Q00gHHAUFVX3lxTE5URlBFTi1lUjdlNE9yelJUbFZTN09ONkRVN0s1SmNxQ1NPZzlTSHZZMTBKRGFUN2Nnb3A2RlVESF9INDZpalZFSlVMTUpsOFBLT1kxY3IyeTZfS241NVJkMV9OczhZYkFGNjFhN3hFM3hjV3A0NFRhZEJ5OTVYTWUyX2sybUxKdHRHT0tLMzlsck04Zk9kNHp1TDgwTWdoZ0NEX0l3Y1E2cG40UTNLSFF5WUdqRFoyVXhwMlhINnlPUHBhYU1fVDQ?oc=5",
+      "snippet": "ISI, ISPR plan massive disinformation offensive against India ahead of 2027 assembly polls Social News XYZ",
+      "publishedAt": "2026-12-03T15:46:30.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Rajasthan man calls businessman with fake news of son's accident, dupes him of Rs 93,000 - India Today",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbjYxM2dqM2trWmY3bHFrQ1RKeklLUUpWSGN6M0tURmMyZmZxX3dXMVRVaUxaZ3RKUE5Ed3FidlZIQWhaZmJQQ181TzZYWEk4Q25IX0VwakVaU0sxZlM3VmZCZF9qQTJqLUFlLWNXNTRhTW1XZ0c2UE9fTDVtZ1ZEeGFlLUZ4aFU0R1pjekhQSXFwUE1UMWVVVFZYc2IxaGdhQm1MLVcwLTVWZ2xYZXVHUnprdXhhU1pXSlR2NEE1aG9SbFRPR1Nza2VuRmZUYks4UFJHTFFBOWo5cVF6WWQ2dmc1a0t5YWNjZkx4bmwtaHFrZzlUdU1CRGZ30gH_AUFVX3lxTE5PLUJ4SldYQm8wSVBndExuMjJzREN0b29NY1hpMWs2aWZST0FSNlc5ck9rNzJfeWkwQ05GLS10eEdQUWU4NjVWcy1qS2k0aUNzMVpxOERrXzFTRGpnZFVxbUpPZkZkWHhERncyRjgzbi1paFVYZlVzc3JzUUpxQmcySWpMTGhrUGRNc2pGemQ0VWxpQTlnNUxNZjNhQ3JYb29HU1Z3bTlEdTNzRmNqZmE1X0pWVTJuX0hNREd6bUQxVWNuRlU2ajhQSGhXQ0VXYWx5MXkxVWx6VndJb0tkTVhwNDZpOGp2MGx5UnNsQm8tTVJId2l6dThQRV9GVmM2QQ?oc=5",
+      "snippet": "Rajasthan man calls businessman with fake news of son's accident, dupes him of Rs 93,000 India Today",
+      "publishedAt": "2026-12-03T14:35:14.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Cybersecurity experts warn Kenyans to secure eCitizen accounts after reported data leak - People Daily",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ0RxUVljMFdRTnV6Z0tTMGlwZTBKeXFwLVN2bGFzODNiX0tyMURhTm00eXZLd1puUXptQ01nZm1hZlBWRDg2cGxPX0liZEtiMDlLMnphZlVZaXZoUVVOVENvQm5hNjN6RHN6RGJveHhuWGUzNm1jVm9CMUxRRTd1RGYwTEdfWWNOMWJmVW5NR2poQjFkM1pwb1BnSlRIbjlCd1J0ZUNFcVRGdUo1MG9KQTdJaEd0ejl5NUdXQg?oc=5",
+      "snippet": "Cybersecurity experts warn Kenyans to secure eCitizen accounts after reported data leak People Daily",
+      "publishedAt": "2026-12-03T12:58:54.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Misinformation harmful to individuals, society and state: Yasser - Amader Barta",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNjVWRURVOWYtd2x5TmJGU0gzTXdNQW9lZHNoWVIwNU04b3c2Y2p2WUhVRmxXOVhMN2hqVDEyb0trMXNkWkNjOFU1bGNIcTlLMFFvN21Tck1LWVJCTmpRS2YzMjltMy16Uzd6WF9aUE52bmVla3RzUmpLb0xZREdUaHpGbGJ5RXV6eENFYmY2WlFvUDd2NG5RZEpIdzJEXzVSWTQxNzhSSTM?oc=5",
+      "snippet": "Misinformation harmful to individuals, society and state: Yasser Amader Barta",
+      "publishedAt": "2026-12-03T11:57:29.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Perplexity Reveals AI Hacker Launched 48,000 Requests in 13 Minutes to Steal Cloud Credentials - CyberSecurityNews",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fbFVCTzdKUVotME55b2JzYWU1LUg2UnRudktmRmpEd3BaSG9hOS03MGpiY0VZbVdOSVNaN2hfVXFlbTgwQS1LSnNiYWF2QXlCb3MyN1NEb1ZycVBobHI5Skt6SThpQWc4NUlj0gFwQVVfeXFMTUVZSWVkbU1YSGV3ZUVVSjd6OU1qNjVnSTZSRWJ5cUp3a3E0aHFITUxqVjFhQlFUX0gwNFZHcWVoTzUwTS1abEltajc5ZDY2R2trTmk4eFJ2SWlTLWpDcFFhLU5zREswQ0xQbW41bWtyWQ?oc=5",
       "snippet": "Perplexity Reveals AI Hacker Launched 48,000 Requests in 13 Minutes to Steal Cloud Credentials CyberSecurityNews",
       "publishedAt": "2026-12-03T07:36:14.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Perplexity Reveals AI Hacker Launched 48,000 Requests in 13 Minutes to Steal Cloud Credentials - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FWUllZG1NWEhld2VFVUo3ejlNajY1Z0k2UkVieXFKd2txNGhxSE1MalYxYUJRVF9IMDRWR3FlaE81ME0tWmxJbWo3OWQ2Nkdra05pOHhSdklpUy1qQ3BRYS1Oc0RLMENMUG1uNW1rclnSAXBBVV95cUxNRVlJZWRtTVhIZXdlRVVKN3o5TWo2NWdJNlJFYnlxSndrcTRocUhNTGpWMWFCUVRfSDA0VkdxZWhPNTBNLVpsSW1qNzlkNjZHa2tOaTh4UnZJaVMtakNwUWEtTnNESzBDTFBtbjVta3JZ?oc=5",
+      "snippet": "Perplexity Reveals AI Hacker Launched 48,000 Requests in 13 Minutes to Steal Cloud Credentials CyberSecurityNews",
+      "publishedAt": "2026-12-03T07:33:14.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
@@ -388,6 +561,21 @@
       "feedTheme": "harassment-bullying",
       "riskScore": 48,
       "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "NCCE calls for stronger collaboration to prevent violent extremism - MyJoyOnline",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV3VlNHhfdE4xMmNSeTVhRlZ0WUVhbGF2dnAtZ2tHSGNzcG01Ymp5dEJIdzJDeTA1UmhNYjZ6RVBiWXFoRmYwNVdvU0ExQWwtRXZRQlNITEVCZ1g5TFhiYTh5b3QwSU8ycEdWU18xeGstbXFDZUZrZHI5QmRaSW9tWGRua0F3UFhkV1pKdWw5RjduX0VZaEZpS1FYbjFDQQ?oc=5",
+      "snippet": "NCCE calls for stronger collaboration to prevent violent extremism MyJoyOnline",
+      "publishedAt": "2026-12-03T05:28:54.000Z",
+      "source": "Google News • Dangerous Criminal Organizations",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-organizations",
+      "riskScore": 48,
+      "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
     },
@@ -452,6 +640,21 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Macompta.fr cyberattack: accounting platform outage and fraud risks - Hacked.com",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tYm9sYXlEODR6MnpjX1lFWThhaUw3WEFBOGI3R0RiZE0tMVE5WDRzQXZkaDZXQnpFenV3WkJEZEo4MnFJZjdpWWZ1a0l1a1JzZTNGYkwwaEJxQXhYRmsxODNaR1lLZDhRWnZJQm1oRXg4elJMb1JqZlkybWk?oc=5",
+      "snippet": "Macompta.fr cyberattack: accounting platform outage and fraud risks Hacked.com",
+      "publishedAt": "2026-12-02T20:19:37.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Officials warn against rumours, fake news ahead of LAHDC polls - Kashmir Vision",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMnVLQUZkYkRSRkF1bDRvcnNIRGI4UVFsWFlQMUQwWTRSUmZlbFBHNklnWXN2SU1EV3NSSUVhVVJFUVByM0E5ZFJOYTFGRmVCYXlOSjdLbS1WR2RNOXdCZkRBTkc0WFRfR1pydHFWZ0ZmdE50Ym5maXBpdktwUkRaanlSMDNOeWJHQWxsYjh0dWlSVXE0N0s4bHA2UkNlVFE?oc=5",
       "snippet": "Officials warn against rumours, fake news ahead of LAHDC polls Kashmir Vision",
@@ -462,6 +665,66 @@
       "provenance": "historical-archive",
       "feedTheme": "dangerous-misinformation",
       "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "EU regulator calls on Meta to overhaul how it handles scam ads on Facebook and Instagram - Jacksonville Journal-Courier",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMEZLNU1STFB1WGo2SnVtVlRlZVVRMVlXM0F1R1JmOGlTV3VfeXM4WWpPR1dFN2pkMjR0TzRFWGVhSXhmZFNRSXJEZnZxMXAyLVlNNUwtVUVleDlXQy1IMnpVYjJYNjBXRFRIVnFIN2laMi1Qd2Z5Z1ZBeHZPZG9aZU5tV2JScGRETDdYWm9xN0RpeTU5anFyMTRSeWJrYjc3US1tSGJZc2tMUEZ2?oc=5",
+      "snippet": "EU regulator calls on Meta to overhaul how it handles scam ads on Facebook and Instagram Jacksonville Journal-Courier",
+      "publishedAt": "2026-12-03T16:07:54.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Meta rejects EU findings on scam advertisement risks - Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rTlZRZnZGSlp5Y3NTM01ldGlXTDBaODB4SGgxUDY3R3Z0MFI5VWUyVktuMHc0aDhyRVRzU0VtandyNG5mUTRPTmQ5THNMaFZGaFZWbDlFQVZDRTBiY3dlTmNLcDMtSk1oYjk5Uw?oc=5",
+      "snippet": "Meta rejects EU findings on scam advertisement risks Crypto Briefing",
+      "publishedAt": "2026-12-03T14:36:39.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "EU preliminarily finds Meta in breach of DSA over financial scam ads - MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONHlxdHQ3LUhjbWh0SGw5dFI0ejh4NGRTdExtWmw0UFc2bE05ZWUyRmJ0MDB4NGNiaVpZX19Jclh6ZVdndkt4SEJzcGpVZVE5WUNmLWxEVmMyOFBJS200aEJhbkk5bnlwUldhU2VTcTRnTnh6b3d5Q0d5SzBHWUJtaV9NN0swVUhqRG5GV05SRk5DNjg?oc=5",
+      "snippet": "EU preliminarily finds Meta in breach of DSA over financial scam ads MLQ.ai",
+      "publishedAt": "2026-12-03T11:26:15.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Karnataka High Court Quashes Hate Speech Case Over BJP Karnataka Post On Congress Manifesto - LawChakra",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWk5wbmhOcGxzbGl0bTQ5ZjZueGg5MDkyVUdITTVlWXBXWTB3V2NTVlMzNFNyVEtvSkxHY0NfYnBQTDVTTG9QaFNrbUZpNkxDT2xia1E4T280REpjYVFZWkhsSzI3WmNLSEt6TjI2QjROUjhmUmVBTk5meGRJWkNTU3BqODM?oc=5",
+      "snippet": "Karnataka High Court Quashes Hate Speech Case Over BJP Karnataka Post On Congress Manifesto LawChakra",
+      "publishedAt": "2026-12-03T10:49:05.000Z",
+      "source": "Google News • Online Hate (India)",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violent-speech",
+      "riskScore": 44,
       "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
@@ -491,6 +754,21 @@
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Formitable incident: WhatsApp scam targets restaurant guests - KarloBag.eu",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZlRSX096QmxXZU9SbUFRUjR6RDB0NWNKYXpVTnJla25pTXZqOF9LM0tEejhtU3I0VjN2Z1lXSWxUelM5aGYwd2EtUk9WbTRwZXExX1RkY2UtRkFOcUVZWHVvUWM3aXFiNm9zWFcyT05RV1JxZTBQUHBDczV0Y3Bld3hLQXhYNXpNVDRTNFdkU1ZxSGFJSlZTSjI1aURZdE9OUWtGNHhWLW95bGVWV1lVUmp0ZE5YRmgzUHRWN0V3?oc=5",
+      "snippet": "Formitable incident: WhatsApp scam targets restaurant guests KarloBag.eu",
+      "publishedAt": "2026-12-03T02:38:20.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
       "riskScore": 44,
       "confidence": "Low",
       "severity": "Medium",
@@ -542,6 +820,171 @@
       "corroboratedBy": 1
     },
     {
+      "title": "UK bank customers hit by 737,000-card data breach - UKNIP",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdDN4ZUVZU0tidzhfRW5BNk9iRnVaU0VDUUk3cmxfeFJvTHdiNXVjZ3FNU3NxZE1qS0Q4YXpTLUxZNFlKdmdFM3prLUNZbXFUUDhtLUJNRWJSc3lvWjBJUVBPWDBsSXpmeGxFWE1qVnpBbmdkUGoxSlhLbnMzVnQzODh1UjlIbUc1U0NEMXQ2RXdUV08tLTc2d3ZlQjh5eTA5VUhDVnczbVA?oc=5",
+      "snippet": "UK bank customers hit by 737,000-card data breach UKNIP",
+      "publishedAt": "2026-12-03T15:50:51.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Spain Seizes 105 Animal Trophies, Remains In Wildlife Trafficking Probe - TVC News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMzJWRkRkVVBlUW9ZSVgxR0JSNWhyd09iSFdxZmpqdjdaX0thZXpVNERoQ2hCLTlTV0FFRXFldnFVSGhJUGU4WkhaWFpsdDh3LUZRRDNZaWZGQVhkeVVYY2JPNThVZzNSRzRrTHpqUG9CTzRfOHpyaXJEN2h5QXJfdXVZcTJQT0tHNHNiX0JzYVBiVmJLTHdaM2hR?oc=5",
+      "snippet": "Spain Seizes 105 Animal Trophies, Remains In Wildlife Trafficking Probe TVC News",
+      "publishedAt": "2026-12-03T14:02:00.000Z",
+      "source": "Google News • Illegal Goods (India)",
+      "theme": "illegal-goods",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "illegal-goods",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "CITAD launches digital safety toolkit to protect women from online abuse - Blueprint Newspapers",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa00wZlRvR1NmRXl2MW9aVGhXeDFERkhQVDNOdEVLVTdqX29IY2ZiZDBCRmNLRHB0NFV2dm5IZzB6UmRqdGEtdmhhNmpJd29ad1ktNDJ0WnMwdDRCTmF0OGxRRE16TGFGQmprM3duaWtXa0VkdmY2bDhsc0ltaVpOZm11X0QxUkVoNWtwLS01VkV1Mlh5MlA2V0xjaG4?oc=5",
+      "snippet": "CITAD launches digital safety toolkit to protect women from online abuse Blueprint Newspapers",
+      "publishedAt": "2026-12-03T13:20:46.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "harassment-bullying",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Dan Murphy's Discloses Customer Data Breach - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZUtDZ2xReS1EeERVdlQxM1BZSXFKdUZreldRWnZkdmdEQWtWd25OU2JzSGpiYXdaZ2JGN1BZSThDYzBKRG1WUXppR2xZWlFmdFdBQTdyODF6QlYyLXB1X2MwemoxWTdqcmw4YXBnM2txbGlWRlM1UUNsMF9JcmdlaUQ2RS1lS0U3QWRrcg?oc=5",
+      "snippet": "Dan Murphy's Discloses Customer Data Breach Wisevoter",
+      "publishedAt": "2026-12-03T11:35:35.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "European Commission IT Outage Leaves Thousands of Employees Unable to Work - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CN3YxUmlxaE5LU3VpQVFYUDRYbi02QURzQmlXSEYxQnVXal9EWDktSWdRcThlSzB6NC1ad3V1dXZ0WG9DWTZZQk1ncGM3eVd3YjZCUmVSS092RUdrc2NsWk52OU1LOENZVzZYc9IBckFVX3lxTE84OTZDdUVrVGlhYlQ4UWdjdlhMTXFMcFdTeFFmU1k5aUlIbF96MWtJTXlib05sWHB3MnRzNFN5VWFrRHozdU40OUpESzBSQ3lMbVVia08xZ1dzcXNIQ3ZRVlZfRHdzXzRaY0tuYmE4YVladw?oc=5",
+      "snippet": "European Commission IT Outage Leaves Thousands of Employees Unable to Work CyberSecurityNews",
+      "publishedAt": "2026-12-03T11:11:52.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "New Balance Japan Data Breach Exposes Up to 3.74 Million Customer Records - eSecurity Planet",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVTJZVE4zd2gweVNkX1dmSHp6UzJIbjRBTF9zdTg4cUxseGZzbU9kbVlfaU80T09WUFdiSTlscy1QdU9jZ0RuWm05ekZYYWw2LXB1M2JRMFp0Z0Z4bTUyU2RaSDlfcDJSUmxxMVk4cVlVLXUtNzRfTW9uSTBkaEZIMFRUeTVEbUU?oc=5",
+      "snippet": "New Balance Japan Data Breach Exposes Up to 3.74 Million Customer Records eSecurity Planet",
+      "publishedAt": "2026-12-03T11:05:48.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Turnitin Cyberattack: 7 Days On, Names and Emails Possibly Exposed - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSDlPOXgydXB6a0N2ajU4ZFg2OWxMV0s0N2NhbmctUl9GdGpiTG1EV0JDYnlMLXRFWEh0MzR4YS1QaWN3QUR5VWR6RXZmRU5VN3ZmU1UzUHRfa3M3Zy1FXzZzZkM1STU1bHVUdndoSzhHeDhlMnhxX0g1YmNtc2xKejdrRnYweWlxYjB1Z2I5UDBKUXBvU3NUb1YxM2Z0cENOeENJ?oc=5",
+      "snippet": "Turnitin Cyberattack: 7 Days On, Names and Emails Possibly Exposed shattered.io",
+      "publishedAt": "2026-12-03T10:42:23.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Data breach at Azalea Investment Management, UOB Kay Hian affects about 172,000 users - The Straits Times",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa2gwcGoycW1uSkw2eG9VTVp4NG9iWEJITk5jUzM5TEhNMlJGSFZYZk9zb0ZULW5uQXI3bTVCM2NZajRXc1FCbnpmV1h1Ym9qUElVRTZ3WUNZOWRlQzNCenlVLVZUaTdQVUQ1bk1kYkMxcEpnZEE3T0JDQXY0XzY3QUFhSUxMdU5TZno4aGluNWhIeEJoWm5fRFVOb3JBeS03ZUFFbEFTcUpSQ21iNGI2aWYydWVHNURvWExLd0lYMnYwbzZ1MFVvSw?oc=5",
+      "snippet": "Data breach at Azalea Investment Management, UOB Kay Hian affects about 172,000 users The Straits Times",
+      "publishedAt": "2026-12-03T09:00:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Data breach at Azalea Investment Management affects 87,000 users - Yahoo News Singapore",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZkJHbzBMWUxUT3N2ekZuN1ZWSGg1VWlwbU13WTdDZUhoTjFhU0xjejFhLWNJTVE2ZmJDOGlXX01qTGpDWkVxSnJmcm9NX2J5Q0VUZnhYdG0tS2JpVFN5bTFsTnplYjZaX2ZZSmozSzNUX283Tk5vcmFjX3lYTnRfUUFmMXYwSmNXdU9Qb3RSYnQ?oc=5",
+      "snippet": "Data breach at Azalea Investment Management affects 87,000 users Yahoo News Singapore",
+      "publishedAt": "2026-12-03T09:00:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Cybersecurity resilience under scrutiny - HR Magazine",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS0FISW9uZWdGMUtJeTkzdVF6ZkI1WTI4MVBkOGtaeXpfcmNWMVl3bHhnZ3pHY0NmcGhKQ3RBSlJsdnZIOHF3T0JiU2hlUHctMlFaSUFKdnZSMVN0R1Z2N200ZU13dDB4TUxubm5PY1l0MXlSU1dYTEpKNjlwQ1FRazF1Y0tvZ0Z5R2QzXzdn?oc=5",
+      "snippet": "Cybersecurity resilience under scrutiny HR Magazine",
+      "publishedAt": "2026-12-03T08:28:54.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "HK financial regulators warn public of scams following data breaches - The Star",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSy1oS2k3YnhKekh3ZzNEYzdiamdsN1pQcmJCckkyNXdPc1NwLVA2SkdySlduSFM3R0I1SGIzTTNBdGVsN0cwZ0NZeXJSa0tBRzlYd1VEQThLM25QdTd0RTAtRjZQNnZRcVlJaXBiTnlPTzJJUFp0cURibU4yNXpOUTJleWxqUEZPNnAweUJhRFR3am9zalVMbklFZ2ZicTI0bjRYVk1Ubng3dkpoZXFiZFdEZWJ1ZFU?oc=5",
+      "snippet": "HK financial regulators warn public of scams following data breaches The Star",
+      "publishedAt": "2026-12-03T08:21:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "HK financial regulators warn of scams amid data breaches - chinadailyhk",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfS2YyY053ZjBpbk5MbXNuUEFVUmVwRjFVWFdKc1dnUjl1eFJYWVhwMWNMRzh2QUo1RWRtMHR2V3dhZUtsc3cxMWNCOHlRTXFDY1dfSW9FeVo?oc=5",
       "snippet": "HK financial regulators warn of scams amid data breaches chinadailyhk",
@@ -587,6 +1030,21 @@
       "corroboratedBy": 1
     },
     {
+      "title": "EasyEquities returns after Purple Group security incident - KarloBag.eu",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSHlpMVNNcV9jVDBDMWlqa3JUUm1zQUVvaDNnV3ZxWFhFbVpKakZFaTE3Z2h2eVhkVEVrSjNpWV9EaWVkblVkNldGUEN2UHNSNnNRS0NkdllBZGtYbzJrRjRfT3IxTW94VXpQbERqYTBKTC15aTg1S2NJXzQ0aFJ6eVFZTWs4TVVBcUJKckw4bE55MjR1VnY4VG42U0t6ZTlnWkhncDNJSHhfN3paQThJemN1SjVvcktoQ2tqOWxB?oc=5",
+      "snippet": "EasyEquities returns after Purple Group security incident KarloBag.eu",
+      "publishedAt": "2026-12-03T03:54:59.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "LifeStance Health has reportedly come under cyberattack - Seeking Alpha",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORVctMHp1dFdSS2lVMUdxOGh0b1d1cDQxT0x2X3VXdlNFVmtSWWUzdXlSdUtEU1NrOHBjNU5oVGw2dFdqUG1NdkVBOEgyclFSa1IzYS1uZTFrb20tNEFSSndpejBlOG9jZlFpRkhUNC1iTWRJZ3F0MmNDc19IcVRVc0Z2LTFJdw?oc=5",
       "snippet": "LifeStance Health has reportedly come under cyberattack Seeking Alpha",
@@ -605,6 +1063,21 @@
       "title": "Isetan Singapore says it doesn’t operate online stores, reminds public to be wary of fake accounts - Yahoo News Singapore",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3VkVfTUp3MUJRV3pqbzRxS3ZPalBrcjQ1azR2eXZrYXBwQjBGa0lIQWwyU3FELUJESE9JcmxfX21CS2tOVDJuV2toeGF2Rk9GMDlZTzJLdUszMjBEcmIxOU1SV0lKSlJnZkRSRFZqYmpTLW5zVHhRaG93?oc=5",
       "snippet": "Isetan Singapore says it doesn’t operate online stores, reminds public to be wary of fake accounts Yahoo News Singapore",
+      "publishedAt": "2026-12-03T01:15:00.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "spam-inauthentic",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 36,
+      "confidence": "Low",
+      "severity": "Low",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Isetan Singapore says it doesn’t operate online stores, reminds public to be wary of fake accounts - The Straits Times",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdGZQZEE2bTNYalRmWElTamNESzIwRjk0anFVRDh5YmNsZjFTbExPNXhkNFo2R2JwUzNYWXpZeEUwel9RZjVIRE9GX2wxZnVId1ZfLVpzX1A5ODB1X3NEWVVVM0tiN2FENmlLMElVYzBDbm9oeFRwQzdiNXVDclNaam44VU1GNGFNNjhjS3o3YmpYZTZPdWRHWF83dzZmRE9ZSzFFM2NjR0RtRXYySnNnX1hRLUZpVXY3YXNQb3daazhfMXJ4Znc2Xzd6OUFlWC16cUxhUlhCc2tPaHp3MVRrZWpjTVBkYy1fUmpRVg?oc=5",
+      "snippet": "Isetan Singapore says it doesn’t operate online stores, reminds public to be wary of fake accounts The Straits Times",
       "publishedAt": "2026-12-03T01:15:00.000Z",
       "source": "Google News • Fraud and Impersonation",
       "theme": "spam-inauthentic",

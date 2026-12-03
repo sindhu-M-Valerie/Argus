@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:58:30.461Z",
+  "generatedAt": "2026-12-03T16:19:05.951Z",
   "snapshot": true,
   "date": "2026-12-02",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 10
+    "total": 11
   },
   "message": null,
   "sourceStatus": [
@@ -16,35 +16,35 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 33
+      "itemCount": 70
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
       "theme": "child-abuse-nudity",
       "type": "News",
       "status": "online",
-      "itemCount": 100
+      "itemCount": 33
     },
     {
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 63
+      "itemCount": 32
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 79
     },
     {
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 38
+      "itemCount": 100
     },
     {
       "label": "Google News • Fact Check (India)",
@@ -65,14 +65,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 17
+      "itemCount": 54
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -93,7 +93,7 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 15
+      "itemCount": 76
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -114,28 +114,28 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 28
+      "itemCount": 75
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 73
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 80
     },
     {
       "label": "PIB Fact Check",
@@ -171,13 +171,6 @@
       "type": "News",
       "status": "online",
       "itemCount": 0
-    },
-    {
-      "label": "GDELT Public News API",
-      "theme": "all",
-      "type": "News",
-      "status": "offline",
-      "itemCount": 0
     }
   ],
   "data": [
@@ -186,6 +179,21 @@
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS2tLNENRVENWLWgyRlpRYXpvTGlvdGhDYTlob0xnYmVNYVUweFhjejBqSUFOUWktMGNHbWRlNVNnckphYm41UUZBRVp3X3NabFJGUDhuSVFfVjJfSWhsNmtVLUxmYmxaNzVKc3UwdkN5YTh1N2FkaU9HeGZQTFAxVmduVHg4SWk5bk84TjRrRmtld9IBlwFBVV95cUxPZi16NDNxV2RLSHd1SzZGVWhsZUVocFRkRkRnTG4xT1hvUW1wN1F3RlVmX0t5bk9OdGppYVRjM0ljRzkzSDJqZ0IzMUJsTkJhYkpPVTM5STF0cjRaXzBkRG5KV2p6ejVhbmhhQmVLaW1jVE5IVGIyOW5GVnhhTDN3WXR0ZWdiVnJ3MGhhRlNvdXVzVTFDUXVJ?oc=5",
       "snippet": "Fact Check: Old videos from Canada and Australia falsely shared as protests demanding a ban on beef Telugu Post",
       "publishedAt": "2026-12-02T18:00:37.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: Did Asim Munir abuse a driver in Russia? - Inshorts",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOFlwMTMtaFhLaVZSenRQTUlUeVRjVFFtQTM4VlhCZkw4MW9GeWNibXZfR2xJTGN2RlJTekJER3ItMVZKOFVnZXdxa2pKRFlHblk5Rng5RnhDd2h5VFJ6V09MbU1oVXNpbVNZTjBwa3hJTEE5ckhEZ21nSno5Uk9GdGdFcm9UNmNlbVhQUmNLYUR3bXZ2Sy10NUhYT1E?oc=5",
+      "snippet": "Fact Check: Did Asim Munir abuse a driver in Russia? Inshorts",
+      "publishedAt": "2026-12-02T15:53:55.000Z",
       "source": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
@@ -242,6 +250,21 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Fact-Check: This Video of an Air India Flight Landing in London Is AI-Generated - The Quint",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc0VQcXpoSTIweTlEOEhUdGFUNnhQTmJhYWgtU1VwRWlfVU9WdVN1cExHQUZpZ3lDQUhsRXJwdF9SY1Q0d1BUUlBfMDJsWjZaT2Q1TUFzdmxKeWxwMUpGa3RtV1ZsRG1SdFR5YnRNNWVWRkFmWXhmVl9fd2s0a1hCZjNnd1RNRTdOdGV5dVcwUGpldy1MdDZuRXBxZ3ZLWnJNTnNsT3E2NUhuTG1TMVZkLXh6alJyWmNTNDI40gHIAUFVX3lxTE1meU4tdm5taTl0R0RsbTJaSmN0cUQtQkJmLUd2WlFkTUhWT0lvb1U0X3ExQ081Y0ZpQXBMQTRTLXZobzdiZEllMFVDOUJyMEROakZ6TklybEt4YUktRWlmZnM3Uk52dURmZHVhY2pQUVBUMEJvWHJTcFl2MmFjR3pRa01ER09XV0dRdFNEUUhMcEtBaXluSWVDZkdOUUxVeWU2bDZ5SHBjYmFHWTQ3Q2s2RmVaQU1LX1BXWmVWNDBUS29CaVlUZ3pf?oc=5",
+      "snippet": "Fact-Check: This Video of an Air India Flight Landing in London Is AI-Generated The Quint",
+      "publishedAt": "2026-12-02T07:17:16.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Fact check: Video claiming Dodger Stadium is underwater amid Los Angeles storm is from 2023 Tropical Storm Hilary - Hindustan Times",
       "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNZkJsa1JYWktiRk5MTE5nbVB4ajVGai1fUks2ODBiTXEzdTJLcnpIWHEtQm1KWmhpckQ3X211Tm41bnA2SG0wc3hEc1lpSkxfaVhmZTNVcV9kaHp4QzRaQTNuT0QzZVFsWEhlclp5aFlWUmkyb0lNZ04xd2ZjbVRPVV9nU0lGZkZiZkRUejZoUXZsOU9ieEJkQzhwZjMwcXc4RzMweUh2RDctWnplX3FieFZVbDE4NWo3MGptV1Job0hzdmxiSTZXejdESXluS2hzWk9xZjF0eFNqSHI2cmxRRlI0RXk0M3lZalN5eV9PdlM2cF8wSC1HSFNuLW8xWjM1bHRjSDl1SU1BUTd0c0U5Vg?oc=5",
       "snippet": "Fact check: Video claiming Dodger Stadium is underwater amid Los Angeles storm is from 2023 Tropical Storm Hilary Hindustan Times",
@@ -250,21 +273,6 @@
       "theme": "dangerous-misinformation",
       "type": "News",
       "provenance": "historical-archive",
-      "feedTheme": "dangerous-misinformation",
-      "riskScore": 52,
-      "confidence": "Low",
-      "severity": "Medium",
-      "corroboratedBy": 1
-    },
-    {
-      "title": "Fact check: Did Klay Thompson and Angel Reese really go on a romantic date in France after his split with - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNb0EyUzktbzczTERiU0RyMEtpUHVTTjNrZi11S29abUQ3SHQ0Q2hZU0lfQXJvSzAyWW8yTV9xTV9nMlQ2N0NMbkpWZE9tY1ZyMlhMM2p2dU1rWFNybUlzYmxYdDRLdmZZUkwxMlJTcEZFWWYxS2FDRjVLWExCNWFwZThBcVlGQkRNTzVEX0Jrb0VEUXA0Um4wVEFSRk04Umc1Z0h6QVp1WlpOaTBHWVV5OHBwOWtyaklSam9vWTZ0ZC1uR3gxU1FyVlFnWWN1dGhKTzY1Tnlna0piY2tuTDhGRmV4NHU4X0lvMng5VVk2WTZBaXVuLXZ2Zm9VVjA5UFhVbHBFZ2F4QzZTM0pnbUJsMWVva1VMdFpTaWFnMDQ4UHNsSndOM3JtdVpUZjJBcHJTZkY40gG4AkFVX3lxTE1GcUVXSjYxelQ2ZE5RZzR2QVl1dnk1MWpydXp4LS1SS0xzRlBINEYzX3U5eTBkMHZTb0VocFA5WXo1MDRvWTN0Qk5xMGtvdnh1RDZCZTM0RjNlUXdBLVhfUDlyc1ZrM3dtTTNiQWRBNlh2cUxYa0Q3UXBGRTVZeUFiXzZCbWhZTjRoNDFMSzNIQk1kcndtcDBnVmRlVzNreWM1SV9TR2dBWUFmMXFzNDNZbno2aHJfb0h0VE1jN2FqcjFsNXhPbExlNi1ZUzhBQ3JDRHBIWVFpNlh4bzZ6OG1DeDJoZ19YR3YtWENXbHJxdmszeERESmFVNXFONzdhNUtjYy1zbldrODZZQ1Q1aTBtOUZWZ2tEa2tuYldVb1JvTWVYOHYxQTRVV2NpVHBKMXd4el9YMDJlSQ?oc=5",
-      "snippet": "Fact check: Did Klay Thompson and Angel Reese really go on a romantic date in France after his split with The Times of India",
-      "publishedAt": "2026-12-02T02:29:00.000Z",
-      "source": "Google News • Fact Check (India)",
-      "theme": "dangerous-misinformation",
-      "type": "News",
-      "provenance": "live-feed",
       "feedTheme": "dangerous-misinformation",
       "riskScore": 52,
       "confidence": "Low",

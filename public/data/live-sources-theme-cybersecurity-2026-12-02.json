@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:58:30.461Z",
+  "generatedAt": "2026-12-03T16:19:05.951Z",
   "snapshot": true,
   "date": "2026-12-02",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 21
+    "total": 25
   },
   "message": null,
   "sourceStatus": [
@@ -16,35 +16,35 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 33
+      "itemCount": 70
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
       "theme": "child-abuse-nudity",
       "type": "News",
       "status": "online",
-      "itemCount": 100
+      "itemCount": 33
     },
     {
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 63
+      "itemCount": 32
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 79
     },
     {
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 38
+      "itemCount": 100
     },
     {
       "label": "Google News • Fact Check (India)",
@@ -65,14 +65,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 17
+      "itemCount": 54
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -93,7 +93,7 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 15
+      "itemCount": 76
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -114,28 +114,28 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 28
+      "itemCount": 75
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 73
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 80
     },
     {
       "label": "PIB Fact Check",
@@ -171,16 +171,39 @@
       "type": "News",
       "status": "online",
       "itemCount": 0
-    },
-    {
-      "label": "GDELT Public News API",
-      "theme": "all",
-      "type": "News",
-      "status": "offline",
-      "itemCount": 0
     }
   ],
   "data": [
+    {
+      "title": "'Addicted to hacking': Young hacker behind historic breach speaks out for 1st time, before reporting to prison - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObHotRTVhbWRuZE1vbkNkRlV5cjUtODlSV0NJYkMyR00tVzJFUjUxNjVHc0x1ZHRiMDg5dnBvczVuQVFocHNocU8yWF85RmRpLXFaQkx1RWdZeHlscmE5UU5aR1haUmgwbEh0TWtYTEVIUEV0YmZXM0U0Unk3SXdCQm50OXg3Wkp0N3Q3eC04OHo3Y0paREU4b3gzem9ubWPSAaQBQVVfeXFMTTFaMzJodU9aZWlRMU1zandRMHc3SmJpckwzQmNHQWdDVHJ5eVNvNWtzSmowd2lyTUptdTJCUTJWZVVzX0E5RFZNT1J2YW1JcHctcUNOa3pnbW84cXE5eEthYTNqa3VPUDI3MEh0VzlfUTRVQ0VrODA0RlBGaVJuUjhlTndwc2JPM2ttVDlwQmxyREpBZXhmUjh0SXNJSGxyMGdfUzQ?oc=5",
+      "snippet": "'Addicted to hacking': Young hacker behind historic breach speaks out for 1st time, before reporting to prison ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-02T12:57:43.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Hong Kong to mandate data breach reporting after surge in cyberattacks - Beinsure",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1QdmlSalRJMjB0WEs3ODZncnVEcWlhU01GQklPUXpoVm5HX3NSaUYxTHlWWmRablpfQWk2bmw3SnJHTFFLQ1RvVTJNdi1ZcEV3SlBhNjBHSU1BUEtKakVEbWFWck0tQ1NINk9SUTIwLWRZbWlFOXJscg?oc=5",
+      "snippet": "Hong Kong to mandate data breach reporting after surge in cyberattacks Beinsure",
+      "publishedAt": "2026-12-02T00:29:46.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
     {
       "title": "How to Save 450 Analyst Hours per 1,000 Alerts: A Guide to Building a Stronger SOC in 2027 - CyberSecurityNews",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZVZNcVFnZGVoVzBva2xiQXRkSFpCVmZzZlVjVWNBYnhxRVJrVjBOUnhpaTRkZDJKYlN2dEZQNG9xZ3ZnaHpNS3BGYWE3amVhQlVhaUxYLWRFa3JZa3c2WWRiS0hXU2NIcnJZcEszM0lEQy1UNGlCQ0w0a3k1U1pUd1RXUkNlUVRjdEVGeHMwZmJ5NzB0MkVZR0hTVlEzbWUtRXpnWFBTR0haWkc5UWplSG5EYkFxTWlPektV0gHAAUFVX3lxTFByOTloNzVHaFI3UTlCUEI1Mk1BRkJBc3N4Uy1vN1NsWFV3NEhhUE1QUG9fSlU1UmF0VWp6V0JVbDd0bi1UWDRPdkhhX18xLVZvM0ZBcHdRMnpzeExPTzd2ZVNxMzRBcktsMy1lQUEyd2ZaNnU3bmsxVGs5anhuS3VWQ0lDTTcyeDJpWE9GQjdzRXZKbnU1MXljMVI3RkJmRXNmWEV1U1A3MlFvTUgxc1E4N01xeV9UZTBYQWE0cmM5MA?oc=5",
@@ -290,6 +313,21 @@
       "title": "Shopserve’s final breach report put the toll at about 23.36 million people - Hacked.com",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kRmlXTkZHOUpheldHUnZ1Y214ZnduVVk4NnFyeUt1NnRDY3BVaW42cU95TGxTVEdybmNTS28tbDNZNkR4bUlyYUV2Umh3bFBpRkYxVmFxUUc4eG5tSWtQd2ZrUEZlTENhU1RUMFoxeEdIU3M?oc=5",
       "snippet": "Shopserve’s final breach report put the toll at about 23.36 million people Hacked.com",
+      "publishedAt": "2026-12-02T13:36:30.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Frontline Education breach affected 3.09 million people, Texas filing shows - Hacked.com",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hQWtLVEw2UnZDcVRucmN4Vjl1cTB1cUZ2czBVajNRZFh5SW9mbnBrRFZGWlZTb0cyTGhTOWYtRG8waFZ3UVFuLTVRZnlreWFsNGlHNmYyRjctYXNmRDZRZXVWb2NWQlEwWjlnR2FJeUJJa2p4U0lTZGpqWWJNQQ?oc=5",
+      "snippet": "Frontline Education breach affected 3.09 million people, Texas filing shows Hacked.com",
       "publishedAt": "2026-12-02T13:36:30.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
@@ -456,6 +494,21 @@
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPYzlYS0F5QlR4bGVrRXJhTnRxRnRubzZ1UG96djFpU0JEbExEbVhXTjVqc0hLUkEtdE5wMkptazNwekFBMEpqMjNpRm5DSlBzeGZWT0JSWmk4S1FOdUJiOUxPRUZSR1oyQjFIRkJ6LXM2eTVPNW41NEpPaTg3SjhOc01sU255aG1LRWxQVko2eE5VQXN0a1JLS0R5d29IQ0JwTmZLRmRXeUJTSTFUY0pSem9ZM1ZuZ3NpMWpnYkZJNGF2ZVFnQWNRT3pScG5xU1ljWTJBa00zRk9vRk1Sb1NSNkFyV3hrVjlxa1J2cHEzMA?oc=5",
       "snippet": "AI, Cybersecurity, Data And Platforms – How Can A Single Business Manage Digital Regulations? Legal 500",
       "publishedAt": "2026-12-01T20:09:19.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "USDA cybersecurity breach disrupts farm loans and payment systems - Beinsure",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZXpXX0lmQk5IZFBEbXFibmIyZ2g0dG5aNGpaSFhuNWJDbm5QQk1WaDk4WEM1S20yWkQ3SnpiZ0QtZjExbGoyWC1iSzhXTmJpR3gtVzBhcWp0UlB0TmFlYi0tT245X2d3RmRjWmtMR1I5bUNLX2ZOTXhjRTM0THA2d0RWbnZOVEdmN2U3UTZoZHFicDVtZkVn?oc=5",
+      "snippet": "USDA cybersecurity breach disrupts farm loans and payment systems Beinsure",
+      "publishedAt": "2026-12-01T19:11:11.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
