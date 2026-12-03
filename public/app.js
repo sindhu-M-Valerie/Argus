@@ -686,15 +686,15 @@ async function loadAIPulseSnapshot() {
       const payload = await response.json();
       if (!Array.isArray(payload.data)) continue;
 
-      // Show the actual article behind each card; skip cards with no source.
-      const pulseItems = payload.data
-        .filter((item) => item.sourceLink)
-        .map((item) => ({
-          title: `${item.title}: ${item.sourceTitle}`,
-          snippet: item.summary,
-          link: item.sourceLink
-        }));
-      if (!pulseItems.length) break;
+      // Show all AI safety pulse cards, with links when available
+      const pulseItems = payload.data.map((item) => ({
+        title: item.title,
+        snippet: item.summary,
+        link: item.sourceLink || null,
+        sourceTitle: item.sourceTitle,
+        category: item.category
+      }));
+      if (!pulseItems.length) continue;
       renderAIWatch(pulseItems);
       return;
     } catch (error) {
