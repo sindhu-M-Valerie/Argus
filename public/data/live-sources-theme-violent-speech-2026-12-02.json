@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T03:15:58.738Z",
+  "generatedAt": "2026-12-03T07:58:30.461Z",
   "snapshot": true,
   "date": "2026-12-02",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 3
   },
-  "message": "No verified news was found for 2026-12-02 on violent-speech.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -22,64 +22,64 @@
       "label": "Google News • Child Abuse and Nudity Safety",
       "theme": "child-abuse-nudity",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 29
+      "itemCount": 63
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 29
+      "itemCount": 32
     },
     {
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 40
+      "itemCount": 38
     },
     {
       "label": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 100
+      "itemCount": 41
     },
     {
       "label": "Google News • Online Hate (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 35
+      "itemCount": 100
     },
     {
       "label": "Google News • Online Exploitation (India)",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 17
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 29
+      "itemCount": 77
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -93,14 +93,14 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 18
+      "itemCount": 15
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 35
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,21 +114,21 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 28
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 77
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 32
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
@@ -149,14 +149,14 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 33
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 32
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,51 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Krishnamoorthi Presses FBI Over Absence of Hate Crime Charges in Hindu Temple Plot - INDIA New England News",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQzUycmVRTjdCZ3VmemJTN0xDUnAzNVpIazRhRkxMbnF6YXh1S1pydTU2QjFkYkVkQkFKZTZ2a2VELVBrSjlsVkhzc041dTBQenBJdkFLcUpma3VFVTJEMHJ2d2hWOXljSk1mM281ZldSRnNxNng5bm1ZWUxrZ3BfUGdUSjhmUXA0eW9objM2bEkwVFU5TmM3R04tTldMd1czSkxBZ05Ba3BjUkhNc0ttZw?oc=5",
+      "snippet": "Krishnamoorthi Presses FBI Over Absence of Hate Crime Charges in Hindu Temple Plot INDIA New England News",
+      "publishedAt": "2026-12-02T16:37:43.000Z",
+      "source": "Google News • Online Hate (India)",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violent-speech",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Hate crime: Punjabis overseas condemn Dallas attack on 64-year-old Sikh man, call for action - The Tribune",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZTBiQ1pISG1kUkJMa25BNXhsUFZmUGlWaFhFNURpeTNGX3hzZjc5bW5RNG0zRm9PdEtuN0NXcE5wWWM3TjUxYU1lWDN0ejJOVzJ6VlFPcERVbmtJbnd0VlQyRkVLZjdzLXV6NHF0bm1WSjNpc2R0WXRlN3pDOXdhZ3pwZ3MxemNWanpuODFueWtCU0tDQkRsal91cmRJLVZXd2piOHJnSkdlUUlXRHg3TEhHM0hDRlQ3UkVKaTAwU2VrLW94M3E2NXJNeXdGMU3SAdMBQVVfeXFMTTV5ZDZmZ3c5RHJjdG1jelRWQVpVVTFhVGk3M1Z5RXV6aHBtbEllRWZVcDg5aTlPSUNyX3hzLW9LZm1MeXdPTERKT25uMEJ2VnpPZXpCN1J5Q1JXa0I1RS1yZS04cXctMmstWVlLUE1vLXhYMW1ZNXRINlQyVzBwcHpLYmlvUXNWQXM1enlPR2tlVnhMTU9tQTZGSWxleEg2OVl2NGhEZ3hmWlNLS3otTzlITFA5RkFsNEJueXdsRWZuSlNZV2tkOWhYc08tZnh4dTB3QQ?oc=5",
+      "snippet": "Hate crime: Punjabis overseas condemn Dallas attack on 64-year-old Sikh man, call for action The Tribune",
+      "publishedAt": "2026-12-02T09:54:41.000Z",
+      "source": "Google News • Online Hate (India)",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violent-speech",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "FBI hate crimes data shows rise in anti-Hindu, anti-Sikh incidents | India News - Hindustan Times",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcHhFS2VndnYyUUMxQXRYZWxnTEh0ZnNPZ3NzMGlIUXdYU1N1VzFIWTB5SlRIUVlHQzYwTGJGT0RmNlpXSDBKLXU0dFc2OVlKRDNTMm5fcm0yTF9JSXFETGROUVVVazJ0Z094Q2hzTWRKNGNyXzVDZTdEODg4bHBzUWZsSDlGNWJnMEVrTEtNSjdtaFBUdDkxU0RRRzB3TmwtbXBzMmdKb282emRDdGN0Vk5yQkdxWk1vQ0RfR20zb1hvMWg1Yktv0gHMAUFVX3lxTE00dkpHaTdDall3WWJZcUcteURtUkZUSkVtSmZ1OW5mRUdhMXhIT3h1MHJDc3lsSFJWTXI4dmp3bVNWZ0x1bU1vLTQtcGowMndwNU5vREpVOVlLRnhBRU5RZUMzb2NJSVRJclpMU3BVdmtSY1hsRnotMG9UelJsYi16Z3RvUDJiM2ZHVFdmMzNsRk1tZGpZRE9CTkpJbkRVcHFDd0V1eF85RFBnTzVqelBGUWgyU3VLbEF4OWZWX1JfRzFyVWVSc1FpbjBhUQ?oc=5",
+      "snippet": "FBI hate crimes data shows rise in anti-Hindu, anti-Sikh incidents | India News Hindustan Times",
+      "publishedAt": "2026-12-02T06:21:49.000Z",
+      "source": "Google News • Online Hate (India)",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violent-speech",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

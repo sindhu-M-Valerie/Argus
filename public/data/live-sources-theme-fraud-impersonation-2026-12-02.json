@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T03:15:58.738Z",
+  "generatedAt": "2026-12-03T07:58:30.461Z",
   "snapshot": true,
   "date": "2026-12-02",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 2
+    "total": 11
   },
   "message": null,
   "sourceStatus": [
@@ -22,64 +22,64 @@
       "label": "Google News • Child Abuse and Nudity Safety",
       "theme": "child-abuse-nudity",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 29
+      "itemCount": 63
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 29
+      "itemCount": 32
     },
     {
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 40
+      "itemCount": 38
     },
     {
       "label": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 100
+      "itemCount": 41
     },
     {
       "label": "Google News • Online Hate (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 35
+      "itemCount": 100
     },
     {
       "label": "Google News • Online Exploitation (India)",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 17
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 29
+      "itemCount": 77
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -93,14 +93,14 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 18
+      "itemCount": 15
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 35
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,21 +114,21 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 28
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 77
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 32
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
@@ -149,14 +149,14 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 33
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 32
     },
     {
       "label": "PIB Fact Check",
@@ -182,15 +182,150 @@
   ],
   "data": [
     {
-      "title": "Travel Tuesday scam warning: How to spot fake travel deals and websites - ABC11 News",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeG9fR3dpLXdfbzZBeExQcUEwbVRsSkN0d09rRzNLWmhqMWY1YzY5dG1qX2Y0d284aW42c0JuOHNXODc4TEpvNTIxQURMaERrZ0ZUb3Q0V3NUSDhQSjRDNTVxSTI2VjFHWURjWFZjX3ZrM2FuWHdZTk9sSzhMYi1DSTM5UFFmZXd6b081X1RFSGRvQk3SAZgBQVVfeXFMTlFNaGs0b2dJWmhMdE15QXdZUnAtcFBObGtYc194ekJ6SGdNY1NKNWphcmpMa3J3WlJWT2hVMTVyOUIwQWRJTGE3RWk4b2tzX2pQQzJLU1VkSGYwRS0xZ1Z0dTJLdFp6emk4aW8tbjY4bnVIdmZJdkprSWlKZnUtLXU5U1lmcXg2cFVrVWFZYkVzVUVhN0FoNmY?oc=5",
-      "snippet": "Travel Tuesday scam warning: How to spot fake travel deals and websites ABC11 News",
-      "publishedAt": "2026-12-02T02:03:45.000Z",
+      "title": "HKMA, SFC, IA and MPFA Urge Public to Guard Against Scams and Frauds Following Data Breaches - 巴士的報",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaGZvcXFhTUtzNEM3eDFrMnJQNWRaYVNtWkZJeXNTc3BYY3RkRjNLSGtaTHd1SmNUdzhpYmZ6ZjFNWTFhSE95d2dqOVUxYlBnTy1mbXlwRjlZdzQzM1FVUnozdTFmeEg1bnd3eGx6WHFDUng3OTA1V3R6MU5xU3RHcnpYTHBuWGpYY1FBc3FYNEQ0dF9tVTMxTzNWeTJmR05oQ3JxS3NwYkJkUThRZVFVQjVtN0c5bl9nRUJycjcxcjI5dVBUU0J5TG4xZENnTkVXNnpMUy1CbjdkUQ?oc=5",
+      "snippet": "HKMA, SFC, IA and MPFA Urge Public to Guard Against Scams and Frauds Following Data Breaches 巴士的報",
+      "publishedAt": "2026-12-02T06:00:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 52,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "WATCH: Cybercrime Investigation and Coordinating Center Undersecretary Aboy Paraiso says Wednesday (Dec. 2, 2026) scammers have been using AI and deepfake technology to scam people using video calls or \"vishing,\" with the Cybercrime Complaint C - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMzdUOGFJNC1IRXM2VldjRC12RzlPR1hxOWNFZkU4bmZtd25JVnhid04yMEVjc21BdG44ZXRTX3JCVURYZlBKMkxOQnlTa3hCOGhsc3VIWEI3emw3MHB5NmZ4eHlIV0g5andmNzc4VWdhN2EwMzMwMnU3c2hULTFfRWxQa3dQMFRMR0paVEI0TkE0SlJNZ1FMSm9YT1lNOEZtbEFsRGdOYzBGUTlIVzRDaGRzdmEtLXdENDdHZGlmSTdhUmdDdmQ2eTlDbUVVZ3ZTay1xYw?oc=5",
+      "snippet": "WATCH: Cybercrime Investigation and Coordinating Center Undersecretary Aboy Paraiso says Wednesday (Dec. 2, 2026) scammers have been using AI and deepfake technology to scam people using video calls or \"vishing,\" with the Cybercrime Complaint C Facebook",
+      "publishedAt": "2026-12-02T04:20:20.000Z",
       "source": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "fraud-impersonation",
+      "riskScore": 52,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "NJ Resident Falls Victim To Package Delivery Scam That Started With A $2 Fee - Patch",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcnJiZVJBc0dhUkJjQUF0c1pBdW1haXNySkkxVWJQU2dNTHM2TGxPdVo1REE3U1dDQ01tSmxPaVFPY3FtUnFrM2pTLXNpZEVHQWhOQzVFbDctdl9neFRaQncyeElYLWVFeDFFSVBuT09MdWZMRjdOTkpYOXVnV0NxOHZwMDRYRzhnX0g4NVhYSWZHRmEwRWJ5cDRIUVdMYnE00gHGAUFVX3lxTE1NbGlkdXFfTVNITFRHUnhJa0djVDZnLWlKRnpELVI0Nkp2cC1iTk5vWkY2aEVXb2c0Qlh0SEJaTWZLazdnZTV3UXp1NWFUeDlCVkZEUkFOOUt0NDRaRndBZUdJR1g4UU1yM2RFcExoU1VyckxpZl9oeGtOWkpuT28yOWk1SFlKVWZpLV9yU2JMNE5oSTFYRVNqbHp0R3Y0a0FnNUxjOVZYVkFtUkp4OXhDdFRyU2poS2FZMzBiY0J3Z1lRVGJTUQ?oc=5",
+      "snippet": "NJ Resident Falls Victim To Package Delivery Scam That Started With A $2 Fee Patch",
+      "publishedAt": "2026-12-02T18:27:14.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "'Sold, traded, tortured': The ordeal of Bangladeshis trapped in Southeast Asia’s scam networks - The Daily Star",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM2tBTWd1azFCNk9tMC1LOHd5RGVfVDRwRDdwUTNhRDhlRDZyZVJWV0ZNOGVkelFDcS1RdzE1RW10NkdaODlFeGk0UWFCakJGYXVnNkoydWNaZ3BXU2haUmt2NTJpbGh1Yll1dWducTdCRlRqNmdDX3hLN19YVkVWamRhOXM4cV9kNXFMRUFhVXRLZnhKSUwxOFM5NlFnak1zT1pRWDB2M3NJUFFLdDFUakVQMG1fa2JrY0NFYUg0Zi1IcjBaNGJZQWU2TGNEV1ZUUmNVUEVPTFd0MjI4X25PYkZn?oc=5",
+      "snippet": "'Sold, traded, tortured': The ordeal of Bangladeshis trapped in Southeast Asia’s scam networks The Daily Star",
+      "publishedAt": "2026-12-02T17:15:37.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "human-trafficking",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Gulf banks secured cards. Fraud shifted to transfers - Oman Observer",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb29Sdlk2SURsZWJNalRUS3RTS2h0aWVPdzE4LVZYTFhBalRlcmxDSE03Sjk4UzlGb3ZzblM4alpURW92LWg0TFM3d2pFczE1aTQ3Mmd6aUJuMUVRTzNfSnZ2c1VqUHQyRndiVTBNTm5Bam95YU1NQjJQQ2lpMWx6YkxlNGxndzd1ZGExc05hYTZoZGhFY1ZUbnc5Z0hMbWU4eWpxTkNB0gFaQVVfeXFMUHhidGZpa3hPRHBMR284VHBZT0JOeHRBOWNEaWdDREtrLTl4N3lhaVk5YlF2X1N4SkVXdUVPRmNHeUN1MzYwMUUxQ1NmUXlzcWd4WDVOTE9Ia2lR?oc=5",
+      "snippet": "Gulf banks secured cards. Fraud shifted to transfers Oman Observer",
+      "publishedAt": "2026-12-02T16:11:17.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Altify Reports Portal Breach and Reward Fraud Attempt - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMGRvamF4UEd6dF91b0xnTEtCOS1NOWdPLVlyWWhJNDlNcUt6RFpZM3dNbHJnbGFWNFpmRVdBMm5zdjZrUXBFTWhaak5CZ19ldU4yZzlMemFEZENaY1gyTTk1NEVkbkRIMEs5ZnZkTG5RREtTVmNCVXBjQ0VjSHF1Mw?oc=5",
+      "snippet": "Altify Reports Portal Breach and Reward Fraud Attempt Wisevoter",
+      "publishedAt": "2026-12-02T10:44:37.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "cybersecurity",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Victim loses B115,000 to fake Cdiscount storefront scam - Thai PBS",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvUzJhM2lncllCMTU3V2VOb2hQNWZ4b09jNGNvQkdyQTkwVHNnSmJfcUJHbkZpc2JLd3FaOEhMMlJKQWQ4alRNdzB6YlJpVDFMWnZIN0NpQjJQZw?oc=5",
+      "snippet": "Victim loses B115,000 to fake Cdiscount storefront scam Thai PBS",
+      "publishedAt": "2026-12-02T05:16:03.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fake hotel messages: scam warning from Bavaria for guests - KarloBag.eu",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQV9iSGNJamQ5aTRRM3BhQml3WW14cXFCRElKYUV6REdwc2MzMUdtc0xmQWx1dTRTSEpqV2IyMzdON2doWjEyME5HMU5oY0NHR1ZGc01vNmdYU1FkeVRnUTRzVHB5Sko0ck51QXV3OUIwZ2ROVDAzRkFCcTJDS1d0WWFHNnhpWGUyekF3b3JBNTY2aC1FUEhZZXZhcmdBUldwaVFSWFlPZ2t5dmM5cU9FRzlGcHl3LWd1?oc=5",
+      "snippet": "Fake hotel messages: scam warning from Bavaria for guests KarloBag.eu",
+      "publishedAt": "2026-12-02T04:28:54.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Travel Tuesday scam warning: How to spot fake travel deals and websites - ABC11 News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeG9fR3dpLXdfbzZBeExQcUEwbVRsSkN0d09rRzNLWmhqMWY1YzY5dG1qX2Y0d284aW42c0JuOHNXODc4TEpvNTIxQURMaERrZ0ZUb3Q0V3NUSDhQSjRDNTVxSTI2VjFHWURjWFZjX3ZrM2FuWHdZTk9sSzhMYi1DSTM5UFFmZXd6b081X1RFSGRvQk3SAZgBQVVfeXFMTlFNaGs0b2dJWmhMdE15QXdZUnAtcFBObGtYc194ekJ6SGdNY1NKNWphcmpMa3J3WlJWT2hVMTVyOUIwQWRJTGE3RWk4b2tzX2pQQzJLU1VkSGYwRS0xZ1Z0dTJLdFp6emk4aW8tbjY4bnVIdmZJdkprSWlKZnUtLXU5U1lmcXg2cFVrVWFZYkVzVUVhN0FoNmY?oc=5",
+      "snippet": "Travel Tuesday scam warning: How to spot fake travel deals and websites ABC11 News",
+      "publishedAt": "2026-12-02T02:04:42.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Hong Kong SFC Bans OTP Logins on Crypto Platforms Over Phishing Rise - CoinMarketCap",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR1ZBMUsydlZWeDg1cVBub202M1UzYlF4aEFUdXZkbmE2SmwwOTRIYlVNY1FQOFVQLUpWYWhNLTBqTWtTU0Q0bVpmVmxBNVBBcVY1T1BvUnZDYllmTlpaUVIxMnlOTFp2QTRNSVNDQmZEVkpjcnVPWnBkZjFKNXhUWDFremMxYjBNaXFkekdDeTM4dw?oc=5",
+      "snippet": "Hong Kong SFC Bans OTP Logins on Crypto Platforms Over Phishing Rise CoinMarketCap",
+      "publishedAt": "2026-12-01T23:07:42.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
       "riskScore": 44,
       "confidence": "Low",
       "severity": "Medium",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T03:15:58.738Z",
+  "generatedAt": "2026-12-03T07:58:30.461Z",
   "snapshot": true,
   "date": "2026-12-02",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 1
+    "total": 2
   },
   "message": null,
   "sourceStatus": [
@@ -22,64 +22,64 @@
       "label": "Google News • Child Abuse and Nudity Safety",
       "theme": "child-abuse-nudity",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 29
+      "itemCount": 63
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 29
+      "itemCount": 32
     },
     {
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 40
+      "itemCount": 38
     },
     {
       "label": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 100
+      "itemCount": 41
     },
     {
       "label": "Google News • Online Hate (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 35
+      "itemCount": 100
     },
     {
       "label": "Google News • Online Exploitation (India)",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 17
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 29
+      "itemCount": 77
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -93,14 +93,14 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 18
+      "itemCount": 15
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 35
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,21 +114,21 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 28
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 77
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 32
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
@@ -149,14 +149,14 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 33
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 32
     },
     {
       "label": "PIB Fact Check",
@@ -181,6 +181,21 @@
     }
   ],
   "data": [
+    {
+      "title": "Bangladeshis Trafficked to Myanmar | Sold, traded and tortured | Bangladeshis Trapped in Cambodia Scam Centres - The Daily Star",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZGZjMGNmNmxhTWp0RnpvZnVGX19Kb0xXaDljaXBiX0NscjIwTkNldDFTNDY3bWxTTTgxWGFGTjBZN1Fwc2toTjF6UTg1akliWUg3ajVyNk5SVWU1SkVxekFwXzZob2Rmd3FGZHRYV3ROSVRNT2o5ZTdYYmlQZHJnSk5EQUxPS2Zkcmc?oc=5",
+      "snippet": "Bangladeshis Trafficked to Myanmar | Sold, traded and tortured | Bangladeshis Trapped in Cambodia Scam Centres The Daily Star",
+      "publishedAt": "2026-12-01T23:37:30.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "human-trafficking",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
     {
       "title": "UN warns of growing use of digital technologies to facilitate human trafficking and exploitation - Jurist.org",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSFpPV0s0TmF5YnFIVkdqN1E2MUM3QjVDNTlGanEzV0diMUxEUER1Rm94M1JHUE5xSm96Z0FBcDcySDBDZjlPUXplaW15cW96azlvTElCZGNQTnY1dDdtczk5c3ZILXJJRkFFOHoxaWRnb1JBeG5ReHVhUTFEeV9UQVVMaE1JQnh2S3QzQmZpVGJpeDA2UWRjY29BR1NMd0lXaVBHTkYzOWRuSU9Mam9uYVlrZDZpbi1hR2FZYm50ejNoQnpyZmZac2RweENSdw?oc=5",

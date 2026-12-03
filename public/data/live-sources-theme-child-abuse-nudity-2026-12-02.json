@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T03:15:58.738Z",
+  "generatedAt": "2026-12-03T07:58:30.461Z",
   "snapshot": true,
   "date": "2026-12-02",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 1
+    "total": 5
   },
   "message": null,
   "sourceStatus": [
@@ -22,64 +22,64 @@
       "label": "Google News • Child Abuse and Nudity Safety",
       "theme": "child-abuse-nudity",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 29
+      "itemCount": 63
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 29
+      "itemCount": 32
     },
     {
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 40
+      "itemCount": 38
     },
     {
       "label": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 100
+      "itemCount": 41
     },
     {
       "label": "Google News • Online Hate (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 35
+      "itemCount": 100
     },
     {
       "label": "Google News • Online Exploitation (India)",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 17
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 29
+      "itemCount": 77
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -93,14 +93,14 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 18
+      "itemCount": 15
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 35
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,21 +114,21 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 28
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 77
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 32
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
@@ -149,14 +149,14 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 33
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 32
     },
     {
       "label": "PIB Fact Check",
@@ -181,6 +181,66 @@
     }
   ],
   "data": [
+    {
+      "title": "Roanoke Man Indicted on Child Sexual Abuse Material Charges - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMURWY0VMNHprQWFVVGM0Y0hBY0NhaENweW9DZUxOcktxWng3R29idy1hWTNLbEZFUVRfN2Zta09MSHRZQ3ByN0tuZmNmbUtMMUpKNk5LX3Q3NnppamtKejJURHkwM0pLamwyVlZuYVBmUVJCY1QwaWJzVS12MEtTc1M3WEdkckR5dVpzblQ0TjRFUmdTQk1qemk3X05MMG9fSm5n?oc=5",
+      "snippet": "Roanoke Man Indicted on Child Sexual Abuse Material Charges Wisevoter",
+      "publishedAt": "2026-12-02T15:49:23.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Mexico sues Elon Musk, xAI over Grok child sexual abuse material - The Express Tribune",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU2JSY05qM01fUjVKcVJEY3pUMF9jdnd1MldpUThmSzJPWExOZW9DbWdoRGFHSjQtQVl1UkdRN3RHYmJaYjJ5NE9aaXM3VEJLMUdBTlpZNUN0N3d4V3FvR2cwSEdJZ0U5eVEzd0R4NzVqV0lpR0FCbS1FZVBFSF92RUJ6bnAxTlZLR1BaSWRUQmdmb3ljWFNUcmJDc1J5R0wzbGfSAaoBQVVfeXFMUGhZRGpfRmlRLW1jOTJHa1lnRjBRTGM1blRTRXRqR3BzZTFWYjFGcnZtUWFJMmNOeGxfLXI3V2JZeGtxT09SdV9XU3QweXNBM2p6YnZPZTZ1MzBxN2JSNkNDUU5rdV9JV05WSXlpbkdPZ1Q1cTJVVm4zSDBFc1JFSEpGTUt4YkhreTVpZmRQdUdMSmc0Y3MzekF1VDVldlVPdUdRSWN1SzhoTmc?oc=5",
+      "snippet": "Mexico sues Elon Musk, xAI over Grok child sexual abuse material The Express Tribune",
+      "publishedAt": "2026-12-02T09:34:44.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Man charged over alleged online child abuse material offences, caught by overseas law agency - News24",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWjJNWmF6RjRCeWxsVWJibzdsWDFnVlpiWUUxbUZyQ25BVWp2R3NYY0VwVVpia1g1RERob29ZYy1yVF9jMF9JNS1rS2UtLWN2Q0prMmxlMjBONVJJUWs2Q1lMSGpoZmdXZTh0NmYtd0YxRWZNNU5aZW8xb2lOZU1mVFhUTm5hS2RJYjNJNzNGeUwwZVd6TUY1WVMzLXpXa0tFY0s0YWw5Yk5YV1FPbjhodlNsV0RTcnpTbG9jTW00TEJ3by1ndGhhVHRSaFUxWlFYZlVHQnVmRE1sYXZrSXFSWUt2Uy1EbDNray1wR2llMWZSRFg4c1dFN0pR0gH6AUFVX3lxTE1aMk1aYXpGNEJ5bGxVYmJvN2xYMWdWWmJZRTFtRnJDbkFVanZHc1hjRXBVWmJrWDVERGhvb1ljLXJUX2MwX0k1LWtLZS0tY3ZDSmsybGUyME41UklRazZDWUxIamhmZ1dlOHQ2Zi13RjFFZk01TlplbzFvaU5lTWZUWFRObmFLZEliM0k3M0Z5TDBlV3pNRjVZUzMteldrS0VjSzRhbDliTlhXUU9uOGh2U2xXRFNyelNsb2NNbTRMQndvLWd0aGFUdFJoVTFaUVhmVUdCdWZETWxhdmtJcVJZS3ZTLURsM2trLXBHaWUxZlJEWDhzV0U3SlE?oc=5",
+      "snippet": "Man charged over alleged online child abuse material offences, caught by overseas law agency News24",
+      "publishedAt": "2026-12-02T05:27:02.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Campaigners Urge EU Deal on Child Abuse Rules - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaHVWWXl4cDV3aXgwZW5EZ0Jpc3JKUmdsV29pTF9lS1dkWWdkXzNtTC1hY2RXZGQwYUNDZENXYzh6MWo0XzBnY0VxbXZWYWVvQ01aZWV4SHZ0S3NqVVFzTzFiUGQtM01zRWxxVVB5WHkxUnlHTmxodW9mU2pHWTBxenNyX1J6RzhnRjFkMmlrSkNUWHVVZFFjSA?oc=5",
+      "snippet": "Campaigners Urge EU Deal on Child Abuse Rules Wisevoter",
+      "publishedAt": "2026-12-02T16:14:44.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
     {
       "title": "NSW South Coast Man Charged Over Online Child Abuse Offences - Mirage News",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRWowa0NkTmNTQUxETnNfM2tjQU1SNTlENWhKQ05FU04yTkNsY1hWdUVldVhjVEpRcTYwZFZrbjBpTWdPY2RCbXE5WVNYc3lILTRfSmFPbFk5NEJDal9kdW1wRDBVU01yQlFyOVpHd3kySURNekk5bGxPZjhCd1RJcVBycWdwMFFX?oc=5",
