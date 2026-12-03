@@ -776,8 +776,8 @@ function initApp() {
   initDateSelector();
   initRefreshButton();
   initPagination();
-  loadAIPulseSnapshot();
-  loadAll();
+  // Load all data and AI pulse in parallel for faster initial load
+  Promise.all([loadAIPulseSnapshot(), loadAll()]);
 }
 
 function initThemeMode() {
