@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:19:05.951Z",
+  "generatedAt": "2026-12-04T08:05:43.571Z",
   "snapshot": true,
   "date": "2026-12-03",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 20
+    "total": 24
   },
   "message": null,
   "sourceStatus": [
@@ -16,7 +16,7 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 70
+      "itemCount": 72
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -37,7 +37,7 @@
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -51,28 +51,28 @@
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 41
+      "itemCount": 43
     },
     {
       "label": "Google News • Online Hate (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 100
+      "itemCount": 34
     },
     {
       "label": "Google News • Online Exploitation (India)",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 54
+      "itemCount": 14
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 30
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 35
+      "itemCount": 74
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,28 +114,28 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 27
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 26
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 73
+      "itemCount": 33
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 35
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -149,14 +149,14 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 33
+      "itemCount": 74
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 80
+      "itemCount": 31
     },
     {
       "label": "PIB Fact Check",
@@ -171,6 +171,13 @@
       "type": "News",
       "status": "online",
       "itemCount": 0
+    },
+    {
+      "label": "GDELT Public News API",
+      "theme": "all",
+      "type": "News",
+      "status": "offline",
+      "itemCount": 0
     }
   ],
   "data": [
@@ -178,7 +185,7 @@
       "title": "Cybersecurity experts warn Kenyans to secure eCitizen accounts after reported data leak - People Daily",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ0RxUVljMFdRTnV6Z0tTMGlwZTBKeXFwLVN2bGFzODNiX0tyMURhTm00eXZLd1puUXptQ01nZm1hZlBWRDg2cGxPX0liZEtiMDlLMnphZlVZaXZoUVVOVENvQm5hNjN6RHN6RGJveHhuWGUzNm1jVm9CMUxRRTd1RGYwTEdfWWNOMWJmVW5NR2poQjFkM1pwb1BnSlRIbjlCd1J0ZUNFcVRGdUo1MG9KQTdJaEd0ejl5NUdXQg?oc=5",
       "snippet": "Cybersecurity experts warn Kenyans to secure eCitizen accounts after reported data leak People Daily",
-      "publishedAt": "2026-12-03T12:58:54.000Z",
+      "publishedAt": "2026-12-03T13:11:08.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
@@ -265,6 +272,21 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Osaic Wealth data breach exposes financial data of 3.34 mn people - Beinsure",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSFp3ZE9lRzdOSXU2S2tVY3kxMXRNSWF3RHV1ZFlwU0tiRXFpMUUtcDZyT3ZtWkVfUTFTYlBZcGFCa0J1MnJfcDRzOUYySEt6dUh1RXJWUmQteFhQU19Cb25oMV82Y0w5VmNqZEZWa2lZNDR5d0l3bm5YY2xlNzc3b3AwTGNaSVN2WUN0TTZB?oc=5",
+      "snippet": "Osaic Wealth data breach exposes financial data of 3.34 mn people Beinsure",
+      "publishedAt": "2026-12-03T17:50:10.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "UK bank customers hit by 737,000-card data breach - UKNIP",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdDN4ZUVZU0tidzhfRW5BNk9iRnVaU0VDUUk3cmxfeFJvTHdiNXVjZ3FNU3NxZE1qS0Q4YXpTLUxZNFlKdmdFM3prLUNZbXFUUDhtLUJNRWJSc3lvWjBJUVBPWDBsSXpmeGxFWE1qVnpBbmdkUGoxSlhLbnMzVnQzODh1UjlIbUc1U0NEMXQ2RXdUV08tLTc2d3ZlQjh5eTA5VUhDVnczbVA?oc=5",
       "snippet": "UK bank customers hit by 737,000-card data breach UKNIP",
@@ -280,10 +302,10 @@
       "corroboratedBy": 1
     },
     {
-      "title": "Dan Murphy's Discloses Customer Data Breach - Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZUtDZ2xReS1EeERVdlQxM1BZSXFKdUZreldRWnZkdmdEQWtWd25OU2JzSGpiYXdaZ2JGN1BZSThDYzBKRG1WUXppR2xZWlFmdFdBQTdyODF6QlYyLXB1X2MwemoxWTdqcmw4YXBnM2txbGlWRlM1UUNsMF9JcmdlaUQ2RS1lS0U3QWRrcg?oc=5",
-      "snippet": "Dan Murphy's Discloses Customer Data Breach Wisevoter",
-      "publishedAt": "2026-12-03T11:35:35.000Z",
+      "title": "At Least Seven Hong Kong Insurers Hit by Hackers as Four Regulators Jointly Warn Public Against Targeted Scams - finance.biggo.com",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QR3BadEtPUmM5OVRRWnl2SVR6MEk2V2NkTGo1Q1Ftd08tWVlQSkVmdWwzQm90UnYwd05WWnljd1o1bkQ0MFBtbWVOc3E5QVVnckRlaGlGZTA5bUNrRzVqaXBRVU1Hd0dpUTZGc0hicEFtenpIUnc?oc=5",
+      "snippet": "At Least Seven Hong Kong Insurers Hit by Hackers as Four Regulators Jointly Warn Public Against Targeted Scams finance.biggo.com",
+      "publishedAt": "2026-12-03T15:05:00.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
@@ -298,7 +320,22 @@
       "title": "European Commission IT Outage Leaves Thousands of Employees Unable to Work - CyberSecurityNews",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CN3YxUmlxaE5LU3VpQVFYUDRYbi02QURzQmlXSEYxQnVXal9EWDktSWdRcThlSzB6NC1ad3V1dXZ0WG9DWTZZQk1ncGM3eVd3YjZCUmVSS092RUdrc2NsWk52OU1LOENZVzZYc9IBckFVX3lxTE84OTZDdUVrVGlhYlQ4UWdjdlhMTXFMcFdTeFFmU1k5aUlIbF96MWtJTXlib05sWHB3MnRzNFN5VWFrRHozdU40OUpESzBSQ3lMbVVia08xZ1dzcXNIQ3ZRVlZfRHdzXzRaY0tuYmE4YVladw?oc=5",
       "snippet": "European Commission IT Outage Leaves Thousands of Employees Unable to Work CyberSecurityNews",
-      "publishedAt": "2026-12-03T11:11:52.000Z",
+      "publishedAt": "2026-12-03T12:06:14.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Dan Murphy's Discloses Customer Data Breach - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZUtDZ2xReS1EeERVdlQxM1BZSXFKdUZreldRWnZkdmdEQWtWd25OU2JzSGpiYXdaZ2JGN1BZSThDYzBKRG1WUXppR2xZWlFmdFdBQTdyODF6QlYyLXB1X2MwemoxWTdqcmw4YXBnM2txbGlWRlM1UUNsMF9JcmdlaUQ2RS1lS0U3QWRrcg?oc=5",
+      "snippet": "Dan Murphy's Discloses Customer Data Breach Wisevoter",
+      "publishedAt": "2026-12-03T11:35:35.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
@@ -449,6 +486,36 @@
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSHlpMVNNcV9jVDBDMWlqa3JUUm1zQUVvaDNnV3ZxWFhFbVpKakZFaTE3Z2h2eVhkVEVrSjNpWV9EaWVkblVkNldGUEN2UHNSNnNRS0NkdllBZGtYbzJrRjRfT3IxTW94VXpQbERqYTBKTC15aTg1S2NJXzQ0aFJ6eVFZTWs4TVVBcUJKckw4bE55MjR1VnY4VG42U0t6ZTlnWkhncDNJSHhfN3paQThJemN1SjVvcktoQ2tqOWxB?oc=5",
       "snippet": "EasyEquities returns after Purple Group security incident KarloBag.eu",
       "publishedAt": "2026-12-03T03:54:59.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "DoorDash Data Breach 2026: Was My Info Stolen? - explainx.ai",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSkJmTm5hQU9hNWVUV0ZWalh0QjhvdG41QkxTV3B3blJzMWNQUEU0TFA4Sm9NN2paQmktZ2hnWHlKU2JTaGczcEhVNVJQNm11NmtmbDhIQlFmVzE0TXAyMmVzYjN6ZXN4R3QxT3R6WXZvaUJCdy05ZmxQQnNWXzhGaHBGbnJMZw?oc=5",
+      "snippet": "DoorDash Data Breach 2026: Was My Info Stolen? explainx.ai",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "UCHealth Notifies Individuals of Data Security Incident - UCHealth",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUFExclJ4cFJoemRHd092dkFtamVaZjhUb3phcF9jcmtPZC02WW5jUGtnYnBHQmlac1NpSEIzdXJENHdBMGpXRUUteTVrOFJBcFRKZUlfMTFGTDV5ek1pUm93U2hvckRYOXBkRzkwUFlVR2JndmxJSG5QYlRHemwwTVRMSHU2NFgycXRaR0NNS2d2OXM4M05ZdTJCSQ?oc=5",
+      "snippet": "UCHealth Notifies Individuals of Data Security Incident UCHealth",
+      "publishedAt": "2026-12-02T19:53:56.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:19:05.951Z",
+  "generatedAt": "2026-12-04T08:05:43.571Z",
   "snapshot": true,
   "date": "2026-12-03",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 9
+    "total": 25
   },
   "message": null,
   "sourceStatus": [
@@ -16,7 +16,7 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 70
+      "itemCount": 72
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -37,7 +37,7 @@
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -51,28 +51,28 @@
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 41
+      "itemCount": 43
     },
     {
       "label": "Google News • Online Hate (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 100
+      "itemCount": 34
     },
     {
       "label": "Google News • Online Exploitation (India)",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 54
+      "itemCount": 14
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 30
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 35
+      "itemCount": 74
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,28 +114,28 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 27
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 26
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 73
+      "itemCount": 33
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 35
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -149,14 +149,14 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 33
+      "itemCount": 74
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 80
+      "itemCount": 31
     },
     {
       "label": "PIB Fact Check",
@@ -171,6 +171,13 @@
       "type": "News",
       "status": "online",
       "itemCount": 0
+    },
+    {
+      "label": "GDELT Public News API",
+      "theme": "all",
+      "type": "News",
+      "status": "offline",
+      "itemCount": 0
     }
   ],
   "data": [
@@ -179,6 +186,21 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3N6NjY4aDBVWDRYV1lUZG9yQUNleDA3Sll1dnZsLWFKeGphYnZUVFlQRmt4MTdyeXo0bWlKZUt5bGE5TmVZR2E5SVZWd3lQSzZ0UEZMb1lQUlVISDEwQ09Eb3ktR2V6bmxtdTlqWVR4OG44QnU4WEdoQ0d4S2R6Tl9xeEJEMU9YRWc5VkNGTG9lcUpVV0RMR3F0QzA2aGQwUzhqYkl6Um9TbUt3RjMw?oc=5",
       "snippet": "South Africa’s identity fraud rate jumps 37% as deepfake scams surge thenational.co.za",
       "publishedAt": "2026-12-03T11:30:00.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 52,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "ABA, Bank Policy Institute outline need for platforms to battle impersonation scams - Financial Regulation News",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaWpRMnVoZFpfNFlaUE1lT1pBck5NSllUNk8zcWN1bWcxbG5EbkZ3NXJNYU1uY2RTMExEN2hMQzRCbjN5Y0hkUEFXOTRVa1ZsTWI0SXdTLTVMQVhLX2lyREIxWkNxVjZYMXowUEwtb2xKNHpWSWhnMkxMN3VUdF9Od2U1QkozUlBMR0xfbnRYWlNOSmVDTDlCRUpIT1d4U1E0Tl8tSVJSc201RUZRa240MGtB?oc=5",
+      "snippet": "ABA, Bank Policy Institute outline need for platforms to battle impersonation scams Financial Regulation News",
+      "publishedAt": "2026-12-03T08:37:16.000Z",
       "source": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
@@ -205,6 +227,21 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Rajasthan Police arrests four more in fraud case involving fake Foreign Medical Graduate Examination certificates - The Healthy Indian Project (THIP)",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNelIzQWU1Zm9jZ1N0TFN6dXZqZEpsbWlPNF84MTNRNlNnTThVaHNJUVRLOHFmZGNoN0pqUWpNaUVzM0hQRVNDWmQ3c3ZLSGcwS2N3dzhUUy0zMFZkRGVmYTdwWFI4VHBlRk1RZG9uN0FOWktPSDRxeUFzYjByN0V2SDVBRDAwRHVQMjBqblBCU3BSMnhucUEzbXRtTGFkZnduR3oyMU51cUQ3X1lqSndnaVA5R0ZUVFNoSk9jQlBfQURpQmc0dXZ2R2tVZHZKSVBvcDBKZ2R0X3BKdDVjbmFDWGZiTQ?oc=5",
+      "snippet": "Rajasthan Police arrests four more in fraud case involving fake Foreign Medical Graduate Examination certificates The Healthy Indian Project (THIP)",
+      "publishedAt": "2026-12-03T12:43:03.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "​Google Launches AI Security Features in India to Curb Fake Calls and Cyber Fraud - The 420.in",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmdybVU4dUlIT3pXR19neHRBOUpDQm1PZFd5LVV4dGFXU2c1Uk9vc0xkUDlVazhFRDk2cDhDRnZEWi1rU0JQRlJWdml0UVZxQy01OF9NTmNpZEVsdkZ4UWk2M1FkUVBXM0l5TUpncTE5ZmcycDI0RmJrX0MyVzhYSFlzYXMtTS0ybEs1REtob2R5Mk93NmVIdEpQTXJpWWF2?oc=5",
       "snippet": "​Google Launches AI Security Features in India to Curb Fake Calls and Cyber Fraud The 420.in",
@@ -220,10 +257,145 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Meta Faces Potential EU Fine Over Facebook, Instagram Scam Advertisements - The 420.in",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTVNXN1dpa2V1WGVTd19vdElrQ1RzQy1QQTZtLWljT1FiZGJIbnoxVnI5dVFUWE1rYm1OU1dEZXZfc3lMTGJqYlkxbGxybk1yRVV4ZjhuMWpMVlZoRGdDNkdleG1ldE8ybmNpci1QOFVoekJJdC1kZDc3UXlRUXEzd2twWHJkekRJb1JOUUNZY1hzQXFVdEE?oc=5",
+      "snippet": "Meta Faces Potential EU Fine Over Facebook, Instagram Scam Advertisements The 420.in",
+      "publishedAt": "2026-12-03T18:18:20.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Meta ‘failing to protect users from scam ads’, says EU - EUbusiness.com",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMVlZcXNnSkdkUE5tQ0RnYm9seG5YamNtZXB4MDM3dDF3MTBXaGdheU44NFlrREZCWFduNnFVcTBEVmw4b3gtLTVCWnA4amd3Vm5lTVhrN3RjcmFRZFg1WnVCTHA0T3otRzBkU0F4MDhNRlFZZmtiYVFHWDR4Nk83OEZWcm5aak8tTGNlMnFR?oc=5",
+      "snippet": "Meta ‘failing to protect users from scam ads’, says EU EUbusiness.com",
+      "publishedAt": "2026-12-03T17:37:12.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "EU Accuses Meta of Failing to Stop Scam Ads - cwibc.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jSm1YR1lrR3NCWmpSMDU2V1hrMmNBdThNMTFuemYxbnJKcG04NGNaZVhBdFEyUDdQeUhYMmJvWGVqRnRhT1p5WEMxbFRmRHlvVEU4UnZLTDFtLTVvRXhkTEJqSkxQTnczeXc?oc=5",
+      "snippet": "EU Accuses Meta of Failing to Stop Scam Ads cwibc.co.id",
+      "publishedAt": "2026-12-03T17:14:00.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "EU Accuses Meta of Failing to Stop Scam Ads - SuaraGarut.ID",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6anBVZjd6N3UyS2V1WW5hMXhza01hN3FOS3dUeFBkQUlTUF9wWTBzc1dobE9PdnFhZDkyM09ybUtVeFViS0xMSW53WW8wWG56Z3VabDNYdkhoUzJmM3JLdzl1S3dpNi1ybHFMcw?oc=5",
+      "snippet": "EU Accuses Meta of Failing to Stop Scam Ads SuaraGarut.ID",
+      "publishedAt": "2026-12-03T17:13:00.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "EU Accuses Meta of Failing to Stop Scam Ads - Demokratis.co.id",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4cTQtMGVIZ0pKN1B2OHlrOW5hR19adHNlZ0p4Ri1XeFJpUTJ3TDVkUzQ3MkpiYjZ2WjVTT050MHB2R3kzLS1KSHVpYUZFRDd3a2NWeXJ4LS1TSG4yMmpUZEZXTUFGXy1tc2FCYzlob0Q?oc=5",
+      "snippet": "EU Accuses Meta of Failing to Stop Scam Ads Demokratis.co.id",
+      "publishedAt": "2026-12-03T17:12:00.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "EU Says Meta Failed to Stop Facebook and Instagram Scam Ads - UrduPoint",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZVY0LVpUd2FwLV9TbUpDMGphbU5iU0ZZUExxcGJ4VG52UXlsZ0ZVbGVxS2k0dmZVaE43RVdmWEhkNVBzbGlvQjJZTnVULWJEazM1WEdhaGNVY09pY295YUkybms1VVd2b2FoNDJMLWFSTmZsX21JRkhvVE1tNlFKN204SnI5YWdqM3R4MjkzX256U0xNdVFQam01LThHdVoxUS1hd0FWcnB3UUh2WkZ6TXZhdFFSbEl0Q014QWpLZ0hQVk9wSE1rb0FVbkJ2d0lQUmFGQg?oc=5",
+      "snippet": "EU Says Meta Failed to Stop Facebook and Instagram Scam Ads UrduPoint",
+      "publishedAt": "2026-12-03T16:41:01.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "'Sold, traded, tortured': The ordeal of Bangladeshis trapped in Southeast Asia’s scam networks - The Daily Star",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM2tBTWd1azFCNk9tMC1LOHd5RGVfVDRwRDdwUTNhRDhlRDZyZVJWV0ZNOGVkelFDcS1RdzE1RW10NkdaODlFeGk0UWFCakJGYXVnNkoydWNaZ3BXU2haUmt2NTJpbGh1Yll1dWducTdCRlRqNmdDX3hLN19YVkVWamRhOXM4cV9kNXFMRUFhVXRLZnhKSUwxOFM5NlFnak1zT1pRWDB2M3NJUFFLdDFUakVQMG1fa2JrY0NFYUg0Zi1IcjBaNGJZQWU2TGNEV1ZUUmNVUEVPTFd0MjI4X25PYkZn?oc=5",
+      "snippet": "'Sold, traded, tortured': The ordeal of Bangladeshis trapped in Southeast Asia’s scam networks The Daily Star",
+      "publishedAt": "2026-12-03T16:31:23.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "human-trafficking",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "EU regulator calls on Meta to overhaul how it handles scam ads on Facebook and Instagram - Jacksonville Journal-Courier",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMEZLNU1STFB1WGo2SnVtVlRlZVVRMVlXM0F1R1JmOGlTV3VfeXM4WWpPR1dFN2pkMjR0TzRFWGVhSXhmZFNRSXJEZnZxMXAyLVlNNUwtVUVleDlXQy1IMnpVYjJYNjBXRFRIVnFIN2laMi1Qd2Z5Z1ZBeHZPZG9aZU5tV2JScGRETDdYWm9xN0RpeTU5anFyMTRSeWJrYjc3US1tSGJZc2tMUEZ2?oc=5",
       "snippet": "EU regulator calls on Meta to overhaul how it handles scam ads on Facebook and Instagram Jacksonville Journal-Courier",
       "publishedAt": "2026-12-03T16:07:54.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "EU regulator calls on Meta to overhaul how it handles scam ads on Facebook and Instagram - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYUFCQ0xSWmpJTHMzZEVNcTRXUkRJdnkySU9YNENqcHpsdWxPeHIwc05nOGVaT3VTNVQyR0JNVFRUWjgzQXhFT0lZV1Z5RV9pMnNKMnc1SXo1bGgxSHczMEVPMS12dV82TFQxUGZsS2pzaWM5OUk3c0tIeDVBWnAtMUxYb19MUXE5ajQ1MEpzZFNUMVg3NDFja3I1ZXlyaUd6SVV6UFFTWdIBpwFBVV95cUxNYUFCQ0xSWmpJTHMzZEVNcTRXUkRJdnkySU9YNENqcHpsdWxPeHIwc05nOGVaT3VTNVQyR0JNVFRUWjgzQXhFT0lZV1Z5RV9pMnNKMnc1SXo1bGgxSHczMEVPMS12dV82TFQxUGZsS2pzaWM5OUk3c0tIeDVBWnAtMUxYb19MUXE5ajQ1MEpzZFNUMVg3NDFja3I1ZXlyaUd6SVV6UFFTWQ?oc=5",
+      "snippet": "EU regulator calls on Meta to overhaul how it handles scam ads on Facebook and Instagram ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-03T16:01:00.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "EU Warns Millions of Facebook and Instagram Scam Ads Could Cause Financial Losses - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GX1JCbDlVcXNwREVqWmw4RDRkQUZKbkxKT0pYeHZNUnhlWUNaa05HX0MxbFVubGR1aGNTUXpKTHJsTXpZVk5CX2tUaHhQTEpKeWdRcjhjN2M0WHY2eV9iS0lYME8yUk82M0HSAW9BVV95cUxObnp1Qm1wd0tHRTVaWVhROVkzWXU3a3JKQnplS1dHSjRTLWNkVWtZSkRDX09IYk9fTEZ3YUJZeDd5NVFkZGZ5bmxXZ1cwZXRZV1RyTWV5Z0E1Z1ZvdTNHNkpDRGxSb0JCeHlfNERZemc?oc=5",
+      "snippet": "EU Warns Millions of Facebook and Instagram Scam Ads Could Cause Financial Losses CyberSecurityNews",
+      "publishedAt": "2026-12-03T15:36:05.000Z",
       "source": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
@@ -250,10 +422,55 @@
       "corroboratedBy": 1
     },
     {
+      "title": "EU Issues Preliminary Finding That Meta Violated DSA Over Failure to Curb Scam Ads, With Fines of Up to 6% of Revenue Possible - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ibkc1NGs1Ukd1dzRlMWozWWpLT0N4eUF4elNZQlR2MnRqeHBCdG92dXB0RlNmT1ZSNklzN1I1aFVQbVZZLXAzYnBpMEpJei1lZHQyeEYweEtLTGNtMnI2WHloNUR4MU10WU1ET3loUG5vRERueXc?oc=5",
+      "snippet": "EU Issues Preliminary Finding That Meta Violated DSA Over Failure to Curb Scam Ads, With Fines of Up to 6% of Revenue Possible BigGo Finance",
+      "publishedAt": "2026-12-03T11:35:00.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "EU preliminarily finds Meta in breach of DSA over financial scam ads - MLQ.ai",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONHlxdHQ3LUhjbWh0SGw5dFI0ejh4NGRTdExtWmw0UFc2bE05ZWUyRmJ0MDB4NGNiaVpZX19Jclh6ZVdndkt4SEJzcGpVZVE5WUNmLWxEVmMyOFBJS200aEJhbkk5bnlwUldhU2VTcTRnTnh6b3d5Q0d5SzBHWUJtaV9NN0swVUhqRG5GV05SRk5DNjg?oc=5",
       "snippet": "EU preliminarily finds Meta in breach of DSA over financial scam ads MLQ.ai",
       "publishedAt": "2026-12-03T11:26:15.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Watchdog warns South African investors about EasyEquities scam - Daily Investor",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMWo0eEttNTJtQ2IyOXdrMXhQWnZ4cXhfd0tJVTBCRlFvTXpPZ1h6aVExSkJnbzQtdmtJQ2Y5ZXVLYk5xM2RWaUVyem9yNmplNWgtSFZ2X192NWVoQk12X2d5dEJqbURvUkFjNVFSd2dRa2tWYmlOLWZqM0J2TXdIOTVlS192RGpmNWdjcnY2SFVJRXB2M2RJU1hQbnU1U3d4djVHYWNaaENPQQ?oc=5",
+      "snippet": "Watchdog warns South African investors about EasyEquities scam Daily Investor",
+      "publishedAt": "2026-12-03T09:58:23.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Black Friday without the scares: how to avoid the most common digital scams - Diario de Alicante",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsMjBHZ1g2WHdJT3l5cmZwOWZ6TTNtRkJwYnNqWjc2bTdkNVg5QkFMdXl4bGd6TFc5VlA0UHppZE53UmFMSHFwcDY0aDVoc1FIN2FlWGRvTHBDNUpCYnVUcHZQRXFDNjFaaDh1WF9MdTdDU0dWRGtxZ1d1bw?oc=5",
+      "snippet": "Black Friday without the scares: how to avoid the most common digital scams Diario de Alicante",
+      "publishedAt": "2026-12-03T07:50:55.000Z",
       "source": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
@@ -289,6 +506,36 @@
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "cybersecurity",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Google Explains How to Spot Scam Ads Before You Click - WeRSM",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY2FSbm53U1ZTb3I0ZlJDb040M21nb0dMWW1sODR1c0JIMVdqZm1UQUVTSkVGRGQwQjhleUtXazNjVkxZaHZ0b3JpVkFLLWQ0VlZMUXNOejBjZTRKemw0V1Q2LUZ4V1lMU204S2tSSmFwWm5oT3FDdFdmUVVROVFrZ3hKMA?oc=5",
+      "snippet": "Google Explains How to Spot Scam Ads Before You Click WeRSM",
+      "publishedAt": "2026-12-03T01:45:38.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "EU Preliminary DSA Finding: Meta AI Scam Ads — What Dec 3 Means - explainx.ai",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BanNmQlNXd3JzdlJsRUxPckdBZEM1YUR4Q3hTY1dZcTZlYjVGQmRnRTZCdzlGQTN3VWZFaEZpTG9xZHZOc1ZIZHZoSDItVElnWXVLVWZ4UkNQVVJNdldHLWlNVGptUTRmTFJjOXpSLU5Fb2F2VmR4Z2F2WVhGRXM?oc=5",
+      "snippet": "EU Preliminary DSA Finding: Meta AI Scam Ads — What Dec 3 Means explainx.ai",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
       "riskScore": 44,
       "confidence": "Low",
       "severity": "Medium",

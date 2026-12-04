@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:19:05.951Z",
+  "generatedAt": "2026-12-04T08:05:43.571Z",
   "snapshot": true,
   "date": "2026-12-03",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 5
+    "total": 8
   },
   "message": null,
   "sourceStatus": [
@@ -16,7 +16,7 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 70
+      "itemCount": 72
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -37,7 +37,7 @@
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -51,28 +51,28 @@
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 41
+      "itemCount": 43
     },
     {
       "label": "Google News • Online Hate (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 100
+      "itemCount": 34
     },
     {
       "label": "Google News • Online Exploitation (India)",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 54
+      "itemCount": 14
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 30
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 35
+      "itemCount": 74
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,28 +114,28 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 27
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 26
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 73
+      "itemCount": 33
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 35
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -149,14 +149,14 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 33
+      "itemCount": 74
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 80
+      "itemCount": 31
     },
     {
       "label": "PIB Fact Check",
@@ -170,6 +170,13 @@
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
+      "itemCount": 0
+    },
+    {
+      "label": "GDELT Public News API",
+      "theme": "all",
+      "type": "News",
+      "status": "offline",
       "itemCount": 0
     }
   ],
@@ -186,6 +193,36 @@
       "feedTheme": "child-abuse-nudity",
       "riskScore": 60,
       "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Roanoke man faces federal charges of downloading, possessing child sexual abuse materials - WSET",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYXFrR1pVLVlDT2RPSVl1WGZESXV2dlFZbVY1SEpVT3ltU0VlclJ0SWVSb05vWTdjLTg4dmZxTDJ5cW1UNS1NSUloRzYybk9yY2RhenY0RlgyUmYwbFltYlB4RC02VTFPeUNHeHFWT2Q0VTNGemRpMVppeV8xR0Nfelc0aWlOQ3ZEb0Zxa3otQUUwa2U4T01PczU5MXlXVklORW96Z3FObWw2LVdVaWRVMl9mS2ptYjNQa1l3dFBqRXhnZ2hucDJYTzhJQlJsMU1RY0JzYXFIZWllXzJmd0E?oc=5",
+      "snippet": "Roanoke man faces federal charges of downloading, possessing child sexual abuse materials WSET",
+      "publishedAt": "2026-12-02T20:11:13.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Roblox Child Sexual Abuse Lawsuit - Lawsuit Information Center",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mZ1RSZGJfTFVSUnc0OGFBSkY0VlVzYWVLY0NvNFkzYkxNSVlYUnNPeUxMSXcwVXBNeGh5NGU3d1hKdlFQZGFuSVZqX0QyOWFmUHpNaVFsTy1XUy1GVm00ZnJQc2swWVBodzUxTV9rRFdEZ190aGd6X3B4Qmc?oc=5",
+      "snippet": "Roblox Child Sexual Abuse Lawsuit Lawsuit Information Center",
+      "publishedAt": "2026-12-03T16:35:44.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 52,
+      "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
     },
@@ -209,6 +246,21 @@
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTUtDWDFjbThJTDlqTUc5dVhsQXlWYVRERjFWcHh1VUx5SFJNTkN2MHR3Y2x4MGxnYjEyY3RpNUt6ekxjYlg0UUNScmFBdmdkT19Dd3JKNDVySDByN2RIYzJUQ1BLcmE3UnRfTGhUdU03Q2w4U0NfRUJvNksxdE56cFNoOHNyakU3UVV0ejRtY29uR0hOTk9SUzdoMHBlNjRuSmtiajE5dm1jZ3F2U25zN0RxOHdYdnZMZnhzYTRKdjc4cjJWanZPOWxfc2wteFN5eXJBYTNTQllPWHZ5T2Jnc3dhWFZkQTNuNjUzMk9acTBSTFly?oc=5",
       "snippet": "EU citizens urge MEPs to back ‘critical’ child sexual abuse law Internet Watch Foundation IWF",
       "publishedAt": "2026-12-03T00:26:19.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "TikTok probe finds over 1,000 child abuse videos online - KarloBag.eu",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMmgySW5ULW56ZUNQMmJnNnUtbTROTXVSSVJxNnpRMTlvODRRQmdSNFVlSFNFNkRLUUZIZENBTnY1dUtpMF85VmNtVXo4b2hmNGozRjZoYk1fTFRzRUZveG9YVExLR3VvQnhTeG82RmgteW14NTVPR3VMZEN4RkhidGZ0cjNRQ1IwU2ZXSURiWW9ua2hCNWVyQVRpbWVpOXFUcktiLUhCV2NXd0FOUHIyRm1iZ0tueWVKSzJuN1lR?oc=5",
+      "snippet": "TikTok probe finds over 1,000 child abuse videos online KarloBag.eu",
+      "publishedAt": "2026-12-03T00:18:53.000Z",
       "source": "Google News • Child Abuse and Nudity Safety",
       "theme": "child-abuse-nudity",
       "type": "News",
