@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:05:43.571Z",
+  "generatedAt": "2026-12-05T08:10:59.370Z",
   "snapshot": true,
   "date": "2026-12-04",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 6
+    "total": 29
   },
   "message": null,
   "sourceStatus": [
@@ -16,28 +16,28 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 72
+      "itemCount": 73
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
       "theme": "child-abuse-nudity",
       "type": "News",
       "status": "online",
-      "itemCount": 33
+      "itemCount": 100
     },
     {
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 63
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -51,28 +51,28 @@
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 43
+      "itemCount": 100
     },
     {
       "label": "Google News • Online Hate (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 34
+      "itemCount": 100
     },
     {
       "label": "Google News • Online Exploitation (India)",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 14
+      "itemCount": 51
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 30
+      "itemCount": 77
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -86,7 +86,7 @@
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 74
     },
     {
       "label": "Google News • Illegal Goods (India)",
@@ -114,28 +114,28 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 27
+      "itemCount": 75
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 26
+      "itemCount": 67
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 33
+      "itemCount": 77
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 35
+      "itemCount": 77
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -149,14 +149,14 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 74
+      "itemCount": 73
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 31
+      "itemCount": 77
     },
     {
       "label": "PIB Fact Check",
@@ -182,6 +182,111 @@
   ],
   "data": [
     {
+      "title": "Woolworths Data Breach Exposes Customer Details as Hackers Access 14 Million-Record Database - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wWTVNeWpIcm5GeXBIYW1fQ2hoV1JuUXJXU0RnLVQ3ZG5SaXhMUXQtUl9fbHl1MW9YZ1JtU2UzVzJuWklqOHFhNERucU5KWjF1QzRaZkVXNnYxNHk4d2YzRUY2UExtTm5Y0gFoQVVfeXFMT3BZNU15akhybkZ5cEhhbV9DaGhXUm5RcldTRGctVDdkblJpeExRdC1SX19seXUxb1hnUm1TZTNXMm5aSWo4cWE0RG5xTkpaMXVDNFpmRVc2djE0eTh3ZjNFRjZQTG1Oblg?oc=5",
+      "snippet": "Woolworths Data Breach Exposes Customer Details as Hackers Access 14 Million-Record Database CyberSecurityNews",
+      "publishedAt": "2026-12-04T08:27:38.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 56,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Authorities investigate possible data breach after cyberattack on gov’t systems - eKathimerini.com",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOG10cy1zMWdvQlBQSEhyaC1HcjkzS3d3TVVGMEtvckpDOC1Pbl9wS3Z1Y2xMYmhfMVZ6YkY0OGxvYkdoRnV6Snc0TU0zSXY0N3ZWbEdwWFlCbWhqNkp2Z1BnNzROc093b2FJakhLM21mV3JSbk5qMzlINWhHUGNqZTdLeFNXbFdueFR2eWotQzl6QUtaNThOWmZtSlh0UWdpbHdwMk9QX2FLRU5yTG5NSG91bmtBVFhsS21hMTFn?oc=5",
+      "snippet": "Authorities investigate possible data breach after cyberattack on gov’t systems eKathimerini.com",
+      "publishedAt": "2026-12-04T17:34:47.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Woolworths, DoorDash and Roche Hit by Cyberattacks, raising concerns over Data Security - Cybersecurity Insiders",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVFItb3M4M09zdnpMa3RnT0NVb09WMDdTMVJPNWxuVF9ON3FzTzAtYlR3enhxOXJpMTBMd1I3M0JQendSQUEyUHpta2lNVkY5YmZEcENXSWgwYjhreUk3aHpXTnYwMV82TTRMQjBnMHNOSi1qRGVwcmdjZ0VHRW9BRU1OMEhjYmQ4TUFKdzRFdGFaYUJwdVE2cG5MUTRBMEdIeEhFTTRFdU15eFRBR2F4UXVwSmpRQ3J6VE1sN3czV0NqTmc?oc=5",
+      "snippet": "Woolworths, DoorDash and Roche Hit by Cyberattacks, raising concerns over Data Security Cybersecurity Insiders",
+      "publishedAt": "2026-12-04T15:25:27.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Patchwork Hackers Hijack Trusted Emails to Spread Malware That Steals Files and Spies on Computers - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95SU5ZSGZ2Zlg1VUxQMWtLVWNyZERxZGZXU2FkWDh5OWNtaEU1WFhVempZUFhUdTVseEl3QnVkVU95bVZuZEpCWU9kaFpxMTNDOTBjVE5JLS1tSC1rQkQxQnlfVm80QXUydWFFcjFOWlVhbkUtZHBYSFd30gF_QVVfeXFMUEw4XzJOM3ppRWtFSHJuVkhZUU9sR2ZkMlV2UVhOejNhTXhPQlJDdTJTSDVhaWJSandseWwzV2x5UzJCS0d5T2lJLXhiUlQ5d1B1ZUNVOWxEc3ZWSU5NZXlraU5LcHF4LUxfUThrUHlVODJwSEdjT29zYllTTW5rZw?oc=5",
+      "snippet": "Patchwork Hackers Hijack Trusted Emails to Spread Malware That Steals Files and Spies on Computers CyberSecurityNews",
+      "publishedAt": "2026-12-04T11:56:33.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "DoorDash data breach exposes user information in AI-driven cyberattack - Beinsure",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOEFyWXVPR1c5Q2tLa2EyNkhHUzdxWEJsMkF0aHZLWTNVelhkZzZfYXFVZUZVV0JydmxNS2VmYXMwUW1nZzVRaUpTakJ6MFJNQ3cxU3A3NFR2QXgxSHJlcE5pRVc3V1g1MzMyRFY2U2s3dTlQSXpiX0NOQkhFcWNBVG9iOExPMVZBc2hrZXpORzVHZTJpNngtS3BrYU9mQQ?oc=5",
+      "snippet": "DoorDash data breach exposes user information in AI-driven cyberattack Beinsure",
+      "publishedAt": "2026-12-04T11:10:15.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "DoorDash Hit by AI-Enabled Cyberattack as Hackers Access Customer Data; Company Says It 'Shut Down' Unauthorized Access - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQSTJ3ZzI2RUxhYjBxYjJPTkR5Ynh5czJGMVg5SF9EeUptdlFoTFFZVEpVdllyOG1YQkxqc3MxWWFWMDI1N1l4UHUtUktZNnRsb2l6dmNPaGZCNEF6SmdnNkR4M3VDcVpjR1BUWndEbVBkTDV0aGRfWjN6QS1vb2c2MGJDblctd2tPczI4Z25PT3JKMVdhSDd6RTJJcVMxWmpUZHNkVnVRZE9nYzJIa2JaeFFWUi1ZcC15X3NLdHZIVlI3MUl0aWwwWEU1Y2RmNUUyTjVfbTIyb2FuaU1uVFFPUHY1UzF0cklxUV9Yd1V1VEt6Tk5rREwzM0dNV190M21LcDZyWkdR?oc=5",
+      "snippet": "DoorDash Hit by AI-Enabled Cyberattack as Hackers Access Customer Data; Company Says It 'Shut Down' Unauthorized Access TradingView",
+      "publishedAt": "2026-12-04T04:42:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack - BleepingComputer",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd0VYMzNqMS1nTmpvZjdfVmtoaHNnLTRuRWY4d2c0VDVSQkZHRzlKaGlQMEk4U1BJQUdtTEI0UTdXM0MyY3MxN0VlNG9DcHZLM1JUdmRZRXFRN1M5Qm9YYTVXWHNVOEZ3Q1FBeVFYSzVxUjhZMmlldndLUEVnTTFIMDc1Q0EtbEhESXlfLVJsaUVOdE9zU1VsTjhsMlprWHZDbjVnVmcxd093ZXJoenJHQQ?oc=5",
+      "snippet": "DoorDash discloses data breach caused by AI-powered cyberattack BleepingComputer",
+      "publishedAt": "2026-12-04T01:08:48.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Chris Pratt Interview: on Social Anxiety, Masculinity & Vulnerability | Jude Hill | India Today - India Today - India Today",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRXY3d1M5ZHVObkVaTVpBNXViVEFzYXQxazlLMWlDUmJWdzVpWlllbU9KbE1BSVE3VEFxMjJhdkpnbWNWVFJDTlYyeldoOFBTWGFjUWl0ZkwtTEdwaWZWcFlUNXRIWjItM216SWJuTXBRSkZvMkV5Vnc3cDU2X0JxUGhxblpUY0dFQkxyVi1uU3hBMWxiX3k3ZzhhTzN5SHFMTWZ4aVdmUVItQTVoNWRRN2x4dWhGeGRpLUdmS0QxM0RxOXBUdnMwRzZ4cUdsbXFKRjdqYWZiRE0ydVlnYks0Tnp6eTVyTmJZTTlz0gHwAUFVX3lxTE9IVmlDUUYwWXc1dDFwMHNRa0FwUlpGem13cWtTWjlwWFpqZi10dWZKLTB2LXZ3UERSZWJ2VkZTeldWcHM3aDVRaTJCcDBaLVdlVWVaLVZmQW1HQ3VsODRfRDk5MUtMQS1IeGd6RTZyaVpHRW1zMk56V180aFR1SXVwLV9jLXBoZ0dEaWxPSGlzWTBKZzlxZVpES3RlQXE1SWFhWmJTVEFuUVlLVDVSRGFwLVpwSzFDYTg0dU85M2VQUlVmNWJQX2pvM1prUXFhTHpFYlVVTzFVd2RHQURfMGw4d0NubTB3ckl5dGN1dmtqSA?oc=5",
       "snippet": "Chris Pratt Interview: on Social Anxiety, Masculinity & Vulnerability | Jude Hill | India Today - India Today India Today",
@@ -192,6 +297,171 @@
       "provenance": "historical-archive",
       "feedTheme": "dangerous-misinformation",
       "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Monash IVF cyberattack exposes sensitive patient data, risks financial data theft - Beinsure",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVC1ybWF3ZkR2dE9oVG1nTUJsNUZOTEFDcXk4MFZvUVRITUlyb0Y2Smh4X1BzVGZtQ0Zkd3JtYmV6LUZYNm1fQWRVZ1ZIU2pLOU5vSXY3NTdDRnkwVWNBc1M1SGVlWmp0QjY4cWMwZTVnZ2hPZlo2Tm1Dc2hJdWxBTl9lOVNVOTc1bHZqOEg5RTRIR3FRcWpmZzh3?oc=5",
+      "snippet": "Monash IVF cyberattack exposes sensitive patient data, risks financial data theft Beinsure",
+      "publishedAt": "2026-12-04T15:48:36.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Tech ETF Areas That Benefit From Rising Cybersecurity Demand - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVWx4LW0yUVJhUVI3ckIyNVdzRGFHUDNUN29COWZyMXRxTHcxSGpwWHRvU181NUhMMm1aZGlwTlU2NjlfbDdWclpRaWxGd196a3o3dFpubnRGM2s1QmwwWDVLMlpXNjhweU1CdmdGR0k3TXRucG91TXZ3dEt4ZkVVVlN1S3JkdDFFZFByLVI2NnRDZURhZjdDbGVBWmkteEFTSnhfRDdmdUQyNUZLVE10S0VRUXQyV1U?oc=5",
+      "snippet": "Tech ETF Areas That Benefit From Rising Cybersecurity Demand TradingView",
+      "publishedAt": "2026-12-04T15:42:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "DoorDash has disclosed four data breaches, from 2019 to December 2026 - qz.com",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVmV2eDlGZFpteVJYeERaUGVhSUR3OFFpcWJIMkNOaXI2bXJoQ0pMNVd5LUxSdFYxRDlVR3llZWZpb0ozVVZMSkhNa1g1NVk4TzcwbG92LVJ6dTNIeFpvRllCLXVZVmpIMEk4aVNfVVA1eUxVejEyOUd0dzB4V1hSMTI5bm04bm5DR2Y1Z3hXOA?oc=5",
+      "snippet": "DoorDash has disclosed four data breaches, from 2019 to December 2026 qz.com",
+      "publishedAt": "2026-12-04T14:51:10.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "‘AI Can Make Scam Messages More Polished’: DoorDash’s Warning After User Data Breach - www.techtimes.co.uk",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVkNtbnpUZ3p3SzhtVlJRMENCU1Z4LUdkV3VxOUNUd3JqYVdiMTJzRnRJUW01cHpjS3BZTWIzNURlaC1RdFB0UEVVOUY1b29XZGFSYWRUOGU0OUlVa0ZhbGV0ZHh0RWNLSkZUUXd0YXBfNVdLOFdDX1FRcmFjNTRhbTAyR0NHSEV5WUdySHhB?oc=5",
+      "snippet": "‘AI Can Make Scam Messages More Polished’: DoorDash’s Warning After User Data Breach www.techtimes.co.uk",
+      "publishedAt": "2026-12-04T14:41:25.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "DoorDash hacked with AI tools, names, addresses and phones exposed - Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQzZwVjNmQ29JUkluTXRGRVZxeXoxWTNBVWtsUHhOdFNCdmdzMEQwdENzdXlJaEZJUlBYWHFUU0dqdE5kTzBkNlljQXFqRGlXMWpybmJ2cVRHM2NLVU00YXNlTmp0WGJkY2ZwLVpiWDVmbDkxbWhnb1BiZ3lfRWZGT2pZMWg0VU0?oc=5",
+      "snippet": "DoorDash hacked with AI tools, names, addresses and phones exposed Pasquale Pillitteri",
+      "publishedAt": "2026-12-04T14:01:26.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "DoorDash Data Breach Exposes Users in AI-Driven Attack - SQ Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mTlp3T3RhVC0xaFdaZFFjY0UtblVjcWFuOVhUMEtCczhlanQ0eExjQzJzSk1iNFE3ak13Ums4OTU0NFNVNTVwVTVXeEJFdUI1NVVQbUltUU5SYW5reHZHUkF4LUJPdw?oc=5",
+      "snippet": "DoorDash Data Breach Exposes Users in AI-Driven Attack SQ Magazine",
+      "publishedAt": "2026-12-04T12:45:21.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "DoorDash Confirms Data Breach: What Was Stolen, How Did DASH Stock React? - CryptoRank",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWG55bXZHeFcxeW5GZThlY2dsNjNyYXJWaElMVzZhbE9vSHh3RmR3UWhFTWYyX3c1VVVzLVRjcmZsZ0hidWo4LWtDX0x0TWVJcDgwRHEwalphX0xqc0hfS2hMTlJ6VFRQNWs3ODhCY29yMnFYZU5yekVlc1NxdkN6bU5NRXlTeE51QTJNbWsycURiN2sxdGdGcGgzRUs4ck92aG9rQThBOGVmaTUxQ0E?oc=5",
+      "snippet": "DoorDash Confirms Data Breach: What Was Stolen, How Did DASH Stock React? CryptoRank",
+      "publishedAt": "2026-12-04T11:54:11.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Woolworths cyberattack exposes database of 14 mn Australian customers - Beinsure",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa3owc2JCRVZXaTR2LUx5eVdHRlk2YnlzOFU5WHNJTXBZZkFuQ19YOVBiWjAxbzF1dmZZTmJkcHRrV2pXc1JnVlRtWEcyV1VJZm1GQm0wV0Q5cW93S1JyRVVEdmtIZWptcjNKcEdSV2ptbUdtQ2M1Z0FMSS10WVVJbFFoeUF3XzFUMXR5bXJWS3pKbHFvLXRLM1FlOWc?oc=5",
+      "snippet": "Woolworths cyberattack exposes database of 14 mn Australian customers Beinsure",
+      "publishedAt": "2026-12-04T11:18:22.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "School software provider d6 rejects ransom after data breach - https://novanews.co.za/",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd29rRDNLdWJMSVpmeDhBeFBEUlpMdnZKbjhFc1B2WDNVNXRldy1vVGhJUDNTbDlZT09SQXZYNGhFNWdsMHdoMDYxLXBOeU5BZHJqcXJnTER6QkU5RmdGWG9RWHNxcGJNSzJRbm9CWldHODNDYTc3REJWdFhFQW9CZGl5ZXRDUjVDYzNnQw?oc=5",
+      "snippet": "School software provider d6 rejects ransom after data breach https://novanews.co.za/",
+      "publishedAt": "2026-12-04T09:00:03.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "RailOne crosses 4.55 crore downloads as Indian Railways tightens cyber security and anti-fraud measures - DD News",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQWhuMkFPU0dKNWd2U1M5R3ltTzk0OEF4dU5LMFI4cXFQdVc5T2pNUU40UlJCOHB6WlhEOGhFVHZ5NjhtcjdRMnFCaFZmcXRhaFlXV24tamdzMGtWMWg1b3U0MHdVTzVVOFdVOWNDaFlJZU13T0xOQ0luaVVfR2lVdzRaTG12RW5OeklwcF82aDk0WDdDcU1GV3JWX1U1Ynh1cEc2V3ZOQjVBUDVEYW55a0FiUjhFZlp2N0RvQ2IwU0lwd1ByWlR5Qw?oc=5",
+      "snippet": "RailOne crosses 4.55 crore downloads as Indian Railways tightens cyber security and anti-fraud measures DD News",
+      "publishedAt": "2026-12-04T08:33:55.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "DoorDash Reveals AI Powered Cyberattack Exposed User Data - Demokratis.co.id",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wQ25STU81TWEyTzhoTDVtMXE0YjhsMVVVQl8tZkMwUUViMEZ5bm9GTXB5WjE0LWhiZ2NtS3ZzRDVzd1RKa09jSnhBUTRYUTJEVjJtSzlWeWlvQVVoM1hDMnZodUZUZ1RNUU1hZXV3?oc=5",
+      "snippet": "DoorDash Reveals AI Powered Cyberattack Exposed User Data Demokratis.co.id",
+      "publishedAt": "2026-12-04T06:32:44.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
       "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
@@ -242,6 +512,21 @@
       "corroboratedBy": 1
     },
     {
+      "title": "DoorDash says AI-powered cyberattack accessed some user information - WNEP",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT1JsNXE4WFBhajVZUFVqY01QZVhOZW4xNTc4QlZoRnc4a0xMZjV0R0tndXpHMGxHZ1BIZFpvMDJHUlJYZ21uS2tCM09vVnppTXZaRDljRUU3c2VkMWVvZGVXQVlJSXZBS09idzQwSGVvd0Q1SWVNNEkzVjN6djRGRHVjNVFvVDI2TTBXX1NDUDZPaDJJNXdMUnBaSU96WDRDSmZiUkVaUXhacU8xT1hsOEQ0ejhCUTNXVDZr?oc=5",
+      "snippet": "DoorDash says AI-powered cyberattack accessed some user information WNEP",
+      "publishedAt": "2026-12-04T01:53:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "DoorDash Confirms AI Assisted Data Breach Exposing Customer Details - Peradaban.id",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EMmhxWlNzYXo4am5zcng5TmNlSFVVNXVtem1PTFhQcHNET1E1WnZ3WVRkd3pnY3VYNmEwR1pOcHI0YndMaDlWaEU0d19DOFR4N2loY2VkMkJDRUU?oc=5",
       "snippet": "DoorDash Confirms AI Assisted Data Breach Exposing Customer Details Peradaban.id",
@@ -261,6 +546,66 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1aUhWeTd1R1ozNGFUZ3JmTzk3NzFNZWNxNnRQQmpCRHpBRXhaRmdSTHl4ejhHNlVBZHlvYWpKZXFoVXFGeXNXN1gyaURJeHhFNHIybWktRmFrZXI2NGQtU2JreUF1RW8?oc=5",
       "snippet": "DoorDash Confirms Customer Data Breach Involving AI Tools Limapagi",
       "publishedAt": "2026-12-04T00:35:54.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "DoorDash Exposes Customer Data in AI Assisted Cyberattack - bsinews.id",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JRjVidnY1SXRSUkE2Z29Zb2FoYk4wZ01Yb2xaaWJkaEs5RllCNjQ5MmI1ZWp6eF9wdElfeGNuRlFVdTFPcllKbDZXS0k5eDg2WW02ZUZYeVdlMWRVYjRuZg?oc=5",
+      "snippet": "DoorDash Exposes Customer Data in AI Assisted Cyberattack bsinews.id",
+      "publishedAt": "2026-12-04T00:35:54.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "AI-enabled cyberattacks compromise hundreds of thousands of payment cards - SC Media",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdlpuNVNqR1BlUEdMQ2k0U0gtaktFdF85ZEV4NnZtWjNEUzI2YjZtNmw0NVBJVGx5aHoxUmRCSjNna2FtclphbWg5SDF2T1hfZFJDNEdXcGowZXUtY1hWS2NGb3lYaHVKM2JONmljU283S05rMURGZGFYakNLUGZKUzFibXhzekdFNmhDRko5ckZnM1AySzllTkNfaHNFRkQtVWdtaElR?oc=5",
+      "snippet": "AI-enabled cyberattacks compromise hundreds of thousands of payment cards SC Media",
+      "publishedAt": "2026-12-04T00:20:34.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "UOB-Kay Hian data breach may affect about 85,000 clients, MAS following up - The Online Citizen",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcnhoVFlEN3NGVzZmNm1WS3o5MW9VY1drelpmQjg3b0cyVUdvWHVVUmE3RzhNcTc2TWVtVDc1OEV3clpIUThLZmk3OFFtSVU5dnYyNkJiM2VjNkhITF9Nd0s3czhLb1Z6UUV6TzB1VkRPd3FiX2tHVTg4dThYZU9JUmxrbHdzZzV1ZVgwbE9rbVo0eThKRTdHbEEwM0p0SVNOaDRSSXBGa283SHpRMlZ2NGp6TE1GWWxHMEE?oc=5",
+      "snippet": "UOB-Kay Hian data breach may affect about 85,000 clients, MAS following up The Online Citizen",
+      "publishedAt": "2026-12-03T23:23:02.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "CrowdStrike Zscaler Deal, Cloud One Breach: Week Cybersecurity - Mexico Business News",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUmp1UG9sWHZua1BsTGd5YTZMYU9hVHpHTWcyaC1veDBZNlZGaTFDd2RrRTF5bWNxWGcwa1FiZWU5bkVOZGtqUXdsd0pHOUJSdkxlZXFfc3NWUFJLdU1kNGJldFYxa1Y4dkRkMlhvNUJsLS1RSnozZGNsdHJUbVZOQXdMaERTZ0ltcnY0MktnX2s5aXk1ZlczN003WHNQRzQ1SnQxTkkzVG1TY0U?oc=5",
+      "snippet": "CrowdStrike Zscaler Deal, Cloud One Breach: Week Cybersecurity Mexico Business News",
+      "publishedAt": "2026-12-03T18:47:01.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:05:43.571Z",
+  "generatedAt": "2026-12-05T08:10:59.370Z",
   "snapshot": true,
   "date": "2026-12-04",
   "filters": {
@@ -7,37 +7,37 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 2
   },
-  "message": "No verified news was found for 2026-12-04 on dangerous-organizations.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 72
+      "itemCount": 73
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
       "theme": "child-abuse-nudity",
       "type": "News",
       "status": "online",
-      "itemCount": 33
+      "itemCount": 100
     },
     {
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 32
+      "itemCount": 63
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -51,28 +51,28 @@
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 43
+      "itemCount": 100
     },
     {
       "label": "Google News • Online Hate (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 34
+      "itemCount": 100
     },
     {
       "label": "Google News • Online Exploitation (India)",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 14
+      "itemCount": 51
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 30
+      "itemCount": 77
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -86,7 +86,7 @@
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 74
     },
     {
       "label": "Google News • Illegal Goods (India)",
@@ -114,28 +114,28 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 27
+      "itemCount": 75
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 26
+      "itemCount": 67
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 33
+      "itemCount": 77
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 35
+      "itemCount": 77
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -149,14 +149,14 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 74
+      "itemCount": 73
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 31
+      "itemCount": 77
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,36 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Fake carriers, real losses: organised crime exploits Europe's freight platforms - Europol",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWlk3dlFiOFVUZEZQWThoRTJuZ0V1ZHN3ckhEeXFJckwwQ1pjcjhtbWN3N3l0WDdRT0ZuRmtLcXF1ZWhWQnItZUJtZUdrQ0drbzRZZmszYTJIWFNYRnB6ZGVSdDF1a1hjWFluZG1oR2ZzTlhEMGMtcEJzTFZrNWR4UGlJNmpOV0RwQXFDRHhSWFd4LXVSUk1IUnBfbWhCckc1eGRFMUNLd1M4RHh6Y1Zsc3Y5YnlVTmwza29QWjNvRHc1YnduRlFYQXAwRjI?oc=5",
+      "snippet": "Fake carriers, real losses: organised crime exploits Europe's freight platforms Europol",
+      "publishedAt": "2026-12-04T09:39:55.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "dangerous-organizations",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Registered sex offender jailed child sex offences again for - Regional Organised Crime Units",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLUlQWmpwN0E3UWNoZVRZTmVhd1Z5a1V3dDNzRVBfeXE1RGNIaFZyWk5Kbmp3UkllU1VzM0FsQXBTVlFTekp6cDRQNGVtRURCY3Z5NEc0WndfbnF6b3ppZE9MWFZ3QnJFYVp3cU5WMkxBWjdhQWdwRlo0eWc3SGpLNnhMaE1sZXBlcFZ0NHRxZEh1d1VWdGM4dElOM1dJYThIMFB6S1IwM0tXUQ?oc=5",
+      "snippet": "Registered sex offender jailed child sex offences again for Regional Organised Crime Units",
+      "publishedAt": "2026-12-04T09:00:00.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "dangerous-organizations",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
