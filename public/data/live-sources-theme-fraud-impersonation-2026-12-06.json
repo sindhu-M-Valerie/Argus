@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:55:45.365Z",
+  "generatedAt": "2026-12-06T20:46:39.667Z",
   "snapshot": true,
   "date": "2026-12-06",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 5
+    "total": 10
   },
   "message": null,
   "sourceStatus": [
@@ -16,7 +16,7 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 72
+      "itemCount": 75
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 66
+      "itemCount": 65
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -65,14 +65,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 49
+      "itemCount": 50
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -92,15 +92,15 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 77
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 76
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -128,14 +128,14 @@
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 77
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 70
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 78
     },
     {
       "label": "PIB Fact Check",
@@ -182,6 +182,36 @@
   ],
   "data": [
     {
+      "title": "Scammers posing as airline agents plant fake phone numbers on trusted Canadian sites - CityNews Toronto",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaldmSXQ4MFhaTUFpejUwVDNqWXFYa19ZZHZoeVJkMEZac3V5Q0JJUkw5X2xSUG5XdE4wTURxWE5pNFNpcndVSGZrSzFNeTNHbEdBa00tbUxhcEVxcTc3ZUZhTGlocVpKOGpYTzZFMjJNOHctckIxdmpXNEUzQTdxMjRlQmphMGZ1NEdTWnkwLVJwRkYwd3J4NW03WmtxWFZjV1NPN19zSmxGUVl3MTBkUE0wdHNmX21QYUpRd19mdG94QQ?oc=5",
+      "snippet": "Scammers posing as airline agents plant fake phone numbers on trusted Canadian sites CityNews Toronto",
+      "publishedAt": "2026-12-06T11:00:00.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 52,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Scammers Cloned a Florida Sheriff's Captain's Voice to Threaten Residents With Fake Arrest Warrants - www.techtimes.co.uk",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcTVIVUlIdlIxN2dpV3F4M05McXRMRXpFV1Y5SlVtd2czRXFrZ0VkNmNhTThubVZmd3pURDVKOVlyS1JsUEVBNTBPbDNqb21ReF9IN0w5cGNKb2t4MHZxcHNkTTBrWTRJbnpVZ3FpSm90ZHZ2YktMVm1FRVExYU5Dc3pnZGdZdXRTc1VuN3U0SQ?oc=5",
+      "snippet": "Scammers Cloned a Florida Sheriff's Captain's Voice to Threaten Residents With Fake Arrest Warrants www.techtimes.co.uk",
+      "publishedAt": "2026-12-06T08:05:42.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 52,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Vinted Impersonation Scams Target Australian Shoppers - Wisevoter",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN3doTk94dXlCbDNNX2c0Nlk2Zk91ZHAybEJ1NzE2eFJ6YTNBRWlUeDdMSGNTNXhGNjhXNm1oaGJiRGdlRVgxMjE5MGtpV0N3T0thMl9fWkU4b1YxQS1ENjY2eUl3SjZYaS1Ga1dneWJtQ01UcWVpdDFGQWpIT1hFVGpUSkY1WDBKTW1ZRXVQczZ5dw?oc=5",
       "snippet": "Vinted Impersonation Scams Target Australian Shoppers Wisevoter",
@@ -193,6 +223,51 @@
       "feedTheme": "fraud-impersonation",
       "riskScore": 52,
       "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Police warn leaked personal data could fuel 'precision scams' ahead - TVB",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcXc3XzNKWC0wSkphUm1xNFk3U3c2bkc5VWwtaC1lSmVtVkhLTXQwUm5JUUVob3ViVmMyVU5hMVhaM3lTS1FoMGpnaXRvV2VwYlMxRWF0Y3AxOXByaGlsNXRNZjh3VzVFdDBLY1M3MzJHdlcwZGVpTE1nMXhUbzdId0Z3NXF4NWl2di1XWlJhdEJIZw?oc=5",
+      "snippet": "Police warn leaked personal data could fuel 'precision scams' ahead TVB",
+      "publishedAt": "2026-12-06T11:51:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "eThekwini Municipality warns residents over fake Facebook account impersonating Mayor Mxolisi Phakathi - Cape Times",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zMXNGUVFKckZoaWpqSi1uaEdMY05JTDdZMVI4aGFpOHJrSm9HclpUZVVnbF9EWUtsQkJVeWFzOGd4NGZFc0JXNlkxTldZMWVyRFVjejBnV0duRF9kaVVVZDZCZlpPQ0pGdzBkZjVjWnA?oc=5",
+      "snippet": "eThekwini Municipality warns residents over fake Facebook account impersonating Mayor Mxolisi Phakathi Cape Times",
+      "publishedAt": "2026-12-06T09:50:56.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Sri Lankan police arrest 120 foreigners in suspected cyber scam raid - The Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcmNFVFJlYVVCSng0ZUs0V2JiZEZNWkR3SG5YTUhrTTg4VmJfbHBneVBEcklUZTI4WmlicWtKR0wzbWp1V0s5NlBsemswQ2xCZEZYZWFZaloxZEpZX1JWNElwZEtzeUgtSldaN1laU2IwdzNDeGRhTFlWcWJFN0FQM2txbXFfWDdrZXNmZFM4Ul9ydUdaUHVyQ1I1N2dVdmR5R2VocGJpWDdKeS11bXBHMVZsVTU?oc=5",
+      "snippet": "Sri Lankan police arrest 120 foreigners in suspected cyber scam raid The Business Standard",
+      "publishedAt": "2026-12-06T08:07:25.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 44,
+      "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
     },

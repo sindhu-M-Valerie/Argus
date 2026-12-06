@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:55:45.365Z",
+  "generatedAt": "2026-12-06T20:46:39.667Z",
   "snapshot": true,
   "date": "2026-12-06",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 6
+    "total": 11
   },
   "message": null,
   "sourceStatus": [
@@ -16,7 +16,7 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 72
+      "itemCount": 75
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 66
+      "itemCount": 65
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -65,14 +65,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 49
+      "itemCount": 50
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -92,15 +92,15 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 77
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 76
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -128,14 +128,14 @@
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 77
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 70
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 78
     },
     {
       "label": "PIB Fact Check",
@@ -182,6 +182,36 @@
   ],
   "data": [
     {
+      "title": "No, Russian Foreign Minister Sergey Lavrov did not say Pakistan's enemies are Russia's enemies; viral video is manipulated - Press Trust of India",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORzZDMnlNX19vaXVCbmhZTFNCM3B4dlF4M29STUVSLUNGM29Xd2tvSk45cUVCN0xndE5zQ3dhMjhwZW0yQjRoaTRsTnI0ak93b3Z0bnNEcjVLMnR1SEtvQTAtRm8xTTUtb3pTY3BIYlJQb18tREU0UVZJNGNMMzZVaTFsV0dWRGJMUXNDTmVSa0Y1SG5WUzhkOHowRDV3emtDUTU1dUl0RGJVUmc3X3hzWmM1dWhGZHZUczhPaW9ZNU9tLUgwV1gtaTJRTDV0Vm9ENFRybzdOak4yeVY3UW85ZkdVb1lwZXQ0WGJwN2tLcE9jT05f?oc=5",
+      "snippet": "No, Russian Foreign Minister Sergey Lavrov did not say Pakistan's enemies are Russia's enemies; viral video is manipulated Press Trust of India",
+      "publishedAt": "2026-12-06T14:36:33.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Marco Jansen to Peshawar Zalmi? PSL 2027 fact check - Cricket Winner",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS2RsVWw0cnFPUnNCSmF2OThpS2pzZGJrdThJVng1aWdDTjdpclg5UnNQVW5SYjFvLWhEa3Utd3RfQ2t1cXlwdlZ3N3B4dnMwZkhlRFpNRENJYkJYX3JYSkgwMlZPLW5yby1KTzdVZUNhWk1UUnZ3UU9tdEROZWxUM0pIbHJ3ZzZtSGdTMzNzQXR1TzFNYlE?oc=5",
+      "snippet": "Marco Jansen to Peshawar Zalmi? PSL 2027 fact check Cricket Winner",
+      "publishedAt": "2026-12-06T14:29:03.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Fact check: Did Gautam Gambhir attend Rinku Singh's wedding? - CricTracker",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVWY0WEVNUW0ybU9WaHJWeFNmTHVvZzN6dklfYlJGVThKY0tGb05kTHEzUDF6b18xdTI1bTBCN3U2S2hpSVkyOS0ydHU3T3Fubkt0N3FlX3F0eUVWQVBXbU9FTHdfSkZCLUxlMGlCTE92Z0tEV09tMV9CbjlmdzR0My12V0wtbDNtUE1mN1U5a1NwS3JwZktrSHFfMVBRUFI4czJiUWZfc9IBrwFBVV95cUxNUHZFRlUzdmJmY3hHWW44dWZPeWN0ck1kNzRmY25ndDJrZGVYMDYzRDgxOWNXZlByYW1hV0EycjZkUTA0VkF5aW5wby1rWnhxLThqbUg0Z3N4YlJLSDRxeWV5UnlzUmVmT0F5YUtVeUxwVlpSQVFyaHRDZjR4SDZpb2RQNmdjSVI4NFZIc0Mtb0ltOTR5a21ra2NqdzlGNFdFam5HcktsOUN0by1ENXRV?oc=5",
       "snippet": "Fact check: Did Gautam Gambhir attend Rinku Singh's wedding? CricTracker",
@@ -197,6 +227,21 @@
       "corroboratedBy": 1
     },
     {
+      "title": "'False propaganda': Former Kerala CM Pinarayi Vijayan on 'misinformation campaign' targeting CPI(M) leade - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQThDVXFBOVBPbUFnejJkVC11UGhEaFhhNWVieWNmZTV5UF9rYTRvRW1SM1FrUGltZnVybDdHZ2lKa2Y2WjRxU2x3ZldiR1dzakpWSlhfYnB4SmUzNGNmWUNTdVM0TE1wSElNbWdadEljbWJMdHgtZ3RuOXpaSnZRLTBhdlFlRllNb0s5NVBqTnlaMVBkc3cxSDFmU0tkSzFVcWh3UHQzempiV3hsZEFtSHpMWGprdHlIMXl4dDloc01xX0ZoajU0cWlOMEF5ZUJjdEpCOWwxZ1pxWG91WHZXa0hvZk5lOGZrQThrMzN3bkJsSEl6UnpQZnJxd2jSAYICQVVfeXFMT0dySkRDLXlJR0EzZUthNTY5WGpmOFhFUC1lcW9CRGE5VGstVzVFM2QxeVVjZUdRd2k1eTFLdS1Wd3VtX0RCZ1RlaGdhdXUtdjEzZFlHY0RlNmxiQW1ZNVFNQ3BtczdFd1d6eXhnVGtzUnY4M09rOUhia1ppMHpoY3MwNGstZncxbUV2aXBRS2Z4d3VuRlJiYnlZQXpnSVdJeTVtT1NsQ094cGhEa3llMEhCWEZWZkFpRVVQYThDSWpWNzZkTHpOLUtMUXRueTFQa0toSnNJMHlBZGVBc05Vc01Gc1dldmNpR1EzZjZnSHUxV3lQaWJyUVgzSjJib2daOUdn?oc=5",
+      "snippet": "'False propaganda': Former Kerala CM Pinarayi Vijayan on 'misinformation campaign' targeting CPI(M) leade The Times of India",
+      "publishedAt": "2026-12-06T12:29:00.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Kerala cyber police book eight Facebook accounts over fake news card targeting CM - Daijiworld",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvYlBlOU5XRTdzWFdSaVo3N0lxZ0FodkpINEdzOGlJQkVfZnZuVVEzZ0dGQlBHOWY1cjl1S3JqQkpLRU5XWGY2YWg4aFNzYWluZFNGNEtPLWR5ZDZJTTkyUGtSREQ?oc=5",
       "snippet": "Kerala cyber police book eight Facebook accounts over fake news card targeting CM Daijiworld",
@@ -206,6 +251,21 @@
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Aidos: protecting children from deepfakes - Startups Magazine",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9feE5zWnNkeXRpMW5aWjZwbU1STF94eHVISTQ4aFo5ZFluY1NzSDZyUXNoQS1RMW9XYVh5dHJhRjZjNzQzQ1NrbFFfU2lwZThHRmhPNmxISENSblFnNXEtUld4MEdoTW9BOTY5Y3FPVnpGNnctTDhXTVBzWQ?oc=5",
+      "snippet": "Aidos: protecting children from deepfakes Startups Magazine",
+      "publishedAt": "2026-12-06T07:29:26.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
       "riskScore": 48,
       "confidence": "Low",
       "severity": "Medium",
@@ -246,6 +306,21 @@
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeVRxQnpJeHBRaHE5cVVXWUxXZkh0bUZBVU1PbURqTFVyUF9ra1pGT1p0ZTdwOXljN0YtRGtpM1NpQV9UbDlaVnJORGJUUml5OUdxUk1sQ0h3b1N5YnEyM2FMMlQ2VnFDNlNycVNaMDhENVEtUHMxYU9RclhpNHpfNk52bVhuR2cxTTJfUUw1WEh0aVZYNWU0YzFZYTFscXdKekphNC02aUR6Y3RXN3E5TzVFYWtTbUZiYW1FNFlrSdIBvwFBVV95cUxOeVRxQnpJeHBRaHE5cVVXWUxXZkh0bUZBVU1PbURqTFVyUF9ra1pGT1p0ZTdwOXljN0YtRGtpM1NpQV9UbDlaVnJORGJUUml5OUdxUk1sQ0h3b1N5YnEyM2FMMlQ2VnFDNlNycVNaMDhENVEtUHMxYU9RclhpNHpfNk52bVhuR2cxTTJfUUw1WEh0aVZYNWU0YzFZYTFscXdKekphNC02aUR6Y3RXN3E5TzVFYWtTbUZiYW1FNFlrSQ?oc=5",
       "snippet": "Keralam: Police book eight Facebook accounts, groups over fake news card targeting CM ThePrint",
       "publishedAt": "2026-12-06T03:46:29.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "A Spot of Misinformation - The New Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNUZPYUppMU5GQXpvYWNWbm1ielhpZjl3SVVsZjZaRXQzOXhHcS0ydU5ES2FGS3lHcEgxV3YyLThSdFhHa1FBR3hGNUhsdDlpb1FUMW91d2FibHFtaVpFQUhfYnhZYWhrVm9PUERrc0xJSTNfYlVRMmdSQmhWbHdEMzZmQ1VUWDBOZGtydW5jb9IBnAFBVV95cUxOTE9tVnVDVTkyZTdlTmtzcnVWZ1NEMjhMSEZ6YzByalFuc0ZvalRsbUlVUDEyVWRiU2xudzdldUxfVkpQMHpoS09ZeU1tejhxWWhYV2dOS0s3Q2hwZDFVQjNPUU9TVHRlMFkwdWZoV2M3cDNDdDl2Ym5ldmVteUlxQWEyVndwZHA2aElrMmFEd3JCX1QzNFY5QkV5Q3U?oc=5",
+      "snippet": "A Spot of Misinformation The New Indian Express",
+      "publishedAt": "2026-12-06T00:31:00.000Z",
       "source": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",

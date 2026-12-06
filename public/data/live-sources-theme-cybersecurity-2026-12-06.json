@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:55:45.365Z",
+  "generatedAt": "2026-12-06T20:46:39.667Z",
   "snapshot": true,
   "date": "2026-12-06",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 6
+    "total": 13
   },
   "message": null,
   "sourceStatus": [
@@ -16,7 +16,7 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 72
+      "itemCount": 75
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 66
+      "itemCount": 65
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -65,14 +65,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 49
+      "itemCount": 50
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -92,15 +92,15 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 77
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 76
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -128,14 +128,14 @@
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 77
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 70
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 78
     },
     {
       "label": "PIB Fact Check",
@@ -197,10 +197,40 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Hackers Use AI to Breach DoorDash and Steal Users' Home Addresses and Phone Numbers - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTTklEdDZ3Xzg5TllqR2FHamRic1ZEXzFVM0dZWnpUSG9jMEJ5Tk9Va1o0VUZHaTBTV0pmVFB2VmZTTU9sYV9zbVRNV05RdFZiWS1RUDZ3Zm9mVEExMmhtZTFWYjU4SmQ1MW5TN1B0VEx0Z9IBd0FVX3lxTE5TbWZTSUtObGVwb3c3QnBUTHhSaHNzbHZhaGRfOEhzV29CX21IZk1ZQWJLMzRtU1NvOWkxOVpabnBKcllCZ1czLUNidXROZ3o1Y283bU40OGhDRnlRclRTaHU5M01Fb2RxWTV3WUZFZ3FKaUNoQmR3?oc=5",
+      "snippet": "Hackers Use AI to Breach DoorDash and Steal Users' Home Addresses and Phone Numbers CyberSecurityNews",
+      "publishedAt": "2026-12-06T13:01:33.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Real cost of a retail cyberattack: customer trust, not just lost data - Cybersecurity Insiders",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGx2Ym1iVGJwSVhTWFpJSWNZbWxkRkpRdW1WSjFPSUt6ZGFpdi12Vy1fdmN0X3BrZ3RDampVYldkVlNLV2JLNm1jUXpZamJEY1paNlRQbE9wLUxyRkxvQ2RWb3ZJUEp1MlZGQS16UV96cnN2WFJEVnBKTEtZVTVzZl9XVnZMMy05dG10eE1wN2paYXpCUnZhT1gwdjNnNWlQT2k3T2R3LVZ2ZXc?oc=5",
+      "snippet": "Real cost of a retail cyberattack: customer trust, not just lost data Cybersecurity Insiders",
+      "publishedAt": "2026-12-06T08:06:57.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database - CyberSecurityNews",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0bHZwM0NUbVh4VG9TQWU3ZTFrUVVncFRFaGo0T3B3Z3Nwc2F2eGgyZ1VZT0Y2UV9qWGs1THRkci1mVS04TEFNUEE5UGF3ZW1XRlJNbDgtTEdreEpVbXJ4ZldQQnp1Z9IBa0FVX3lxTE9EcFRnd20zc250WnBMZlpmMVZzQkFfUEVxRkxuZ2VFVHdYSFNTaUJJWUhsLUdIdEd2VUpWSFMzSTR1aGsweVRyMVprdERhank2Z19tS182QlJXaHNnWTFxQXZxUkZPUmxwMmU0?oc=5",
       "snippet": "Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database CyberSecurityNews",
-      "publishedAt": "2026-12-06T03:00:23.000Z",
+      "publishedAt": "2026-12-06T06:30:04.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
@@ -227,10 +257,85 @@
       "corroboratedBy": 1
     },
     {
+      "title": "DoorDash data breach exposes personal info in AI attack - Fox News",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONnN3dVN6b0F4alNoZkFMZ1NlT1dFaEFsanJQQ29HUlNWRF9LUVVpOWRsSG5GNVNZU3lQZi1RTURQU1phQklXbS1PT3ZZZE9hTVd2T1VUMUZtb052TElMcTd4OWkxR3ZYMUYxQ2JSV0RyS2VYT0NDMl9GMVhHUjhpcUFtOGVSeVBaekEwcUtB0gGOAUFVX3lxTE42c3d1U3pvQXhqU2hmQUxnU2VPV0VoQWxqclBDb0dSU1ZEX0tRVWk5ZGxIbkY1U1lTeVBmLVFNRFBTWmFCSVdtLU9PdllkT2FNV3ZPVVQxRm1vTnZMSUxxN3g5aTFHdlgxRjFDYlJXRHJLZVhPQ0MyX0YxWEdSOGlxQW04ZVJ5UFp6QTBxS0E?oc=5",
+      "snippet": "DoorDash data breach exposes personal info in AI attack Fox News",
+      "publishedAt": "2026-12-06T15:09:38.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "DoorDash Data Breach: AI Hack Spared 5 Data Types - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZEZlUFZxT0hmZ0tUY1NjbjRWUEVlaFhzek5YOTAzcEJZVzlNSDNOMEdZN3VXcnYxbUdXNjlBWXp1SzBCSDM2cmRsWGtqMF9HTnc3czBQdGRsZHN3S1h2N2xCTG96M0dzTVBQdmtmMUs5bmdGd0x2cVNoM0h2Q3RDMmJBRW9pTkk?oc=5",
+      "snippet": "DoorDash Data Breach: AI Hack Spared 5 Data Types shattered.io",
+      "publishedAt": "2026-12-06T13:37:39.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Standard Chartered suspends online services in Hong Kong to improve cybersecurity - South China Morning Post",
       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPd0JFb0w0cWZUem9CUGRqQVY1cGVLLVJWS2gzR1ZnRlhmbDExemhScUQ1TW84N2Q5TEFqTDFneVJnTkRrbEFVeWg0TVFvUVl4d0JnZDZ0SjRjQUt1MG9ZWmpwNEp0SHdYcmlfeUY0Q1l5d3hVX0hiRy1wZnd2OXI1cmxtVVRJWUt6SzBNSHN1MU9xbXBBVmc1NS1aWDhzOEdpb2xrdlBwbFJvc05vUHAyYTF3WV90cG1CM2FVSWxqZTMyMXJJWGVWd1Jiejltd3BMMkFCSzRhQVZoUEJ1VWg5TlB3dXlRS2hTa3VhS2k2eEtvVWFqZWRGQg?oc=5",
       "snippet": "Standard Chartered suspends online services in Hong Kong to improve cybersecurity South China Morning Post",
       "publishedAt": "2026-12-06T07:49:20.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "New Balance Japan Data Breach Exposes Up to 3.74 Million Customer Records - eSecurity Planet",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVTJZVE4zd2gweVNkX1dmSHp6UzJIbjRBTF9zdTg4cUxseGZzbU9kbVlfaU80T09WUFdiSTlscy1QdU9jZ0RuWm05ekZYYWw2LXB1M2JRMFp0Z0Z4bTUyU2RaSDlfcDJSUmxxMVk4cVlVLXUtNzRfTW9uSTBkaEZIMFRUeTVEbUU?oc=5",
+      "snippet": "New Balance Japan Data Breach Exposes Up to 3.74 Million Customer Records eSecurity Planet",
+      "publishedAt": "2026-12-06T06:51:45.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LTW44RlNhVnBSM3g3LWJhZmtOZVZJeEVDU1FMbzVpV2o4Zm5NWC01UUUtTDM0TWtOMDM0YTl3Q0RVeWNiQmQzUlVITjUyb2g5eXFEbzV6UG4xNEdKZ0VGWkJmbG9DOENJeWJ0ZzhDdWQ5cXkwLW8ta1FYVTZQZ9IBgwFBVV95cUxQQ2FOU1dfcWdTSGlQZVpUamd6bmVvbXlpYk50SVU4WlY4TnlSeUV5clpWclp2dFIyWGdqdnlqSFFVa19iU0wzWVBQTWJYaFJYNE0tU2Z2SEM2MmZoNEhhM3loSFpEOWIwMjJRNVlrMGhNTEZLUlhTVXZ4cmQybFdfOUpJZw?oc=5",
+      "snippet": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk CNBC",
+      "publishedAt": "2026-12-06T06:00:01.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Aikido Security raises US$370M to boost autonomous cybersecurity defense - Frontier Enterprise",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVUlrZzk4R0tzeVRjVnE2R1I4cjNVNkU0OXdXZzYtUVJsNGJOYXViUV9kTy1NaFJBY3lhVVVLdWwxZTBvc3ZTWTJ4TUFoV01DYlFBVUpEYTdobTRkWDliN0xEN2xRcnIyVFlNZUVaamlwM1JzaEd3OHk4UzhsdUJVdnhLRkNzSm81bWt4bkc0UmdqYXFSQWQtTUU5OE9NV2pCTWtvS3pWRjJteTh0?oc=5",
+      "snippet": "Aikido Security raises US$370M to boost autonomous cybersecurity defense Frontier Enterprise",
+      "publishedAt": "2026-12-06T01:00:00.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",

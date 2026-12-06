@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:55:45.365Z",
+  "generatedAt": "2026-12-06T20:46:39.667Z",
   "snapshot": true,
   "date": "2026-12-06",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 2
   },
-  "message": "No verified news was found for 2026-12-06 on harassment-bullying.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 72
+      "itemCount": 75
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 66
+      "itemCount": 65
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -65,14 +65,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 49
+      "itemCount": 50
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -92,15 +92,15 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 77
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 76
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -128,14 +128,14 @@
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 77
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 70
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 78
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,36 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Tanushree Dutta breaks silence on alleged harassment and smear campaign against her, warns of strict legal ac - India.com",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQX3pNQnRGMFhmMHA2am4xSGl2RHJYZnNyUG04a2VoRzFSR3c5c1AtMjV0cWlmcUFLeDI1NlVOY3lVM05qUlBFaTZBNGR6aElKc0NOalQzX0JjVDdiRTJfWWhqQVhJdi1zTTI2R0lYQ1hOM3A0ZlVFNzBaWlQ0eG9tVDRzdEpGeGJpM2I1azctQmJGS1ROY1dIZVhfNlJ2bG9aNFR6Rko3dkZ1d2xlbWRjeFMwNkZsU0gyWUlwZVR3d1MyYWM4MU9VSEVITXlkRTZpRFBENDlMVnM1ZnNzcml3cWs0TFpCb3pGWk12S09NVEZGdjBqRG1pcWJPb9IBgAJBVV95cUxQaF9GMjM3MldlbEdSSnl3ZTNNUkg3UV9NX3VaSk92aDhTTm93bWFOaHlieW1lal96czBzYXlSdndNQXg1Mm5xRzltY3pGVGwwZDJCUVY2dmx0NEdUak9OQlJES1NrRDJSLS1SQldoeUh5S0RPTldGYVVMR3pMRVBJekpUOU9md01Ja09tYU44WWo0UXR0dXhXV2d5RUxOTjB2d01XZlVQUzZZNzdjZmx1STd2UEZiZE00YVR4UzlLcEhJbHBxc0dOX1VLWjEwQWFLa0xoYTRVeHNOSHZyV0VjZ1p3dVVSc0tVTkFBSEpXUzRzMV9hVWVCcVFhY1ZLYm8z?oc=5",
+      "snippet": "Tanushree Dutta breaks silence on alleged harassment and smear campaign against her, warns of strict legal ac India.com",
+      "publishedAt": "2026-12-06T11:58:37.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "harassment-bullying",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Tanushree Dutta alleges years of professional sabotage and harassment; warns of strict legal action and v - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNQnpuZUU0YlBMUmhQZ1RfWkdoOXdmRWFta3A2VnZiRldQMVZUZnhneEJ2RE9MdmRVSDRteDhXeTJsaXNMbnQ3MjVKUkNpbGFLX2tqT1M3WE9tM0RYZGlIRmlBT3A4N25NRmJkMFZRdFlaUDdLRkdXNl9iNnBTWWdNMFJlb3RTaUQ4ejBGR3NuMDJuOTcydVdJbV9wVnFYR3UyQk5OcEdNOF9DWnM3bW5ZUkZCdS02OU9Qd2phQVlaWHBBbVM0SmZUbWhTb1BsdThudkFGQ3M3aENXZG9vMUxrYVRHSkRYTFYwX05valBNNHVVbEdWbmxsVDRLUnQ2VWNSQnlCUHNqRXUtUnpxejZHOHFZam1YWkltZHpsQkpuNlhUNERZNXhTeUVoOTNVa25scXRBMmwyYXR1SmNZWVRieHR1dmZlOTFlR2fSAc8CQVVfeXFMUHZ0Z0hQNUhqVU5waUFVbDlPeE9ReTNPejl4dEtTaHlObGs0a0ZLczBjdXB6RmJQc2hIaTViQ1ZVcHdEYVZ2SnV2cGxfUjFrdmt6eXBRUXhCT2pIcTlDXy0xWEdXVVY2aGx0QnE1b2U1TU5qNkloYzhXaDUxT1JaUE9ucHFYb0R4ZVlFWUZ5OXFydGphcWtSN1M5Q29KaGQyWU9mdHM4QUdidmV3dkhQNmRrVWRRSzBWa1RuYnNwRzBpWkJEdVROOU5XT3FiVF95UVF5NXdJMVB4aW9zWVpDU01yWDdEQkluWHljYnZhd28wNVZsVHR4cVhGemJRNW03ZkFnNXJqbDE4M2I5VnJDQVc2T0dCQkM4ZlpvTmo2SFQ0M0wtSGVPSjFFTEdjdDBoYVFZUy1Oakk2X29WeFdUZFNfU3VYd0YtcS1vVlByeVE?oc=5",
+      "snippet": "Tanushree Dutta alleges years of professional sabotage and harassment; warns of strict legal action and v The Times of India",
+      "publishedAt": "2026-12-06T09:52:00.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "harassment-bullying",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
