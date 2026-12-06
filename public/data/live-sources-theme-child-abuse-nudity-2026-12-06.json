@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:46:06.870Z",
+  "generatedAt": "2026-12-06T07:55:45.365Z",
   "snapshot": true,
   "date": "2026-12-06",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 2
   },
-  "message": "No verified news was found for 2026-12-06 on child-abuse-nudity.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 73
+      "itemCount": 72
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -79,7 +79,7 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -93,14 +93,14 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 74
+      "itemCount": 75
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,7 +114,7 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 74
+      "itemCount": 75
     },
     {
       "label": "Google News • Harassment and Bullying",
@@ -128,7 +128,7 @@
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 75
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
@@ -180,5 +180,36 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Uncovered: inside the global supply chain of child abuse material - The Observer",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNFpENkpVTlB6QVMxblJhM3NTTkp5RVF2Q1ZfczdLb21vaHB6TVZrM29GYkxPWHJIYm8zOFpqN2dPTXNPY3ZPS3R5b0RKT3MzeVdnSFZIZ1lTTUNCLWN4RUR2VjdHbjVWdkhUaDB5QkgyMXZNci01eFJCeGU3UV8xRWxMclJXeC03bVRObVM2NnNZWXFYdnJMTHhqRmxjVjczMDVNZXlkTTFjSG9iZlpZ?oc=5",
+      "snippet": "Uncovered: inside the global supply chain of child abuse material The Observer",
+      "publishedAt": "2026-12-06T06:11:12.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "‘We will catch you’: Police battle to keep pace with surge in child sexual abuse images - The Observer",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV1Mxd2hrdnZUYzhIbHJ0YUxMNU83aGVDdzZLRkt2cXloSjg1Qjh2TElCUy1kSC0tbnFJcnRWbURCdndQTEh0M0RleEJQZlRKYmxtYUJEWDNGZGpfcXNEeTg1VHhFUzlKX1BORTg5SVFiVHpqWldvdFdoWXF0TzRFb2Rlc0Nwbk1kZ0dXZEFjVktnNHQyR1pKRUNOY1FMSjJSRzV0Y2psUXlkWFl1R3JoTA?oc=5",
+      "snippet": "‘We will catch you’: Police battle to keep pace with surge in child sexual abuse images The Observer",
+      "publishedAt": "2026-12-06T06:02:32.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
