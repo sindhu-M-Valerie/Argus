@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T20:46:39.667Z",
+  "generatedAt": "2026-12-07T08:42:53.802Z",
   "snapshot": true,
   "date": "2026-12-07",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 5
   },
-  "message": "No verified news was found for 2026-12-07 on child-abuse-nudity.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -72,7 +72,7 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -86,21 +86,21 @@
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 74
+      "itemCount": 75
     },
     {
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 77
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 76
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 65
+      "itemCount": 66
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 70
+      "itemCount": 62
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -180,5 +180,81 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "NSW Man Jailed For Child Abuse Material Offences 7 December - Mirage News",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZFNPUUFfUUZNbUFjVjUyS01xb1pXcXk2S1lwYmszWEprUkwwVHpmeDVDc01YWHViUHcxeHN3UEVkY3J2NjV2S0Y5a09Jekx4b2xwNUFVUWRpRWc0RVVHREFNb29ZSUx6RjdpeS1ialBRTlRZSllEMjVpNEd5TXVaTA?oc=5",
+      "snippet": "NSW Man Jailed For Child Abuse Material Offences 7 December Mirage News",
+      "publishedAt": "2026-12-07T00:12:00.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "German court to deliver verdict in ‘White Tiger’ online child abuse case - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTXZuZHBBSXRvek1GbW1qdllLYVBwalNMZVBGSjBFNFBsOUd5NnktLVRidDVFbGx4RGlkUWdPakc3VUk4dGcxckk1TVQ0Q1o1bWZ0Y2J6VXp6ZkQ2TGhSUTQ3NmtTUnNuN2FVUFprd1NQeEl6SVdoLVM5U3dwV0ZNdER3MlZieV9GWDhYc0szVEZTTlo0ZkpEaFViTWp1bEN2R016SkgzLWkxaWwzNFZ2NdIBtgFBVV95cUxNcXVvVk4zWVYtWmU5RkZ4cnVGbTJDVVluS2RQWTVPLTR4MHZuNk85NFB0dHJKOFdxY0VBdUZ0VTlHTVhsc1V5Wnp1ZzNXSE5Jb2JpQ1hMRkh5U2lKTU4zQ3FDa0JZcFY2TFZ4Y2JEanAtbnY5OWsxcDdtZDRwMzFuaTFEdDN5NFp2Wmk3ZTNMSDRERHZpdHJORE5tRW1wLThCeGtYZVk5Rm5GblNtSHBQdVF6MHdtdw?oc=5",
+      "snippet": "German court to deliver verdict in ‘White Tiger’ online child abuse case Al Jazeera",
+      "publishedAt": "2026-12-07T05:15:26.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Utah board to consider parole for YouTuber Ruby Franke after child abuse conviction - Rocky Mount Telegram",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNaWY5T0xpOVd0T21WQlZZTi1PbGJGbmFUTHlyWFU5Vnk0WVJrMGxDM2FZX3FjSkU3TmUycUlfT2VpcmZLbXg2VXNpMGRzWHRKVExvLXpDRGZiMHlVWXh5TVUwVURnSUtFc2JtT3NxRjJ1aW8wNkk5aDB0TzZOZWptMUpMQ2hxWTIxZlN0Yk03TTUxWFVveExpSjEtRkVabm9LbnRGazlfR3Y5b21TLXdrNWpsQnMzQkpJcExiR1BYMnNzeHJBdlBxSEIzajVVaVpxZDV2QzVfNEhQN2RxbjcxWW82dloxQ3A0UndmYm1rd05jX0gydDRSdlhHcnByaXRoQWNqaGtRRmZxeTFnX0E?oc=5",
+      "snippet": "Utah board to consider parole for YouTuber Ruby Franke after child abuse conviction Rocky Mount Telegram",
+      "publishedAt": "2026-12-07T05:01:07.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "'White Tiger' case: German court rules in sprawling child abuse trial - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYk5xVTJfZ0VuRmhEMjhVclNJakFuQkZTbGNBdUFkbk1heFVqUlVhOV8wTzNHazRNbG9kOTVhMG9fNGtqQmFzS0RHODRqazVJRnNVYlFQdV9aY0lWUFd5QWI4ajVrbjRxTWtJT2NQcjM0b1ZIYl9JQ3JuTmdIeXlHYkhLWjFzQzB5R2RVeXZLYw?oc=5",
+      "snippet": "'White Tiger' case: German court rules in sprawling child abuse trial Yahoo",
+      "publishedAt": "2026-12-07T02:48:00.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "OpenAI shows US investigators how ChatGPT is being used in child sexual abuse cases - EdTech Innovation Hub",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU1dmeDhaY1BabXBDd0VSTEVwaWRkNnRyZHRneHJQZm9hcGtsc0ZlMFJ6Z0tPRTFhTXgtdkowVW4wX3ZwS0MwUEthX3Q1MG5pZFhHSjMxS1o1ZnF0a1h6SGtqNXJYMFdDWkVaMlcxX3dhOXRYc2VkTkdNTExTN1lqd2wwNUNqLTBFYUVYR1VFeERjTUs4VFgwa1VtY295WFdTeklUZ1N3M0xvWUV6bUJBeU9NMEZKTFpOUnYtUkpLbDk1UQ?oc=5",
+      "snippet": "OpenAI shows US investigators how ChatGPT is being used in child sexual abuse cases EdTech Innovation Hub",
+      "publishedAt": "2026-12-07T00:01:25.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

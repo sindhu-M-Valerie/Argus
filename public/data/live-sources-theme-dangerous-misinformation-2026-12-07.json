@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T20:46:39.667Z",
+  "generatedAt": "2026-12-07T08:42:53.802Z",
   "snapshot": true,
   "date": "2026-12-07",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 5
   },
-  "message": "No verified news was found for 2026-12-07 on dangerous-misinformation.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -72,7 +72,7 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -86,21 +86,21 @@
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 74
+      "itemCount": 75
     },
     {
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 77
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 76
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 65
+      "itemCount": 66
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 70
+      "itemCount": 62
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -180,5 +180,81 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Fact Check: Viral Video of EU Ambassador Jean-Eric Paquet Criticising India Is AI-Manipulated - english.factcrescendo.com",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSDBjbF9LMUpxU0RPMDFUZ3VZSXZUdERGMVNOcElJSTU3YkZoSWZuQlV6UDZ1T1dNRGlaSGE2TVp1R1NBVmFDZmNCbXF3cXRGUkIzcHVIbWd6Uk4zdjFYanhlYXg3VUhIZi1SOUdaSGxiM0YtSHBMcEJxdURhVkVSUUJ4TWN0eHNKQWdoS2ItVjZtVDlBOGVteUZ5aFozVS14Szg0b01QN3llbUFSQ051WXU2ZlZGcjV0TVhmV2ozVDd1QUV3QnduRzNhTkdsN1FfZkluUg?oc=5",
+      "snippet": "Fact Check: Viral Video of EU Ambassador Jean-Eric Paquet Criticising India Is AI-Manipulated english.factcrescendo.com",
+      "publishedAt": "2026-12-07T07:23:41.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: Viral Link Promising Three Months of Free Jio and Airtel Recharge Redirects Users to an Unrelated Website - english.factcrescendo.com",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYmxkZktMZG1CcHZQNF95cU1URllXR1laa1Z0VTVJV1YxUXZZOU96bzRZZTlHeE4xQTVYMHJ3OENZWGZqU2JxZjZIUFBGRU5WVW42NGlyUDBFbFB2ZFRUMmNMQTV0ZHZYSnVmQW5DZC1NRmxXeEtTMjhzZDRxV1ktN1ZJMk5ueEtidzVPamxaYi1nZktRNVhsNHpZQ29yd1phN2NLeFRDQUZhT245NE51TEFJbDhrUmQ4Q2c?oc=5",
+      "snippet": "Fact Check: Viral Link Promising Three Months of Free Jio and Airtel Recharge Redirects Users to an Unrelated Website english.factcrescendo.com",
+      "publishedAt": "2026-12-07T08:31:18.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "FACT CHECK: Did Rinku Singh unfollow Shah Rukh Khan & Virat Kohli for not attending his marriage? - Khel Now",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5USTZaR3RXeHRoR2hBQkRaRm9lRkJDenBRcXF3czVZcEwzYkhLWmwwZW1QRVg0OHhDek9SSjdZZDBVeWFleXRCV2UtNV95QmRCTHUxU2hzZFIwVDBVUE9FTldUdVpsUTFfbWVGVmJKeUY4cnJ5WXU5VDVEby1NUQ?oc=5",
+      "snippet": "FACT CHECK: Did Rinku Singh unfollow Shah Rukh Khan & Virat Kohli for not attending his marriage? Khel Now",
+      "publishedAt": "2026-12-07T08:06:00.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: Did Rinku Singh Unfollow Kohli, Dhoni & SRK? Here's the Truth - Sportsdunia",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObEdLWEJPT3lrYkZkSENiXzlyZVN4RGFoemRiekczU2JfZW5ZRkVsazZPSlBXQ19xYzc5SU9XWTV5WDViVkFZUWRxdlhMTFljbkg0NE0yMi10eFotTEdQVVN2R0FHbXR2MXJfbE1FV0FENUhuWnFKMFlQcng3c2VRTUhqSm5kX1R0UXZJV0dscm82djlHSkt5MnYxVDRfOGo0?oc=5",
+      "snippet": "Fact Check: Did Rinku Singh Unfollow Kohli, Dhoni & SRK? Here's the Truth Sportsdunia",
+      "publishedAt": "2026-12-07T07:53:44.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Supreme Court seeks Centre's response on plea flagging AI-generated fake news on digital media - Bar and Bench",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdVdIcWpzTXZjTURmQl9SNC1XQjR1WlpFSzdDZW9nODNfS1ZzdlBreVN2MTh4a1ExVFZUTlZhaU9iNzR6TjE3MFNFTVhUMks5VFhQRlZLTG5aY0k4XzMwakxxaVNfVlg0Qk1xbnZIQ2IySEI5eS1pM0FWWDZKaFotZVBfVGtDdUszNlY4NFJYdGZwY3ZDTkNzUXhOLWctQ1FEeWlrZjNRV0FMNWViQi1iMFRwNHFicVpsRGpnenhBYlBnbmtqWVE2Y3Ztc2Y0bnY5WWpn0gHgAUFVX3lxTE5RbktsRE4tNXBZR0xpTjN1dFE2NDNXbHc5MENZTGM0cmxJVnRnNDVTaG5LcnhuZ2NDeEhTZi02bWh4N2xIcmxQVER4Snh6YWYtbTVDRWI3MGtuNC1pQ1hCSmYzWl9jdUdDLXljRUY5WEhEa25zbDRaZGhRbUdpaEJZRXhVWlJOT1gwbmRjRnpNOTlWMWFucng2aDJmREtCM1VTQ3JQRUxydEVCWmNOaHRHaVdXZVNYbWF3OVVKSll0NDdpaGx4VmRVZms2eDBhZWFGNjBNN25xNWFvcjlTSmZM?oc=5",
+      "snippet": "Supreme Court seeks Centre's response on plea flagging AI-generated fake news on digital media Bar and Bench",
+      "publishedAt": "2026-12-07T07:44:42.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
