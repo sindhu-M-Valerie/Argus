@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:42:53.802Z",
+  "generatedAt": "2026-12-08T02:25:05.815Z",
   "snapshot": true,
   "date": "2026-12-07",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 2
   },
-  "message": "No verified news was found for 2026-12-07 on suicide-self-harm.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 76
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 65
+      "itemCount": 63
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -72,7 +72,7 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -114,28 +114,28 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 78
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 66
+      "itemCount": 69
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 79
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 62
+      "itemCount": 73
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -180,5 +180,36 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Man sentenced in Germany to 9 1/2 years for murder and online abuse in U.S. teen suicide case - CTV News",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTEQ5dmIyTkhwdWdUNDBQblFXS09CV2Vic3RKMWFtMGk4a1d4cDh0T1psaWkwVlljM0pTX0tKdlIxVVpBbDFmRDlIUnlsLVFLRXFsVm1DLW1XMml6M29WLWlkSTB0WmZYMVY2eWREU2xZQ2VPbW5TeXVZSWpOM1R3dUdOSkNRLWV0U0k3TlFQd1pJWkthU2Z2bHJrdDgxTmt6bkt4NVprckFVa0k5YWhqWlJSakpNUzNiMzFZT3hMcWdKeUJ1aklB?oc=5",
+      "snippet": "Man sentenced in Germany to 9 1/2 years for murder and online abuse in U.S. teen suicide case CTV News",
+      "publishedAt": "2026-12-07T13:44:34.000Z",
+      "source": "Google News • Suicide and Self-Harm (India)",
+      "theme": "suicide-self-harm",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "suicide-self-harm",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Man sentenced in Germany to 9½ years for murder and online abuse in US teen suicide case - WKMG",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYlc0X0dnemp4N0loN3JrTnZWMWtTYVR1Z1BYZjIxMmlITDhCak9wTjRPeUMxREhwWldOZEN5bmVlQVk0TDVIVDRjVHRQVGlTYUZZSF9rUE5TbnQ2dlluZ3Q1dXJKbVRGeWUyV1BaYXhyQnFQancyZ1BoN1RIT1lMbUNkcjZJc0Q5R3FYaHdteXZ6OFBZRjRnZnV0SXlsZUVIbXcxbkNDcldYbEV0WTNwbklQSkJOTVpYdHZaMEdCdXVBMThLLVVRZ3NYenlEZTZRaXUzQ2dR?oc=5",
+      "snippet": "Man sentenced in Germany to 9½ years for murder and online abuse in US teen suicide case WKMG",
+      "publishedAt": "2026-12-07T11:35:05.000Z",
+      "source": "Google News • Suicide and Self-Harm (India)",
+      "theme": "suicide-self-harm",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "suicide-self-harm",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

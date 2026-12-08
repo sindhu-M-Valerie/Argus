@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:42:53.802Z",
+  "generatedAt": "2026-12-08T02:25:05.815Z",
   "snapshot": true,
   "date": "2026-12-07",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-07 on tvec.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 76
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 65
+      "itemCount": 63
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -72,7 +72,7 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -114,28 +114,28 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 78
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 66
+      "itemCount": 69
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 79
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 62
+      "itemCount": 73
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Odisha: Kenyan national Mohammad Faiz arrested for ‘kidnapping’ minor girl from Puri; NIA probes possible terror links - Organiser",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdmJwUV9CSnZQTHFPVGw5SkxSU2FIU09pVVlzdTVHX3l1MHhwbWJES2JDYi1jVTcxcE9BSlRJRXAwdkprMHJMYmxKcGVVUnM4SDA5aHEzV3ltVW5xVWJSSkIzY2d3Y3V3RFExUUNqN281MDhRZFlmQUtrb2NHLXZjM2hLUU9NMG9kcnQ4ZDZ3ZDZ0VjdxUHR4LWtsLWh4MUVfem1GcGVmWjg4aVJSWFdjcjhBVjg5U2c0cVNuaFp3VURWekl5bndIUjNMOVBCU0p5b0RRX1ExUGNlV3VTeTBMdV9jd0FuMy00Qld4eDlEWnNsRVHSAfgBQVVfeXFMUGxNWXBycWFLSlZZTXdyRDBRYm95Vlk3dk9LTDZQSVJSQ1dwLTRjV24xT1ptSzNmc056UmdhVTZkYVlDN3pVNFZRUzg2YUppdFhORlVyQWdxT3FLMDh6cTFJTkY2cjFWNS1ZUjNESlY0anJMWkhSemN5Sm1VeHFvRk5yMXNjbWx6dUJLVWxjLWxPbnBMblhSdUtNSE55RFh4b0pYWXF0eTItbThQazRtd21kUUhWU1NPMGppRnoxTGJGRkVHZ052b3poX0JYcTlqeHUxYl9RYVBwUzN5MTRsNXBtamczaUNWY3BqdjgwWnp1ZFNIVXE1WTI?oc=5",
+      "snippet": "Odisha: Kenyan national Mohammad Faiz arrested for ‘kidnapping’ minor girl from Puri; NIA probes possible terror links Organiser",
+      "publishedAt": "2026-12-07T11:16:08.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
