@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:25:05.815Z",
+  "generatedAt": "2026-12-08T18:53:39.558Z",
   "snapshot": true,
   "date": "2026-12-08",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 2
   },
-  "message": "No verified news was found for 2026-12-08 on violent-speech.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -30,14 +30,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 63
+      "itemCount": 67
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 50
+      "itemCount": 49
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -79,7 +79,7 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 76
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 69
+      "itemCount": 77
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 73
+      "itemCount": 74
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,36 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Police Arrest Human Rights Activist Apey Tarami Over Alleged Incitement in Papua Unrest - Jakarta Globe",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZmtJeEFxTjFTc3VIMXBwcGNTa2h2ZkR1VnAxMkswZUxxbmJfZy1EWjRsSzN2V2dYdy0xVV9DSUFteXZFRThzbzl5S3I3ay1VZUFsVlc0TVZTdFc2NDFGR0JBalIyaFNRZ0tzQnlCZ3ZnOU9iVXRFd1M3elFxN3FpYmdyMW5ESS1iNzNVM0VsMnlRLUlneVRCYy1vdVNxbVpaOUYwVWF3MUJmeW5fWTBUc3dpTWdxS0U?oc=5",
+      "snippet": "Police Arrest Human Rights Activist Apey Tarami Over Alleged Incitement in Papua Unrest Jakarta Globe",
+      "publishedAt": "2026-12-08T11:27:00.000Z",
+      "source": "Google News • Violence and Violent Crime",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violence",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Man Under House Arrest Over Eisenkot Incitement Post - JFeed",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSTkxZ29rQ1E0WUp4bzNvOHk4eHJtSW9lci1VTXVVZUo3bEs1c0REbDdla01TbG5SNjVfaV95LXY3TnRZakxOdjhZU05wM0dodWkxb3B0ZFMxdzV1dkdZaW0tbXJabW9WNjdzRTFMcjlsSExkV3M5Tmd6YkdNTVVDcy01VGVDbkdnT3E0U2Jfcw?oc=5",
+      "snippet": "Man Under House Arrest Over Eisenkot Incitement Post JFeed",
+      "publishedAt": "2026-12-08T09:19:00.000Z",
+      "source": "Google News • Violence and Violent Crime",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violence",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

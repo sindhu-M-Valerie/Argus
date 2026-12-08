@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:25:05.815Z",
+  "generatedAt": "2026-12-08T18:53:39.558Z",
   "snapshot": true,
   "date": "2026-12-08",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-08 on dangerous-organizations.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -30,14 +30,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 63
+      "itemCount": 67
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 50
+      "itemCount": 49
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -79,7 +79,7 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 76
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 69
+      "itemCount": 77
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 73
+      "itemCount": 74
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "​India Seeks Interpol Red Corner Notice Against Pakistani Gangster Shahzad Bhatti - The 420.in",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQVNxVzBMYTgxeTUzOWxDS013V0xJcGdIbUhDWm5pUHN4eDMtYng5aWp0VEpEb0p0YmlGa1AtamstVXZqY1NZRG5WUmowdEkzdFFaODV2MG8xOFR5UkRQNC1kSV8wOUVFWEluR1YyMUNuZkRxRjhoRE9iQjhVRDNOdmFMUVhNamExVFROQWRkRDVXcWlreV9KUGRMUlZvNy11?oc=5",
+      "snippet": "​India Seeks Interpol Red Corner Notice Against Pakistani Gangster Shahzad Bhatti The 420.in",
+      "publishedAt": "2026-12-08T05:23:06.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-organizations",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
