@@ -1,23 +1,19 @@
 {
-  "generatedAt": "2026-12-09T11:49:30.807Z",
+  "generatedAt": "2026-12-10T03:27:09.056Z",
   "windowDays": 7,
-  "endDate": "2026-12-09",
+  "endDate": "2026-12-10",
   "collectedDays": 7,
   "data": [
     {
       "theme": "cybersecurity",
       "label": "Cybersecurity",
-      "totalArticles": 145,
+      "totalArticles": 139,
       "distinctSources": 4,
       "highRiskArticles": 0,
       "trend": "Stable",
-      "changePercent": 2,
-      "reason": "Last 3 days averaged 21.0/day vs 20.5/day before.",
+      "changePercent": 1,
+      "reason": "Last 3 days averaged 20.0/day vs 19.8/day before.",
       "daily": [
-        {
-          "date": "2026-12-03",
-          "count": 24
-        },
         {
           "date": "2026-12-04",
           "count": 29
@@ -40,7 +36,11 @@
         },
         {
           "date": "2026-12-09",
-          "count": 11
+          "count": 20
+        },
+        {
+          "date": "2026-12-10",
+          "count": 9
         }
       ],
       "topArticles": [
@@ -58,6 +58,14 @@
           "source": "Google News • Cybersecurity Incidents",
           "publishedAt": "2026-12-04T08:27:38.000Z",
           "riskScore": 56,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Cybersecurity crisis: AI-powered scams and data breaches put millions of South Africans at risk - The Citizen",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUzQxVlhWNk15dGQ0R0EtUDNjeVh4Uy14OWdIcnMtRFZRcXZUV1RhU3dBd3dLM0NTVmxSZThkYnN3OXpJUnBpaU9oclYxNXZKZEdRRUJ2MGlsM3BBODc0RTlhY2xPaGZ4NHdkWUFSalFmdmwtcFliSnQ4UWZHM3pMOUVjSW1ISW00Nk14blZialAzdW1XMmdxVkVHbFpOUURLVHlCeFNYS2t4V2lONzBVNGVyOGxScXZ1cHk5OXQwUDc2ZF95aUxya1NVTjU?oc=5",
+          "source": "Google News • Cybersecurity Incidents",
+          "publishedAt": "2026-12-10T01:11:22.000Z",
+          "riskScore": 48,
           "corroboratedBy": 1
         },
         {
@@ -99,31 +107,19 @@
           "publishedAt": "2026-12-08T06:49:37.000Z",
           "riskScore": 48,
           "corroboratedBy": 1
-        },
-        {
-          "title": "Nestlé investigates cyberattack as hackers demand $80 mn ransom - Beinsure",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORGRjLUtUQ2RpYmY0bEZuak1JZUZpUDlhQzNMMkpCTGVVQWhJbXVFaThfYjFMSjlfczJoeEd5X0xJdGZWaFh4Xy1EUl81dVZSX3lOaWxtZEI4T0N6bVFRMFRlaFhLUW5wWXF3dFpTV0R4eTVDUkMzcFRMWm1pNmdDWHRLNFU?oc=5",
-          "source": "Google News • Cybersecurity Incidents",
-          "publishedAt": "2026-12-07T20:52:01.000Z",
-          "riskScore": 48,
-          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "fraud-impersonation",
       "label": "Fraud & Impersonation",
-      "totalArticles": 125,
+      "totalArticles": 105,
       "distinctSources": 5,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -37,
-      "reason": "Last 3 days averaged 13.3/day vs 21.3/day before.",
+      "changePercent": -33,
+      "reason": "Last 3 days averaged 11.7/day vs 17.5/day before.",
       "daily": [
-        {
-          "date": "2026-12-03",
-          "count": 25
-        },
         {
           "date": "2026-12-04",
           "count": 32
@@ -146,10 +142,22 @@
         },
         {
           "date": "2026-12-09",
-          "count": 12
+          "count": 14
+        },
+        {
+          "date": "2026-12-10",
+          "count": 3
         }
       ],
       "topArticles": [
+        {
+          "title": "SCAMMERS POSING AS AIRLINE AGENTS: Air Canada, WestJet, Transat among those impersonated - Travel Industry Today",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMHE0RW9XUHNVbVpTaXBoRlEwcDE2SVFoVllQcWlqOERBWEIwMWtMODEyWFprbUwweUdaQXl1U0JjRUs0Vl95M0VhSU90c0FmS0ItMmZhWU80cFZOYnN0VUprQk10c3NJaU5JUHRCcWlPR3QxWFlXSVBMbzN5T3I2LXo3dHlKXzd0dTZOMEJyS3FHV0YzMVVkSXZhZk1ZSi1id2R3ZmZlRGkyUlNGQjNFM29zUDlBbElwbEE?oc=5",
+          "source": "Google News • Fraud and Impersonation",
+          "publishedAt": "2026-12-09T20:37:17.000Z",
+          "riskScore": 60,
+          "corroboratedBy": 1
+        },
         {
           "title": "Celebrity Impersonation Scams Spread Across Social Media - 조선일보",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWw2SjJ4TDRxVHFyalJkLU50Rk5obWdLZ3VGU0RtbUw0WDB0RS1wMk1zVzBzTG9mZTdQOUt6S2tRVUc5S2s3SkNaS3RFRmRoV3N5ejNQd0c4eHJmZDJoeDRIbm0tUXZFdmRSdGFiaWJBUEFPSy1aOENlN29saHhHQzRMN1ZFMlFnRmt3THR3?oc=5",
@@ -205,31 +213,19 @@
           "publishedAt": "2026-12-08T09:47:13.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
-        },
-        {
-          "title": "Phishing and Social Engineering Prevention: How to Avoid Scams - TechBullion",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTkdFeVV3NVBYS1pCYUV6R19vNnBFWDFmZ2lINlIyM2VrQW1vZU1YZnV1NExaU0FZSzZSUXZySEZSemhYMkdDWC0tSVJFa1dxbUl5UHRFUERhaWJlZUp2MmJnLVJTZ3VNb3ppazh6bmFXRDExZ21CXzJNVl9Qc050cmxtUTdNYUZqcTJsY1k5VQ?oc=5",
-          "source": "Google News • Fraud and Impersonation",
-          "publishedAt": "2026-12-07T20:58:42.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "dangerous-misinformation",
       "label": "Dangerous Misinformation",
-      "totalArticles": 79,
-      "distinctSources": 6,
+      "totalArticles": 76,
+      "distinctSources": 7,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -42,
-      "reason": "Last 3 days averaged 8.0/day vs 13.8/day before.",
+      "changePercent": -31,
+      "reason": "Last 3 days averaged 8.7/day vs 12.5/day before.",
       "daily": [
-        {
-          "date": "2026-12-03",
-          "count": 14
-        },
         {
           "date": "2026-12-04",
           "count": 19
@@ -252,10 +248,30 @@
         },
         {
           "date": "2026-12-09",
-          "count": 5
+          "count": 14
+        },
+        {
+          "date": "2026-12-10",
+          "count": 2
         }
       ],
       "topArticles": [
+        {
+          "title": "Fact Check: Did IShowSpeed really marry Chinese woman during his livestream? Viral video of streamer in groom's attire sparks questions - Dailyhunt",
+          "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPcmE3RXpaUllzdG5OSUs4RlpobjlVWlI4QjA0WUQ5Tm5UTGNXRUluRmFTNTFHTDE5dWhzWGU3UEZOM0tOZVJ3U2ZPSlF0TDZ6eXVkeGxKUmUtd3lFa09kcnRxWnpyNExhMEpjTFFMc3VSaUVwNDI1YTByNFhvaTNXSXlIRS1QRnhtRUd5cmpDaTJoeVZtbDFZTk9EbXFjY0lJbTJLQlUzdDUwNG4wR1IyQmVuaFhIOThjZlRjX0hvNHpiYnBkQVdNa1dVQm1VODVZUFpPRlAxRnh5d2Nwc0xJZ2NaUlhuYnFsa2Jpbk1aUXIwalIwMlRFeHFESHVuaVJpUVNwQUx4U0pTdnZtaFQzZ0w1ZlRMNFlpY0tIS1hvSkVPTl9PWV9BZWdnMlB5T0U5aVF4V2xtazBfSmJ5VlMtSQ?oc=5",
+          "source": "Google News • Fact Check (India)",
+          "publishedAt": "2026-12-09T19:20:34.000Z",
+          "riskScore": 60,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Fact check: Viral video of Houthi missile strike on Riyadh's Kingdom Tower is AI-generated - Dawn",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX2ZvOXZMVThiX193VEdjZlYxSUhxbWR0Ukl6RW5KODdVVFRpaHJiRWFIXzlUd2VkRkdwcFJDTGpNYWRHSmxETDNCelhwbmhmcWJva1dETm91QzBNQldtR3REVEhBeFI0VXRwSnp1bGpsTVoxNnhiem1mOFBsb3laU2E1TVdXWDctdWJROGcxSS1NcGtadm1sTUY5M3VFNTh4dVJRb05lSFNQNGp2NGVBZkNwQXF1RWpCem02Qm9Wdw?oc=5",
+          "source": "Google News • Fact Check (India)",
+          "publishedAt": "2026-12-09T12:17:14.000Z",
+          "riskScore": 60,
+          "corroboratedBy": 1
+        },
         {
           "title": "AFP Fact-Check Finds Viral Videos Falsely Claim Hindus Demanded Beef Bans in Canada and Australia - Wisevoter",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPek1qTHd5WTNQb1dPN203VnNhZl9oYWxrSWp2dGtpTTJZdERoNnl1YVFzV0xsV250NGJPcFN3MFNqckx5T1pBLVNfNnY4a2RoSjN0VnFIVXdqa2p3ZTlISUV6X2RUZnJlNkhERzIwUGV0c1pUUW1BallTa3JYNWMyMjBaS1ZPVlNM?oc=5",
@@ -303,39 +319,19 @@
           "publishedAt": "2026-12-07T07:23:41.000Z",
           "riskScore": 60,
           "corroboratedBy": 1
-        },
-        {
-          "title": "Fact check: Viral video of Maha Deepam from Arunachala Hills is AI generated - Lighthouse Journalism",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ1hBX0E3dlVVaTZnUGN2M05aRWlTNVVNMWt3dURXdi11Vl9QTFpMMVhLajZFOW94M3dzSnl4ZXExLXJBaTNyWUJfS0ZPUHpMTHRxQ0tiUWNlMVhtcVozYjVYTWxtb3pqLXhoOUp5cS11OGZVb3ViX1hnbi1OZXdoRXFtQkoyTF9lcWp1V09qUkszSHZ0eWFVNGo4S200VUwwclBFU1otaU9MMmNmQTNPemdYajJLSkpSbEN1QU5Sc1oyUQ?oc=5",
-          "source": "Google News • Fact Check (India)",
-          "publishedAt": "2026-12-04T06:32:27.000Z",
-          "riskScore": 60,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Fact Check: UP CM Yogi Did Not Say That Gram Pradhan Elections Will Not Be Held, Deepfake Video Viral - Vishvas News Fact Check Hindi",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSlJRRFQ1eDBrLXBKb1pycV9iTUVFMjlORGZUOWJMMHF2QXkzNzlhRHBCOGhheWNiYlBIZHBjc3FGcVRPMndzXzdRZ3BuaDJvenduM0ZEY2VKXzNjUHliOFZuQjd1M01BZHE5N1RiNS0zbDd4dkwtU1JJb1JqLV82ZmkzVEIxQ2JQd25fTkhZM0lnX0dLaS1LeWtyTGRmUW9sajYtUVR2bmdXRHpsZHhobUtxOXIwSGtGTWxReUJtQ2J3R1RxNGh2ZG1Fb2kwd2JKZ3phSWRpdS1RS2hCUXc?oc=5",
-          "source": "Google News • Fact Check (India)",
-          "publishedAt": "2026-12-03T10:42:12.000Z",
-          "riskScore": 60,
-          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "child-abuse-nudity",
       "label": "Child Abuse / Nudity",
-      "totalArticles": 39,
-      "distinctSources": 3,
+      "totalArticles": 37,
+      "distinctSources": 2,
       "highRiskArticles": 0,
-      "trend": "Falling",
-      "changePercent": -33,
-      "reason": "Last 3 days averaged 4.3/day vs 6.5/day before.",
+      "trend": "Stable",
+      "changePercent": -19,
+      "reason": "Last 3 days averaged 4.7/day vs 5.8/day before.",
       "daily": [
-        {
-          "date": "2026-12-03",
-          "count": 8
-        },
         {
           "date": "2026-12-04",
           "count": 8
@@ -358,10 +354,30 @@
         },
         {
           "date": "2026-12-09",
-          "count": 4
+          "count": 8
+        },
+        {
+          "date": "2026-12-10",
+          "count": 2
         }
       ],
       "topArticles": [
+        {
+          "title": "Las Vegas man admits to distribution of child sexual abuse material - Las Vegas Sun",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS3p0S2pSM3lLUXYxY2YwekxnY0tuVFYwQTdrekVBQXZXVENmTHRWeDdRRlN2bjgxRnVmZE5wQVpnM3lOWlZ6ZDBuNENscGwyTzNHZ1lKMkpkazJ6SFRmbnJIYWdzT3ozSGoycmpJb2RkVTJIM3A0bDA1SlJ0UkdnQmFVX2U3WmhHczZGZmlsYWxaRWFoSEtz?oc=5",
+          "source": "Google News • Child Abuse and Nudity Safety",
+          "publishedAt": "2026-12-09T21:48:00.000Z",
+          "riskScore": 60,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Port St. Lucie police arrest 25-year-old man on 22 felony counts involving child sexual abuse material - WPTV",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOMTNEMmRlNC1nOXJsa1BDSG1GTFhJQmZvQmxmLUwwcWQ5ak9mczc4V2JKczVoYnJGWGVrN1VtbHd6ZUdQM3Z6bEhQQ3RPVWpOTlJienJ4aTRUOGxPVlEtWFpCMVF4TDB0NnlGSDEyUUU5TnEtUTR6ME03czBZRXJ2V0g1VExpQVUtSWhrcnI3dHNqTEhxQ1NWbXVBTG94U3gxemZyZ2Ywdk1rTGFVSDZ1Ui04ei1ISXFVNGhpeTN2RkJZV2p6QWtmNmFJZnRJdy1Lem1lTDFjRnhoRV9GMXdRXzdVY0J0cG1YTDFsQlJOQkxVQm15MjNSZ3Fn?oc=5",
+          "source": "Google News • Child Abuse and Nudity Safety",
+          "publishedAt": "2026-12-09T16:59:08.000Z",
+          "riskScore": 60,
+          "corroboratedBy": 1
+        },
         {
           "title": "Two arrested in operation against online child sexual abuse material - eKathimerini.com",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaTdyRXFKN3hncWZkel91WklxcVlkLTVDWi1oenhYWG5CdmJodkhkLUVYUEhKZjZ4RDBHSFB3YUl1UTRSb21oaWtRVEc4T2tiUzRJM3kycDR2cmthaGR1MGdNT0taOUY1aTc4Smx0UEtpallHZjRFQW9XaG1zVDUxNzdZZXI0MHAwUlJadi1pRmFtdnowamNheldaTEFtR3Q4MlB3aXV3YXJiNEhVZjdWdTVOUU9IS2Zp?oc=5",
@@ -409,39 +425,19 @@
           "publishedAt": "2026-12-04T21:53:16.000Z",
           "riskScore": 60,
           "corroboratedBy": 1
-        },
-        {
-          "title": "Port Jervis Man Traded Child Sexual Abuse Material On Social Media For 5 Years: Feds - DailyVoice.com",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTzJQRGlwSU12NVV0YUhNUklka0tXNlEzUEJ0OGlCQmt2NjY3WmlNUFdNaEV0NjNFSEVSZVBOd291SE91bVlYVUNBREdoZUJ5cmwzdVUyY00wNTM0aVZLQmNaWGZiUDlTenJvajlORjBlaG1TRnhDSzJUMkRzdXEwUmR5SkxVRjRCNEVxRGZLRmpCaFU?oc=5",
-          "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-12-04T19:20:00.000Z",
-          "riskScore": 60,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Athens man faces 20 years in federal prison for child sexual abuse material - Classic City News",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWVjcDNTdWQ5d1dwNVhtNUR2dEJFaUNtQmdtU2lwbUdlelBYeVljQmhJLUhwU01KNTIwN1ljMkE0LVltMi14X0hLR1ZfX3Ztb3pmSGVoX3RObG9JaEhzVXpvLTVqbEtSQkI1VjdPWlM5NGFUT3pOc0V0N2kxWGNVVXRkOWFtT2Zjc3JZRkRWUVBreW9ra1o5R3gtejAwV09YS2JxaEdyamhDY2ZveDhQNlZR?oc=5",
-          "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-12-04T16:38:33.000Z",
-          "riskScore": 60,
-          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "sexual-exploitation",
       "label": "Sexual Exploitation",
-      "totalArticles": 32,
+      "totalArticles": 34,
       "distinctSources": 4,
       "highRiskArticles": 0,
-      "trend": "Stable",
-      "changePercent": -9,
-      "reason": "Last 3 days averaged 4.3/day vs 4.8/day before.",
+      "trend": "Rising",
+      "changePercent": 50,
+      "reason": "Last 3 days averaged 6.0/day vs 4.0/day before.",
       "daily": [
-        {
-          "date": "2026-12-03",
-          "count": 7
-        },
         {
           "date": "2026-12-04",
           "count": 7
@@ -464,72 +460,182 @@
         },
         {
           "date": "2026-12-09",
-          "count": 4
+          "count": 11
+        },
+        {
+          "date": "2026-12-10",
+          "count": 2
         }
       ],
       "topArticles": [
         {
-          "title": "HCPD CASE UPDATE: DECEMBER 2, 2026 HCPD’s Internet Crimes Against Children (ICAC) team has re-arrested Joseph Douglas Johnson on an additional charge of Sex/Sexual Exploitation of a Minor, Third Degree (26–250 inclusive images). The additional charge stems from the investigation into Johnson’s November 24th arrest. During a lawful search of Johnson’s cell phone, ICAC investigators discovered additional images depicting a minor engaged in sexual activity or appearing in a state of sexually explicit nudity. Johnson has been booked at the J. Reuben Long Detention Center. Both cases remain active and ongoing. To anyone who may have been victimized: We understand that coming forward can be frightening, especially when the circumstances are deeply personal. You may feel uncertain about what to do or who to trust. Please know that you are not alone, and you deserve to be heard. If you have information related to this investigation, we encourage you to contact us. Your voice matters, and - Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZERPREJ3d1RXREFYN2xDeDlyVkEzS1hCOUdmazAtaEZQMFBGY2d0a21aT2lpNXI4QVUzcElKeU1xY2R0ekg0UXNQZWE1UDJDN2ZkYjVNSEdjVHlId1g4eVBoUU9Pd2NrLS1KdGx2UzN3T1UyOVlNYjVxWmhfeHZ6enRkajg4M1FkeTJjb3VBWExHWHk2QUpUVm9ja29NWTEwYTY1dlNoTlFsQkVSMVI4WnNKVXFDbVMzOGVqNTdJTGotWWxXSzJTR1lvRXhIWXZXRXZCbjVzWnJNU28?oc=5",
+          "title": "York police charge 2 in child exploitation probe; Pickering man charged in armed robbery - Toronto Sun",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMVBvUnV4eTMtUVZyMnpTOXRBSkZ4a1kwZ1BwdE5RV0lPNk5mXzhRRGU1RW9KZWtLT2J1Rmh6YUhHUXZXU09SZjMxTGNBU0xxY3Zua2dFZXlfcE1GUzdKQ2ZXQzRuT3F0cFQyaWUxcU5NblNXVjBsVkU2RkN4a2Q3YllpZ0E?oc=5",
           "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-12-02T19:54:29.000Z",
-          "riskScore": 59,
+          "publishedAt": "2026-12-09T22:17:39.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Yearlong PSL child exploitation investigation leads to 22 felony charges25-year-old arrested in Palm Beach County; faces $1.1 million bond in St. Lucie County - Hometown News Treasure Coast",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQWndOclRMbzFxRTZWNmthUTU3M2tsNnRlaGt4dDRQNU55S2Q5RU10eHR3OUlsVVFyOVUxT3V2bk5BcFN6bk9rbERNMHZ2X2NJQ1FYLV9sOV8xaWdpaktYLU9rYXNyVFB1djR5WXVoR3pyZW85NU1kb1VJcVR0OXgtSURYNF9tUGtzY2pnLWRiV1RIQ3NaMzFvZkF4aVQ2WXNwbmd3dnBVSU1GYTFSakhlamx1N3JWTHNKQUl6Rkw0Sk5WbG9KYmxOVm1leWdiQUJCMU1DNkRYLTlISW8wYjFHSVhZRGpGU002cjg2YlNzOXRqNXZsaGRGYU0yRjJ2NmNwX0I3cllRY1JoTE9TTXc?oc=5",
+          "source": "Google News • Child Abuse and Nudity Safety",
+          "publishedAt": "2026-12-09T20:00:00.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Baltimore man pleads guilty to federal child sexual exploitation charges - NottinghamMD.com",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMlpLOVVzZVJzWF9mMC1NWGV2WS1FSi1jSlQ5N21rY241M0VtemR5R0g4ZTRrNllMYzVoU2ZZN2k0NzlmRVBwMTd5UlFMQnpWTFFXU0VaSXZsdlJ0TEJNMm5DRUlGOFdZQmhULV9vbEI5bHpxSFBid0I4Tl85S1N0ZzJMSE1UczVpbTNzcDRfdEFlTHdEVXNFOTBNTVAwTEk4R3ZmVWpOVW5sVGktbEE?oc=5",
+          "source": "Google News • Sexual Exploitation Online",
+          "publishedAt": "2026-12-09T16:34:29.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Two Men Charged in Online Child Exploitation Investigation - RED FM Canada",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR1hWVkFGeEtfN3pySWtIQVRYU0lfbWZBMTFrREl4UTBNNWk4ZzE5V0pOTWlVc3ZDXy1QdHNsUTVLTjYwWVR2bU00aGRraXVaaDN0THZNemJiV2gyUDhfSjh6RktJY1FESW55M3ItWVNwNVRuSVFiVDY2aWdXQjJGSWhWc2xuSEdRRGhKTmZKakU1NXFUOVR5MUY3dHVBdzQ5QnBteHVNTQ?oc=5",
+          "source": "Google News • Child Abuse and Nudity Safety",
+          "publishedAt": "2026-12-09T15:46:22.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Burlington man arrested twice in Child Sexual Abuse and Exploitation Material investigation - miltonnow.ca",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rU1FCbUFic1VUbUtlampLS0NSNHhqR1BWNEowa1NUd2ZlcGtHRzB2eV95Q0FwZnp4d2hnZ2p3dUR6UmkwaU5RN1NhanRSU050T3F0N25R?oc=5",
+          "source": "Google News • Sexual Exploitation Online",
+          "publishedAt": "2026-12-09T15:41:25.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Aurora, Toronto men charged in online child exploitation investigation - NewmarketToday.ca",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNDN5UFVfVjlQajFvelBGU3NrQ3R2SUtHVzBwNlJJaGJ6RFJIcEFPZzdMOUVONGlwdXc3MG5nbjRQQTczdkJaUUl6VS11TlUwWDhKMElKckJtdG85S25VcEFDbTN0T3FHTThnMEJYSy1tWmhPcUlVY0dwUzJ4MDRURG1qZlhLbF80U19OdFhuT3AzSXhKZFU1bE1UNFdjS2RBLWwwcW9OTnBJMWNyMEFLTGQ5bG5lSW0tMkdLWA?oc=5",
+          "source": "Google News • Child Abuse and Nudity Safety",
+          "publishedAt": "2026-12-09T15:17:35.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Aurora man among accused in child exploitation investigation - CTV News",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOE9wTEhfOGxQTzVLV0NYbkYwbFZ5MjkxWWtlb2JoNWxWU0dsblRMQWpZQzh1MjYyR1dCcTZuQXYtU1Z6SXZpam5OUjE4SWw3RXlJTWJwMmFRNDVfcHE0bUZiVHlLUlBSSDh0WGN0X3FpU3VOdmlnSmNNQmN6cXNiNFRta0poOTZOTm9uUmpucVptd25FaGVrSUFQOEp2alFf?oc=5",
+          "source": "Google News • Child Abuse and Nudity Safety",
+          "publishedAt": "2026-12-09T14:27:33.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Burlington Man Charged in Child Exploitation Case: What to Know - UL Lawyers",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wbjlYeHlhQ0lRWVlWQmVobW9jTThRQ3JQWG1xUG1kSzlZM0pOSFNra0ZWSUN0VHphbGQxYUx3RldObWgzT0MtblB0R2ZoTUV6LURNc0otekpFZ2pvUVptUW1BZ0F3ejN5NFVvVXlOeVFvbGlncDVTOFdR?oc=5",
+          "source": "Google News • Sexual Exploitation Online",
+          "publishedAt": "2026-12-09T06:11:11.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        }
+      ]
+    },
+    {
+      "theme": "violence",
+      "label": "Violence",
+      "totalArticles": 12,
+      "distinctSources": 5,
+      "highRiskArticles": 0,
+      "trend": "Rising",
+      "changePercent": 33,
+      "reason": "Last 3 days averaged 2.0/day vs 1.5/day before.",
+      "daily": [
+        {
+          "date": "2026-12-04",
+          "count": 1
+        },
+        {
+          "date": "2026-12-05",
+          "count": 2
+        },
+        {
+          "date": "2026-12-06",
+          "count": 3
+        },
+        {
+          "date": "2026-12-07",
+          "count": 0
+        },
+        {
+          "date": "2026-12-08",
+          "count": 3
+        },
+        {
+          "date": "2026-12-09",
+          "count": 3
+        },
+        {
+          "date": "2026-12-10",
+          "count": 0
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "Beyond 16 Days of Activism: Ending violence against women, girls - Daily Trust",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3pSUHlGUVNnLUVmTG1KMTdjNEJnZ0hkVGlvdm5GVHl3b3hvdEtKTUNuTUhZZ2JnTjEyTXljYl9QZWJrNW44ZjBNdVlQeXhvRUp5dDBTbzhQRVdoNkdGbnBmUWlvQUVzWjN0VjE4ZEVfYnlWWlMtRW93c2dkYUo5cUUxUTktQ2VBVURrN3NrZw?oc=5",
+          "source": "Google News • Sexual Exploitation Online",
+          "publishedAt": "2026-12-05T06:55:37.000Z",
+          "riskScore": 51,
           "corroboratedBy": 2
         },
         {
-          "title": "HCPD CASE UPDATE: DECEMBER 2, 2026 HCPD’s Internet Crimes Against Children (ICAC) team has re-arrested Joseph Douglas Johnson on an additional charge of Sex/Sexual Exploitation of a Minor, Third Degree (26–250 inclusive images). The addition - Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNFhjUmo2Z0ZnNEpyREJ2MWVJTjd3cVlHOGlLbm9tcUV5bWxrdUFaMVM1eVdCSk5Jd0tQR2hRNHVJRGFpaHlCYVpJSTk5TDNtcXZyeTRoRmhTTzU4TXdiNXIteDRxRkpENzZlOUpnOVN2cTdkdFp0dG1ZeGRadzZ1dndKc25OTlluOHZIT1FGV2phTGhRTlFIb1RSZlBJaHFBTThDQUJzTVVUd0dXVllDVDFXRDJCNmI2azNDcy1xaVUzT1pnM3JScWJiZ2VtaTlhQXl3NERVMUJROG51?oc=5",
-          "source": "Google News • Sexual Exploitation Online",
-          "publishedAt": "2026-12-02T19:54:29.000Z",
-          "riskScore": 59,
+          "title": "Beyond 16 Days of Activism: Ending violence against women, girls - Daily Trust",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQjRzMUxGUmFkZ0pBazB6dUZSYXUtNVpxcTZFZ1FOLUZfcC1vMVpPOWhHSkhsc1VmZnF2MUF5WFUycWwwZW1RXzlfSWRoR3NRaXFHNUJDSUFLUXF3OVVTUjA3d2hSMk1TaVcxek9WLXA5cjk0ZkdxS2c2NEtZTHpYY3FLcnFYV3Z5eTR2QmZn?oc=5",
+          "source": "Google News • Harassment and Bullying",
+          "publishedAt": "2026-12-05T06:23:59.000Z",
+          "riskScore": 51,
           "corroboratedBy": 2
         },
         {
-          "title": "8 French Men Indicted for Online Child Sexual Exploitation - news.sbs.co.kr",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HZUxZelU4MFBfWndDMmFSZjV1SnZ6VlNXZ3FObmw0ZnhKNDg5ZHVTNTQ2bWptZnNOang4RTlfYmp5RU9tUWgzeXJJMmFpXzFrTFBxUTNwSXpzY1NOVEpTZk1sN2lKUnJZaE1GQzNR?oc=5",
+          "title": "Protecting women and children from new forms of cyber violence. - Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdWxTNFk1YWNsLXdudlN5R2pkSXFMOEthdnI0Zzd4bTdjckd0WXBmWGRjdjI2Y3BCWDVZbkEzb1JFdnVabkt5b1Z1MjFpb19vSWdiZXdpRjlWLVRJU1FvdlkxcnVzOWp6eWxJTFdhR2NxQU9udVA1cUtNeGs3VDhWVklvaFkyVTYzUVozQUdyZEc1bmFTS2xKaXNHRnI0NS1IX25v?oc=5",
           "source": "Google News • Sexual Exploitation Online",
-          "publishedAt": "2026-12-09T01:07:59.000Z",
-          "riskScore": 52,
+          "publishedAt": "2026-12-09T11:30:19.000Z",
+          "riskScore": 44,
           "corroboratedBy": 1
         },
         {
-          "title": "Burlington man arrested twice in Ontario online child exploitation investigation - insauga.com",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS0QyRWkwMExFNGZjeFdNQVQwRGZNWnFuV3o3cnBTWHltQy1yZ28tdWZtLVZDN1h2Vm10TUVmZ1BTVTVXWnN0V2lqc0F0QWFOeTNJbVFUMllTc0lBQmJ1U2s0T01LNXZBWUFuUWtqYzNRR1pOb3MyMjZrbDdEdk0wR2haUktjWktLbEliV1kxMEtfUmtTbVN6TkpfNUpCLXYyTUZndjN5Zi0?oc=5",
-          "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-12-08T21:25:03.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Burlington man arrested twice in online child exploitation investigation - CHCH",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUVFTaHdIeHpsOHdjUEU1OURvY2t4SzNmdlhZZUxZSDU0REMtaXBzT09GNlVTY282TXh5OURZX1VHZTBNLWlQX0daM0hlRTJNSXRMX2dvV2M0eFhETlVOTEhIUVQ0aWN0eWpYcWlmVl9BM3M4RUc0R3c0d2NGUkIxRjB6SDNRcVJpUmZFbDlxeXJRMkQ3MHR6aWtKMC1qMy1FUE1MeFJJTQ?oc=5",
-          "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-12-08T19:07:24.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Burlington Man Charged in Child Exploitation Probe: Survivors' Rights - UL Lawyers",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05TzE3YXdFQ3dQZWhia2dFQkc0d25TSkRXMGNNUk8tZnZSWXhGaEFQNTl2QW9CLWVkSEkwand1WWVCRWc5Z1V6eXprcjBkbGN4Wm1TLXFPcE9RTXl1Q2Z0SGpEdG82SG81UHdxbjBUdUw?oc=5",
-          "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-12-08T18:51:18.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Police seek additional victims in child exploitation investigation - Oakville News",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU0hDMmphTWVhYWpUOHVhTUlOQXV5Z2haTzhFeXNMVU5uXzJCZXRtWXU1dnVrNk1DXzBZLWdsMktySjlHMkhBRjNFS3NhVFJFazBEYm1pTS00anVua3RidVlZbHpxZDFKS3BfOTdNT1B0TVZ2eHpPZ0thT2twcFJVOE8ycGdEd2Q5cEhpSkVOc2VYNEM5dUVDSDhIM1YtUE1UZEYya0lqTVRNRm1XZFNMU3ExNmpqRUk?oc=5",
+          "title": "SADC Urged to Strengthen Action Against Technology-Facilitated Gender-Based Violence - AfricaBrief",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuMnRld2g3MGR3V0xuNmpIUWkwbVJRTFVDMzF1SmU4eGlSZUhZeHhIdEx6djdScDhUOVFBR0lqMGNBYlhQQjZNM2VLNnR4TmRQd3ZVeEowOTBxRzg5SVBEdXJRMThCZlEzdWZXNTR6Y18zMzB2ajFDc0RZVEdoTTQ?oc=5",
           "source": "Google News • Sexual Exploitation Online",
-          "publishedAt": "2026-12-08T18:15:24.000Z",
-          "riskScore": 52,
+          "publishedAt": "2026-12-09T10:53:24.000Z",
+          "riskScore": 44,
           "corroboratedBy": 1
         },
         {
-          "title": "Burlington man charged with 35 offences, including child exploitation and animal cruelty - CP24",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYVdrSlNiX1VJYjJuaFExSDBGYUExUG1Gc2h3OWRETHJNSTItVml0STJ4cmpRX2ZLUkpTYTFSc2FkUlpkNjVSbmhUX1dhM2JIUUlGOVFfQmk3NUYzdWFaa01Zek5nY0tqMHdsSWp0OGlibkZOYnRFWm5sZjVBTGJ2UDNfbHkyOHFSZzhOeXU5ZGlJX3F6aHc4UTU3MFg5NUNzQ0pnNG4wbFFRbEIxOHpQZ2gtUDBBcUYzeENiNnByOGd0TmU3a2NvYm9Ubm4tVW03UWtmVGFuNV8?oc=5",
-          "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-12-08T18:10:47.000Z",
-          "riskScore": 52,
+          "title": "What caused Papua's deadliest riots in over a decade? - India News Network",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMFRhSV9QYnh3SlZVRGcwN195cE45Q0NRcjVWS1AtakIyUnpKaWdzVmpiNUFFVlpaVWhIOHNGcGhnOHpiWGRpQ0xGNVg0a05vYnRvbGxYeU5rNG9HRm1VR181dUlBM1o5WHRjWnE3ZGsxRW02clBnMDNGei1haFRvQnM5bnNqQlFhSFY0bGltdDFsWTd6?oc=5",
+          "source": "Google News • Misinformation (India)",
+          "publishedAt": "2026-12-09T06:38:39.000Z",
+          "riskScore": 44,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Indian-origin Canadians are targets of increasing violence: Experts - Penticton Herald",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMlBQaXhHUGFxME05XzlvN0RNRlJFNzBhVnZqMm8tNXJ6c2dXQkhEalJOdVJSeEdOV01fQjVhMi04c2F3VVhQY3I4ZnVXYldaRXg5VDhhRm81bHJSTUxfRGlTMlg2WGlBSjZHaWVSUnFvWG5rWUVaczFjSUFreWNacWZDaDBJV1Bfa0RvaU5DSGZ5WWdSMVE?oc=5",
+          "source": "Google News • Online Hate (India)",
+          "publishedAt": "2026-12-08T16:39:50.000Z",
+          "riskScore": 44,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Challenging impunity in tech-facilitated gender-based violence - Institute of Development Studies",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeTVGbjBfTHVGMHhPYmIwUGJtbkJzX3FLSVNIS0pDa09mRVExWUlqd295SHFUVXQ3TkZ5bVRudG5HVjNOVTNINWJHVzBFZFYyTjM2WUR3SkVORGNYcHNQLWFxay1Od25sMExpRHhOUnJHWGdOdTk5VlFKX1d1QzI4QlgtVDlhMDlKZGJWd3U3WURydEo5QndZX1BB?oc=5",
+          "source": "Google News • Online Hate (India)",
+          "publishedAt": "2026-12-08T15:08:31.000Z",
+          "riskScore": 44,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Girls face violence in eight spaces inside and outside schools: Study - www.daily-sun.com",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSjllV2FMVVZ4X1B6Z0lLdmNmRk5VYzFGc0dsSkZzM0VXR19neTZwbkdQVHhJdDhjVVdxZnd0Nnp0U002VTJLNWN6clMyMkVWSUNNZ1pWdXkzcmhkWlQ3U05KTUE1ZE9YLXluSW9mcHdEVjFQR25lOUtDNURRRTVkU0JZWFphMGxFYXdZd1ltS0xZWUJrZmJORG9jclhWYm53MS1ZVzlvU1ZwcHVOZUJNcloxZzV6Q21YcW91eVJpaw?oc=5",
+          "source": "Google News • Harassment and Bullying",
+          "publishedAt": "2026-12-08T06:15:09.000Z",
+          "riskScore": 44,
           "corroboratedBy": 1
         }
       ]
@@ -537,17 +643,13 @@
     {
       "theme": "harassment-bullying",
       "label": "Harassment & Bullying",
-      "totalArticles": 11,
+      "totalArticles": 9,
       "distinctSources": 6,
       "highRiskArticles": 0,
-      "trend": "Stable",
-      "changePercent": 11,
-      "reason": "Last 3 days averaged 1.7/day vs 1.5/day before.",
+      "trend": "Falling",
+      "changePercent": -83,
+      "reason": "Last 3 days averaged 0.3/day vs 2.0/day before.",
       "daily": [
-        {
-          "date": "2026-12-03",
-          "count": 2
-        },
         {
           "date": "2026-12-04",
           "count": 2
@@ -571,6 +673,10 @@
         {
           "date": "2026-12-09",
           "count": 0
+        },
+        {
+          "date": "2026-12-10",
+          "count": 0
         }
       ],
       "topArticles": [
@@ -579,14 +685,6 @@
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRWt1ZjNaRHdtbVJhS05mM3ZUU3JlS1J5OFdJS053VzFRT2NsQ3NIQ2l6YnhtbXVveUI4WDZaaU9sdEZob2p3YnJmN0dGcUQ0VjlHZEN4UTVjVWRwc1E5MnU4eXZhOEI1S2xvam1PaG1qaFpZY0JlMjNma0Z1eWo4Nl83ZW9ON2FiWEJXandfNnlJc2tmVVBkdHln?oc=5",
           "source": "Google News • Child Abuse and Nudity Safety",
           "publishedAt": "2026-12-08T11:00:38.000Z",
-          "riskScore": 48,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Universities must act as cyberbullying outpaces student safeguards - Nelson Mandela University",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQclg3M3dMSGlEQVRBcWFsMjBMbzktOVFGZkp0c2hCaDVTYzBpYVZTOVpDTEd0LWoyQmYybDhsNkFQNXRwZExySXh6djJhNEJzeGNOcTdSMlNuQ1dTUnVDNnJlRU5lQ2NtNVJxUm5TYjhuNEM5cm85NDlaNVBOZTlDZFFCZnh1NU1UQ2c?oc=5",
-          "source": "Google News • Harassment and Bullying",
-          "publishedAt": "2026-12-03T06:08:39.000Z",
           "riskScore": 48,
           "corroboratedBy": 1
         },
@@ -637,111 +735,13 @@
           "publishedAt": "2026-12-06T09:52:00.000Z",
           "riskScore": 40,
           "corroboratedBy": 1
-        }
-      ]
-    },
-    {
-      "theme": "violence",
-      "label": "Violence",
-      "totalArticles": 10,
-      "distinctSources": 5,
-      "highRiskArticles": 0,
-      "trend": "Stable",
-      "changePercent": -11,
-      "reason": "Last 3 days averaged 1.3/day vs 1.5/day before.",
-      "daily": [
-        {
-          "date": "2026-12-03",
-          "count": 0
         },
         {
-          "date": "2026-12-04",
-          "count": 1
-        },
-        {
-          "date": "2026-12-05",
-          "count": 2
-        },
-        {
-          "date": "2026-12-06",
-          "count": 3
-        },
-        {
-          "date": "2026-12-07",
-          "count": 0
-        },
-        {
-          "date": "2026-12-08",
-          "count": 3
-        },
-        {
-          "date": "2026-12-09",
-          "count": 1
-        }
-      ],
-      "topArticles": [
-        {
-          "title": "Beyond 16 Days of Activism: Ending violence against women, girls - Daily Trust",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3pSUHlGUVNnLUVmTG1KMTdjNEJnZ0hkVGlvdm5GVHl3b3hvdEtKTUNuTUhZZ2JnTjEyTXljYl9QZWJrNW44ZjBNdVlQeXhvRUp5dDBTbzhQRVdoNkdGbnBmUWlvQUVzWjN0VjE4ZEVfYnlWWlMtRW93c2dkYUo5cUUxUTktQ2VBVURrN3NrZw?oc=5",
-          "source": "Google News • Sexual Exploitation Online",
-          "publishedAt": "2026-12-05T06:55:37.000Z",
-          "riskScore": 51,
-          "corroboratedBy": 2
-        },
-        {
-          "title": "Beyond 16 Days of Activism: Ending violence against women, girls - Daily Trust",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQjRzMUxGUmFkZ0pBazB6dUZSYXUtNVpxcTZFZ1FOLUZfcC1vMVpPOWhHSkhsc1VmZnF2MUF5WFUycWwwZW1RXzlfSWRoR3NRaXFHNUJDSUFLUXF3OVVTUjA3d2hSMk1TaVcxek9WLXA5cjk0ZkdxS2c2NEtZTHpYY3FLcnFYV3Z5eTR2QmZn?oc=5",
+          "title": "Riders Call for End to Online Abuse After Danish Dressage Rider’s Suicide - Horse Network",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTXlYUWpBWUlZcWNwT0J3SVBrMDRMUUZraV9JZm1RLWtuR0E4MHhoOUhtWVdVR0RsejFQZ2RaUHFYZjhUQXpOMkRnTHhwT0FnQkxmVnRzand4SFVQeXJTZ2Y0bUtPVjdQdVhYZkZETTk5cjFjZmU4VFlqS1p1OTJNdS1KamdodWxJT0xVUm5GeWl4M2RmNU1KaXlfVjRLZXJPUEV2blNhWURvdw?oc=5",
           "source": "Google News • Harassment and Bullying",
-          "publishedAt": "2026-12-05T06:23:59.000Z",
-          "riskScore": 51,
-          "corroboratedBy": 2
-        },
-        {
-          "title": "SADC Urged to Strengthen Action Against Technology-Facilitated Gender-Based Violence - AfricaBrief",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuMnRld2g3MGR3V0xuNmpIUWkwbVJRTFVDMzF1SmU4eGlSZUhZeHhIdEx6djdScDhUOVFBR0lqMGNBYlhQQjZNM2VLNnR4TmRQd3ZVeEowOTBxRzg5SVBEdXJRMThCZlEzdWZXNTR6Y18zMzB2ajFDc0RZVEdoTTQ?oc=5",
-          "source": "Google News • Sexual Exploitation Online",
-          "publishedAt": "2026-12-09T10:53:24.000Z",
-          "riskScore": 44,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Indian-origin Canadians are targets of increasing violence: Experts - Penticton Herald",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMlBQaXhHUGFxME05XzlvN0RNRlJFNzBhVnZqMm8tNXJ6c2dXQkhEalJOdVJSeEdOV01fQjVhMi04c2F3VVhQY3I4ZnVXYldaRXg5VDhhRm81bHJSTUxfRGlTMlg2WGlBSjZHaWVSUnFvWG5rWUVaczFjSUFreWNacWZDaDBJV1Bfa0RvaU5DSGZ5WWdSMVE?oc=5",
-          "source": "Google News • Online Hate (India)",
-          "publishedAt": "2026-12-08T16:39:50.000Z",
-          "riskScore": 44,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Challenging impunity in tech-facilitated gender-based violence - Institute of Development Studies",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeTVGbjBfTHVGMHhPYmIwUGJtbkJzX3FLSVNIS0pDa09mRVExWUlqd295SHFUVXQ3TkZ5bVRudG5HVjNOVTNINWJHVzBFZFYyTjM2WUR3SkVORGNYcHNQLWFxay1Od25sMExpRHhOUnJHWGdOdTk5VlFKX1d1QzI4QlgtVDlhMDlKZGJWd3U3WURydEo5QndZX1BB?oc=5",
-          "source": "Google News • Online Hate (India)",
-          "publishedAt": "2026-12-08T15:08:31.000Z",
-          "riskScore": 44,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Girls face violence in eight spaces inside and outside schools: Study - www.daily-sun.com",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSjllV2FMVVZ4X1B6Z0lLdmNmRk5VYzFGc0dsSkZzM0VXR19neTZwbkdQVHhJdDhjVVdxZnd0Nnp0U002VTJLNWN6clMyMkVWSUNNZ1pWdXkzcmhkWlQ3U05KTUE1ZE9YLXluSW9mcHdEVjFQR25lOUtDNURRRTVkU0JZWFphMGxFYXdZd1ltS0xZWUJrZmJORG9jclhWYm53MS1ZVzlvU1ZwcHVOZUJNcloxZzV6Q21YcW91eVJpaw?oc=5",
-          "source": "Google News • Harassment and Bullying",
-          "publishedAt": "2026-12-08T06:15:09.000Z",
-          "riskScore": 44,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Congo violence: Two Ebola aid workers killed in armed attack, WHO chief says - The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaFFXZW5uQXpHMDBTQWlYWHRZbHN2SVlROWlFMUgtWUViWXYweVF4MGNXZkRhSWl0UlEyYjhraW0zVEYyQVJDaUdmbEVFNHQ0TmxDb2wzbUJMQ2ozV29YdDJlUlVoTmNHV3hhZmEtUGtIaFczT0ZUdUk1blJEZEdvWC1nVzB0ekdWVG1lcmE1VzRPNjlPc2tNSEdpa2xXWlBSUkFQTDBGX2RZTUI1SEwybnVpNklwTkFEcFVRNmR6d3BpOF80LTN1MWw1dE0xbDBKeGw1U1gySG0xeUlNVkc1N2Q5dVFIZ3FpOTU0YdIB8gFBVV95cUxQaXZmODNueTA1d2FmckFjMHcwbmMzb3ZFVGVqTk9iXzY4TUVSNGZOenZiYWtRVDdxb0FpaDUtWHRqbnRWckxyOWlJT1NJeFdxN0NfYUVORTlRTUxLMi1XYUVFcEtweU5lVFhaUUh2RUpndmdJYnFpdGd0N25EUl9qNzVEbE9peTB5cUthanJ1QVhlTjZyLWNlUm5xX2IzaklOdmtLRjVQUUZ2LXBxZGh0cXJLWnBYYnU2NzRrRmZSRzNHSklMekZpWlRfcm1wbDVMekw3MHB0TlBHS0pTc1RpTnpYRUN0c0pVaTBPa095WDBtQQ?oc=5",
-          "source": "Google News • Misinformation (India)",
-          "publishedAt": "2026-12-06T17:26:00.000Z",
-          "riskScore": 44,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Online Strangers and the Risks of Online Sexual Violence for Teens - JurnalPost",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMjhzdGR2dmNrZ3NCLVlWbWk5R3NmY2hhckpSSTROS3ZkdmJuUk1Pc1R6YkMwSFBKY3A5U21ZbVlEMGU3T051V0NCYWRsLUVUUzVNeGpOV3BITThPVXF1d0tPLW84ZjVsaGZJVldYaFdLVjZ6N2l1QWJoS0JqZDNjeVlqdmFaSVc3TWVoTHZmdTg1aWF6QlhYSXVua3pvNmxfUmpUU1k2Y0l0bmlDVEVfeEcwcmU2Y1kySW8zMEVOQlVMMXVuazJj?oc=5",
-          "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-12-06T08:02:44.000Z",
-          "riskScore": 44,
+          "publishedAt": "2026-12-04T15:20:08.000Z",
+          "riskScore": 40,
           "corroboratedBy": 1
         }
       ]
@@ -753,13 +753,9 @@
       "distinctSources": 3,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -20,
-      "reason": "Last 3 days averaged 1.0/day vs 1.3/day before.",
+      "changePercent": -56,
+      "reason": "Last 3 days averaged 0.7/day vs 1.5/day before.",
       "daily": [
-        {
-          "date": "2026-12-03",
-          "count": 1
-        },
         {
           "date": "2026-12-04",
           "count": 0
@@ -782,10 +778,22 @@
         },
         {
           "date": "2026-12-09",
+          "count": 1
+        },
+        {
+          "date": "2026-12-10",
           "count": 0
         }
       ],
       "topArticles": [
+        {
+          "title": "Man in Germany sentenced for murder, online abuse in US teen’s death by suicide - Upper Michigan's Source",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYi05LUdqVmtXTzVhbDJEMVpHQXlpRi1WOWg3b2t5ME05SFpDSjFUa1paYTZRTzB0YmcxSjNfaTM1MkxmMVpnWWs1Nzh0b3dsZlJPQVg2Z3R2RkxyTjJPbERRS2dBMnZOR1Q4MTA2ejU0ZlFaelRHUGVZems0VzJyRk1Ca2RkUEFZTGRIbThocVJKZjVKdmVKckJQdlpub3lxQkNEUmcxX1N5aE5wdm9qZjA4RTlmWHc?oc=5",
+          "source": "Google News • Suicide and Self-Harm (India)",
+          "publishedAt": "2026-12-09T03:14:00.000Z",
+          "riskScore": 48,
+          "corroboratedBy": 1
+        },
         {
           "title": "META. When working for a social network proves fatal. The suicide of Inés Mendoza (34). - Bullying Sin Fronteras",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGdDbTVyOGdlVFMwZXJJSDZ0SmxsR3JFQ2VqWjZqWEpEMVdsN1drN1FfcDJzcGxPbGVrOVl2d28zT29wYlJmdkxDWjdxOG9RcnFUajBnZVNlNV9rTGE2V2NPWWZpeV80VjlzSWx4SmY0VGRNS05HcWlrdVJCWUVQVXg3OG03S1dUUVl1Mk11aXl6cjR1NWc?oc=5",
@@ -841,31 +849,19 @@
           "publishedAt": "2026-12-04T21:43:22.000Z",
           "riskScore": 48,
           "corroboratedBy": 1
-        },
-        {
-          "title": "Cops rescue 26-year-old man after Meta suicide alert over Instagram post - The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUlpDMEIxZUVxblJ1dF9uRi1jMDAwQ3ZwNTdzMmtjWTd2c1d6S0lYczluQmRnbEh0RFM4WkVtcWdtX3VjMHJZZGU1MHVucnp6RmxNVUVzeTRKZ0pwak5WaW0xZXZKMWJqaktjYVVwejhLWnpKYTUtWnNlOWtkUTVlMHdnSlZCd2V1aDNkczRITFdNaXhfRHRCUy0zbkVscHBibUNFb2Jla0dRVWpnd2ZrbTlVRnZSSy1MZ1lQVzc0d3M3VHNGZnpLMUtfdGR1Um1XQUlkSWFiN09oZmF0YXfSAeMBQVVfeXFMUEZldDhUVGN1ZW94dFl6cXlEYWZETWtJR0c2MVYyVXp6SVVILURCLWo4Q2hRMFBpam5HOTZRNmNiQUp5cG1GN0ptSkM2cnZ6UnZOYWVsSEdXVUpsWm1hTlBndUJ3eERpRm50WG1nbzJnZC1teEh2Slg2NXI5VkRDMzR4TWRnbDJ6eGdRUkpjNVJMVkhRbTg3NkhDTkJKa3F3dnJHalZ6TXNpT1FpTUlqZzVkX0gzQTluS1RqX0FKZl9KT2VYVE1veDhvZ2V0VGpOeDJ6blpvb2Z1NUV2Z1lHcDdhYjQ?oc=5",
-          "source": "Google News • Suicide and Self-Harm (India)",
-          "publishedAt": "2026-12-03T04:02:00.000Z",
-          "riskScore": 48,
-          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "tvec",
       "label": "Terrorist & Violent Extremist Content",
-      "totalArticles": 8,
-      "distinctSources": 4,
+      "totalArticles": 7,
+      "distinctSources": 3,
       "highRiskArticles": 0,
       "trend": "Rising",
-      "changePercent": 122,
-      "reason": "Last 3 days averaged 1.7/day vs 0.8/day before.",
+      "changePercent": 233,
+      "reason": "Last 3 days averaged 1.7/day vs 0.5/day before.",
       "daily": [
-        {
-          "date": "2026-12-03",
-          "count": 2
-        },
         {
           "date": "2026-12-04",
           "count": 0
@@ -889,6 +885,10 @@
         {
           "date": "2026-12-09",
           "count": 0
+        },
+        {
+          "date": "2026-12-10",
+          "count": 1
         }
       ],
       "topArticles": [
@@ -906,6 +906,14 @@
           "source": "Google News • Dangerous Criminal Organizations",
           "publishedAt": "2026-12-08T08:44:50.000Z",
           "riskScore": 56,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Sixteen-year-old ‘nihilistic violent extremist’ faces sentencing as adult after airport threats - Washington Examiner",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSWx1ZXRoRDZ3Ny15WDFNblN3aW9Cb09TdjUySjVfM3JMRThUa3A2aF85N2FkZl9haDJVcTdnUXpGeThydVBaVnY3aVctUlZFeXBQSVB5QUpOWE80TmxEdkNJVE1haVU2SU1UU3lSWjJVWUpIRm9ZR1pnU1NCbmJSaTdfc1R3cDJ1dEhQbVNPdTBTdlpSVmpXZlJUdmNtakNzLTZ5azJrdFFNUjhtM294ZmExa04tSW51RzdlcTAwT0hpZDg2am85S1JsVzhMNF83UlUwU3RoZlhBcXhCLWpGRU93?oc=5",
+          "source": "Google News • Dangerous Criminal Organizations",
+          "publishedAt": "2026-12-09T19:12:47.000Z",
+          "riskScore": 48,
           "corroboratedBy": 1
         },
         {
@@ -939,145 +947,19 @@
           "publishedAt": "2026-12-04T19:08:35.000Z",
           "riskScore": 48,
           "corroboratedBy": 1
-        },
-        {
-          "title": "Odisha STF nabs Habibur Rahman for terror conspiracy, accused was in touch with Pakistan handler linked to Al-Qaeda and JeM - OpIndia",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNb2htRDFQV0JvSTk0RE1rUVJBeTNrbVRJT0Y4UkxIUDlTWTVfMFJ6TVc1bHF5b1V1TGZFQTZPX3NUZFlVYi1tYVRyc0ZENi1FNjBwcUo4bkdmTVdHaERoZnV0Q2Etd2VSYWNhLXhySm85cWZfMWpxcXF0NWdnQ0pOaFM0eERpWnFSWjJ4czZ2b2gtbzJmLVRxTW9DakEycURoWFZXeEpTVTRHSE5WQnZXTDlzZ2dYTUVtdS1ieFVLSDJLUEpQT1F2cnY0RGkwclVoNjYyZlU3Z0ptSUNPR0NFVExxVk96aU55VHozc0FnbDk0UQ?oc=5",
-          "source": "Google News • TVEC Terrorism (India)",
-          "publishedAt": "2026-12-03T07:11:18.000Z",
-          "riskScore": 48,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "NCCE calls for stronger collaboration to prevent violent extremism - MyJoyOnline",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV3VlNHhfdE4xMmNSeTVhRlZ0WUVhbGF2dnAtZ2tHSGNzcG01Ymp5dEJIdzJDeTA1UmhNYjZ6RVBiWXFoRmYwNVdvU0ExQWwtRXZRQlNITEVCZ1g5TFhiYTh5b3QwSU8ycEdWU18xeGstbXFDZUZrZHI5QmRaSW9tWGRua0F3UFhkV1pKdWw5RjduX0VZaEZpS1FYbjFDQQ?oc=5",
-          "source": "Google News • Dangerous Criminal Organizations",
-          "publishedAt": "2026-12-03T05:28:54.000Z",
-          "riskScore": 48,
-          "corroboratedBy": 1
-        }
-      ]
-    },
-    {
-      "theme": "violent-speech",
-      "label": "Violent Speech",
-      "totalArticles": 8,
-      "distinctSources": 4,
-      "highRiskArticles": 0,
-      "trend": "Falling",
-      "changePercent": -56,
-      "reason": "Last 3 days averaged 0.7/day vs 1.5/day before.",
-      "daily": [
-        {
-          "date": "2026-12-03",
-          "count": 5
-        },
-        {
-          "date": "2026-12-04",
-          "count": 0
-        },
-        {
-          "date": "2026-12-05",
-          "count": 0
-        },
-        {
-          "date": "2026-12-06",
-          "count": 1
-        },
-        {
-          "date": "2026-12-07",
-          "count": 0
-        },
-        {
-          "date": "2026-12-08",
-          "count": 2
-        },
-        {
-          "date": "2026-12-09",
-          "count": 0
-        }
-      ],
-      "topArticles": [
-        {
-          "title": "'STOP THREATENING': Canada's Poilievre Roars At Trump In Washington, Gives POTUS Reality Check - The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNclhLQjZxaTlBdWx6Mmd5X2Z4QkdQZkJneC1VNkRSOEJseTUwRlVsSC1zeXZFdHBIeXRORUxmRkZ0U1Rqd0QyOEZoaFRPSWtFZEx4cS1CUmF5WmN0VS0wckZRTFJ0Zllvd0FzbXZhc2ZlVXBVcWI3ZGR6ZktGSHB2S3gyWEFIazFzN3VaVnltOXMwVnR5ZGd1ejRkUWNnS2k1S1hZXzRyMUJlQ21FbFEzcVFibnRaQnB2SFN3VG1lZUVMMUo4QTFheFlTWm5qSjBTZ0c5MHBySXhwWWFlaGt5T3FNdGRmd2p6cU9wRlo4Z09uWUJ6TE93OGJpM29aZjR2QVhTNtIBhAJBVV95cUxNclhLQjZxaTlBdWx6Mmd5X2Z4QkdQZkJneC1VNkRSOEJseTUwRlVsSC1zeXZFdHBIeXRORUxmRkZ0U1Rqd0QyOEZoaFRPSWtFZEx4cS1CUmF5WmN0VS0wckZRTFJ0Zllvd0FzbXZhc2ZlVXBVcWI3ZGR6ZktGSHB2S3gyWEFIazFzN3VaVnltOXMwVnR5ZGd1ejRkUWNnS2k1S1hZXzRyMUJlQ21FbFEzcVFibnRaQnB2SFN3VG1lZUVMMUo4QTFheFlTWm5qSjBTZ0c5MHBySXhwWWFlaGt5T3FNdGRmd2p6cU9wRlo4Z09uWUJ6TE93OGJpM29aZjR2QVhTNg?oc=5",
-          "source": "Google News • Fact Check (India)",
-          "publishedAt": "2026-12-05T22:06:02.000Z",
-          "riskScore": 48,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Amit Shah uses anti-Muslim slur ‘Kathmullah’ in Rajya Sabha speech; BJP MPs cheer - Alt News",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQkQ4aUVNby11eVJTUDlBT0xZYWhyOGktenlFZmE3cUc4Nk9maEszd2EzRHY0eVNvMHpVa0hiMzlzb2xLVVBBdm1tV1JEX3VoR3ZBajYxcVlBOWNFNkJuV0ViUnk3bzlTajJyeXZzekJYbTFETGlLSDZNblhWRGxVV0dWNzg3QXhDRy1WNFFxTko3V3NIbk1PSXdNNnpsQ1pHQXZHSw?oc=5",
-          "source": "Google News • Fact Check (India)",
-          "publishedAt": "2026-12-03T13:08:57.000Z",
-          "riskScore": 48,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Police Arrest Human Rights Activist Apey Tarami Over Alleged Incitement in Papua Unrest - Jakarta Globe",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZmtJeEFxTjFTc3VIMXBwcGNTa2h2ZkR1VnAxMkswZUxxbmJfZy1EWjRsSzN2V2dYdy0xVV9DSUFteXZFRThzbzl5S3I3ay1VZUFsVlc0TVZTdFc2NDFGR0JBalIyaFNRZ0tzQnlCZ3ZnOU9iVXRFd1M3elFxN3FpYmdyMW5ESS1iNzNVM0VsMnlRLUlneVRCYy1vdVNxbVpaOUYwVWF3MUJmeW5fWTBUc3dpTWdxS0U?oc=5",
-          "source": "Google News • Violence and Violent Crime",
-          "publishedAt": "2026-12-08T11:27:00.000Z",
-          "riskScore": 44,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Man Under House Arrest Over Eisenkot Incitement Post - JFeed",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSTkxZ29rQ1E0WUp4bzNvOHk4eHJtSW9lci1VTXVVZUo3bEs1c0REbDdla01TbG5SNjVfaV95LXY3TnRZakxOdjhZU05wM0dodWkxb3B0ZFMxdzV1dkdZaW0tbXJabW9WNjdzRTFMcjlsSExkV3M5Tmd6YkdNTVVDcy01VGVDbkdnT3E0U2Jfcw?oc=5",
-          "source": "Google News • Violence and Violent Crime",
-          "publishedAt": "2026-12-08T09:19:00.000Z",
-          "riskScore": 44,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Karnataka High Court Quashes Hate Speech Case Over BJP Karnataka Post On Congress Manifesto - LawChakra",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWk5wbmhOcGxzbGl0bTQ5ZjZueGg5MDkyVUdITTVlWXBXWTB3V2NTVlMzNFNyVEtvSkxHY0NfYnBQTDVTTG9QaFNrbUZpNkxDT2xia1E4T280REpjYVFZWkhsSzI3WmNLSEt6TjI2QjROUjhmUmVBTk5meGRJWkNTU3BqODM?oc=5",
-          "source": "Google News • Online Hate (India)",
-          "publishedAt": "2026-12-03T10:49:05.000Z",
-          "riskScore": 44,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Hate crime in US: American man arrested for threats to Swaminarayan temple, restaurant owner - The Indian Express",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZW5zem12MXpENTJXcGFWQmF6WnFMUzc2VV92Z2lMQUJ6d2Z2d2Z2Yk1neFptUUxpejJSSldUNzhPZTNuRVdtcGRpYk1KcnlqVnZBekNLQm56WjVFc20xcHdSbF94NmFDWFJlbmVIX1lkQ3FYeXRFdVVsc19YMExrQi1yNFF5RjF3TG1kTDV5S3BPOUJuNC11cWhyWTBDaGNkcnp5YldoUDN4SW5pNjlYbFB5ZUhqRXVjdXBIelA0VGFpbDZDdUpQdmFqNF9YQXNxWlU00gHaAUFVX3lxTE1BVktyVVFCNlZoTlhBNVd5eEo1UEVaSVRKSXhBUndqYy1uQnIxQk5aY1NHeVFNNVVLRFBvSGNtQUU4WVhjd0tiVXd5a0lIT2NPazFrVFgzNm1GSjhjSDlKOWpoMUNpLUY4WEM4LUdfZXNPQ3hVOUhIQmVoZzZZMU0xNFdZNlhNUVRVTmVkMS05T1RtRE0xVzljdHdJTENMaHNsZkdGbThwOE5McEhwLUZEejd5VDlFT2dLWXRhajUyV1h0aUY5RlYwc2o2M0dMNjRvWHdYOVl3dTh3?oc=5",
-          "source": "Google News • Online Hate (India)",
-          "publishedAt": "2026-12-03T07:54:30.000Z",
-          "riskScore": 44,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Texas officials investigate arson attacks on mosques blamed on anti-Muslim hate - Saudi Gazette",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRmExUHhFcXdTcEJwTERhZHQ5V0xjanhOd1dHUmxST2pvVTR3dF9SLXdpdHdKdTZlbXVnUTRfTVh3MFRDell2RVB1MHlYMzU0bkxSQk9YazFYOXhhY2E0bENfRlFBWGFudmI3aC1WemFmUmxIQk56MlNvMVBOUDVDRjJUS0U3RW9ZdEpBNngzVDVoWXNqMWJCNFhEQVppSk9hWU9RQ0licEpySWsteC1XMkhpMGllc05qS3RTSGlwWEs3N2pPQlRn?oc=5",
-          "source": "Google News • Dangerous Criminal Organizations",
-          "publishedAt": "2026-12-03T02:12:00.000Z",
-          "riskScore": 44,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Probe Illinois temple plot as federal hate crime: 105 US lawmakers to FBI director - Dailyhunt",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQOGZkQzB3MGszY3VGWmZoNXp4QzNNaWdZc0wwUWx5a0VmaTV0OERXVG5ISUlfQ3lBNDZtQ042VDM0MzJnVmtXSzNfZlBFUXNmOC1mYTRkV1RnbjhNVjh6MERtaGtqNDU4QTlNNHZVUUEzS0JJM3hiaEN0RnBZTTFxc1pGTkdhTTQ1UVBkYTVsN3BTbGw1Nmg2NFRyb2JNMU1yNDl6bmZGY25JZTFGQXpqdkZHQ2kxb2xEZXNrNzM3TERGT2ZVU1dieFdtT2lHZy1ua1BOYUZSSUluNTdWTWdNM3FFYUROSzJra25qVEtNaktoZ1F4X09wQ1JCYkJLdw?oc=5",
-          "source": "Google News • Online Hate (India)",
-          "publishedAt": "2026-12-03T01:58:28.000Z",
-          "riskScore": 44,
-          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "illegal-goods",
       "label": "Illegal Goods",
-      "totalArticles": 6,
+      "totalArticles": 5,
       "distinctSources": 2,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -33,
-      "reason": "Last 3 days averaged 0.7/day vs 1.0/day before.",
+      "changePercent": -67,
+      "reason": "Last 3 days averaged 0.3/day vs 1.0/day before.",
       "daily": [
-        {
-          "date": "2026-12-03",
-          "count": 1
-        },
         {
           "date": "2026-12-04",
           "count": 0
@@ -1101,6 +983,10 @@
         {
           "date": "2026-12-09",
           "count": 1
+        },
+        {
+          "date": "2026-12-10",
+          "count": 0
         }
       ],
       "topArticles": [
@@ -1143,14 +1029,6 @@
           "publishedAt": "2026-12-05T04:01:13.000Z",
           "riskScore": 40,
           "corroboratedBy": 1
-        },
-        {
-          "title": "Spain Seizes 105 Animal Trophies, Remains In Wildlife Trafficking Probe - TVC News",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMzJWRkRkVVBlUW9ZSVgxR0JSNWhyd09iSFdxZmpqdjdaX0thZXpVNERoQ2hCLTlTV0FFRXFldnFVSGhJUGU4WkhaWFpsdDh3LUZRRDNZaWZGQVhkeVVYY2JPNThVZzNSRzRrTHpqUG9CTzRfOHpyaXJEN2h5QXJfdXVZcTJQT0tHNHNiX0JzYVBiVmJLTHdaM2hR?oc=5",
-          "source": "Google News • Illegal Goods (India)",
-          "publishedAt": "2026-12-03T14:02:00.000Z",
-          "riskScore": 40,
-          "corroboratedBy": 1
         }
       ]
     },
@@ -1164,10 +1042,6 @@
       "changePercent": null,
       "reason": "4 articles in 7 collected days.",
       "daily": [
-        {
-          "date": "2026-12-03",
-          "count": 0
-        },
         {
           "date": "2026-12-04",
           "count": 2
@@ -1190,6 +1064,10 @@
         },
         {
           "date": "2026-12-09",
+          "count": 0
+        },
+        {
+          "date": "2026-12-10",
           "count": 0
         }
       ],
@@ -1231,17 +1109,13 @@
     {
       "theme": "human-trafficking",
       "label": "Human Trafficking",
-      "totalArticles": 4,
+      "totalArticles": 3,
       "distinctSources": 1,
       "highRiskArticles": 0,
       "trend": "Low volume",
       "changePercent": null,
-      "reason": "4 articles in 7 collected days.",
+      "reason": "3 articles in 7 collected days.",
       "daily": [
-        {
-          "date": "2026-12-03",
-          "count": 1
-        },
         {
           "date": "2026-12-04",
           "count": 1
@@ -1265,6 +1139,10 @@
         {
           "date": "2026-12-09",
           "count": 1
+        },
+        {
+          "date": "2026-12-10",
+          "count": 0
         }
       ],
       "topArticles": [
@@ -1291,34 +1169,22 @@
           "publishedAt": "2026-12-04T14:34:52.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
-        },
-        {
-          "title": "Brazil, France announce partnership to combat human trafficking - Agência Brasil",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMTJiV2NRNzkybjdob2lGNVUzTkdBTUV3emxSTWhmYlA2TTl5WDh2dkFta04taHQxeG0tSkZndEJ3WTA5YVlFdUtpOXJDSzdIVkxCVE9pbG1WMGM3Vkp3cU1FRGlFZVdid3pBSGRrYjZhdFZOOGJfR3ZWRlJfc0JpdHpaSUFBV09aTW54U2Jva0NUR0JFa0FXbjhYVkZOd2pPbWlPOHJTeWNSMkpfdi1iSG9KTXBqM2ZyMXBxZE9FRXJmWUVyMXN3?oc=5",
-          "source": "Google News • Human Trafficking (South Asia)",
-          "publishedAt": "2026-12-03T12:53:00.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
         }
       ]
     },
     {
-      "theme": "spam-inauthentic",
-      "label": "Spam & Inauthentic Behavior",
+      "theme": "violent-speech",
+      "label": "Violent Speech",
       "totalArticles": 3,
-      "distinctSources": 1,
+      "distinctSources": 2,
       "highRiskArticles": 0,
       "trend": "Low volume",
       "changePercent": null,
       "reason": "3 articles in 7 collected days.",
       "daily": [
         {
-          "date": "2026-12-03",
-          "count": 2
-        },
-        {
           "date": "2026-12-04",
-          "count": 1
+          "count": 0
         },
         {
           "date": "2026-12-05",
@@ -1326,7 +1192,7 @@
         },
         {
           "date": "2026-12-06",
-          "count": 0
+          "count": 1
         },
         {
           "date": "2026-12-07",
@@ -1334,36 +1200,40 @@
         },
         {
           "date": "2026-12-08",
-          "count": 0
+          "count": 2
         },
         {
           "date": "2026-12-09",
+          "count": 0
+        },
+        {
+          "date": "2026-12-10",
           "count": 0
         }
       ],
       "topArticles": [
         {
-          "title": "Vibe-coding startups look to advertising for growth, but spam risks loom - TechCrunch",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQkxTaUdodEFGRUFuSC1aZW50VVotUTU2cW9iSzJ4c3BsQnFYZ1kyREhoS0N5eWlRNHExU1hLQW9Qbl9jYTNwMzNKNGNJVUFMVFZsZ3BBTVBidDF1NGtkRXlKZnpVYVlYYkI4b25KWWNhWVN4WFF3cmpBYUNINEhfeElHX2ZrMFJucG8xaENvejlKQ0VMY1RBMTNNVlFHT2hWMWdsYm5tV3BpQQ?oc=5",
-          "source": "Google News • Fraud and Impersonation",
-          "publishedAt": "2026-12-03T22:22:38.000Z",
-          "riskScore": 36,
+          "title": "'STOP THREATENING': Canada's Poilievre Roars At Trump In Washington, Gives POTUS Reality Check - The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNclhLQjZxaTlBdWx6Mmd5X2Z4QkdQZkJneC1VNkRSOEJseTUwRlVsSC1zeXZFdHBIeXRORUxmRkZ0U1Rqd0QyOEZoaFRPSWtFZEx4cS1CUmF5WmN0VS0wckZRTFJ0Zllvd0FzbXZhc2ZlVXBVcWI3ZGR6ZktGSHB2S3gyWEFIazFzN3VaVnltOXMwVnR5ZGd1ejRkUWNnS2k1S1hZXzRyMUJlQ21FbFEzcVFibnRaQnB2SFN3VG1lZUVMMUo4QTFheFlTWm5qSjBTZ0c5MHBySXhwWWFlaGt5T3FNdGRmd2p6cU9wRlo4Z09uWUJ6TE93OGJpM29aZjR2QVhTNtIBhAJBVV95cUxNclhLQjZxaTlBdWx6Mmd5X2Z4QkdQZkJneC1VNkRSOEJseTUwRlVsSC1zeXZFdHBIeXRORUxmRkZ0U1Rqd0QyOEZoaFRPSWtFZEx4cS1CUmF5WmN0VS0wckZRTFJ0Zllvd0FzbXZhc2ZlVXBVcWI3ZGR6ZktGSHB2S3gyWEFIazFzN3VaVnltOXMwVnR5ZGd1ejRkUWNnS2k1S1hZXzRyMUJlQ21FbFEzcVFibnRaQnB2SFN3VG1lZUVMMUo4QTFheFlTWm5qSjBTZ0c5MHBySXhwWWFlaGt5T3FNdGRmd2p6cU9wRlo4Z09uWUJ6TE93OGJpM29aZjR2QVhTNg?oc=5",
+          "source": "Google News • Fact Check (India)",
+          "publishedAt": "2026-12-05T22:06:02.000Z",
+          "riskScore": 48,
           "corroboratedBy": 1
         },
         {
-          "title": "Isetan Singapore says it doesn’t operate online stores, reminds public to be wary of fake accounts - Yahoo News Singapore",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3VkVfTUp3MUJRV3pqbzRxS3ZPalBrcjQ1azR2eXZrYXBwQjBGa0lIQWwyU3FELUJESE9JcmxfX21CS2tOVDJuV2toeGF2Rk9GMDlZTzJLdUszMjBEcmIxOU1SV0lKSlJnZkRSRFZqYmpTLW5zVHhRaG93?oc=5",
-          "source": "Google News • Fraud and Impersonation",
-          "publishedAt": "2026-12-03T01:15:00.000Z",
-          "riskScore": 36,
+          "title": "Police Arrest Human Rights Activist Apey Tarami Over Alleged Incitement in Papua Unrest - Jakarta Globe",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZmtJeEFxTjFTc3VIMXBwcGNTa2h2ZkR1VnAxMkswZUxxbmJfZy1EWjRsSzN2V2dYdy0xVV9DSUFteXZFRThzbzl5S3I3ay1VZUFsVlc0TVZTdFc2NDFGR0JBalIyaFNRZ0tzQnlCZ3ZnOU9iVXRFd1M3elFxN3FpYmdyMW5ESS1iNzNVM0VsMnlRLUlneVRCYy1vdVNxbVpaOUYwVWF3MUJmeW5fWTBUc3dpTWdxS0U?oc=5",
+          "source": "Google News • Violence and Violent Crime",
+          "publishedAt": "2026-12-08T11:27:00.000Z",
+          "riskScore": 44,
           "corroboratedBy": 1
         },
         {
-          "title": "Isetan Singapore says it doesn’t operate online stores, reminds public to be wary of fake accounts - The Straits Times",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdGZQZEE2bTNYalRmWElTamNESzIwRjk0anFVRDh5YmNsZjFTbExPNXhkNFo2R2JwUzNYWXpZeEUwel9RZjVIRE9GX2wxZnVId1ZfLVpzX1A5ODB1X3NEWVVVM0tiN2FENmlLMElVYzBDbm9oeFRwQzdiNXVDclNaam44VU1GNGFNNjhjS3o3YmpYZTZPdWRHWF83dzZmRE9ZSzFFM2NjR0RtRXYySnNnX1hRLUZpVXY3YXNQb3daazhfMXJ4Znc2Xzd6OUFlWC16cUxhUlhCc2tPaHp3MVRrZWpjTVBkYy1fUmpRVg?oc=5",
-          "source": "Google News • Fraud and Impersonation",
-          "publishedAt": "2026-12-03T01:15:00.000Z",
-          "riskScore": 36,
+          "title": "Man Under House Arrest Over Eisenkot Incitement Post - JFeed",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSTkxZ29rQ1E0WUp4bzNvOHk4eHJtSW9lci1VTXVVZUo3bEs1c0REbDdla01TbG5SNjVfaV95LXY3TnRZakxOdjhZU05wM0dodWkxb3B0ZFMxdzV1dkdZaW0tbXJabW9WNjdzRTFMcjlsSExkV3M5Tmd6YkdNTVVDcy01VGVDbkdnT3E0U2Jfcw?oc=5",
+          "source": "Google News • Violence and Violent Crime",
+          "publishedAt": "2026-12-08T09:19:00.000Z",
+          "riskScore": 44,
           "corroboratedBy": 1
         }
       ]
@@ -1379,10 +1249,6 @@
       "reason": "1 article in 7 collected days.",
       "daily": [
         {
-          "date": "2026-12-03",
-          "count": 0
-        },
-        {
           "date": "2026-12-04",
           "count": 1
         },
@@ -1404,6 +1270,10 @@
         },
         {
           "date": "2026-12-09",
+          "count": 0
+        },
+        {
+          "date": "2026-12-10",
           "count": 0
         }
       ],
@@ -1429,10 +1299,6 @@
       "reason": "1 article in 7 collected days.",
       "daily": [
         {
-          "date": "2026-12-03",
-          "count": 0
-        },
-        {
           "date": "2026-12-04",
           "count": 0
         },
@@ -1454,6 +1320,10 @@
         },
         {
           "date": "2026-12-09",
+          "count": 0
+        },
+        {
+          "date": "2026-12-10",
           "count": 0
         }
       ],
@@ -1479,10 +1349,6 @@
       "reason": "1 article in 7 collected days.",
       "daily": [
         {
-          "date": "2026-12-03",
-          "count": 0
-        },
-        {
           "date": "2026-12-04",
           "count": 0
         },
@@ -1505,6 +1371,10 @@
         {
           "date": "2026-12-09",
           "count": 0
+        },
+        {
+          "date": "2026-12-10",
+          "count": 0
         }
       ],
       "topArticles": [
@@ -1514,6 +1384,56 @@
           "source": "Google News • Child Abuse and Nudity Safety",
           "publishedAt": "2026-12-06T08:26:00.000Z",
           "riskScore": 52,
+          "corroboratedBy": 1
+        }
+      ]
+    },
+    {
+      "theme": "spam-inauthentic",
+      "label": "Spam & Inauthentic Behavior",
+      "totalArticles": 1,
+      "distinctSources": 1,
+      "highRiskArticles": 0,
+      "trend": "Low volume",
+      "changePercent": null,
+      "reason": "1 article in 7 collected days.",
+      "daily": [
+        {
+          "date": "2026-12-04",
+          "count": 1
+        },
+        {
+          "date": "2026-12-05",
+          "count": 0
+        },
+        {
+          "date": "2026-12-06",
+          "count": 0
+        },
+        {
+          "date": "2026-12-07",
+          "count": 0
+        },
+        {
+          "date": "2026-12-08",
+          "count": 0
+        },
+        {
+          "date": "2026-12-09",
+          "count": 0
+        },
+        {
+          "date": "2026-12-10",
+          "count": 0
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "Vibe-coding startups look to advertising for growth, but spam risks loom - TechCrunch",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQkxTaUdodEFGRUFuSC1aZW50VVotUTU2cW9iSzJ4c3BsQnFYZ1kyREhoS0N5eWlRNHExU1hLQW9Qbl9jYTNwMzNKNGNJVUFMVFZsZ3BBTVBidDF1NGtkRXlKZnpVYVlYYkI4b25KWWNhWVN4WFF3cmpBYUNINEhfeElHX2ZrMFJucG8xaENvejlKQ0VMY1RBMTNNVlFHT2hWMWdsYm5tV3BpQQ?oc=5",
+          "source": "Google News • Fraud and Impersonation",
+          "publishedAt": "2026-12-03T22:22:38.000Z",
+          "riskScore": 36,
           "corroboratedBy": 1
         }
       ]
