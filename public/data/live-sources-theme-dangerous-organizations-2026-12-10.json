@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T03:25:50.096Z",
+  "generatedAt": "2026-12-10T23:16:01.096Z",
   "snapshot": true,
   "date": "2026-12-10",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 2
   },
-  "message": "No verified news was found for 2026-12-10 on dangerous-organizations.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
-      "status": "online",
-      "itemCount": 76
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -65,14 +65,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 60
+      "itemCount": 67
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -86,7 +86,7 @@
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 75
     },
     {
       "label": "Google News • Illegal Goods (India)",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -113,15 +113,15 @@
       "label": "Google News • Dangerous Criminal Organizations",
       "theme": "dangerous-organizations",
       "type": "News",
-      "status": "online",
-      "itemCount": 75
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 77
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -180,5 +180,36 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "\"Our decisive blows against drug cartels continue\": Amit Shah as NCB busts 5 international drug networks; 16 arrested, over 41 lakh tablets seized - https://www.indiagazette.com/",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPZGJKZHlrbGEzbEhuRnJUQWU3R1VTTGExSFZQdEdJVGV4dHUweGpvVEk0TW9vaTdBQ0hKNVlqeS1LNkQtLXZkblIzTlBQYklodHdsZl9EeTNHUzNnd3ZMWVJKMzBmalJNUzJKQmNyY1lFdWNCY0g3Y2dSbE1BOTNBSE9MMTllN1FtVkhzeHhjRDZwMUtJNGpCOW9PMV9ncmYzcjNfSGh1b1F0RzQ3YUluU3QwMHlvRHR0LTBKYnNGRXVZZmF4d3Y4Q0NXZnlRT3N1TlVYMWU4R1BEamY0RUx1MjZEdmhxd1F2dk81Y2ozS1lQS1VjZExZeEkxY1pRWFl0SFJwbl94cDVSTGE1VUpPQ3lpWQ?oc=5",
+      "snippet": "\"Our decisive blows against drug cartels continue\": Amit Shah as NCB busts 5 international drug networks; 16 arrested, over 41 lakh tablets seized https://www.indiagazette.com/",
+      "publishedAt": "2026-12-10T13:57:00.000Z",
+      "source": "Google News • Illegal Goods (India)",
+      "theme": "dangerous-organizations",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "illegal-goods",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "'Like Her, Hate Her But Cannot Ignore Anupama': Rajan Shahi Thanks Rupali Ganguly After Viral GenZ Slang Scene - India Forums",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZnBmTEpBOWlvWG9JcVVYMkQ4QW4zSnV3MmRnVGY4NDAyWEhiTlBEMU5UYmlmRDJEZkNydkZCMXgwb1MyQjIwQ2piUWtfcWZVS2VBQ2hfRGtzS09malZ6dmVyMFg3NHlxcUJCSDZDT3NzazhJc1hrbTd2OG9nYk9TT2JxV0ZGanBaSkZfQU5EblotSVFEdlYtczgxaDlTMkNocmJMVVVxN0dzbTZDaXhYLWQ1c2l0cjg1UnoyUFFwMVBiQnVXNmZmN0RwQ1p5aFpBa1FObEFGeFJSSlE?oc=5",
+      "snippet": "'Like Her, Hate Her But Cannot Ignore Anupama': Rajan Shahi Thanks Rupali Ganguly After Viral GenZ Slang Scene India Forums",
+      "publishedAt": "2026-12-10T12:51:00.000Z",
+      "source": "Google News • Online Hate (India)",
+      "theme": "dangerous-organizations",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violent-speech",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

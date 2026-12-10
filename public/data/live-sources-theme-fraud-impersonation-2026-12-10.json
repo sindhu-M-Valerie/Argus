@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T03:25:50.096Z",
+  "generatedAt": "2026-12-10T23:16:01.096Z",
   "snapshot": true,
   "date": "2026-12-10",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 3
+    "total": 9
   },
   "message": null,
   "sourceStatus": [
@@ -15,8 +15,8 @@
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
-      "status": "online",
-      "itemCount": 76
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -65,14 +65,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 60
+      "itemCount": 67
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -86,7 +86,7 @@
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 75
     },
     {
       "label": "Google News • Illegal Goods (India)",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -113,15 +113,15 @@
       "label": "Google News • Dangerous Criminal Organizations",
       "theme": "dangerous-organizations",
       "type": "News",
-      "status": "online",
-      "itemCount": 75
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 77
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -193,6 +193,96 @@
       "feedTheme": "fraud-impersonation",
       "riskScore": 60,
       "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Mum says scammers tried to lure autistic son abroad - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aU1Y4ekRuTV84UjduS2xVU2pDamRBbkNhLVBvMjVBWW9ua2Ffc2xTVmwwN2hSZlNEWl92NEhaNFc2VE5yU2IxWVRlMUJXNHNyX1FuTEVFQkRibG8?oc=5",
+      "snippet": "Mum says scammers tried to lure autistic son abroad BBC",
+      "publishedAt": "2026-12-10T06:17:25.000Z",
+      "source": "Google News • Online Exploitation (India)",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 52,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Opinion: Why even financially literate people fall for investment scams - The Edge Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KTVVGbU84YWJSRm5MSUp6LXBCYTBSa2FGbTN2RzA1MlFnbS1kNEI3VzNEQXpndl9vZFRQektQQUtMcVBwZWdjM1JGaURLeDNP?oc=5",
+      "snippet": "Opinion: Why even financially literate people fall for investment scams The Edge Malaysia",
+      "publishedAt": "2026-12-10T12:22:01.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Govt weighs fraud liability for telcos, platforms - MediaNama",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVlYzWWNoM1ZoWkpkQkxRMjN3R0xid3pCRGNVTE10TXdBZmtHZkU1Umk1WTdxUHRtVDh5LXdhNEwwdUl4N1JuYy1IMlI2OVJJRnRUNEg2Um9BRi1VSTR1Q0xVMlIteWNWUU1yX3NXRUpFaXVLTzUyTjZ5YXF6bE1MN0VFZWMzdkRqamM3WndDaUxRQUE1aEVoM0xoWQ?oc=5",
+      "snippet": "Govt weighs fraud liability for telcos, platforms MediaNama",
+      "publishedAt": "2026-12-10T11:53:45.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "LinkedIn Study Flags Growing Job Scams; 5 Red Flags Every Job Seeker Should Watch Out For - News Mobile",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRDNWT0wzaU4xTkY0M1dYV3JIak05anN2elZ3RmZFZEl4OXZQTS1rcndyTkgxenp5M002RDZOUEpFSXVaMWt1RC11Q0NVQWhDd3k3M1NDSHpoYWdUT2VLX2x0NW8zVTZIQTFxUGppeFpieFZyT3ZmX3ZpVmw1RjFzWDRVYmhjVUNROWNqMXRoZ1lELTRaaV9ieVVVSTVzRUVtb213bUNIcEFRWVFzU2tUNXNjWnpZUjExallyR2VBY3lxd2V6XzlRNGZR?oc=5",
+      "snippet": "LinkedIn Study Flags Growing Job Scams; 5 Red Flags Every Job Seeker Should Watch Out For News Mobile",
+      "publishedAt": "2026-12-10T08:36:03.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Hargreaves Lansdown Hack: Regulators Step In as Clients Face Scam Risk - Around Prague",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRzJhOUFSU3JxbGZ1cEcta0ZVNXlINm9udHhwZG9fMW44Q19adm1hWWx2VkJmUlh6OTdQU2tNQTlXdVNEV0ZmWnoxeHhlbm9oMjA3eWdyUGM4OHN6ZkNCbFpYWXRfdHBhNkRET1dFV3FMazMwWmNyY1E3X0NLY2x0bm1wNG1PbEFaRnlHVG12RXU1TzUzUXVSa2lCaVlQbTNxckJkTzVRRkNnWHVTaUE?oc=5",
+      "snippet": "Hargreaves Lansdown Hack: Regulators Step In as Clients Face Scam Risk Around Prague",
+      "publishedAt": "2026-12-10T07:56:53.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "UAE Business: AI-enabled fraud, third-party attacks growing worldwide: report - Gulf Daily News (Bahrain)",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdzlRMk8wM1F3R19ONVpyczZWN2cyWEVwSTlEQnQ4YWR4SElRTGJQejhKNWI4RUttRWhGRWpjNVEweUw2M3FsTHdPNHBWT0R1T045bEJVcy1wakJCZDlHUEJ4aUNuMUFTMG00bDJmdmJYdGxDR080VHRFbVRJU3p3cVpXb2tQdGN6dFE4bFdDUk45ZEIwd1JtWXBxbmViT0hpTnB4ODZ2WQ?oc=5",
+      "snippet": "UAE Business: AI-enabled fraud, third-party attacks growing worldwide: report Gulf Daily News (Bahrain)",
+      "publishedAt": "2026-12-10T07:07:40.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
     },

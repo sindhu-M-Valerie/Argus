@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T03:25:50.096Z",
+  "generatedAt": "2026-12-10T23:16:01.096Z",
   "snapshot": true,
   "date": "2026-12-10",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 2
   },
-  "message": "No verified news was found for 2026-12-10 on violence.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
-      "status": "online",
-      "itemCount": 76
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -65,14 +65,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 60
+      "itemCount": 67
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -86,7 +86,7 @@
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 75
     },
     {
       "label": "Google News • Illegal Goods (India)",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -113,15 +113,15 @@
       "label": "Google News • Dangerous Criminal Organizations",
       "theme": "dangerous-organizations",
       "type": "News",
-      "status": "online",
-      "itemCount": 75
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 77
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -180,5 +180,36 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "583 cases of online gender-based violence recorded across five platforms – GJA Vice President - MyJoyOnline",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTndsQTBLcE1Obko2b3ZnRmEzQmI1SUdRdF9XUDUycW8ycV9rbzU0emhocTQybWVDM1ozWU1PZmlJYjVuT3JCTUpiMnUwSDhKRUlVU2FIZUlpMkd5NmhEZVdEYzVqT0tTbGo4cllUT25jcjVLVGJkeHBHRzkwY3J3a3FVakFnRzNQZ3F5ZktOVFlsQmtBQnRMUUxjUWNKTFFnZHo3aV9YZjVlV2hfU1ltTkxnVjdwWWRaZTE5Zg?oc=5",
+      "snippet": "583 cases of online gender-based violence recorded across five platforms – GJA Vice President MyJoyOnline",
+      "publishedAt": "2026-12-10T17:04:48.000Z",
+      "source": "Google News • Harassment and Bullying",
+      "theme": "violence",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "harassment-bullying",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Ending Violence Against Women and Girls - New Politics",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nUTROVWV6TmctQU5oMlVvWDRzR2NrOWdBZ2ZYUDdpRnE0ekpwa0p5cjVxeG4xa0FZX011aEt0eFdYX0lROUt5QmwySmRtV2VqYlQzXy1sVzZsd21ac1pwWFBTeEtiaWdlMjQw?oc=5",
+      "snippet": "Ending Violence Against Women and Girls New Politics",
+      "publishedAt": "2026-12-10T06:20:22.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "violence",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
