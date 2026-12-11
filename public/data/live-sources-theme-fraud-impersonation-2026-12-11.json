@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:16:01.096Z",
+  "generatedAt": "2026-12-11T15:30:45.852Z",
   "snapshot": true,
   "date": "2026-12-11",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 2
+    "total": 16
   },
   "message": null,
   "sourceStatus": [
@@ -15,8 +15,8 @@
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 79
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 63
+      "itemCount": 64
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 78
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -113,15 +113,15 @@
       "label": "Google News • Dangerous Criminal Organizations",
       "theme": "dangerous-organizations",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 75
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -149,7 +149,7 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Fraud and Impersonation",
@@ -182,10 +182,145 @@
   ],
   "data": [
     {
-      "title": "US coordinates efforts of 13 countries against online fraud in Southeast Asia — The National - UA.NEWS",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeDBzT3F0WWZteTRhaHRtVm1vQl9aUTNITThfa29VcmNwSG9SMUJhcXlkbEJYME53NTNUOTJfdldPMDM4a2lvWVR5YUZ0UVk5dmd3Uktfd3U5R0tLUTdHZGtMVjl2TVFYZ1gxaGFkcHF3djNKT0dsaGlLSEhhcVFKU21RSHphSjRLc1VxSnZScmhjQVo0NTdRbEd0bFM3a2xQMDNiQTZXOXlJSXVhVFZFOVhtOTEwdkdPblhFWVRiUkExZi1WRVBRZ2JNTjlmUQ?oc=5",
-      "snippet": "US coordinates efforts of 13 countries against online fraud in Southeast Asia — The National UA.NEWS",
-      "publishedAt": "2026-12-10T19:32:41.000Z",
+      "title": "Scammers impersonating The Warehouse founder Sir Stephen Tindall - RNZ",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV1REYXlQZjJNTzRIeU9tODZZd0E1Y05KUGlIWlJGSXY3bEoxcnhST2FPQ1gySVVpRXdxV3hvWElkMXNNTUhEd0hnbzlGc1g5VHdrclIzOERFYlV0TW9OVkNnNHlTVkl3NjN3SnJJQUU2LWlCZXFCZHloSW9ZUldQNWlmNHhhdWNKdGFiZU1MU1lWZXpCNlhoTW0tTWR3MkRkb3RIMFJOOGdaa0w5?oc=5",
+      "snippet": "Scammers impersonating The Warehouse founder Sir Stephen Tindall RNZ",
+      "publishedAt": "2026-12-11T01:46:48.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Google Warns Of Five Emerging Online Scam Trends As Fraudsters Turn To AI Ahead Of 2027 - News Mobile",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdXlQb3pFMlBtTDNnSVdKVDZVN21qa1JqNndTVFpqdFBPV01SQmV1MU9uNjhCc0xIcjZlQ3B0dnUxVXZidnJmeXRCdE16NUxqdWpGSzJxTnN6TzF1aGpuSWJzaDlJWk5VaGR0N0owd1dQTVdoUDQ0NWhIXzNkN251cldsZkN2dWNkT2ZqZEFDV210NDA3djNXdzFkRHRILWtPTzV3Mmp4ZzZud05scV8yZVRmcnFqaDdlbnpTQ0FBcWcyOVphREdBZA?oc=5",
+      "snippet": "Google Warns Of Five Emerging Online Scam Trends As Fraudsters Turn To AI Ahead Of 2027 News Mobile",
+      "publishedAt": "2026-12-11T11:38:03.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 52,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Meta leaving users to fend for themselves against identity fraud and scam ads, Which? claims - Tech Digest",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaHdLRGg0STRLbWpIVDNJcUd6c2NDdldJN2Z3YnBWdHdIQ3FtQlB0UmJvZThZNi1EU3UyNmxvay1uN2Z0NWxyUVV3VXZ1bVQtVWctZ2N5dldnTG45ejlKbzFDSUxSV0VjeUJ5UnhCRklJcWJpY0lya0pqSWQ1VEFXSGpKbTB4Tm80bUh3dFh6dHNDdnJfOWJ0djF3T0ZVenhZdGdMNkJ6S2l4eEFqWFVsMGV0WkhwYTBqUzBIVEdqT21zaG9yTkFfZg?oc=5",
+      "snippet": "Meta leaving users to fend for themselves against identity fraud and scam ads, Which? claims Tech Digest",
+      "publishedAt": "2026-12-11T00:00:54.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 52,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Majority or 84% of Filipino adults said they encountered a scam in the last 12 months, with losses to fraudulent activities estimated at P121.8 billion, according to the Global Anti-Scam Alliance’s (GASA) State of Scams in the Philippines 2026 report. Read more: https://www.gmanetwork.com/news/money/economy/1012236/84-of-pinoys-encountered-a-scam-in-last-12-months-p121-billion-losses-report/story/ - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTmx1bi0wQnhtYUhGLXZTMXp0Z0RLVGNvU2pBQUJFOUNYYzh2Z20tRkFjU0prU2VjU2FmZFlBQ2Y5eE40TXhPUHVnY3VKdllBQ1VGelV2NGR3R2YwZVluVG1pZHNOVUU4WnBmSmpNUVJ6UHU4VGo1OG85Wi1RYVg0NVpPNVFQNFRvTGxqRXUxeHg2ZGxsVzVlLWY2eEd6dTlmLTl6YUhhQWFYMW91WmcybzA1ZmlMbXlRTlBjN21XS3BzczdHa0F0MGcyX3pqLTF5QzFoeQ?oc=5",
+      "snippet": "Majority or 84% of Filipino adults said they encountered a scam in the last 12 months, with losses to fraudulent activities estimated at P121.8 billion, according to the Global Anti-Scam Alliance’s (GASA) State of Scams in the Philippines 2026 report. Read more: https://www.gmanetwork.com/news/money/economy/1012236/84-of-pinoys-encountered-a-scam-in-last-12-months-p121-billion-losses-report/story/ Facebook",
+      "publishedAt": "2026-12-10T21:23:48.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 52,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "NJ Resident Hands Over $80,000 In Fake FDIC Scam: What To Know - Patch",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdGtRM2dYaHNOODVCRjNWOGxjeWJiRThULXk5MWlUMjktay1wNjhHY0hzTjllSUM1OGJUeWhILU4xeW1tdkRua28xQWpUYlNDcmQ0SFV4dGt5Z29idk0zX2o2aGNjcnpHUHN5emd1YWItUnhvaWlvU0dWRk5DT0kxZzZnR2NEaVVDbElGSkdUYlcyQ0RyV3ZvWNIBsgFBVV95cUxNS1N1YUdSM21QVWVYTjB4ZnNqVnVMTjBLaGVpNEMxZXJucXRFNllFbVJ1T05mTkxnV1czeVBzdEZpeVBUVGJqQkJxQjZJMzBfT3ZQcGNraGhIUWI5RlpYWVh4S21sb2tBSS02N0dPNE9ENjhyR0FpdVdYS0FsWmR0NG9ZMUtIS1o3WXFpNHdhbTZZcVNUU1BRRUJTbDBpbFB4TG05ZDdNTXNzeWlka1d2c2VR?oc=5",
+      "snippet": "NJ Resident Hands Over $80,000 In Fake FDIC Scam: What To Know Patch",
+      "publishedAt": "2026-12-11T14:26:18.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "How to spot online shopping scams during the festive season - IOL",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSk9DYm1hZUdrMGRPRHJpMjQtUDByX0x0d0tMTFJ2aUlCRExud0tqYWZFbDgtVHkxdUlEVkJPWkEycG9MMlJ5R0s5Wko2UHFuVTRhczVOemV5RW16aVFmU1oxbkhWT3lwNTJVZ255S3dPOTE0NEhnMzhEQWh6TDhlYUg5WDVJdnprRVUyUGs2ZENCX2hNSzJjaHY0VXdVWVpzRWFNMU00ckc1Z2M?oc=5",
+      "snippet": "How to spot online shopping scams during the festive season IOL",
+      "publishedAt": "2026-12-11T11:09:21.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "eGift card scams: How cybercriminals exploit the holiday season (and how to stop them) - Barracuda Blog",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6VzZmQVl3RXZDWGM0ZEdOdlI3cnFGYmVjWXN6Q1dodW9qT2J5ZVgzY0owN0tyeWpuT3RBckRrS1dXMW1NLWoyejR3Ul9pYnhDWHVVRXlUYzZuZ0tTZjJ4ZjUzaktSODctWFlWOXlsUXpLZw?oc=5",
+      "snippet": "eGift card scams: How cybercriminals exploit the holiday season (and how to stop them) Barracuda Blog",
+      "publishedAt": "2026-12-11T09:03:48.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Do YOU live in a scam hotspot? Check our interactive map to see how every area compares - This is Money",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPaEwxdVBGd1VVNnFsYko4NmRldWYzTXh5aDhleU1sSkJtRjJEdUQ2NDl2NHh2QVV1bUZfNmdDaGNibnQwVTFVeUN3WUVVdFRiZXg4T3h3Vi1kbDJlSXl5OTFxYXpTdjEtcWtxb250VGxPcGFWUFdwNm0wUkF0ZzFWR2dEV3lCYTdTTkdSWG5QbXhMc0NoWFozTFBxdk9LMjA4d1owNVRUUWtLWEFpRGZuZVV6QzRrMlNXbnNZMmViajlzMEN0cWhzZ2szWjJaR2ZxN3VyaW0wTVNiamk2WDl1aTBZMTNQTFhpQzNtc1A1UFMwLW5qanBsVEpYclhpMjA?oc=5",
+      "snippet": "Do YOU live in a scam hotspot? Check our interactive map to see how every area compares This is Money",
+      "publishedAt": "2026-12-11T08:08:50.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Chennai Police Warn Businesses Against Rs 17.57 Crore ‘Boss Scam’ - News Mobile",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGI3akdGWlZDNW1VTDdERTN6ZGswTVRIakNDWnFXRElRa09yTV9MTVNiWHBGTEM5Z0IyaVJ1YlNreS1zNE1JMVRaaXJ4MVhqT242SlNYaHU1SnBHaTZFejRqRU12QWEteFRwa0RxZXRwODVkSmNvbG1BLVh5cGpleWhycXdlNXhqcEdvTzY3aUtaVmVpa2FLSjB0bzJVcVZaeWMxajBSbnI?oc=5",
+      "snippet": "Chennai Police Warn Businesses Against Rs 17.57 Crore ‘Boss Scam’ News Mobile",
+      "publishedAt": "2026-12-11T07:08:56.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Asian scam centres stole $18.2 billion from Americans - Dailyhunt",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORXJlX3BjX01VcmtRV3NhVWlaTkZZd0pjYWZZLTAtT1RhcllfME5XVDQyY0JZRzg1TnlKMlZGNU5wRGxWcUJ3VnhtYXA5LXAzOFpEWXBTcS1VR2tkWDIwTmg0ZkVZQkNpT1dEUkE5ak1VX1F5QWdYSzA2ZlZ3Q3VNTHdsWlpkQnh0cXBlRV9qVlljWnQzN0h0ZUcyZjRRalRwWjNqOGM0UE9vX3pkMmdzdjc4RnlIVXFuN0xxbGpwTHlWc2VTVUN1TnUteko5dWJkdi13?oc=5",
+      "snippet": "Asian scam centres stole $18.2 billion from Americans Dailyhunt",
+      "publishedAt": "2026-12-11T06:59:53.000Z",
       "source": "Google News • Human Trafficking (South Asia)",
       "theme": "fraud-impersonation",
       "type": "News",
@@ -197,10 +332,85 @@
       "corroboratedBy": 1
     },
     {
-      "title": "US tries to dismantle South-East Asian scam networks as Americans lose $18.2bn - www.thenationalnews.com",
+      "title": "Asian scam centres stole $18.2 billion from Americans - ANI News",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOUVSejVwbTBkV09NaU9nbkFDd1MyUWk1MGoybGtGWjNUOUJGU3FXRjRNVWNqMzBJZXVvTkxpWmxBb2hqSlNXamhmdHVmUzZXSXJoSHN0bld5NjNIeUJzSndMTGZ5eWpwM0d0ZFpObFhlZHlDVzJLVm5OeXVMaXRYMEhBV0M5VkR5dF81TFhQQ29KU0Zka2lJVm5MUTJ4blZHdHdTRmN3?oc=5",
+      "snippet": "Asian scam centres stole $18.2 billion from Americans ANI News",
+      "publishedAt": "2026-12-11T06:52:00.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "US State Department Says Southeast Asian Scam Networks Stole $18.2 Billion From Americans in 2025 - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZV9Qd0R3b2hYSy13SUNTVUVlVUVzWG9xV2JQSVo3WThiYU16ZU5NUHRaMWYtNWdRdzFNVElQX3N1a3NLWFRaSktHb3RtSWctOVN1YnhPbWV2YjhXUTVVNG0zc2JCT2hpbjNoUzFXZlFDMVJJek5feWV0ZUpzVjh6Vzh1bExiNFlZaE1xWTk4QWs?oc=5",
+      "snippet": "US State Department Says Southeast Asian Scam Networks Stole $18.2 Billion From Americans in 2025 Wisevoter",
+      "publishedAt": "2026-12-11T06:15:00.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "PC expert Hieu talks about how Viettel Tammi helps users identify and prevent identity fraud. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMU1kcHlmLTBWYVphRk9teXc4LXo5OWVobk14VnVqaUZYX1RManNXVnNVZjBiU1VYREtQazRjNWU0TUVNcjJDXzBsbElXS1FVS2V5bFE1V2ZXSkhRenhjUFVvekcyYTFxaU5EY2FjUWZyeFpkZV91TmZRRXhLV1l3WWlQVlJkempsemlVTGFtSGZMU3lHeTBoYm54ZW5Pc1UzM0ZvZ2xiQVV6WW9tdHpwTTdCTy1fcVhsNkJISjRRazZtYkE?oc=5",
+      "snippet": "PC expert Hieu talks about how Viettel Tammi helps users identify and prevent identity fraud. Vietnam.vn",
+      "publishedAt": "2026-12-11T04:36:26.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Asian scam centres stole $18.2 billion from Americans - Social News XYZ",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPenQ5TGJYZmRoWmhfejRUNk5uVkduN1dxM0lfV3YxSkJTS01YWEFFN2pfaFUtZmV2TTVjZ1BXM25ET3BFQkdHQ3RmblZYV19PdUk5VXdrTF8tMDhudTA2QUVuX19pZmpRS2NENHZtVlJVYVdTUjdTTVdzZWRobnYwbEtOWEZMTHN5X0NjRFV1REYwSFF5UF9rS2xYUjBvcTlya2RSb1BtQ2FVdUJKWVB4eFNrakhWSGNSY0czc25IMGUzRWtVaWViZzU5MmNYYUZxRnFORkZXNjMtdkoySVVMdGNvTTdaMFhHX3hvUF9KSlhhZDhTYTM0Zl94a3cxMFdsb05kbmNjNzhIS1Q0TEo1dlFaWUFKUdIBlgJBVV95cUxPenQ5TGJYZmRoWmhfejRUNk5uVkduN1dxM0lfV3YxSkJTS01YWEFFN2pfaFUtZmV2TTVjZ1BXM25ET3BFQkdHQ3RmblZYV19PdUk5VXdrTF8tMDhudTA2QUVuX19pZmpRS2NENHZtVlJVYVdTUjdTTVdzZWRobnYwbEtOWEZMTHN5X0NjRFV1REYwSFF5UF9rS2xYUjBvcTlya2RSb1BtQ2FVdUJKWVB4eFNrakhWSGNSY0czc25IMGUzRWtVaWViZzU5MmNYYUZxRnFORkZXNjMtdkoySVVMdGNvTTdaMFhHX3hvUF9KSlhhZDhTYTM0Zl94a3cxMFdsb05kbmNjNzhIS1Q0TEo1dlFaWUFKUQ?oc=5",
+      "snippet": "Asian scam centres stole $18.2 billion from Americans Social News XYZ",
+      "publishedAt": "2026-12-11T04:19:36.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "US tries to dismantle South-East Asian scam networks as Americans lose $18.2bn - The National",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PY2hsaXFuSDFWWEYxa3lxUDVsbkRrdGRrcmluMDZLNzk5bGFQWWZidWlzOE1GT1A0Zl93UTJEeTBNdnVSRXBoQ25ONno1S2Nzc1ZYa012bjJsUy0tdEpKVGM0bVhRZGpsM0hTalNrbUFVM1l1MjRwSk5zbmo?oc=5",
-      "snippet": "US tries to dismantle South-East Asian scam networks as Americans lose $18.2bn www.thenationalnews.com",
-      "publishedAt": "2026-12-10T18:55:38.000Z",
+      "snippet": "US tries to dismantle South-East Asian scam networks as Americans lose $18.2bn The National",
+      "publishedAt": "2026-12-11T03:04:56.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "US coordinates efforts of 13 countries against online fraud in Southeast Asia — The National - UA.NEWS",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeDBzT3F0WWZteTRhaHRtVm1vQl9aUTNITThfa29VcmNwSG9SMUJhcXlkbEJYME53NTNUOTJfdldPMDM4a2lvWVR5YUZ0UVk5dmd3Uktfd3U5R0tLUTdHZGtMVjl2TVFYZ1gxaGFkcHF3djNKT0dsaGlLSEhhcVFKU21RSHphSjRLc1VxSnZScmhjQVo0NTdRbEd0bFM3a2xQMDNiQTZXOXlJSXVhVFZFOVhtOTEwdkdPblhFWVRiUkExZi1WRVBRZ2JNTjlmUQ?oc=5",
+      "snippet": "US coordinates efforts of 13 countries against online fraud in Southeast Asia — The National UA.NEWS",
+      "publishedAt": "2026-12-10T19:32:41.000Z",
       "source": "Google News • Human Trafficking (South Asia)",
       "theme": "fraud-impersonation",
       "type": "News",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:16:01.096Z",
+  "generatedAt": "2026-12-11T15:30:45.852Z",
   "snapshot": true,
   "date": "2026-12-10",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 11
+    "total": 14
   },
   "message": null,
   "sourceStatus": [
@@ -15,8 +15,8 @@
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 79
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 63
+      "itemCount": 64
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 78
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -113,15 +113,15 @@
       "label": "Google News • Dangerous Criminal Organizations",
       "theme": "dangerous-organizations",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 75
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -149,7 +149,7 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Fraud and Impersonation",
@@ -182,6 +182,21 @@
   ],
   "data": [
     {
+      "title": "Intermediaries can now flag online child sexual abuse material through Sahyog portal, Centre tells SC - BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdnlnWXgxUXJYdHcxSnVKYkp5bUx0MXh4V1pudjFXNGtUTDM1dW5sakRLV0tJZFRzLW9rTEJCd1pWSWdiSnFvdVdHS2Q3YkhIY3JRbWJyTVdDZVIwc3hQSkZpOF9BX2ZaTEJ0OGlPNnVZNW9xSDNnYTdmLTFpSGxyZnBnNU82bWgycUNUUmtQcXROc2pjbUF0VVdLdXdSUkhYWGRoZGZVWUtramlEZmJUUnZmdXVpMzRHbkxWbjVrcDg3Y1Q3Mk9EczE3SUt6ci1HUkllb29rMi1aWU53MXFyM29EYUQtNDlKYW5vWDBfdGxZZU800gH7AUFVX3lxTE9mTmdaMFNQZTlZUWZiang2SldhZFBFUEhKWUt0RWg4bDNpd09qSVpzczAtVkNxZ0tQQ1Y4TlJwWmpwSlBzYk0wRXRQd29VcGxfcU5rMG9qTERRNGpOUk5EZkt5WnQ1elBSS1hKTUpIY3lyTFNROU03QU4zc3JKSUdKOTBtbzZreDN1R09mVFhzVHpZNmNYZUlBUGtTWjlydGtJUk1MVDhfVnU4eTJoU1JQWFFGREEtc09uTmZQX0NVMnRoUzdMNU9Lcm03N1RvdVNqX2JuUkNINkt3YkhxV1dCemY1SUJnWWxhOHN2VFhiR19lTG5LZDRWT1ow?oc=5",
+      "snippet": "Intermediaries can now flag online child sexual abuse material through Sahyog portal, Centre tells SC BusinessLine",
+      "publishedAt": "2026-12-10T14:49:34.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Intermediaries can now flag online child sexual abuse material through Sahyog portal, Centre tells SC - The Hindu",
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdVF0dEJ5NjUxYXlERE9OV1pwWTFjcHhFaVN3elFpOExmc2FBR2p4VWYzaDNxeURXZ0JTelA5QVFpT3NNcXZZbVFPYXFzNUxUV0p6X05ySHB2anhKSWxOYUJaRTJNaDZLTWVxaEtjalVHSFRUUExmWldOanZyVzFUWktwNGJSR0t2Mms3YVJIcERkY0lUNDg2WHRLcVZmVXczOWZQdnFrWUltTjQ5QTJkZjNMMGVHOXM5VGpVY0NEWVpwcXN4ZElrNjVxblJ1Q2QyejVBV2dVVTJ6NGhwZkd3RlNKc3pwdllTRUdFWWJFQlXSAfcBQVVfeXFMUEZIWk1qdzJaVjFtN2RrRWtmRVpmZDZnMUE5c0xadTFLcExMZXNxVFlRY1c5OXNCOTBxWWM4bEw0bExTX2M0VjJjdTZPMUpRVjQ1QllLSGhJSDdaQlNTZ1JsYXpiUFFuMk1EMWkyMDJwaHlETzQ1RXRHWWN4aHEwNmwxWUVUd3A5aTh4NWc0a2FxeEZVR0lRb0hGamhpTnBhbzJ2WkZpNXA5d096RWRIOG9SZldtUW52ZWstc1ZRbW9ubGZuc3VOVEpPc1EwVDZtV3I2d0xpM0ptVXgxc1lydk5mZkFYMTM1MWl1eEVmQU40UVhJdTltYw?oc=5",
       "snippet": "Intermediaries can now flag online child sexual abuse material through Sahyog portal, Centre tells SC The Hindu",
@@ -199,6 +214,21 @@
     {
       "title": "Rajab Butt's ECL plea: IHC seeks details of alleged child abuse material - HUM News English",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zamtLakVSWXhkc0lIT1RTTWI3Ukg4SDlCNnlGMmN5YWxGS3V0NlBPd20zNmN1bzdXWEo1SWZ3XzRTN2xUcF83T1ZlMVo1akk1?oc=5",
+      "snippet": "Rajab Butt's ECL plea: IHC seeks details of alleged child abuse material HUM News English",
+      "publishedAt": "2026-12-10T11:55:54.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Rajab Butt's ECL plea: IHC seeks details of alleged child abuse material - HUM News English",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORDMwNzJrUGNqZ09ZeFRUcnNUMnVTNDdJdThpTnRsYnpnZC0yZWZrcFFqa003TXFJVE5HYzM0OU1Ec0JkY09QZmxNSEwtZEJJR2JjRy1jZXltQWtKWmhNM21lY1JaNVB0QVlGUU5jUFpEZ2tONEhwdEpGQVZ0b1FzSG11YVVqSWVWR2hJZ3cyWXBhUnl4LV94b3VhVjg2amNNSnBRRnAwMVBzQ0dadThF?oc=5",
       "snippet": "Rajab Butt's ECL plea: IHC seeks details of alleged child abuse material HUM News English",
       "publishedAt": "2026-12-10T11:55:54.000Z",
       "source": "Google News • Child Abuse and Nudity Safety",
@@ -304,6 +334,21 @@
     {
       "title": "\"Can NGO replace police?\": NCPCR chief accuses Meta of running parallel policing system in child abuse cases - ANI News",
       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZnktejdHZ05nYUYtNlJNMDhlNlY5c1hxWldVY0dLeXROd0dKZXZUUW81U0Y3UXYxbW0zLXpwUFFXVEFkTHFTQU1mdU5aOEtRc3hKVERIU3ZBMzBsVWt0eGFIZVN2VmxoTUFuYUVWdjlvTzVGYXdITWFWTmt6bGphS2hMQXdhY255UldkeXg4bGxjdXFoYzdtc3ZZbE0yaThnX1U3N0EtbklXQ0NCSHJVWW1HVU05bmJtY1ViOVZDR2ZZcGlvMW5NSm1WdzZXWEtleG5Cdm90cjVDNTMzSG5TR3lpV1lMSV8tTlhWMUVFWnpsd2FoaWhSUdIB_wFBVV95cUxNeVYwYndxb1FNNmNLUDk5YWhiLVZQWmJEWjIwMnl1VEVTdmgyeDBDLTRFTzNOR1I5Um0tSnNVcmptT0VqVnBfczFSQnp0WExMMS01SHZVeUdKejBTQ0M1MEVZUGVIeVhKeG0zc2h3QlR4LUx0UHdVaW5HVEFSX1pjbjVoTnRHc1lfVWhUVGRDdl9HSFhVVklMNWJONXl4SjEwdS04dkp0LTBtWEFrZVlUa01COWRhcU95NVEzTnNjNk1fN094LVI0Vkt1OWo2OTJuMDFWRnM2VTdYUWZYTHpxeTVqYlN3b1RqblZJejktUDQ1RzRrSFVSUnpLUWNaSU0?oc=5",
+      "snippet": "\"Can NGO replace police?\": NCPCR chief accuses Meta of running parallel policing system in child abuse cases ANI News",
+      "publishedAt": "2026-12-10T03:13:00.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "\"Can NGO replace police?\": NCPCR chief accuses Meta of running parallel policing system in child abuse cases - ANI News",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZnktejdHZ05nYUYtNlJNMDhlNlY5c1hxWldVY0dLeXROd0dKZXZUUW81U0Y3UXYxbW0zLXpwUFFXVEFkTHFTQU1mdU5aOEtRc3hKVERIU3ZBMzBsVWt0eGFIZVN2VmxoTUFuYUVWdjlvTzVGYXdITWFWTmt6bGphS2hMQXdhY255UldkeXg4bGxjdXFoYzdtc3ZZbE0yaThnX1U3N0EtbklXQ0NCSHJVWW1HVU05bmJtY1ViOVZDR2ZZcGlvMW5NSm1WdzZXWEtleG5Cdm90cjVDNTMzSG5TR3lpV1lMSV8tTlhWMUVFWnpsd2FoaWhSUQ?oc=5",
       "snippet": "\"Can NGO replace police?\": NCPCR chief accuses Meta of running parallel policing system in child abuse cases ANI News",
       "publishedAt": "2026-12-10T03:13:00.000Z",
       "source": "Google News • Sexual Exploitation Online",

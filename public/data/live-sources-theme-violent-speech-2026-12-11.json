@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:16:01.096Z",
+  "generatedAt": "2026-12-11T15:30:45.852Z",
   "snapshot": true,
   "date": "2026-12-11",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 1
+    "total": 3
   },
   "message": null,
   "sourceStatus": [
@@ -15,8 +15,8 @@
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 79
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 63
+      "itemCount": 64
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 78
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -113,15 +113,15 @@
       "label": "Google News • Dangerous Criminal Organizations",
       "theme": "dangerous-organizations",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 75
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -149,7 +149,7 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Fraud and Impersonation",
@@ -181,6 +181,36 @@
     }
   ],
   "data": [
+    {
+      "title": "Europol: Over 3,000 links with illegal hate speech identified - Ink.com",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUHRtZklTVlMxakMyYjQ5YWV1LU94RGRPR0QwdDk3Z2QyQmtwOEFmWG9OcmFMNjZWdDY1UzFiRlBsMFRhcXVDMWoxLW1fcGs1aG4teTBTTGwxVFFVMk55VG5KWmFNblNoa2ZZR2RQQjZpSU1Td1FXTDVUMmJPSjA4aTZlTTNGdjgyODRQbWQ4eV84ams?oc=5",
+      "snippet": "Europol: Over 3,000 links with illegal hate speech identified Ink.com",
+      "publishedAt": "2026-12-11T11:23:00.000Z",
+      "source": "Google News • Violence and Violent Crime",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violence",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Europol Refers 3,032 Illegal Hate Speech URLs Across 27 Platforms in Action Against Online Hate - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaFZkdHBXUkE4ekJxNm52UlJQdnZraEJ1YVJNakRmSGxCd2h4TXBROGJpY2xEVHRDdVljWnV6Z204X3dWLUZtNHlzX1pOZ0h4cGt6UldaN2RGWFNUWmlkOGt6Zkw5SWJfTUdjdUlQWG9IQmNCaTdsZ3M4VFplUG9BZGllQ0dib2kwQXBDdW1n?oc=5",
+      "snippet": "Europol Refers 3,032 Illegal Hate Speech URLs Across 27 Platforms in Action Against Online Hate Wisevoter",
+      "publishedAt": "2026-12-11T10:32:00.000Z",
+      "source": "Google News • Violence and Violent Crime",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violence",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
     {
       "title": "Hate crime casts a shadow over the Indian community - Indian Newslink",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU1N4VTdZekxIODRBbFVXRm44eko4NEpPRF9ISDRMQkNVaC1oVE4xN21rREJjd1NIcUVRRlNSOWRmX3diSHNQYnJDcWk3OXNiTFF2NUpxWTF3SUF4a0xsd2lQQ3BNUFd1UUstZ3U4UGVVUmwwMHRuMk1BWmxrQ3RUcWlKTDJyY1BWTGs4VQ?oc=5",

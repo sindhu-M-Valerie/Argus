@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:16:01.096Z",
+  "generatedAt": "2026-12-11T15:30:45.852Z",
   "snapshot": true,
   "date": "2026-12-11",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 2
+    "total": 5
   },
   "message": null,
   "sourceStatus": [
@@ -15,8 +15,8 @@
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 79
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 63
+      "itemCount": 64
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 78
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -113,15 +113,15 @@
       "label": "Google News • Dangerous Criminal Organizations",
       "theme": "dangerous-organizations",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 75
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -149,7 +149,7 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Fraud and Impersonation",
@@ -181,6 +181,51 @@
     }
   ],
   "data": [
+    {
+      "title": "Tinubu welcomes renewed US commitment to defeating terrorism in Nigeria - The Nation Newspaper",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQXhqSEFMblRlUmlnaldKdjdBemJnbk1ZN1lyY1dELVJDZV9hb0s5cUR2RDA2VG0tb1F1STVLaUlxX1NfaDdoOFkyUzlhdHdYNEtMUEx3QWQ0RW82NEdHc0tpaE1VSDYyWVVvS3BwbUpCV2R4ZGRMZmF3QkZWSzZHcXNqWHBQNE1WcWhkWTlkVEZzeFlMcnNIVlc1UG9pR2lGMmFOcdIBqgFBVV95cUxPLVIxQ2Q1Rnp3TFJyYjRIOUxMc0o2ejVobEpIRzc2QUhyZ05PWlR1SWxjQ1NMSTZ1NmFEYTY5bWFrSjJzNmxMTl9VbFRSazh6bW1uSWZOSmlCN2todVdPYUVQZ2M3el85UXZGNUVQZ3lyTFpSTGFWdFZZdnJPUjFfX244Q2tZd1RMSXhFc1VYczBCTlpzY3prSVRxTDliZGd2Xzl0QmVoUU51UQ?oc=5",
+      "snippet": "Tinubu welcomes renewed US commitment to defeating terrorism in Nigeria The Nation Newspaper",
+      "publishedAt": "2026-12-11T14:24:54.000Z",
+      "source": "Google News • Dangerous Criminal Organizations",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-organizations",
+      "riskScore": 56,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "FBI warns that nihilistic violent extremism, or NVE, is a rising threat in Illinois: 'No area is immune' - ABC7 Chicago",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPclNNYkNEYlNTaE5iUnBtVjlocmtWdTY4aUpzOUJlYWh3NXoxbllxLU04ZEU4NUZ0SmVvSDFHcHpqX0lqRVhQV1h2V1JVTk1ILXJSMFBQb0FfdkEzaWdBV2VoTnFUU3JocWozTlBWOHBEaC1aTVJaRzVkcXdqdUJLaXpDYkFKRXNOdWZtZ2NQRm0zVUp6elY0dnBUYkNYcUJpTWpCaVVEWHljMktaOUNPc0Uyc1NWQllhY2lOLVJYUdIBxAFBVV95cUxPblYyX0hiWXlOclQ2X01wR2U0Q1pBbHJxRFZSTG9YeFhjSDBsblpJc3c1cXR2LUxMM1pfZk1OMEhBdWY5WXdsLTBNel9QbVdpdTh5NGRwQjc2QTcwTU5TTTdpaG5wdTdhQTI3QldWUUlKSV9OUWprY3lmZkpQVDhXc2pwQV9TUC1YSTVPc1BrSUFicmZ6bnZZSWFjNVFkZ0toVEg5a3gwZTlUN1RodEVyWTIzZzRnUndXWFAtN2tEcjY3dE5O?oc=5",
+      "snippet": "FBI warns that nihilistic violent extremism, or NVE, is a rising threat in Illinois: 'No area is immune' ABC7 Chicago",
+      "publishedAt": "2026-12-11T01:42:31.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "'Nihilistic Extremist' Child Porn Ring Member Caught On Instagram, Sentenced: Contra Costa - Patch",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSnZZUk9iVy15UVZTLThoZWtFamZUcGttNS1qaUZ1RURtZnhkT1N5UmU0Y2Z0cGNVTzlOZEM1T3BoQm5yY3RzX3BFSmgtLXFKeWRra1JJcG1fLTVjZ19qdTI5ZVg3VHlTOE1CeW93SjhBWGZBaTNXZ2VKSUR6a1JMbnRfYWZ4TDBRSGVNUW5xZXAwVktTWWxZcVJkT0VsczJienlOQ1k3OWp5eHhodG45eG50c9IBzAFBVV95cUxPV1N6amN1TF9HNE8zaTFzZTNvYk9FYnFyZnN6dmVTanIxalk0UnZqZ0w0a0VLWWhMeGlibWZFWU94UjhsdFJENG9pblR0MDRsbDBDUHl2UlgwdXRpOXlEYlNFaUctVjVVZnY4VXpvN2VISVZDUDdoZnNsM2RnS1prcmpnLWRaN3M5N1JadVlaZGZTUUdDWF9iLXRmdUxjWXk4ajFmeklwMTU3MFAtbzA5dVlweEVhaFRuamZ6YVYwMS1xYUhab2w3M1V4dEw?oc=5",
+      "snippet": "'Nihilistic Extremist' Child Porn Ring Member Caught On Instagram, Sentenced: Contra Costa Patch",
+      "publishedAt": "2026-12-11T00:54:00.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
     {
       "title": "'No area is immune': FBI warns that nihilistic violent extremism is a rising threat in Illinois - WQAD",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVTVlN1lYblZBVmNDX1YyVk0xbF9OWGZhYkN0OEJ0VlR6eUQ1cmJZLWFlUDRKb3haUUlHaDMzTENINTBoQ2NwZmtiWjhybmdGeXlQNWRseksyRkxnMmZGSUdzWnhSUlFKSHRZdmZsb0NTTmdtczdaNFNnbzlQZEw1R2NNb0VZQnVDdXBwZmJyaU0zSmtOLXJTOVhhbzdET25LeDVmaGI2OGZRLTlsdjF1aWxPN1pDRHpwTFFORExOVzREYXM0NWNsejZmR2ljZUM4VGU5WUlNWUhtaG9vcGxHMU9mMWpBbG9FMm5V?oc=5",

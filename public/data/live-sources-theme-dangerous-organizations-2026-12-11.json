@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:16:01.096Z",
+  "generatedAt": "2026-12-11T15:30:45.852Z",
   "snapshot": true,
   "date": "2026-12-11",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-11 on dangerous-organizations.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 79
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 63
+      "itemCount": 64
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 78
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -113,15 +113,15 @@
       "label": "Google News • Dangerous Criminal Organizations",
       "theme": "dangerous-organizations",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 75
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -149,7 +149,7 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Fraud and Impersonation",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "NCA launches national operation targeting online sexual assault gangs - SSBCrack",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ0ozMTcweHh4Y2ZCbUxUbUJvYTRsNTZJcmpVYl9Xd3BtUmdIbGJKQ3V0dUU2ZXBqUVcxcEtUSzZkUHZBYzRmVTF2aDhxWlNibHQyeVRrdWFtdnJXWTBZRzdsYzFvU1JnbFZaWW5jT2tMb3RMLVFhV1lIbFFWRy1CMHZfTGJ5WDBQS3o2Q1pELUdJUjZ0WDNtSjNXdlI?oc=5",
+      "snippet": "NCA launches national operation targeting online sexual assault gangs SSBCrack",
+      "publishedAt": "2026-12-11T11:38:13.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "dangerous-organizations",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
