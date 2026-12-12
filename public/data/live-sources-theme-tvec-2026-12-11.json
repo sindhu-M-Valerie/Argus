@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:30:45.852Z",
+  "generatedAt": "2026-12-12T09:50:21.194Z",
   "snapshot": true,
   "date": "2026-12-11",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 5
+    "total": 9
   },
   "message": null,
   "sourceStatus": [
@@ -16,7 +16,7 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 77
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 64
+      "itemCount": 65
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -65,35 +65,35 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 67
+      "itemCount": 66
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 76
     },
     {
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 71
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -149,7 +149,7 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Fraud and Impersonation",
@@ -182,6 +182,21 @@
   ],
   "data": [
     {
+      "title": "Pakistan, UK Reaffirm Joint Commitment to Combat Terrorism and Violent Extremism - Aik News",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BTWVCOXhDMGo2UUxmV3VfakRJT3RuM21fbF9YNUJrcHFCcklETFZNZ3psYXhRLVc4dDhTa09vOE1tVzhzU29jTUgtN3dfMThE?oc=5",
+      "snippet": "Pakistan, UK Reaffirm Joint Commitment to Combat Terrorism and Violent Extremism Aik News",
+      "publishedAt": "2026-12-11T10:14:41.000Z",
+      "source": "Google News • TVEC Terrorism (India)",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "tvec",
+      "riskScore": 64,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Tinubu welcomes renewed US commitment to defeating terrorism in Nigeria - The Nation Newspaper",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQXhqSEFMblRlUmlnaldKdjdBemJnbk1ZN1lyY1dELVJDZV9hb0s5cUR2RDA2VG0tb1F1STVLaUlxX1NfaDdoOFkyUzlhdHdYNEtMUEx3QWQ0RW82NEdHc0tpaE1VSDYyWVVvS3BwbUpCV2R4ZGRMZmF3QkZWSzZHcXNqWHBQNE1WcWhkWTlkVEZzeFlMcnNIVlc1UG9pR2lGMmFOcdIBqgFBVV95cUxPLVIxQ2Q1Rnp3TFJyYjRIOUxMc0o2ejVobEpIRzc2QUhyZ05PWlR1SWxjQ1NMSTZ1NmFEYTY5bWFrSjJzNmxMTl9VbFRSazh6bW1uSWZOSmlCN2todVdPYUVQZ2M3el85UXZGNUVQZ3lyTFpSTGFWdFZZdnJPUjFfX244Q2tZd1RMSXhFc1VYczBCTlpzY3prSVRxTDliZGd2Xzl0QmVoUU51UQ?oc=5",
       "snippet": "Tinubu welcomes renewed US commitment to defeating terrorism in Nigeria The Nation Newspaper",
@@ -193,6 +208,36 @@
       "feedTheme": "dangerous-organizations",
       "riskScore": 56,
       "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Iran’s Covert Networks Expand Terrorist Operations Across Europe, The Guardian Reports - Iran News Update",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOankzYkpVeDNJTi1rdXhScUo1SnBpREx3SkN1R1F4WlJjRkFPSzFQQXNkR2I1SWhvbEhXZ3FNX0tyUm9TTXlZX1g3M0V3M0ltV3pjS2RvMGMxVmk3MlE4STFucjdsN3lXOUZNTWJvRnp4SFRtSF9CYWZLVmdQX1FWcmpWZy1UMHc1Sm16Z0VnVkJOOE5MdHo4eU9JN2lmbTVTRmNLLVpqYThYQjV3OXozYVI0QnhJTFc5VE1BNzVyazU0MmZua0HSAcYBQVVfeXFMTmp5M2JKVXgzSU4ta3V4UnFKNUpwaURMd0pDdUdReFpSY0ZBT0sxUEFzZEdiNUlob2xIV2dxTV9LclJvU015WV9YNzNFdzNJbVd6Y0tkbzBjMVZpNzJROEkxbnI3bDd5VzlGTU1ib0Z6eEhUbUhfQmFmS1ZnUF9RVnJqVmctVDB3NUptemdFZ1ZCTjhOTHR6OHlPSTdpZm01U0ZjSy1aamE4WEI1dzl6M2FSNEJ4SUxXOVRNQTc1cms1NDJmbmtB?oc=5",
+      "snippet": "Iran’s Covert Networks Expand Terrorist Operations Across Europe, The Guardian Reports Iran News Update",
+      "publishedAt": "2026-12-11T14:00:05.000Z",
+      "source": "Google News • Dangerous Criminal Organizations",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-organizations",
+      "riskScore": 56,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "ATS busts online terror plot, arrests 3 youths - Ahmedabad Mirror",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPckk0Z0ItUFd2NzhfamRTUGhJS3dMcEhKNzl3eHdaa2FXb1ZvSm52bTJOMm5pdEdHUk5DRGZ4dGt0VnY0d09Nb2FOdFRSMDBfRFEzY3dMaDVMMkpHTVlxdkZhakowY2pqX2JlOWw2eGxxM1VDajlkZ0tZSktsVVJNN2RHQ0JRQjFBUVpxSkxNU05NWkR5cFE?oc=5",
+      "snippet": "ATS busts online terror plot, arrests 3 youths Ahmedabad Mirror",
+      "publishedAt": "2026-12-11T16:36:23.000Z",
+      "source": "Google News • TVEC Terrorism (India)",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "tvec",
+      "riskScore": 48,
+      "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
     },
@@ -214,6 +259,21 @@
     {
       "title": "'Nihilistic Extremist' Child Porn Ring Member Caught On Instagram, Sentenced: Contra Costa - Patch",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSnZZUk9iVy15UVZTLThoZWtFamZUcGttNS1qaUZ1RURtZnhkT1N5UmU0Y2Z0cGNVTzlOZEM1T3BoQm5yY3RzX3BFSmgtLXFKeWRra1JJcG1fLTVjZ19qdTI5ZVg3VHlTOE1CeW93SjhBWGZBaTNXZ2VKSUR6a1JMbnRfYWZ4TDBRSGVNUW5xZXAwVktTWWxZcVJkT0VsczJienlOQ1k3OWp5eHhodG45eG50c9IBzAFBVV95cUxPV1N6amN1TF9HNE8zaTFzZTNvYk9FYnFyZnN6dmVTanIxalk0UnZqZ0w0a0VLWWhMeGlibWZFWU94UjhsdFJENG9pblR0MDRsbDBDUHl2UlgwdXRpOXlEYlNFaUctVjVVZnY4VXpvN2VISVZDUDdoZnNsM2RnS1prcmpnLWRaN3M5N1JadVlaZGZTUUdDWF9iLXRmdUxjWXk4ajFmeklwMTU3MFAtbzA5dVlweEVhaFRuamZ6YVYwMS1xYUhab2w3M1V4dEw?oc=5",
+      "snippet": "'Nihilistic Extremist' Child Porn Ring Member Caught On Instagram, Sentenced: Contra Costa Patch",
+      "publishedAt": "2026-12-11T00:54:00.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "'Nihilistic Extremist' Child Porn Ring Member Caught On Instagram, Sentenced: Contra Costa - Patch",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSnZZUk9iVy15UVZTLThoZWtFamZUcGttNS1qaUZ1RURtZnhkT1N5UmU0Y2Z0cGNVTzlOZEM1T3BoQm5yY3RzX3BFSmgtLXFKeWRra1JJcG1fLTVjZ19qdTI5ZVg3VHlTOE1CeW93SjhBWGZBaTNXZ2VKSUR6a1JMbnRfYWZ4TDBRSGVNUW5xZXAwVktTWWxZcVJkT0VsczJienlOQ1k3OWp5eHhodG45eG50c9IB1gFBVV95cUxQSktaNFNmZ0tabHVXdElNS2NwYmJlQTlkOHJ2VEJ3ZkFqa2ZUamNfaFpLRzNfSEZjSEl2MjVzcDVaRERoTnBZdDFleVRpOVdfT1BzWkxnMlcweUxTNVJwMGpLb19HaDA0alNiMW5WVWtmSHVRQ01VS3dGd0pZeG5DWFNIblFnMlZlazRXX0FvSm0xY2ZCVnN3WmZmb3RaSW5PZmFJM25pUVVNMGNyTWM1Y0Y0Qmt6amtlRzR4eVcxQnpEUWd0bDhIM1FXTlpnTl8tYl8wVl9R?oc=5",
       "snippet": "'Nihilistic Extremist' Child Porn Ring Member Caught On Instagram, Sentenced: Contra Costa Patch",
       "publishedAt": "2026-12-11T00:54:00.000Z",
       "source": "Google News • Child Abuse and Nudity Safety",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:30:45.852Z",
+  "generatedAt": "2026-12-12T09:50:21.194Z",
   "snapshot": true,
   "date": "2026-12-11",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 5
+    "total": 8
   },
   "message": null,
   "sourceStatus": [
@@ -16,7 +16,7 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 77
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 64
+      "itemCount": 65
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -65,35 +65,35 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 67
+      "itemCount": 66
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 76
     },
     {
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 71
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -149,7 +149,7 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Fraud and Impersonation",
@@ -195,6 +195,36 @@
       "confidence": "Medium",
       "severity": "Medium",
       "corroboratedBy": 1
+    },
+    {
+      "title": "Hawley and Durbin seek to hold tech firms accountable, help child abuse victims sue platforms - AOL.com",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCb2FweC1uZlJkU0pNUTFMdUFYYUVpMjZURG9uSWRjUE9CUlE2VVZENkRPeFdrNHhSYjNpQndFLUZyRzZDaUJheFFSb2IyeE1aWGdQSkR1d1FaLXcyTVFGMzgyTm54QXRKS1VkU21IbzhRM3hXamJZOV9uTFc?oc=5",
+      "snippet": "Hawley and Durbin seek to hold tech firms accountable, help child abuse victims sue platforms AOL.com",
+      "publishedAt": "2026-12-11T17:28:45.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 59,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 2
+    },
+    {
+      "title": "Hawley and Durbin seek to hold tech firms accountable, help child abuse victims sue platforms - FOX 2",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT0dkaWJlaUJ2cmhERk9ZNkhzejRxcHZrbGJQQ0F3SHNEZ2NkQjgyQVo3MGdfNktxcEtHZzRPRUgzZnU2eGl1djFBeHp3enVFMXZjV0VUVXFnZGdWUUFUMkpYZDlmM2JLS2cwa2JWRlhiclMwaTZpTnlaWG5NWkdiWURhYjlwNkdUdUNOczBsaER4bEdxbUlKUjktRHQ1cGpjR0hXMTRQYnVyWktENDVWd1JBRmM4aTBxSzNWbkF3OWhBWFFURTZDZ2p5b9IBywFBVV95cUxQT0dkaWJlaUJ2cmhERk9ZNkhzejRxcHZrbGJQQ0F3SHNEZ2NkQjgyQVo3MGdfNktxcEtHZzRPRUgzZnU2eGl1djFBeHp3enVFMXZjV0VUVXFnZGdWUUFUMkpYZDlmM2JLS2cwa2JWRlhiclMwaTZpTnlaWG5NWkdiWURhYjlwNkdUdUNOczBsaER4bEdxbUlKUjktRHQ1cGpjR0hXMTRQYnVyWktENDVWd1JBRmM4aTBxSzNWbkF3OWhBWFFURTZDZ2p5bw?oc=5",
+      "snippet": "Hawley and Durbin seek to hold tech firms accountable, help child abuse victims sue platforms FOX 2",
+      "publishedAt": "2026-12-11T11:28:39.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 59,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 2
     },
     {
       "title": "Martinez Man Sentenced To Eight Years For Distributing Child Pornography To Minors Online - Contra Costa News",
@@ -251,6 +281,21 @@
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "child-abuse-nudity",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Christian writers Heather Thompson Day and Seth Day investigated for alleged child abuse - The Roys Report",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRmFER1cwZEZmS2QyRFNGTEhnN2tqVG15dVZWNkxwc09ia0JBc1ZPVmJxZC1MdnZxQlBjNjdJekpMTzZVaFdOTzB3LU9KWTV0Q0ZLUDA0bm9vUlUyRXEyRGQtVEFvYVFjVXhwc1RFYlFfWVlwblhfVnh0ZC1ITFZEdDN6ek83NUE1OHhwN0YzUHpxRWZJRm4tdTFjMnJWaVY1b1NQZGhhcmx1cHp2Y1VGcVRyVVpHMDBEdV9INFhvampQUQ?oc=5",
+      "snippet": "Christian writers Heather Thompson Day and Seth Day investigated for alleged child abuse The Roys Report",
+      "publishedAt": "2026-12-10T19:49:27.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
       "riskScore": 52,
       "confidence": "Low",
       "severity": "Medium",
