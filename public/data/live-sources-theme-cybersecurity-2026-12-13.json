@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T04:45:52.276Z",
+  "generatedAt": "2026-12-13T22:01:37.241Z",
   "snapshot": true,
   "date": "2026-12-13",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 4
   },
-  "message": "No verified news was found for 2026-12-13 on cybersecurity.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 62
+      "itemCount": 66
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -79,7 +79,7 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 80
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -92,15 +92,15 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 79
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 76
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -113,8 +113,8 @@
       "label": "Google News • Dangerous Criminal Organizations",
       "theme": "dangerous-organizations",
       "type": "News",
-      "status": "online",
-      "itemCount": 76
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Harassment and Bullying",
@@ -127,15 +127,15 @@
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "online",
-      "itemCount": 80
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 66
+      "itemCount": 62
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -180,5 +180,66 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Sgcarmart system hit by unauthorised data access in cyber security incident, Singapore News - AsiaOne",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeUhrNUxxUWxjT3ZiZ09VUjNDOTBKQ1VUN3Z4QmV6SkRJQVpELXVlMFNuZHNCU1hLM2tQS0RETXhOTnNURjFYMVNmcWJueGluWVBIUEJ2ckZhSWxabVQzZnVvdDhvdHN0bDE2V05pNGozdGRQUFF1bkF2ZDdfR3lhS2QyekFOZjRjM2FQT2Zn?oc=5",
+      "snippet": "Sgcarmart system hit by unauthorised data access in cyber security incident, Singapore News AsiaOne",
+      "publishedAt": "2026-12-13T12:08:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "India’s ₹500 Crore Drone Hub Targets a Critical Defence Vulnerability - The 420.in",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYVdDbTEzM3B5RkFybElRNlljNm9wU0VPM2lJU2tKN29RSlE3RzdNV3I4bGJ5RHVUMEFEUEVXOWd1cXdyMWlFdklqUUE5ZkpJSFlwNFpEODlBLWZFZVdnMWpfbUNOb2REWUJ2UlVoNVVnYU9kOGMxYVZKLVhyUHBrNjc5OThibE9kZW9WeTBEXzZSaGpScTF6WmpGbw?oc=5",
+      "snippet": "India’s ₹500 Crore Drone Hub Targets a Critical Defence Vulnerability The 420.in",
+      "publishedAt": "2026-12-13T17:46:27.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Changi Airport Data Breach: How to Dodge the Scams That Follow - DANAMIC",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMm1ERlZ1NXVoR252Z1RLTVVuMUt2MlFhc3FHeU1VQWRQM0dvMWhrMUpSTHVheXh4WW03RHhFLXdpM2RCLXNCb0s4ZkpvSXQ2S2ZPbGhBeTl6VFlueUhpdHlVNS1XdzN3Um9CdnNkR2JzNGxmeGMtZXRLLWVBM2RQb1c2d2Z4V3piNk50TlJQQ0pSX2hUM0tnTkVjY0V6bVhLY2k2aGhhUGRtbjhDQkZr?oc=5",
+      "snippet": "Changi Airport Data Breach: How to Dodge the Scams That Follow DANAMIC",
+      "publishedAt": "2026-12-13T14:50:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Anant Singh’s daughter Shivangi’s Instagram posts mention infidelity, seek divorce lawyer; MLA claims account hacked - News24Online",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPazFTUnptalp6dEZ2Q3VyTjF6bDFiSHVMeTlvR0JNTnlRUXlkYi1DMjRUb3F6QnVTdlFPZUpaa2ZxeDFScXl3T25QNWFIdmNYbHF3Tm5reFFXNmZrOEdheFZ2Vnl1dVl0aDhoN2g1bnN0T0dxa1FmMXp5OWpEczRObXpGWTFqb01VYzdIdGNKbE1NalNLbTVCbDNldDh0YVVNaVFQaGxFWENjYUlDRTFhWm5EMzFTdG52RG9oTnpMMDFCRVdKWHhmNG1yMlFVdFpRZ3dkam84Z0k4Y0wtd1g0eGFSa2c3eXdJT3fSAeoBQVVfeXFMT2sxU1J6bWpaenRGdkN1ck4xemwxYkh1THk5b0dCTU55UVF5ZGItQzI0VG9xekJ1U3ZRT2VKWmtmcXgxUnF5d09uUDVhSHZjWGxxd05ua3hRVzZmazhHYXhWdlZ5dXVZdGg4aDdoNW5zdE9HcWtRZjF6eTlqRHM0Tm16Rlkxam9NVWM3SHRjSmxNTWpTS201QmwzZXQ4dGFVTWlRUGhsRVhDY2FJQ0UxYVpuRDMxU3RudkRvaE56TDAxQkVXSlh4ZjRtcjJRVXRaUWd3ZGpvOGdJOGNMLXdYNHhhUmtnN3l3SU93?oc=5",
+      "snippet": "Anant Singh’s daughter Shivangi’s Instagram posts mention infidelity, seek divorce lawyer; MLA claims account hacked News24Online",
+      "publishedAt": "2026-12-13T06:05:05.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

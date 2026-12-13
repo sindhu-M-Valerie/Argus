@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T04:45:52.276Z",
+  "generatedAt": "2026-12-13T22:01:37.241Z",
   "snapshot": true,
   "date": "2026-12-13",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 3
+    "total": 14
   },
   "message": null,
   "sourceStatus": [
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 62
+      "itemCount": 66
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -79,7 +79,7 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 80
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -92,15 +92,15 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 79
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 76
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -113,8 +113,8 @@
       "label": "Google News • Dangerous Criminal Organizations",
       "theme": "dangerous-organizations",
       "type": "News",
-      "status": "online",
-      "itemCount": 76
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Harassment and Bullying",
@@ -127,15 +127,15 @@
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "online",
-      "itemCount": 80
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 66
+      "itemCount": 62
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -182,6 +182,36 @@
   ],
   "data": [
     {
+      "title": "Fact Check: Viral video of elephant being attacked is from Bangladesh, not India - Organiser",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQkl6eDlPQ0NncDl0M0ZzaFNacjI3cjJqQ0d0RFlYaWpNRXhMMlNoTm1sWnJLWTlhY0pRWldJNTFEYzRNSW1tbko1bWc3SFdlUXlWYXk0Z0toSTJ0cHZ4NUR4VGt5QWtMZnF3WUFEUXgwRlV5bHhFSEFTZ0VGNlVYcXJtQ2toZFJCVk9MRnpYRzlrVS1BQUlERktweEx6WEdsZVlJS1pwTG93Q0VKT0pQanc2dUMtRUx2eGNuTDQyY2pURGlq0gHKAUFVX3lxTE0zb3pIRGhhV2FtWkVxVG1VNV9fWUQ1MWNLaG9iUHpidWFuTmtHbmNlOHdEY1c0b0RmUi1zNUIwbzd5TWdLVERhVHQ5T0RyOWM0V3ppcGZ5bEh6Zkh5NEllWDI3dk5uNUhxSFJFRjNnN1RzUDdBLXhsQWdFTjBSc3hSaWFZMnVoWV8xZ2dxN2V0Tzg4TGU0ODA1V3ZTTE1qTXRRNU5ySnV2ejFva2VkS3ZSVFdIZDVEd2pOdndhRjVVRHFwUmFyNWdXUmc?oc=5",
+      "snippet": "Fact Check: Viral video of elephant being attacked is from Bangladesh, not India Organiser",
+      "publishedAt": "2026-12-13T09:49:14.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: Viral video showing Bhagat Singh, Subhas Chandra Bose on new Indian banknotes is misleading - Organiser",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQUZCTGNjeFB3Rlk4ZExOa1l2YWd0SnhVeHl5YXFyRW9mMlY2TVo2VU1FeEFXS25pLTNxWGZZNHFJZGQxVGxIZWJDZU1VMXc2d3VRS3BlclViTUx3YmY1bml0OEplRjIzQ1VBSjFBblIwMzNkRFR2RFNXUkZSbEdzNGt2TTYxS2thQlJaRUZCelVPdGxHLTVtN0p4SUgzb2w3S05pNDBwY3JETUtSS3E5WXRiMWtETktZU1pLaGFkUjdkRDdfOHlhcG9Vc0xtNjR6cVMxSXZDR0ptY1g4SjNjZXplVdIB6AFBVV95cUxOd0JfZmhnQ2JIQU9JdThsWHdpcVJ6c0x0UTE0cnZ6Mks4T2cydnJhT28xSHZ5NURQaUlwRmVzdktRaXdQMnpZTjJTaHpmZ3RwTk93UXNpNHdEVF9FYUZQMW5mVk5JUW94TlJrY0lXYTZHZHREWW01OU9OTGZ3Z0RLLU9hQUNKZDVaQVJBYXVpODgwRjl2cC04Ml9EdVRGNzNHdENSWXg3ZnN0WDRPZm03dnphOGQ0bkFSQ1FYZXQ0NFRyZWtzMlZaVmRPNXBNRHMxVFJpZkwwZVlNR1F3Q2pIbldlV0dpTS1B?oc=5",
+      "snippet": "Fact Check: Viral video showing Bhagat Singh, Subhas Chandra Bose on new Indian banknotes is misleading Organiser",
+      "publishedAt": "2026-12-13T08:34:02.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Bust Fake News With Bangalore Mirror: PIB debunks viral claims about new banknote designs featuring free - Bangalore Mirror",
       "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNZExrSWYxT1poOUhSdVR6Y043S0tMMmxpVXZNSVhkVWFyS05KeGZlYUZvQkV3QXVoWjZ2ZzcyTUhCWEN4dnMwVld2N0N1aGFKUHF0NEM3SUtqbWFfalhjbmViTmJPTjJ5X2RFS1hRQVhWMWNjTDFGb1AtNWFqSGlYNkNnMnl3eXU2ZXU2WWJtY1JKSDhRQ1k2TEVkNjlWbmFLLU5pZTRaSkQybzU2YVJxQUxjcTNtREhhaUpqY0VNaW93U0NoNTlnQUxoa2ppYk5EWkJKbVlpS3pseG5YVnFQZXFNTjdpM0R2a3ZIMUJ3UGw4WFlBcnF1R3Nzb0ppZ2dkMkdNajFtY25TSTVsTVpmWVJLS2lWSlF5cnVTMVF0aXNqbnPSAagCQVVfeXFMTXhFWk1KaHg3WVYxRFRQTUQ5b3BMZnBzUmNKSFJBZWQ2UV9jLW5tMXhCTm96dVlWT2Z6WnZrcTdha0ZzYUVLVGVyRTdJTTFVSHVPdVM1dzdoam9aNGRQYzFQSHVhSWxuX2dUZ0w3Y2xvaGZtYWw5X1IwX2FXWG1hMnViakJOT1RYSTBMOGNLQWpvNHpLVzR6Rml5Y2hOMXc3d1FEU2hkS2w0eHFDbVBQZDJRSE1rVllLR05WemxBTlRHcmpFUXgzQXVoN213YmduNWkxdDJ4YkdLYThISmJlYXF3c2F3UTFDLURGVC1acC1Wb0M5b1FPcWlyWHFPeUM0Qm1ZM3ZRNl9OMlZwU0pablpIazdya19rY2RiS0NpNE1mMzJ0eDlxTzE?oc=5",
       "snippet": "Bust Fake News With Bangalore Mirror: PIB debunks viral claims about new banknote designs featuring free Bangalore Mirror",
@@ -197,14 +227,104 @@
       "corroboratedBy": 1
     },
     {
-      "title": "Latest Sports News Today: India Makes History in Hockey, Cricket, Football and Viral News Fact Check - ICC Cricket Schedule",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOUxhTjQtUUFqRmJzQzI4X3NDUTN2QmpoUDNQOUppMWY5c2JCNlIwbG1WaG1FRjNXZ0szT2U0S002X09vSTZrdi1RZ21fNVpneW9FcHhwTHFGTmdsaVRRLWw3cHRTVXE0Q0YybWpHMU5JYWE0bkc5b0ZSbGc3OVVxcVVzSkxtZkRiZWpZb0FyTVUtZmFnekJJMnNTczhwTTBvYXRzU1hTWEN1RUdFTFZrOWNDYjBTVWpvWFhiaGZUamhmS3ludGh2aE1QY1Rudw?oc=5",
-      "snippet": "Latest Sports News Today: India Makes History in Hockey, Cricket, Football and Viral News Fact Check ICC Cricket Schedule",
-      "publishedAt": "2026-12-13T03:50:39.000Z",
+      "title": "Government debunks misinformation on ethanol-blended petrol, says E20 fuel is safe and scientifically validated - DD News",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUlNTQWt0X1JRdnBpdzhOM24zYU1GTHo1UERkUFhWNTI0eFhlLXJZTVVZU3RJdXI1TjZUdDVTZ2VBOW5XeHJGb2NTNVlrY3JKMHRScVFfWXMyWVBzMmVfTVF2c0VHdWdlNmF3N3QxQnVLRGh2RkVReVNUTUwyamV3WkRuM0s3WDFkM1hfaU51Z1c1YmF1OVdoY3draXl2WDBhQmEzSjlzbzRYNWpCNkpVdThFZVJscDM3MlhmVDZEclNrUjVUeHUzYUlncXVkZERZbUE?oc=5",
+      "snippet": "Government debunks misinformation on ethanol-blended petrol, says E20 fuel is safe and scientifically validated DD News",
+      "publishedAt": "2026-12-12T18:37:41.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 56,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: This video DOESN'T show Muslim man arrested for molesting minor Hindu - India Today",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaE1YS2o4VzgtWGIyMzdYdnhEM2hKbWkxQmZTSnhOUVh2MjNHZVgxcmh5QzJFeXhwLWMweFpvVmwyank0emV0ZDc2TDFhRUdYdl9fU2hTempvOF9YMllIelpaeWpJcVBpb0t6T2NEd0FRemkzZFpFWGlxYnNocTBlbmt5b0pFT091TkdLWk9sa1VzUHE0MVVpZkQ3RHJZMjhMRkJLbzB0Q3pzWG1LNFVJX0pxTncyMFBSWTd5SUJnZERaS3g0YnZXeHNwWGotcGM1YThsNVMzZnLSAd4BQVVfeXFMTzNJNmlPQW8xdWhLZF9yTk9DSzMtVWZtMWRaT0J0cnpZQTcyb1RGaFJDOFI0ajlTZm5lY2s5cEVXclJESjliTU5Ga1BwMm1ING1SeHo5anM5VHJCY0xKRTRHVmdtRjRRcklvTzJwOXRwdkJJU0hJZ0x6ZW9yWmhRYjk5U3o2QUozUjVzczdXTmVoZENKZFh5QmtFNWVhWEU2RnJBZEJPVzZvc0I2UnNnWl8xQUZlWHhWSko5NnZTMFAyNGJoMHA3LXBpWVBhdmhfb29icWlzV1JkZU1WMUZR?oc=5",
+      "snippet": "Fact Check: This video DOESN'T show Muslim man arrested for molesting minor Hindu India Today",
+      "publishedAt": "2026-12-13T16:49:30.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact check: Did Preity Zinta share a heartfelt message for Shreyas Iyer after ODI snub? - Cricket Winner",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVlZpMTJZeE9aek9ZLUsxSnZtNnZlekk1dEg5ZERXUlJSTGtIWjVzbmROVVd4cE16eXRSd0pqVC1fWXgzRzBpTVBuR1h2VVB6NDF6X3dxMFBReWVnSmIyWm5kMi1wb2g0VGtwc0UyTk43VzlneExDUkhhcFpHRVRqUHJQVUQwWFYzeFpROWkzU2VDQXNEbGFxZ01yaHZLUThLcnJ5eU5NeG9KdTNLYmZRbA?oc=5",
+      "snippet": "Fact check: Did Preity Zinta share a heartfelt message for Shreyas Iyer after ODI snub? Cricket Winner",
+      "publishedAt": "2026-12-13T15:19:12.000Z",
       "source": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
       "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: Did Alia Bhatt apologise to Ibrahim Ali Khan after Sara's 'teri chachi hai' remark? Know here - India TV News",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOczRSQmNDdlQ2ZmdrMXd0Um16ams4SjNsMDZuYnRvZWZyXzhJYnFvMW1GRjRRY1ZrR1h3ZEJ4Y01XTGRmS0JoV21STEh3RmFxU1gwMTYtNVFJTDh4NHlDSXNkSDRDTzd3REFDa0ZqbUxVdkFDYkxRMDlkeE9TYnpYYnJIV05KNHNQSF9neVRlQ1Y5S2ZDbkNTLXlHLXJnT0o4VV9MaFlfMFJhLTFkNUt0ZEphTG9MTkg5MlgyU2cySENKeUROdmNIXzExUEtfcnZhR2JPcTFKbTNybnoyT2pRWE5uSTNtRTA0eXZmcEhfS3VET0lnRGZRQ0U1RTFaMlhkNmfSAYcCQVVfeXFMUDhaZ2o0ZTNlamNpNmM0bmZPTlNqbmtqTzZZS2hZUHFnV0s2VkJETGdEbGNJaU11QkwtT0U2cjBqdVk5cU1NSUQ4eG1kYVhBZTdUUTNnbmJxQy1PX1RWOHNqRzFhMDFVRnlLTldHQ2dWQWM5UGVwbkEzNEoxbF8xWHBYeVlLdm8zcGxrdjJMYzA1YnRJRENTaTdzYTVNNUE5b2NJM0xtSEFHd1F3dFNiOEp5cWtkOXd3akk0Rm5rVDVpdlBELXlOSTg1YUJtbF9fTlk1Z3dncmFVSHFjUkZDdklMdWJfMXBDV19jdFZVQzNsZTBvNW9UNmg3VmdTS0NTZTFzMy1jSU0?oc=5",
+      "snippet": "Fact Check: Did Alia Bhatt apologise to Ibrahim Ali Khan after Sara's 'teri chachi hai' remark? Know here India TV News",
+      "publishedAt": "2026-12-13T11:10:28.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Latest Sports News Today: India Makes History in Hockey, Cricket, Football and Viral News Fact Check - ICC Cricket Schedule",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOUxhTjQtUUFqRmJzQzI4X3NDUTN2QmpoUDNQOUppMWY5c2JCNlIwbG1WaG1FRjNXZ0szT2U0S002X09vSTZrdi1RZ21fNVpneW9FcHhwTHFGTmdsaVRRLWw3cHRTVXE0Q0YybWpHMU5JYWE0bkc5b0ZSbGc3OVVxcVVzSkxtZkRiZWpZb0FyTVUtZmFnekJJMnNTczhwTTBvYXRzU1hTWEN1RUdFTFZrOWNDYjBTVWpvWFhiaGZUamhmS3ludGh2aE1QY1Rudw?oc=5",
+      "snippet": "Latest Sports News Today: India Makes History in Hockey, Cricket, Football and Viral News Fact Check ICC Cricket Schedule",
+      "publishedAt": "2026-12-13T08:45:09.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: Did Alia Bhatt Apologise To Ibrahim Ali Khan After Sara Ali Khan's 'Chachi' Remark? - Times Now",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRFdfZ1FLckRhNEZxMFZ1aFk0cFIxQnBWTWtaZFpLekJadWtWQk5SajI3QW9CNWpKVGtuODdPOVlhNDBWZmYzdzI2dU5DbktwdnV3eFFzLWdveldZa0E2VXJKTnJjVVpZbjhoTHVNZlJZZ2Y0V0JJUmpIMW5Qa1prUl9UTjAtZGJEOGFwbjdJcERlSmpEZU1TeTB2cmhkZ19OQVo0LTZ2bmpZNGhoSmhWZENubXZfRVBTUFI1ZVhobFRhNkdiZzNsanZtR2VwVm1nRkhCNjVlY1BoSmpkX3ZLZTdVSm1xcWFHbzRkVHE3ejRFaHI5M3hDVHpEMNIBgAJBVV95cUxNSGhBMDB6NGRja1NoQmY2N3pVUWVMNm0wdFUwS1dSWFN6UThmZzlKRklkTG5yR1dfampFQVJkdG41WWw5Sk0tZXFWOEdJVTlLcnVTcW5xbk1VeXRTcTBGdlRxam1RVnZJZnM5emMyZGMyVkZjdkJOTHhwMmNJOTdjUHpzRXZ1M0NJUlNXZDBkRVBlLXNnVGNHLXp4Q0RpVTAxVGlGRFVoN296cVQ5TGVPWVBJeWRtX0JkeWgxdDVORTlScXhJdV8zMmNmZzMyaHNUVTRDNzVGakZlVWJ2UWtiT1ptWkt2Nlhid3VJMzNaSnZmXzhiVHNjS1ZwaWxPYXRO?oc=5",
+      "snippet": "Fact Check: Did Alia Bhatt Apologise To Ibrahim Ali Khan After Sara Ali Khan's 'Chachi' Remark? Times Now",
+      "publishedAt": "2026-12-13T06:40:48.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Deepfake of NDTV Anchor Alleging India Was Behind Reko Diq Attack Goes Viral - The Quint",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa1pKS0RJMHBtUlMwYm5pTnJ4N19Ya0tZcXk0UlpKTWE5RkZoZ1BqRDdNYWJpSmV1ZlpGTDhaZ0Z3ZUpoZVJJRmc0VmYtbVMtTWI0NjNMRHE0S2k3bVdnbnU0RnVoNHNZUVVmbUdQcm1Pc2NpMjMweFl2QWZUZ1ZibE5ZVWpVQml0SEZtRXMtNFVOeEJBOGtTX004aC1ZNTl5ZldyUnZUWUZPWnczNTFVYlp0ZFpRX1Rz0gHGAUFVX3lxTFBRU0VsVWVfMjhLUnNIb2lzN1ZzMGU5Z2dFd3hlLTExX21UTnlHX3dZaUt2X0ZQay05YVZyWUFQQVdlQ0xjUlBqRWo5QjhqaDlmdnEtU0dabFN3S21YYVduTmw5aWQ1Qm1ZZFZkZXFXRFd6UWg3NnNnanVrczlWZ1A4WE9tOVV4cnpacEd1LW00Q3dKb3NjY0NLbHVSYjFLWlJDNFNKWVpHWDBjOVhIdTc2OHkzMDFFMlcxRHlPYzA0V0lQOHplQQ?oc=5",
+      "snippet": "Deepfake of NDTV Anchor Alleging India Was Behind Reko Diq Attack Goes Viral The Quint",
+      "publishedAt": "2026-12-13T05:59:30.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
       "feedTheme": "dangerous-misinformation",
       "riskScore": 52,
       "confidence": "Low",
@@ -222,6 +342,51 @@
       "provenance": "historical-archive",
       "feedTheme": "dangerous-misinformation",
       "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "PIB Fact Check Warns Against Fake Claims On Helicopter Crash In Jammu | Nation - Ommcom News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNlhSNDZEVHd1VVhQcHlLa19DWFpQZUJfV213LU5QbW9TYjNQZmppOXM2dVRiUzVyU21TaDlTY3pmX1lFaDVINGppV2MzNkdzcGxyaVkwTE80M1BDMlFCY09fQ01MV3BOLUN6dVNuTnNzS09pSDNPajhaU2NYTnhzcDk0eXZhTG1JSWJ1ZjJsWllfQk9rVFFLLUNJMGJvX3RpcF9DYXR3WQ?oc=5",
+      "snippet": "PIB Fact Check Warns Against Fake Claims On Helicopter Crash In Jammu | Nation Ommcom News",
+      "publishedAt": "2026-12-13T16:13:01.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Indian Army and PIB debunk fake Jammu helicopter crash reports - NewsBytes",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaEVyanlVaDA2Wml4dURmQnhZcFZuTXNsc2ZVMTAwblBHSjJ0cHRYNmNuLWFqNUZkdXJOMDdqOXZwdXlzaDBrZmFuc3JWcWdvNW4teTVlRkcyS1M0R0k1RXg1SG5UZkFvUWRfdDJiZVh6a3NVbTZZdVRUMzlaMmhhblhGMnowM3d3MVFBVERLcGMzdkxBbzlHc3NMMm8zSXUwNEQwVWJVRXpEQWc?oc=5",
+      "snippet": "Indian Army and PIB debunk fake Jammu helicopter crash reports NewsBytes",
+      "publishedAt": "2026-12-13T12:58:31.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "'A lot of misinformation' about Scottish AI data centre 'bonanza', SNP minister says - inkl",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbXRtSk9UMEJMbDRfRGptb0RRQXVDYlNTb2pzY3U1ZFRuSTJXdmt0ZmF3UmpSMkhHYUNZYXlwVlJhZ25BXzJHUjVsWl9HMW5PQ2dHYzBvTmNsMGlJaWZHY1dWUjNRMWhJWjBrbUZEVXVaaDliTnBnM3BfYXpLYjVUWE5QWldUVWF1aTZLMkdtdEE0Y0NYTzFMNEVNV19BMnVuUi1ELXp5RFk?oc=5",
+      "snippet": "'A lot of misinformation' about Scottish AI data centre 'bonanza', SNP minister says inkl",
+      "publishedAt": "2026-12-13T11:41:56.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
       "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1

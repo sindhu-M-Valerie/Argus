@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T04:45:52.276Z",
+  "generatedAt": "2026-12-13T22:01:37.241Z",
   "snapshot": true,
   "date": "2026-12-13",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-13 on violence.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 62
+      "itemCount": 66
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -79,7 +79,7 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 80
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -92,15 +92,15 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 79
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 76
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -113,8 +113,8 @@
       "label": "Google News • Dangerous Criminal Organizations",
       "theme": "dangerous-organizations",
       "type": "News",
-      "status": "online",
-      "itemCount": 76
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Harassment and Bullying",
@@ -127,15 +127,15 @@
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "online",
-      "itemCount": 80
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 66
+      "itemCount": 62
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "The virality of violence: Milwaukee mosque attack manifesto and livestream viewed by millions on X - Institute for Strategic Dialogue",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTWNGVlFVS3R6NjFQQ3lkR3Y3dm1EV29ySU9WMTdXYldWamZHZ0RJV29pdVlCc0s2RjBVUmhHeVBuTGlhdTRpaVBnYXhhUDRURWszaDgxM1NuSFB0S3hZTkNQX1RIamR5d0NrYWpCNmNHanMweFlMVklZN0UweWY1azFTTW5WNlBYSzZ1Rmh6dUFQbWxnODdmemhjT3pDRFBRZTZSWEljMGJBQ2NxclhGR29DQVN1U3BFS25zTnpIdno2MHJnUkNVcW41VjRza1J2dmt4aUdyU1g?oc=5",
+      "snippet": "The virality of violence: Milwaukee mosque attack manifesto and livestream viewed by millions on X Institute for Strategic Dialogue",
+      "publishedAt": "2026-12-12T19:16:36.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "violence",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

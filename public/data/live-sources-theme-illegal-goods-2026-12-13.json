@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T04:45:52.276Z",
+  "generatedAt": "2026-12-13T22:01:37.241Z",
   "snapshot": true,
   "date": "2026-12-13",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-13 on illegal-goods.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 62
+      "itemCount": 66
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -79,7 +79,7 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 80
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -92,15 +92,15 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 79
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 76
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -113,8 +113,8 @@
       "label": "Google News • Dangerous Criminal Organizations",
       "theme": "dangerous-organizations",
       "type": "News",
-      "status": "online",
-      "itemCount": 76
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Harassment and Bullying",
@@ -127,15 +127,15 @@
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "online",
-      "itemCount": 80
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 66
+      "itemCount": 62
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Epstein Files, Dark Web & AI Scandal: NCCIA Arrests 16-Year-Old Lahore Student - Bloom Pakistan",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYXBXU182bHdDQjM2VGlDUG1SSEtZbFB4ak1sUWVEZ1BxMFhsNmZRaXBEcFp3VXZkSHhDQ1lpSi1vTzZDeWZRYUNGVk03Y1hLbkIwQVhlQ0xFVWFPMmRPdHp2ME9JekdHbTlBa3I2V3dkV3FURFlLekR2dF9PdkUtZ3hn?oc=5",
+      "snippet": "Epstein Files, Dark Web & AI Scandal: NCCIA Arrests 16-Year-Old Lahore Student Bloom Pakistan",
+      "publishedAt": "2026-12-13T07:43:20.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "illegal-goods",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

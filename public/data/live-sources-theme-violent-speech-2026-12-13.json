@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T04:45:52.276Z",
+  "generatedAt": "2026-12-13T22:01:37.241Z",
   "snapshot": true,
   "date": "2026-12-13",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-13 on violent-speech.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 62
+      "itemCount": 66
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -79,7 +79,7 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 80
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -92,15 +92,15 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 79
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 76
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -113,8 +113,8 @@
       "label": "Google News • Dangerous Criminal Organizations",
       "theme": "dangerous-organizations",
       "type": "News",
-      "status": "online",
-      "itemCount": 76
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Harassment and Bullying",
@@ -127,15 +127,15 @@
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "online",
-      "itemCount": 80
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 66
+      "itemCount": 62
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "FIANZ raises alarm over rising anti-Muslim hate crimes in New Zealand - The Siasat Daily",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT3IxYnduUVA1S1N6YlhZUTdRR09ZTTVTRjRrQ1ZxYUd4SHowS052c0cyUFRLWnl6R1NkUzRXUzRxWm05MlJQcHJGaHhEUWt4Q2NoMG44T014X3EyUkZYUmZ0SFdxaHpubF9vbkd0YzVlbGNVTkhhTHdSWHJRb1pqd2g5cmlsQkt4RTBhNlZCd1FxWUc2ZGNtOE4tNGRUN3NYTmRn0gGoAUFVX3lxTE9vSjNXTXJtYmFoUFhSWGNuZUt2WDIydUdSNElKcDRTcV9UUXlhWlM1N2t1bmFOUWZwYW9GNUFBRnRzSEVXTEdkLUlCeXZycFU4d2dUMVJtUHVfdHVYbkt6NjNJUllsVm9GeGcwd0ZTbnl2VXQ4TWZmSjctcDYwY3RCQjdvb254VzA4MmY2WVoxMkFROUZmQTJ5NXJZVFRfczBKN2ZxMUxOTQ?oc=5",
+      "snippet": "FIANZ raises alarm over rising anti-Muslim hate crimes in New Zealand The Siasat Daily",
+      "publishedAt": "2026-12-13T06:58:06.000Z",
+      "source": "Google News • Online Hate (India)",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violent-speech",
+      "riskScore": 52,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
