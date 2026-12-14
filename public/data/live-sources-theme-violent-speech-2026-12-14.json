@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T22:01:37.241Z",
+  "generatedAt": "2026-12-14T14:38:59.015Z",
   "snapshot": true,
   "date": "2026-12-14",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 3
   },
-  "message": "No verified news was found for 2026-12-14 on violent-speech.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 66
+      "itemCount": 64
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -79,7 +79,7 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 80
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -92,15 +92,15 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -113,29 +113,29 @@
       "label": "Google News • Dangerous Criminal Organizations",
       "theme": "dangerous-organizations",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 77
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 80
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 62
+      "itemCount": 63
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -149,14 +149,14 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,51 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Experts discuss rising challenges for Indian Americans amid hate crimes and political attacks - India Today - India Today",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQUdOQzA2UDJIT0hzTFNxeVRsTzQtaVV4Sk5GSzZlcnk4YzQtdTZudzVOS2hEUWZod0cxRHdqQU03aXBuQ1AwSUNLOGlzLVJTQWFXQ0ZRTEdSWHg3WDNsV2xyODNEbEUtT2pxcUhlanBFRkd6VmN6ajctdlhLSU9fTUtUNHdSVElKVDRpbVdOenFxaDFTMTlKZlM5Ty03bmJsd19FNThsdG11Wm9uNGNnZG85NDM4Ri1RNktEc2pBWjhlWlNkRWhQRlRhLVlrb3BPaXNfZGdmNG9Tc1XSAeABQVVfeXFMTWhkVEFIZm94MUtteXBoX21fd0ZSUkJaMjFIUS1mdnRBMUgxRzlKTVJKUUc4UHhHYlNHN3pzNWtJMW5RLUtXVTFyU2NwQVd0aXlzUFR2T0RHcUZKUEV0VHd5Q2pvdmJ3NDJoLUw0Q2FtNnJBYjhFTEkxLUl0bUpJU0c4WmRSX2syQlByYnRzcDdCLThsUjQ3YzlnWnBpMXhDRm9NVERVNTh4Z09IVTRKRzZobm80MWVBZXRMczJiR3RoLTFBZUhXdjJsQmMwa3BCb0JIbGhyV0J0VURYU20zOTQ?oc=5",
+      "snippet": "Experts discuss rising challenges for Indian Americans amid hate crimes and political attacks - India Today India Today",
+      "publishedAt": "2026-12-14T06:49:35.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 55,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 2
+    },
+    {
+      "title": "Experts discuss rising challenges for Indian Americans amid hate crimes and political attacks - India Today - India Today",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaGRUQUhmb3gxS215cGhfbV93RlJSQloyMUhRLWZ2dEExSDFHOUpNUkpRRzhQeEdiU0c3enM1a0kxblEtS1dVMXJTY3BBV3RpeXNQVHZPREdxRkpQRXRUd3lDam92Ync0MmgtTDRDYW02ckFiOEVMSTEtSXRtSklTRzhaZFJfazJCUHJidHNwN0ItOGxSNDdjOWdacGkxeENGb01URFU1OHhnT0hVNEpHNmhubzQxZUFldExzMmJHdGgtMUFlSFd2MmxCYzBrcEJvQkhsaHJXQnRVRFhTbTM5NNIB4AFBVV95cUxNaGRUQUhmb3gxS215cGhfbV93RlJSQloyMUhRLWZ2dEExSDFHOUpNUkpRRzhQeEdiU0c3enM1a0kxblEtS1dVMXJTY3BBV3RpeXNQVHZPREdxRkpQRXRUd3lDam92Ync0MmgtTDRDYW02ckFiOEVMSTEtSXRtSklTRzhaZFJfazJCUHJidHNwN0ItOGxSNDdjOWdacGkxeENGb01URFU1OHhnT0hVNEpHNmhubzQxZUFldExzMmJHdGgtMUFlSFd2MmxCYzBrcEJvQkhsaHJXQnRVRFhTbTM5NA?oc=5",
+      "snippet": "Experts discuss rising challenges for Indian Americans amid hate crimes and political attacks - India Today India Today",
+      "publishedAt": "2026-12-14T06:49:35.000Z",
+      "source": "Google News • Online Hate (India)",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "violent-speech",
+      "riskScore": 51,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 2
+    },
+    {
+      "title": "Video of People Attacking Elephant Shared With Misleading Communal Claim - The Quint",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM3ZrSFlwZkRjM0tYOGdpNlJhdFNtZmJxbEZJVWxKZmF0ZWt0VnNIc21aLV9BbmxYM3dFTERoVmlnaHEwNmh6Vl9QTDlSOVB3VUVSaWY4VTVxN1JjcUlaVks0OVhwOC1PX3p3QzlBSzZuQzltTFJXQ21QdG00OTc0cjR3amJIS0tYQ0VJTmcwQmN6RTY4T1BvaVpNOFotZHY4MlFZM0h0cXpoa21xVkxWNU9fQWJud0prN0JXMDBJZGRTRXpJcmU2YkR5Q0TSAcwBQVVfeXFMTTN2a0hZcGZEYzNLWDhnaTZSYXRTbWZicWxGSVVsSmZhdGVrdFZzSHNtWi1fQW5sWDN3RUxEaFZpZ2hxMDZoelZfUEw5UjlQd1VFUmlmOFU1cTdSY3FJWlZLNDlYcDgtT196d0M5QUs2bkM5bUxSV0NtUHRtNDk3NHI0d2piSEtLWENFSU5nMEJjekU2OE9Qb2laTThaLWR2ODJRWTNIdHF6aGttcVZMVjVPX0FibndKazdCVzAwSWRkU0V6SXJlNmJEeUNE?oc=5",
+      "snippet": "Video of People Attacking Elephant Shared With Misleading Communal Claim The Quint",
+      "publishedAt": "2026-12-14T04:30:00.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

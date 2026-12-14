@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T22:01:37.241Z",
+  "generatedAt": "2026-12-14T14:38:59.015Z",
   "snapshot": true,
   "date": "2026-12-14",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 14
   },
-  "message": "No verified news was found for 2026-12-14 on dangerous-misinformation.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 66
+      "itemCount": 64
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -79,7 +79,7 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 80
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -92,15 +92,15 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -113,29 +113,29 @@
       "label": "Google News • Dangerous Criminal Organizations",
       "theme": "dangerous-organizations",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 77
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 80
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 62
+      "itemCount": 63
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -149,14 +149,14 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,216 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Fact Check: Netanyahu dragged out of Knesset? Eisenkot chanting Allahu Akbar? These are AI videos - India Today",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMm1kLVR4XzNSRWd3dTUwUVpFeGNTQnRIVm1YRUJVZmItSFpNMTNCOVI5WlVaUnd6T1hKVGpTSlRoRkJQejA1aEUtOUFHNUdWY0tzUTZSREoweTNSTG44VndtN2l6amd0bTZjLXVSN0JuOVlfMmFuUmlLeVM2RTZQdUJqMzJVcmJXazNFTDRxVUJpc0J3V1IzU0xOc0RTbVlsMi11XzVyMDRYOUFYX3JQNGZIMzhFVUQ2MmpYenVXYlAtTkJ2Sk5UWkhabjRVSDREOVpFTDhNb9IB3AFBVV95cUxPWEtESHpmdGYyUUFhNlJrYU5VdXBUUmEyOVlNVk8xLXB0QXdvQU9jLTBzUnJCUjNzeENWSkRCX0lUNmc5T3BuT3BxU0hIM0tqTk9GYzlockhGOGNhLTRZTHlIOTJYYndJQWxxam5LMUcyTmFCek1jQkFUYTNPRkNlSzdpYnp4WWk5dldIX3I1ZHVNUDhJSVFDM0t3cnBoOXllZDU1MG1CRGl2SUF0QzNfQlJqOTMtcng0cTBaN3MtVkhGeVNfVzVtb1BfWUNpc0pNeXdYMkpkT2NBM2hr?oc=5",
+      "snippet": "Fact Check: Netanyahu dragged out of Knesset? Eisenkot chanting Allahu Akbar? These are AI videos India Today",
+      "publishedAt": "2026-12-14T13:29:09.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: Netanyahu dragged out of Knesset? Eisenkot chanting Allahu Akbar? These are AI videos - India Today",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWEtESHpmdGYyUUFhNlJrYU5VdXBUUmEyOVlNVk8xLXB0QXdvQU9jLTBzUnJCUjNzeENWSkRCX0lUNmc5T3BuT3BxU0hIM0tqTk9GYzlockhGOGNhLTRZTHlIOTJYYndJQWxxam5LMUcyTmFCek1jQkFUYTNPRkNlSzdpYnp4WWk5dldIX3I1ZHVNUDhJSVFDM0t3cnBoOXllZDU1MG1CRGl2SUF0QzNfQlJqOTMtcng0cTBaN3MtVkhGeVNfVzVtb1BfWUNpc0pNeXdYMkpkT2NBM2hr0gHcAUFVX3lxTE9YS0RIemZ0ZjJRQWE2UmthTlV1cFRSYTI5WU1WTzEtcHRBd29BT2MtMHNSckJSM3N4Q1ZKREJfSVQ2ZzlPcG5PcHFTSEgzS2pOT0ZjOWhySEY4Y2EtNFlMeUg5Mlhid0lBbHFqbksxRzJOYUJ6TWNCQVRhM09GQ2VLN2lienhZaTl2V0hfcjVkdU1QOElJUUMzS3dycGg5eWVkNTUwbUJEaXZJQXRDM19CUmo5My1yeDRxMFo3cy1WSEZ5U19XNW1vUF9ZQ2lzSk15d1gySmRPY0EzaGs?oc=5",
+      "snippet": "Fact Check: Netanyahu dragged out of Knesset? Eisenkot chanting Allahu Akbar? These are AI videos India Today",
+      "publishedAt": "2026-12-14T13:29:09.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact-check: Is the internet shutting down in 42 hours? Viral X post sparks panic after Meta, Azure outages - Firstpost",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUS1xWjBOczlGLXFmRUNyemRmdjNtSTlIR0gzV1hKTWpMMmRLUXhyc1JManJmNXRfbGhPNl9uRk1mWjFncU1sZlBQRHVQdTBQa29vVW1aMWNERmkteHdkZjc3RldFQ3BWbEFvZ0J3QTJKZkw2aGZOdjJyZGdSS2JuMDZCMGM0SE1ndm1kODVQV3pwQkRmN3JqSm9GYmQzaHR3a3FNTWs1bnN1MVVhOVIwSm1qS3ZSS2dYN1ZMbWlUMDN3dEJMVkQxdjBiYTZYR1BXcHd4Ym45aElWeE1DaDV2dVZ3X2pFdzh4YXfSAe8BQVVfeXFMTWhZZUl2bVRMVUxNRG45S0dOSFQ3SExieWExQ2FMVkdKSEFpdGQ0bUFBazkySFVUazk2Z01CSDZ2NE13SG9vanozdDRQR3VQbHJ5bGRxTHJ1dlpBWkpJMDJ5TmZ2eXVDRExfZzI3T0RpUGszVFp1YmNoS2NNa1RKS2NmOEhPdi1OcC1yVW5HNzBGZXltalZnX0d1MGlVeXd5VGNvRVUtZnMzeVNsc0hQZDZ6YXpmOUY0THMtendxaUNpZXltSE9WcXF5alAxNTNScEQxdnlZMTZLVVcxbVdoTy00c3pRR0hQaXFDQndWMTQ?oc=5",
+      "snippet": "Fact-check: Is the internet shutting down in 42 hours? Viral X post sparks panic after Meta, Azure outages Firstpost",
+      "publishedAt": "2026-12-14T13:18:04.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: Did Alia Bhatt Apologise To Ibrahim Ali Khan After Sara Ali Khan's Koffee With Karan Season 9 Dig? - Dailyhunt",
+      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNenMwVHRBbi1TbTBCR0tCWWtRQ20teEl3X3JDSUhUYnJOYjd6aldzc1dOY29IR2lfUVdOX29lZEVDTjBwNi1vOWlnRWxMR3k3OElBMEdpTW13ZmxHTGFUS0REU0xfZVJYUGxFa054eWdSMUxzUS15NmlXc194RzJkRVVwcXVLTEpJTDRvUnAtQ1ktM0lJcGl4N2prQU5Va2w2RWJZOHhhdzNqaHlMcG01N01VZVBrRXc0eDNhcUVBZnFyTUVrMV9UY29LenRYN1NUVXN5OXRvZE5yTmcxZWhwOUxfR2NIUGhXc3V3SDBiNG5PS2pUZ2RwWTBOalhfUzlvcFRHQWtvZnJDaDgtTTE3cHZhM1gtbnZFUmRyVVdR?oc=5",
+      "snippet": "Fact Check: Did Alia Bhatt Apologise To Ibrahim Ali Khan After Sara Ali Khan's Koffee With Karan Season 9 Dig? Dailyhunt",
+      "publishedAt": "2026-12-14T13:04:02.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact-Check: Did Monster Teaser Leak Amid Anticipation For Salman Khan's 61st Birthday Surprise? - Times Now",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMG5IRTBZY3ZUSjFBcjZzNG42Q1NmamV2T2dFakQwaUZBdm5ZeTRSNjdHTFdValc0aXB5Vk5EZ25JbHVYQkNVN3M4TUp6V1lsT3FxaVFQdnItZGR5RGVSMUVsZHRTejdSWExOcE54NVlnUmNsZ1dtWGpOMWVWMjc0MmQtbGloTVBiZTRkc1ZIQ1JGWHBaeHZ3X2xLZU82RnlWemg5RktaMXhUX0ZhdGZmZmh4NWNsVVd0UlFCN3BRTW5JRGVZMi1aSDhFUVFPS09aMnZQN1p4MlE2X0EzV201RUxsSG03bUU5aFR5M1ZqS0szVVo4MkVRRGQ2QS3SAYICQVVfeXFMT2NMbVNLcjNQUW9iYXl1emJMdmk0SW9oS2h6eDc5Zklwb2pabjY2SFlZQU5uMnBJdGY3WGcwS1p4VHk2dzU0VkdvclZndmxkampNdUJZNDg2d0pBQkVoVkZOdjNqdkNIeVlyR1dON2czS0hVS3FoU2hnRUlITmNLcDRXQVlwTHEzY01UWExjYXZHNTQ4a0t0dm9XVUZxREM1N2J5ZVdrMXBJb1dGaFp0Wk12cVE2bzdSbnZXSzVtU2F0TDZLNDAzT0I1LTA1aVQ4Y3JtZjdhbVZhUF91ZFh4VnQ0b2N5RDhQX0NoLTExbzFyWFpXanVoMm5aeXdMa2oyTmtB?oc=5",
+      "snippet": "Fact-Check: Did Monster Teaser Leak Amid Anticipation For Salman Khan's 61st Birthday Surprise? Times Now",
+      "publishedAt": "2026-12-14T02:13:21.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact check: Fake reports claim Trump was hit by stray football at Army-Navy game | Hindustan Times - Hindustan Times",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRVN4OW5XMlhzd1p6dEE4bmNOWjFuUzVXa0ljNk52NE5jLVhMN3lMZ1VKRHJ4NmVIZWlla1kta2I3dVhnZVE3czEzbG1zRzNyNFBaV3FvY1c0M2N5c2xzTFJ4YVJaVFNhSlhSbDhmTy1vb0RhTFZsX2lJSkxMaHpZcE1seWNhZkZYMV94TDNFTUNWWmJPS2dpWUwxOS1OOXJ0NmVIWU5sdmdidzlaMVIyNVY4RkMyR0tpckRCeXJUUVZyRnBabk9MQUJyZHRsYXdOX2dsRHZ4T3JOV3FwS2xISThjZVPSAeoBQVVfeXFMTjVLYjRmZTJDNGRGcjJ1WkFzTUdDa29RRHZrOEY5c0EtNWY2aE5oWkZQbnItRHczYzZoenhpNEhyNUFOemY2ZThYc1dlTFV0Q2lLakM2MDI4NGY1RnBTOWdfc0JpUVVwLWszMTMtQ2VLVDVQdkhZYlp0emh6dXNiSEtyZmptc3ozMVpmN21zdmFnUFRzbG01MlEyeFptdlJ0bW9kXzhka2cwMzlUX0g5VEJNaE5yaTI0Mkt2SDRvNFZ6czd4NndmNldFRlJNb0trSkJhelc3bHBhdnRrbUNIeHV5LW9iNF9wX3hB?oc=5",
+      "snippet": "Fact check: Fake reports claim Trump was hit by stray football at Army-Navy game | Hindustan Times Hindustan Times",
+      "publishedAt": "2026-12-13T22:40:42.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "‘Buffalo meat, not beef, being exported’: K’taka BJP accuses Shivakumar of spreading misinformation - www.thehawk.in",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUldDanpSOGFrV2wxQ1FEaEdCaWluaGN4dGVYOVBWMERUS0ktZ05JLWJrSVRJbENQMko0WDd4b2xUc2swQm52YkY2NTBNOXRWZlZxT0lmX1RiNTBFdW9lRXdwMXVxMk5zdExsR3pHYW9maXFnQU0xd25mWXFmWlVrcFdTNnlIVG9MelRsWUdkeVVjaHB1ejFBNlNyM0tLXzNzM2Nfejc4MlNpZGZMbkh4enhrSEdaaV96MTZ1d0RUdmJBSmktNUVfWGVUZ2Nxdzg5MG9QRklScjRidTNicW5r?oc=5",
+      "snippet": "‘Buffalo meat, not beef, being exported’: K’taka BJP accuses Shivakumar of spreading misinformation www.thehawk.in",
+      "publishedAt": "2026-12-14T14:16:34.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Entrepreneur flags misinformation after ₹108 cr supplement seizure by Tukaram Mundhe-led FDA: ‘89% was Herbalife’ - Livemint",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMmt6SmRqYkw2emEyQzBLWXlJc1NKelVsVDB3a2g4UndJcVR3SURhaEw3dDhER214SFBGUDgyU1RFdi1xZGxVYkxjWkNkdDNLU2dmWl8wY2ZzRmdkU0RKWHpHMzlFZFo4VXRjOXFUMUYxVHVJS3BqdW1NNlhWNEFFeUl2NEc4YWRuQUtSdnNrb1U2WUlDZlEzMVYtTUtXSVU0c1JZVklUeVEyZE01MVlzdVVTUUFDRVBFQXJWVzF3WUJld2Y3OXJJS0ZhMTRXSnlDdk5WZXJPd2U0V1A2VF8yanlndDZBOVlob2lNNGRSLURRMlRMbDFV0gH8AUFVX3lxTFB3TVBDMklDcl94NmlpaHlvN1ptenppWVdTQ3NmYnRaamJ1WFQ2c2p5V2tOTWlmOTlMTG9xM0lfSm9TTjJNTU9HUW1keHZZeUhPMzJRNms2aTlscDFXTHpOV3FWSUh0TFdvdHdnZTh1NW52eU9YRDZvajg2c1BtaWdnZmM0eTkxTEJxSzBHYms2Q2V2SFdoMzFoUVEzS3lqMm1JMXducnJ2enlnNUhsOHB0VVFuYkpGUU1WNEF5dm51ODdIN3BaSVdEN0d1SnJWWllPOWppMzJOZmRMd1dwMTZDM1hKRGgxZTBqdkY2SEFmLV81YmgwX05QREVjOA?oc=5",
+      "snippet": "Entrepreneur flags misinformation after ₹108 cr supplement seizure by Tukaram Mundhe-led FDA: ‘89% was Herbalife’ Livemint",
+      "publishedAt": "2026-12-14T12:00:31.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Congress spreads misinformation over missing red carpet for PM Modi during his arrival for G20, read how weather conditions influenced that decision - The Pamphlet",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQX3JZdEM1YzFxdHZFSlU3ZFl6VnNfX1lpR29LX1dCc1Z2NEJrOG9fcjVBR0FwRjZOdkpXaEhfX3h4OXdDREJQT3I1R25VUzlIZWp5RUkzeWRpUmRHb1A1Qm5sR3RNMVdZODNSMjl6VGtDbnZxZkF0VUUzMU9qRTg4bXNxTU5sWTVwV0RZVnQ3WXpTbUNIbGtyZU9zemNxNHFYNkxJZERMX0NNcWNvRmVvaVpReXlvTXYtZXhDMFk3MkppSVNNYzJKd1R4Y0tGZC1zeGMtTGpiLTVvRGNtOUUwTWRHS3N4Q21VS1puNWxDVTIyVUgwVE1qckM2X19iMWE1?oc=5",
+      "snippet": "Congress spreads misinformation over missing red carpet for PM Modi during his arrival for G20, read how weather conditions influenced that decision The Pamphlet",
+      "publishedAt": "2026-12-14T11:01:04.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "‘Fake news’: BJP hits out at Congress over red carpet row during PM’s US visit - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNa2F0bUxBQ2h1M1ktT2dUb1AwT2lkYzNGclVKbHNHTzl6YVQwNjdfOXdZZmNzWmRONGo5Y0o4dHRZaHJ6LTM3MHRKS1ktSElrNXdzTGRyS2MteERza3NDTEd3YW1ObFFkb2xZVmhjS2hQc19Gazg5UTNaMnJSY2hFc2NyZHl3aVRDclJESmQ0U1ZiN005VFRaSzZWenBYQklCZHdJTkpSSUVqOWEyVUdJSUxCYlFCUWl6QVl5V9IBwwFBVV95cUxNUjNaNjVqSkhqRFZWQ3BQVmVicUJPR2RfdlBndEh6QWt6U0ZFYW1YM2hrSUdJQ2xtai1NbkVOYmljMFUzZXc4bThheDFKbk1QVURVdVdueVplQlZZWF9sdlM1Q0hNanRzY2N2aXZyWWpjbXdVNjNFN28zSHY0YmZSTEp4VS1GR3h5SFhXRElHbFYzcnNWcXZleF9WQjVrM3JJYVA2U3YxUm1WRkhmd29RLTVKcmc5NGkxLVVkaFNkc0NyNVU?oc=5",
+      "snippet": "‘Fake news’: BJP hits out at Congress over red carpet row during PM’s US visit The Indian Express",
+      "publishedAt": "2026-12-14T09:04:31.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "BJP responds to Congress' criticisms over red carpet row, calls it 'fake news' - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPelUtN3FiMnN5WGMyNUY5U3lGd19Pd25WR040TUVuZHNtYVlOakU4WkhEaEZIVFplMzFYNWR6cnRnNy1hVm9jcERic1JzVkRURHBZdlcxX08yeFBsdjh0ckdJQXE3dW50OGhIRzhqYjJub242ejNNQ3FLVEktX3hJaW5aTEtjS1FsaV85V0dodDZuZW5SaXo4ck5KUGo0NFd3VjBNU1M5dmJBdVZrZkU0VHE0MmpBc1VGUkd5ZWZ4QXo4Q0U2NXBITmZiNkFqbnFQcXpPNm9admlhVTFnSFFlWFJxWlY2ZVA4VXNxQ2d4SF9laEJ2YmRaYnB4MXVQc0tkZ2wzemJuRGVzdlFVdzlIaVN6YzFSSnpSUXo1QW5teTJlb0FQcXVUYjdLd09aZGxsSWdR0gG4AkFVX3lxTE0ycS1HdVFTN0EyNUhBRmR0M2hSLV96Zm52ZDQwV0lKRm1aekV6RzlmeVhjU1pYa0R5WUlldUpIRTdIQW5BSDZNb2tJUnpQSmdiT2xNZmV3RGNENWpWd1BuSHR0b2t4Yk1LYjc4eU04RW55N0Ywa2h6UEQ1TWJkeENsYkhrSmttWS1Ic0QtbmNnMXp5dVpuc3l0ejJTeGg3WV96cXpuakk4TkFibjNoajNhcGJSRGhKV01RZVoyR1VQdWprZTVoSi1FQTR5S2g2YktaX3Yyb1g0NzdfdTBONlpsN2JGa05nTF81ampSaHpKbzVOeGNiczdUZDFPanZBYU1VRWEzd1NDejJuSU8tSjhTbjY4QTRVLVNpU1hFQU1RSmdyVkRQV0hBaVBYUnFpM01LdE1LeGhBbA?oc=5",
+      "snippet": "BJP responds to Congress' criticisms over red carpet row, calls it 'fake news' The Economic Times",
+      "publishedAt": "2026-12-14T08:48:44.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "‘Fake News’: BJP hits back at Congress over red carpet row during PM Modi’s US visit - News9live",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc1pUQUNvQXpDazdVRm50WTZHc0s1cTR0eGQzMlNELXBGdzdHYzJ5SGFfMi1RTEl4cXlvaFBEUmVPeEtmRlZjbXV5aXdZLXYxNDZwRHU1aW1sSTI4T1lYQjFPQU51N2syNjdmbElJYmFDUllnQVNtT1dXblFrU2ZLR0xvT3FQSkNMM0xYTnhEZXpXemlNZklkc1hySDI0TVB2MHVtUkhPZFd2dnhMbVZidW5XTndFa1RxaTJ2NNIBwgFBVV95cUxPOWdoSDYwOXhGTVlMSzkzTUZyQU9lWVdOdkVSSTBFV0dlTUlOUzhmb3R6bnRPdGRlSnBBZHROX3NyNEtENnlJUDl0RGtKMGJzbnI0NHNrRW40OWxadDhFc09mQmEyQVJ2bko3Mmo4aVJGSVFpX2R5SWFrRFpKZDBuOENHYU1qUTljZU9TXzE2VGx6cXBfU213ZVlJU2l5bTZ1MUdzbU8waXN2RmdscHhUSUxhbzVTNDQzQk5DanNxNGRfZw?oc=5",
+      "snippet": "‘Fake News’: BJP hits back at Congress over red carpet row during PM Modi’s US visit News9live",
+      "publishedAt": "2026-12-14T08:41:44.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "BJP terms Congress’ no red carpet claim for PM Modi fake news: ‘Congress is frustrated’ - Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNUtkTFZFUDEwZ2Y4N2luZEJpVVpkdXF1emtsQkJCWWlsRWJVSkdnV1dXOU9obkh4ZWhOY3l2WjNYSUZMUHAxUDROSENhNkZRS1JvdV9zc2k2MHFBaC00ZnhfcEtBVTJSaXphdlJBT0lWRVNzYTNIZzk2R1JaTUR4MkZwdS1HVWNhZ1dxVVFQLWtTdlJ3VG1wMlZ2NU1QUzdkM0w0U2RoWXVLVlg4R2hkNjl2NWRjMC1xQ1ZfLTNxTGlybm5kdjhGdmwwamZTZUVmeTZJ0gHYAUFVX3lxTFBvX3g1WndmSWJocV9IOGt2SXlPVFlhTDBjUXJUT1ZGbktYY3RDc0Z3cW56TkVOMEVKZzJKTzM4eFFkaFMteWo5Q1YyQjdxTi1JVTRfT3NEdkVLcU5JczBpaVRUdEtiN3p5c2kzUUpIS194Q1cwVjNpMjdRUllKX3FEbmFXS25TcHBkWThaa3Z1VktObEhMSUYycHdZU1lwaTlZaFVGUUdxeTdkMTk0b2dmZ0JOcE9lLXJQb0F3Z29val83emhOYVVZQm93SHFEYjNBNmtiN2NGTA?oc=5",
+      "snippet": "BJP terms Congress’ no red carpet claim for PM Modi fake news: ‘Congress is frustrated’ Moneycontrol.com",
+      "publishedAt": "2026-12-14T08:26:32.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "‘Fake news’: BJP hits out at Congress over red carpet row during PM’s US visit - ThePrint",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdW9LWXBCMGtwNXQ3OFVKczd6cFJWQk05UHh4OFpwSm5xT2JwNGRNS3lYMnpWOE4ybHpSUHVFaFdCSDE2Y0NtNjkwekd3THVkR2FDOVZFaHNJT0l0TWtXakVTekJTUnh5QXpkMlNyakRuckJTMnVrYVFxWjRTOHBYeVdSSnZNYy1MSHoweF95aEF3X0xvM2FfYmRuTTRRbFIwSVE0eVRMRHNSN21fdmfSAbMBQVVfeXFMT2NVRVo3QkZ3b3ppUU5yOXVyN1Q5SU1rbGZUbmRSNWlseV81dHdlczlaUFVfY1NaZWlJN1RqMVRHTDEtTDNEQ0lCY2NabUNyeTZoejk2VGtLSlpYQjVNeGFLeUlSNm9KdXFQajFYT1ctQVRudWpDQ1NqU1Z1SDNXbFhUTHY4ejcxal9xMEZfQ3RPczRTR1FVRmlRRGhIRXJNbktaQXJGMHpKdnBxa21Rd3l3TFk?oc=5",
+      "snippet": "‘Fake news’: BJP hits out at Congress over red carpet row during PM’s US visit ThePrint",
+      "publishedAt": "2026-12-14T07:45:31.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
