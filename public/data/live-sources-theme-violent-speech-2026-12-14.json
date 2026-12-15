@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:38:59.015Z",
+  "generatedAt": "2026-12-15T14:15:33.909Z",
   "snapshot": true,
   "date": "2026-12-14",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 3
+    "total": 4
   },
   "message": null,
   "sourceStatus": [
@@ -30,14 +30,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 64
+      "itemCount": 61
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -65,14 +65,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 65
+      "itemCount": 67
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,28 +114,28 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 79
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 75
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 80
+      "itemCount": 79
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 63
+      "itemCount": 71
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "PIB Fact Check",
@@ -222,6 +222,21 @@
       "provenance": "historical-archive",
       "feedTheme": "dangerous-misinformation",
       "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "UN warns of surge in online incitement for genocide against Rohingya Muslims - PressTV",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOUJOSGFWWVVPUjZsRG9vZklUVUREV01lemxvNG9lWGN3eEJuT1hsNlBraFJ3aHJKQUpEZ3d1NUlCV2RmMkJFaHR3TmZwRWVYbUlOdkxnR0JGQ0pYYVVMZ3JWa2YwUXA1VUI4eGN3aTlNUURhamtqNmVvd05QejNLb2gzRi02WHRmcHZMZDZxVC1rOEJXeEhHaTZVVDJMMC0taHNRRWpGSjZLTkdtYW1ucVRQT1ZDOG1WcjZLc2d2QUMwYkh1LVBoX1RGVkk0QQ?oc=5",
+      "snippet": "UN warns of surge in online incitement for genocide against Rohingya Muslims PressTV",
+      "publishedAt": "2026-12-14T15:57:13.000Z",
+      "source": "Google News • Violence and Violent Crime",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violence",
+      "riskScore": 44,
       "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
