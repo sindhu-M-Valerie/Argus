@@ -2,8 +2,8 @@ name: Generate Daily Snapshot
 
 on:
   schedule:
-    # Attempt a refresh every 3 hours; UTC 00:31 is 06:01 IST.
-    - cron: '31 */3 * * *'
+    # Refresh on the hour; UTC 04:07 is 09:37 IST.
+    - cron: '7 * * * *'
   workflow_dispatch:
 
 permissions:

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:15:33.909Z",
+  "generatedAt": "2026-12-16T09:14:07.800Z",
   "snapshot": true,
   "date": "2026-12-15",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 14
+    "total": 23
   },
   "message": null,
   "sourceStatus": [
@@ -29,8 +29,8 @@
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "online",
-      "itemCount": 61
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -93,14 +93,14 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 80
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -121,7 +121,7 @@
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 73
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 71
+      "itemCount": 73
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -182,6 +182,51 @@
   ],
   "data": [
     {
+      "title": "Sainsbury’s cyber attack exposes Christmas food orders to data breach risks - Beinsure",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNm9GenB0NGloMVRZY2JFeVdsS2NsQmFUNUI0cnlVVVNBcFZKbGdnb09UdGlqMjljclZKSjZBeXdvQ2JSMGN0WW9YcDVtUU1IcDJGZEJMa2tUU2pEYWhVczlvSDQ5NkZteGdsRWE2eFU5clA5ZGZDWE5xSTJNN2hmMVNWRVpnQnNlU1pTR0EzNXlMLXpYUnVEd0R3SGo4SllVMUNv?oc=5",
+      "snippet": "Sainsbury’s cyber attack exposes Christmas food orders to data breach risks Beinsure",
+      "publishedAt": "2026-12-15T17:22:25.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Sainsbury's Cyber Attack: Hackers Hit Christmas Food-To-Order Site As Names And Home Addresses May Be Exposed - International Business Times Australia",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbE4zVnA0aTZvTjJURElyeDV2YUFjSUxvV2Jhb1pwV0t3V1hsSDJqV19sOWZ0NjVYZEZHY1NXQTlKay05OXYwNnFHSVBjNENyV2tzXzB1QkdnUXJCMnRJTzBKMXQ1LTM0S3ZlT2NvVW9qRGU2ZTFJNGswTVNjd1gzQmN1clEzU1k?oc=5",
+      "snippet": "Sainsbury's Cyber Attack: Hackers Hit Christmas Food-To-Order Site As Names And Home Addresses May Be Exposed International Business Times Australia",
+      "publishedAt": "2026-12-15T15:37:47.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Insurance Gaint MetLife Confirms Data Breach Exposing Information in US Group Benefits Portals - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKalJlTlVvMXNMaFNldVU0TGR4REFpZEdPTjRYamMwNjY3MXJOT0lycFV6MHZzc05DVllYVkZOSFdwOFdFa0hGTkswVUxyTjdXQ3FMaE1JS1NxUUFReVJF0gFkQVVfeXFMUGZid25DQmJkNEo5X0g1bnFRenk5X1dkSHJvekFIN21NOHBGYUdGaDU4dlAtMHY3WldJTEw5ckc0NlZBcE5PcDF3YVRXa21XdENkQ0g2UlpYYVlMeFJZcnZUQXYzVg?oc=5",
+      "snippet": "Insurance Gaint MetLife Confirms Data Breach Exposing Information in US Group Benefits Portals CyberSecurityNews",
+      "publishedAt": "2026-12-15T14:45:35.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Retailers urged to strengthen cybersecurity amid data breaches - Jeweller Magazine",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT1NSeF9EdzNIb2JOc1dHRS04ai1Jd1R0bDV5MXdKSFd6VXNKV2RWQ1RXeVdFMDRCTGUzTFRQdlpCMThZcE0tSm1nYlJPUlBLT2l1TDFUVmlFb0k5WWQ0YnZGR0xEdFJCOC12QkZIQzdEYzBweXZmb1N3MXJlTVhpclhvTXE0TFVVSDB4UnY5SnlNZjk3TWlMMURVWFJ6eVVVcl9KZFNqWkhjOTAtV2c?oc=5",
       "snippet": "Retailers urged to strengthen cybersecurity amid data breaches Jeweller Magazine",
@@ -197,10 +242,100 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Mondo Convenienza data breach, customers' names, phones and emails copied - Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZWpPOWUxekhTZ3lqS0FJVGxIT194azgxdEdNWXFSOVlkOTE5YV90UjBLVGlicEswX3VEWTBKZGNZU1BsWFRFOEd3cTkwTnlnaFQ5SDdDbFpjWWtJeU5rN0hiSWFQcF9jd1hONEd4Z180WXpKTERfVzhHMkJjdWtCUWFVcjVoN195bVBGQUtaWC01ZTNxM3FZN2hn?oc=5",
+      "snippet": "Mondo Convenienza data breach, customers' names, phones and emails copied Pasquale Pillitteri",
+      "publishedAt": "2026-12-15T16:28:38.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Sainsbury’s cyber attack: Supermarket chain confirms customer data stolen in cyber attack – here's what we know so far - IT Pro",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQOC1TLS1YaEpXWEIzN3JyeDZYS0xvTE04ank0YWpwSGRJSGpiTm5nVnhVNGVNYTBtdGVpYWNENjR6dXhlV1pMOUh6V0kzenlyN0lGN2RfU0FVY2dYTzRWaWEyWTA5aTZTRUNheENHS2ZoMlRLcGI0QW04Y3o3cDBQQ3ZuVmJtOUpLRDdXbjV6RkhqV3VvU25YUWVyU1k1THVoTmFiQ2NPRTlYQ3FNdGVMQS1VcDBQVXJPdHMzcUppTVlvTHVtRHJlcEh2LXRfaVBPWThicVNOMjVWUEI2VS1SaGlQWjBFbXl3TE1IX0VqOGZPRGFiVlFaeGpn?oc=5",
+      "snippet": "Sainsbury’s cyber attack: Supermarket chain confirms customer data stolen in cyber attack – here's what we know so far IT Pro",
+      "publishedAt": "2026-12-15T15:29:02.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Factbox-Global finance industry grapples with surge in cyberattacks - AOL.com",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWGFYZmY2UEpGX1BIbWNxY01ENkVTYjE0ZThBdG5tQ09OYUxCdXZMQlY3QUkzeGs3UVZOdFNWNEU4WjYwNHRmbUI5b1BrRXlCNXFqMVh1dFNYcWw3UGZhSWdPRjFaSUdUZ3FzSUEtZ3NRX0hPWlVrb2xLVDVuVHNSeEVmTlhtNDdvbEV4eg?oc=5",
+      "snippet": "Factbox-Global finance industry grapples with surge in cyberattacks AOL.com",
+      "publishedAt": "2026-12-15T15:01:22.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Pick n Pay cyberattack: How to protect your personal data - https://explain.co.za/",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdXd1NmFQdU00aElrNTU2YmRNWHVsa0tZZXJvSG5JcXRKZU9jU1pyQVZ5V3k2aUN0djFkNHdlcl9LYk1yaUg3U0toam1obV9zcGhSRjZYQXRKQUc1TVhNam5aUzhBa1R4Q1U4UXZlaWtSQmtXM1pFMzFncFBGSFRsYlhmZ3lDYkkyWkhFMGphdkh3dktUMnM1djUxU3RlTGF4WXFDWC15Z3Q2OHdzNjRESEpsQm9qZW92?oc=5",
+      "snippet": "Pick n Pay cyberattack: How to protect your personal data https://explain.co.za/",
+      "publishedAt": "2026-12-15T14:37:02.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "AJ Bell Hit by Cyber Attack Days After Hargreaves Lansdown Breach: Are Investors' Money and Data Safe? - International Business Times, Singapore Edition",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQktuSkFvd0g2bEJ4U0U5WHN1Y3FSZHBVZkhNOVROSjVTUGFMN0wzdWI3OU5QQWpzd01GUEFZaVhYMHRiZHc1cWNuVnNINGxoMXY2bFI2blhFUVRyaEpVeEJmc01rQ0tpQzc5MmphZ3VrNkhUS1BXUzI3ck5keGFVWkNRYzZIeUhCcnBvaVA2MDlaOFBmVHh3a3dXTjd5T29KUy1NdTRzbnN6amI4OXFBX1hIbkZ4Z0Njc2FqYmdBTjBzQQ?oc=5",
       "snippet": "AJ Bell Hit by Cyber Attack Days After Hargreaves Lansdown Breach: Are Investors' Money and Data Safe? International Business Times, Singapore Edition",
       "publishedAt": "2026-12-15T13:54:07.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "After Hargreaves Lansdown, cyberattacks hit Spain’s Redsys And UK’s AJ Bell - https://internationalfinance.com/",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa3NwZDJhT1FhLTYwb1VTQ2tua0Mzeld5cWtqeTUxSU5RT1hJblE2LWJkXzVTeDJGVEdoZmpGYkhYaDdmZlI3YlBGQVBDaElsWUUxX2pXSU1TUUhqc3R0MElLRWd1WkRSODlYYWJ2X3dHN1VfWWlGOTRoaVp5bk5nTklCTkVKb0J3Z3cyWlRJbWhqc0FvdHRBSFVDVTVDMVZreFBWa0hqQUFDNE5JSjBlQVpSZHU2QQ?oc=5",
+      "snippet": "After Hargreaves Lansdown, cyberattacks hit Spain’s Redsys And UK’s AJ Bell https://internationalfinance.com/",
+      "publishedAt": "2026-12-15T13:42:24.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Cybersecurity experts explain how to protect your data amid high-profile breaches - Newswav",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRy0zVWFkUHc4ZHdxNFVhel82VlhQaEIxalNFTXBNZS0tWThfdzFyMVZxZURYZkdMaF9leWRmTnBiRXdjM3EzRUJKdjdleFpnRWtXSHZuV1lNZUI1TmpZWTE4dldmdU94aUMxT3llTFVPMWRNS2VPNjF2M0pPOE5xU3dxVU92REF6Umh6eUxRVzZJRlNmOEFjT1c3Tm8xc0U0X3RaWERCeG96b2FXMG90aG5xbmhvckE?oc=5",
+      "snippet": "Cybersecurity experts explain how to protect your data amid high-profile breaches Newswav",
+      "publishedAt": "2026-12-15T13:26:48.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",

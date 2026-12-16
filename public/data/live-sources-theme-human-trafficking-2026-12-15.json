@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:15:33.909Z",
+  "generatedAt": "2026-12-16T09:14:07.800Z",
   "snapshot": true,
   "date": "2026-12-15",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 3
   },
-  "message": "No verified news was found for 2026-12-15 on human-trafficking.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -29,8 +29,8 @@
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "online",
-      "itemCount": 61
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -93,14 +93,14 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 80
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -121,7 +121,7 @@
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 73
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 71
+      "itemCount": 73
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -180,5 +180,51 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Human trafficking victims, criminal prosecutions jump in Indo-Pacific, U.N. says - Indo-Pacific Defense FORUM",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVWZVbUNqSy0zNTRiQTcxd1A4b1B6YW9hN0JIRDBIR3gtZFNpajllU2xjeVFzVlhMN0lkZTlPQlE1QTFxVzUyeWhCVnctTlhYbFBJTWZtM01HUXBRLVI1S3VEWFF2cjVxX0N3VmlMWERBTzBvUEQxQ0xOZmVKNTM0MUFIVHo1RC1KVW1sVW5tN21lZGZwaW5uQ1lHSzNsTE1YWjljRDhONDlST042clFPNjl4dw?oc=5",
+      "snippet": "Human trafficking victims, criminal prosecutions jump in Indo-Pacific, U.N. says Indo-Pacific Defense FORUM",
+      "publishedAt": "2026-12-15T14:00:03.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "human-trafficking",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "A fake job offer led a couple into the world of Southeast Asia's scam compounds - South Carolina Public Radio",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZUJOZFJvQkphSW0zT2x0RGo4TV90TnIteXlqdWphUTBMWngwV0g4NTUyc1VJbFNqa3lnem9kVDRnSFRxQ0dUaDNBU1pKTlhNTUtZMU9mWGQ4c0p6WmNvXzB1MkQ4dGQ1eV9Ld1hhNFNPZzJYdk9ybDVlaWstYzRZN3NJU0MzSERXWFlWcUswaDgwQmgtbThMbEl4QnpKWHRXTlQzUU5rc3NEdFA2ZEltdW9iUWo2YnY1OU5wMWh0dUExY0lIZjZDS3BOR01jTUNH?oc=5",
+      "snippet": "A fake job offer led a couple into the world of Southeast Asia's scam compounds South Carolina Public Radio",
+      "publishedAt": "2026-12-15T08:21:00.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "human-trafficking",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "QUESTION NO- 716 INDIANS TRAFFICKED TO SOUTH EAST ASIA - Ministry of External Affairs",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa0E5OUZTek54c0JNaXNNYm1iWUFPQUlPczU2aFVseVFQRHZadXRHVUhhSUoteUJybXQzREg2Nkc2VkxJVnNUMldnNVFTM2RjY0czSkc1YjN6aXBYdXhPQnVsYUNsWFFrcFNDT19aeWY5d0RIMjdSUGZYMER2RjZDa2hIVFZZY2R2cmV2enF3aV9MbVVxNUVtZXJhMDNrbU8w?oc=5",
+      "snippet": "QUESTION NO- 716 INDIANS TRAFFICKED TO SOUTH EAST ASIA Ministry of External Affairs",
+      "publishedAt": "2026-12-15T01:57:46.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "human-trafficking",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

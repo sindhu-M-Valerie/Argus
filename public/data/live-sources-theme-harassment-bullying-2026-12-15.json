@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:15:33.909Z",
+  "generatedAt": "2026-12-16T09:14:07.800Z",
   "snapshot": true,
   "date": "2026-12-15",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 2
   },
-  "message": "No verified news was found for 2026-12-15 on harassment-bullying.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -29,8 +29,8 @@
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "online",
-      "itemCount": 61
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -93,14 +93,14 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 80
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -121,7 +121,7 @@
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 73
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 71
+      "itemCount": 73
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -180,5 +180,36 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "UNODC, DSS Urge UNILAG Students To Report Online Abuse - News Agency of Nigeria",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yUnlQbU1ybHNuQnZCTjFaYlZyQkZZQ3dmTjdhRmg1Yml4cE01bXRpdE9DUFBUdDh1ejVJdW9PdzhWeXJ6bDhVM21uS0YtTWk2ZkdMem8xWWhqdEV6UkhSZkl0Z29yUzhRWGRBckRWUEx6RmZab2Q2TkFsRGgyQQ?oc=5",
+      "snippet": "UNODC, DSS Urge UNILAG Students To Report Online Abuse News Agency of Nigeria",
+      "publishedAt": "2026-12-15T18:26:36.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "harassment-bullying",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Over 40,000 bullying-related content items removed from online platforms this year – Fahmi - The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSlM5YVhIeUJrQ1NRR1V6ZU9rbk1faFlGeGtIZXYta0lfd21jTzFpNjBvTm53S1pWZXEwOTB5QUY2MFg4QXhyTDViczNqTW1Zanp1WE5FXy1yTVBHeGJ4d091Wi14TE5lUXFqeWwyOVdTS2dMcTBVZFNRVUY1MmJ5ME05N1VmZkNVSVdDekJMbHlET21qLXNUVEVEcVBVVlhkdmJRSFNxQllnVlBfRklDcA?oc=5",
+      "snippet": "Over 40,000 bullying-related content items removed from online platforms this year – Fahmi The Sun Malaysia",
+      "publishedAt": "2026-12-15T14:34:19.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "harassment-bullying",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

@@ -59,9 +59,10 @@ async function fetchSnapshotData(signal) {
   const themeSlug = selectedTheme && selectedTheme !== "all"
     ? `theme-${encodeURIComponent(selectedTheme)}`
     : "";
-  const themeSnapshot = `./data/live-sources-${themeSlug ? `${themeSlug}-` : ""}${selectedDate}.json`;
+  const cacheBuster = `t=${Date.now()}`;
+  const themeSnapshot = `./data/live-sources-${themeSlug ? `${themeSlug}-` : ""}${selectedDate}.json?${cacheBuster}`;
   const snapshotUrls = themeSlug
-    ? [themeSnapshot, `./data/live-sources-${selectedDate}.json`]
+    ? [themeSnapshot, `./data/live-sources-${selectedDate}.json?${cacheBuster}`]
     : [themeSnapshot];
 
   for (const snapshotUrl of snapshotUrls) {
@@ -125,7 +126,7 @@ async function fetchLiveData(signal) {
       snapshot: true,
       sourceStatus: [],
       message: selectedDate === getTodayIST()
-        ? `Today's snapshot hasn't been collected yet. Argus refreshes every 6 hours.`
+        ? `Today's snapshot hasn't been collected yet. Argus refreshes hourly.`
         : `No archive exists for ${selectedDate}. Argus only keeps days it actually collected.`,
       data: []
     };
@@ -183,7 +184,7 @@ function setFreshness(generatedAt, mode = "Live Feed") {
       : mode === "Live Feed"
         ? "Live Feed; checks every 5 minutes"
         : mode === "Snapshot"
-          ? "Snapshot; collected every 6 hours"
+          ? "Snapshot; refreshed hourly"
           : mode;
     editionStamp.textContent = `Edition Stamp: ${editionDate.toLocaleDateString()} • ${stampText}`;
   }
@@ -669,8 +670,10 @@ function renderAIWatch(items = allItems) {
 
 async function loadAIPulseSnapshot() {
   // The undated file is "latest"; only use it for today, never for past dates.
-  const snapshotUrls = [`./data/ai-safety-pulse-${selectedDate}.json`];
-  if (selectedDate === getTodayIST()) snapshotUrls.push("./data/ai-safety-pulse.json");
+  const snapshotUrls = [`./data/ai-safety-pulse-${selectedDate}.json?t=${Date.now()}`];
+  if (selectedDate === getTodayIST()) {
+    snapshotUrls.push(`./data/ai-safety-pulse.json?t=${Date.now()}`);
+  }
 
   for (const snapshotUrl of snapshotUrls) {
     const controller = new AbortController();
