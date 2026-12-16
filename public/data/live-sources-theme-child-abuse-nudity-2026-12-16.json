@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:14:07.800Z",
+  "generatedAt": "2026-12-16T19:52:17.468Z",
   "snapshot": true,
   "date": "2026-12-16",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 8
+    "total": 11
   },
   "message": null,
   "sourceStatus": [
@@ -29,8 +29,8 @@
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 64
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -65,14 +65,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 67
+      "itemCount": 66
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -93,7 +93,7 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 80
+      "itemCount": 78
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -121,21 +121,21 @@
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 73
+      "itemCount": 74
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 73
+      "itemCount": 75
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -182,6 +182,36 @@
   ],
   "data": [
     {
+      "title": "Meta faces Michigan lawsuit over alleged scam ads and child abuse material - Midland Daily News",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMWZDaTFMY1lFdXNBV0RCb0o2UFhnNi1ibFpmU1JmSDVfLV8xNTd1cmVRSDVsQkw5dldHWVhueng3TXpldmZhVTFTRnhFUDVacW85dkJGTnRYaDlNakVyME81clcwcFlLNWJTNEpsV1VZd0VLM0NOWUY0NjNHdHhpNDg3X2xsVjQ?oc=5",
+      "snippet": "Meta faces Michigan lawsuit over alleged scam ads and child abuse material Midland Daily News",
+      "publishedAt": "2026-12-16T17:28:21.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Australia Says Big Tech Firms Falling Short on Detecting Child Sexual Abuse Material - StratNews Global",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdTZlVWR1eGlDTklYM1BqYjJqUmsyd1JxVWIybkxpcV9pYVVUMlBkWTRsSmJlOTZRcjFrVXR0bjBSMktHLTBHRk5lVHpGZ2pmUjVjLUh5OE5oQ0dwZ0xfMGYtS2w5d2J3TTRydTRLNFBiSzVzUG9tb3BkNXBsR1ozamdkYWpNbWgyUHVEdHFMREk?oc=5",
+      "snippet": "Australia Says Big Tech Firms Falling Short on Detecting Child Sexual Abuse Material StratNews Global",
+      "publishedAt": "2026-12-16T09:08:43.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "eSafety report finds major gaps in tech industry detection of child abuse material - Telecompaper",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOTNPczJxSDVGVnhPREtUVDRoSy1HcGR3TUFjWjRBT0xFQ2dZQVpHY2M0bXhia3dUQXh4S0VZUGhELVZPcmdBQnRIN3VZclRJOFVqRnU2eUUyYkw0V2t2a3lqRWRBQ2xuODRkSzVqX0JiM0wxcXBlaUVXMHJJZXlmRUdvdmJ0RzFhaFdrckl0clc3Snl5Y1lxRUN0Rk0zSTNyVlJKdWlRbUs0NUVpeElyNE53V1ozbjVicXoxQmJ0Qmdoa1U?oc=5",
       "snippet": "eSafety report finds major gaps in tech industry detection of child abuse material Telecompaper",
@@ -223,6 +253,21 @@
       "feedTheme": "child-abuse-nudity",
       "riskScore": 60,
       "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Australian Watchdog Warns Tech Giants Over Online Child Abuse Detection - Mena FN",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNlJBakYyb0FxU2pkQzNQSzV4Q29LbklINWFqc1JLSF9YNzE5ZnRwbzlFc3lKS0dhdXNQbm9yRzVXcXR3UzhTQkRtRTQtWXF0MVdrUHh1SzZ4ZmxVN0IyelBHQmEyYmhfX2NLRDJGR2VGOG11Q2Y2eGoxMC0zczV1aWJmaVNhQ3h4MXJ6anROeWVqUnlIbFYxWFJaUDJQeXBueTlJ?oc=5",
+      "snippet": "Australian Watchdog Warns Tech Giants Over Online Child Abuse Detection Mena FN",
+      "publishedAt": "2026-12-16T11:44:19.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 52,
+      "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
     },

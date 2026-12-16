@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:14:07.800Z",
+  "generatedAt": "2026-12-16T19:52:17.468Z",
   "snapshot": true,
   "date": "2026-12-16",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 3
+    "total": 4
   },
   "message": null,
   "sourceStatus": [
@@ -29,8 +29,8 @@
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 64
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -65,14 +65,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 67
+      "itemCount": 66
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -93,7 +93,7 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 80
+      "itemCount": 78
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -121,21 +121,21 @@
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 73
+      "itemCount": 74
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 73
+      "itemCount": 75
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -208,6 +208,21 @@
       "feedTheme": "tvec",
       "riskScore": 56,
       "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "NIA Tracks Expanding Radicalisation Networks Across South India, Bengal and Assam; ISIS, HuT, AQIS Under Scanner - ETV Bharat",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT2hWRjFRV25tUUUxMEVORWQ1Ny0xUmNzNExvQVdab0I5VEZ0d1NyYkJnZU56dkEyUXpENTF3bW1YQVRpd013MFVNcFhKcVNaUGJRZGcxY2tKSmxWbHZiWjF0UDIteGRnVFhKdW1FeGhDcW5veGtjZWkwdDFsQUlneXRYTkhfMUNxREZaN1BNbmdWN2ZuY3RyQUZFMFc4UzNaTG5qY19hVHFkT1ptVFd0Y2VzVWlYOVZ4SGkwd3NyajZ1TVdsNXhkSW10d9IB0AFBVV95cUxNZTBlNjZfRTY4eFk5UGp1WEVYZXpOTER2eGdRUUo1UFdvM1JWVGswWkFobkhnUmdJSkt2Qmx6bFpGanhDWjFxbVlyZENBWUluRHd1SmVvZU5acllmV2U4azJpV3MzOGpjb2FxaTBkaEo3MlNOeWJzaTU3UXgyOHJ2NERTSUNqWGRCWkRuTlNNN2o0emp2R3RCdkEzb215cHpVS0tNT213VlV2V2xIMC1EN1dBLWM1REc2RVd3N3BFdUJYMHNuWVlxODlLaFpBeGhv?oc=5",
+      "snippet": "NIA Tracks Expanding Radicalisation Networks Across South India, Bengal and Assam; ISIS, HuT, AQIS Under Scanner ETV Bharat",
+      "publishedAt": "2026-12-16T12:04:14.000Z",
+      "source": "Google News • TVEC Terrorism (India)",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "tvec",
+      "riskScore": 48,
+      "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
     },
