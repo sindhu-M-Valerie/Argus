@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:44:22.256Z",
+  "generatedAt": "2026-12-17T20:27:45.430Z",
   "snapshot": true,
   "date": "2026-12-17",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-17 on suicide-self-harm.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 66
+      "itemCount": 65
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -65,14 +65,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 66
+      "itemCount": 67
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -93,14 +93,14 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 79
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 76
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -121,7 +121,7 @@
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 71
+      "itemCount": 70
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -149,14 +149,14 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 80
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "After two student suicide cases, IIT Roorkee plans mandatory wellness course for freshers - Education Times",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTDFHWm9EYVIyYjdvWmpLVU1hbmZORXprQWt3TUI5bVFldW9tSVo0WHhZc2hqM1pRVkl1SXZCZ2VnajVfaVZQZ3pNYmtOcnJPSi1SRzYwNDZ5S3lnVEtybHVlRlZFRU8xZDQzeGtENGVJNEtlZG9KRHVfQU9BVFlGNkdjd2NNZF9fUWxQaHltSHZTV3pFT2ZvQjVOWHRoQzhRLTVZQVpUV2lpVFZyNi1GWlhMMEV6YnZscjJpb1lJYXllVnRHdHJpekhTbGxPTE9oOG03bjdVWk92UFQyRk83MWpqdXLSAeoBQVVfeXFMUEpnN1F3U0lxWkJjeXhQWjZIQWpob3RGd0lkOExSS2hMaHpkR3dqczR3Q25jRUpXMkZWU1hKXy15a1dkTU9rXzdUN2tsVWZDSmpLb0N4YXRhRlV4VlNXbWtpOWRtdjVOekdiaUQyaFM4WHE0UmJ4RkQyeXRjQmNxVms2Z1dUWGtvXzZFbzkycFNlRWhWSjk0TXB2RDlRa18wV3Q5OG1mOUlQV0xRWEc5NU9USzRsN3NHUTZVQllmWG96N0Nwc0trdzVCczQ1YzI4dWVCcHJjbkJaRkdRemhnV19NTVVsM3dkcktR?oc=5",
+      "snippet": "After two student suicide cases, IIT Roorkee plans mandatory wellness course for freshers Education Times",
+      "publishedAt": "2026-12-17T07:07:00.000Z",
+      "source": "Google News • Suicide and Self-Harm (India)",
+      "theme": "suicide-self-harm",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "suicide-self-harm",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
