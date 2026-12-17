@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:18:36.172Z",
+  "generatedAt": "2026-12-17T15:44:22.256Z",
   "snapshot": true,
   "date": "2026-12-17",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-17 on illegal-goods.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 67
+      "itemCount": 66
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 67
+      "itemCount": 66
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -93,14 +93,14 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 76
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 75
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -121,21 +121,21 @@
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 70
+      "itemCount": 71
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 74
+      "itemCount": 76
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Over 100 live animals recovered in S’pore as part of Interpol efforts to tackle wildlife trafficking - The Straits Times",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNTR6RjlMUnR4NjFaaDJrbmFxdHNSQ1VSQVVzZFRiWGtZUHVFR1hWY0t0R0F4eWFBWDVxWTc5M2hfSU9GTWQ3bGpCZ05LN3llSEJJNTVleFpLcG03UzlpNm90Y3RJRC1zNmlHQlNNckRNZ3RBZktYYUNzS19rNTliT1d5XzJqZU5WWlZBOUtLUnBOMFo5TTRJSGRjQUd0NXNSQXBkWTM4VUNRUmZhNG1jemZETnVJRHczRE84REVobHJZaG5KS1dIejliVVltc3lqUm5EeV9TUnRYTDNITzJtX1ViWndwQQ?oc=5",
+      "snippet": "Over 100 live animals recovered in S’pore as part of Interpol efforts to tackle wildlife trafficking The Straits Times",
+      "publishedAt": "2026-12-17T03:53:00.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "illegal-goods",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
