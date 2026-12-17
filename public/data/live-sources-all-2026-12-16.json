@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:52:17.468Z",
+  "generatedAt": "2026-12-17T01:23:15.505Z",
   "snapshot": true,
   "date": "2026-12-16",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 90
+    "total": 97
   },
   "message": null,
   "sourceStatus": [
@@ -37,7 +37,7 @@
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 80
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -65,14 +65,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 66
+      "itemCount": 67
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -121,14 +121,14 @@
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 74
+      "itemCount": 71
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
@@ -206,6 +206,21 @@
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "child-abuse-nudity",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Las Vegas man sentenced to over 15 years in prison for sharing child sexual abuse material on social media - FOX5 Vegas",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONU5KMHF2VWUzX1BGZFphUy15Z0VhYUxzT2phQzNyalF2Z1hlTTIxbXdmRlI4dmhkcGM4UzVLaWo3QmRGd3g3NTBkZDFBRG4xdGx4RXJ5RWtaOEZVUUx2MkZ0clhGNjFOWi1wVTlKckhvVHRud2tnUk9NcnhBYmU5V1BkdmVGQkJIMVdIZWdyVmpvcHoxTmFBdFJwQ3ZubDBWMmhuWFl4TDNKMURMYk5kWWxsMHFFbFV0d2d4ZzJmNTU1ZjBfbzJhT081QQ?oc=5",
+      "snippet": "Las Vegas man sentenced to over 15 years in prison for sharing child sexual abuse material on social media FOX5 Vegas",
+      "publishedAt": "2026-12-16T15:42:00.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
       "riskScore": 60,
       "confidence": "Medium",
       "severity": "Medium",
@@ -332,6 +347,21 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Roblox Child Sexual Abuse Lawsuit - Lawsuit Information Center",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mZ1RSZGJfTFVSUnc0OGFBSkY0VlVzYWVLY0NvNFkzYkxNSVlYUnNPeUxMSXcwVXBNeGh5NGU3d1hKdlFQZGFuSVZqX0QyOWFmUHpNaVFsTy1XUy1GVm00ZnJQc2swWVBodzUxTV9rRFdEZ190aGd6X3B4Qmc?oc=5",
+      "snippet": "Roblox Child Sexual Abuse Lawsuit Lawsuit Information Center",
+      "publishedAt": "2026-12-16T17:56:44.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Fake Gaming Giveaways, Phishing Links and Other Online Scams: What Players Should Watch For - Goomba Stomp Magazine",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc1lvUGVQc0s1cjhxWXdWQzYzZzhiWWRod3NnaVFjd1RndURSdFhhZEQ0dGNocnFJQWJFdmg0ZFdtMkdnQ0xhb19oQmJBWkhJaDBSZnZDNDQ1Y041aGNaVXJMXzZ0YmtWQ2x6R2VPLWZ1T1lmcDZ6aDRpZ2E3d1doTGNNTHJCZzhDd0ozU1FOQ0g0aW9SenhyQ3phcVl3LUlhLXRSOHdVTTJRb2VJSHc5TnNqeC0?oc=5",
       "snippet": "Fake Gaming Giveaways, Phishing Links and Other Online Scams: What Players Should Watch For Goomba Stomp Magazine",
@@ -343,6 +373,36 @@
       "feedTheme": "fraud-impersonation",
       "riskScore": 52,
       "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Testing the confines of automated fact-checking - Generative AI in the Newsroom",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS21ETlptakQ3NlJiOE5qTlVrX3JiVktGMkFjOUp0ZEZnRk1YLWJZM0lpQVVSVTQwYXJHQmRTMDEwSVdoVmZMOXhDazhxck56YjV5RmFBRGFlbU56U1ZDa2FheGh3aS1Dc0VpaG5SbFpJUm1FMWtjLUtVejdBdHF0dmhqbEt4N3dINzNtZXlaUVhVOEFLUnFxaU5iSQ?oc=5",
+      "snippet": "Testing the confines of automated fact-checking Generative AI in the Newsroom",
+      "publishedAt": "2026-12-16T14:01:01.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Piyush Goyal’s Purported Remarks On F-35 Fighter Jets Fabricated: PIB Fact Check - Ommcom News",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc2VDV0dYWHd3QUFKTXd5TC1jUjlHZ1IzTkxUbmlhM3ZzaVV6Q0VOTm5rbWpjSllJbVhFU0d3ODRPcFdfdXZGX21KbEx3dEZyaDNBd202Q1JGd214WEdaczBMWlFIUlFkMnVtWlpvWF90eDJTWUNTMGktTjYzdld6QzdFTXVpLUlWMEhuWHFwdlVtNXg2MzRETXpwek5RaDdHNWp2eWk4dFlpaktXbUYzOGwyaw?oc=5",
+      "snippet": "Piyush Goyal’s Purported Remarks On F-35 Fighter Jets Fabricated: PIB Fact Check Ommcom News",
+      "publishedAt": "2026-12-16T13:44:19.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
     },
@@ -416,6 +476,36 @@
       "type": "News",
       "provenance": "live-feed",
       "feedTheme": "child-abuse-nudity",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "FACT CHECK: Are New RBI Cheque Book Rules Coming Into Effect From January 1, 2027? Here’s the Truth - LiveChennai",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE14em5PalVMMXRRcmhXcFNUVXZidHdnc2IxRGxfZjl5cmg1TDZEcGRNSnF6VUZpekJ6M2FCUzlnbmwzSFp6QVg2ZWdxX3F3SUxDWlF2WGFEWHR1NU9FVEtiT0RaZjNTVDRsZm1YUHVEUktTdw?oc=5",
+      "snippet": "FACT CHECK: Are New RBI Cheque Book Rules Coming Into Effect From January 1, 2027? Here’s the Truth LiveChennai",
+      "publishedAt": "2026-12-16T10:58:14.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "#FactCheck: Cropped Video Misleadingly Claims Amit Shah Praised Muhammad Ali Jinnah; Full Speech Reveals He Criticised Congress and SP - Cyber Peace",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVGJMMmpCRVU1ZEItMzhFUzdqSjJZMGlxZ254cVVGVUFuNGotQ0pYNGxINXNqZzFwVlp1aE1RQXlLVjlFX3cyVHZud243UEM3elktZmhjblFValNPcm9veU9paFliRTJ6S0NHU3IwLWg0dWVucDh1WjFaZFBhbV9qRk11SE1fWmdFMmFMc21leGpxM3RDZElPbDhIVzhkZzQyTzBVbFBSVXFGZ19FQ1VOU3F3S0s4MXBFckk2RHUzdHFGYWtQVjFPel84amdickk0a3V2dzEyZHZXWThpZ3R1VXd0QUdnQkJXaHpXbDBpZklPMmVYbzJQVGpiTG9fT1k?oc=5",
+      "snippet": "#FactCheck: Cropped Video Misleadingly Claims Amit Shah Praised Muhammad Ali Jinnah; Full Speech Reveals He Criticised Congress and SP Cyber Peace",
+      "publishedAt": "2026-12-16T10:07:56.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
       "riskScore": 52,
       "confidence": "Low",
       "severity": "Medium",
@@ -1007,6 +1097,21 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Adnan Sami lends his voice to ‘Scam Se Bacho’, says track is both fun and important - OrissaPOST",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdWFhNVhUSlA4azllUXA1NmdOb1lFcS14SnJBT0k4Zl9ETVhkS0dJUUtPVGYzNmVWMW5xZXNFLXVaY1dVczRoeWZES0RaUmtWbmJUMGRMbkRZS0ZSUXJhMGV2V2tJeFdKWXFrUnZiZFF5dDFzQmctRVgyOGNsbUVNZzlNYUR3MnhyOFBKTlZQTzRKazk0X1ctTy1tWmJSZTZ5cGJ4MUU3WGlSbXBN0gGsAUFVX3lxTE11YWE1WFRKUDhrOWVRcDU2Z05vWUVxLXhKckFPSThmX0RNWGRLR0lRS09UZjM2ZVYxbnFlc0UtdVpjV1VzNGh5ZkRLRFpSa1ZuYlQwZExuRFlLRlJRcmEwZXZXa0l4V0pZcWtSdmJkUXl0MXNCZy1FWDI4Y2xtRU1nOU1hRHcyeHI4UEpOVlBPNEprOTRfVy1PLW1aYlJlNnlwYngxRTdYaVJtcE0?oc=5",
+      "snippet": "Adnan Sami lends his voice to ‘Scam Se Bacho’, says track is both fun and important OrissaPOST",
+      "publishedAt": "2026-12-16T09:50:53.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Adnan Sami on Scam Se Bacho: Sung plenty of songs in my career, but this one was fun and important - Lokmat Times",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTS11TUZoSTNjTHptbDYyeEMxbDkxVmpLVF9WSDRyNEdfMlBOVFZNMW5RaEp5ckNpdjlNZkJQM1JXbGg1RU5nS1RPamxpa2s5YnIyMEFZMHhGWi1wLWVZbld2eEJoX0lqUGYxMlhvQXhrVTg4R3JQTmJVajU1Rk13NzkwVWRkRWhaM1hGOFIzbzRBNnJTOUphV3hqU09vOXE2TjB4TnJPeVpTUzVSUzB2SVB6aWFuRTBQLTU3a0FJMmMwMGJPcTA5dE5Pa2hfUGU3MjZfVjRvVWZEUElHalJGLWJn0gHnAUFVX3lxTE5KdnF1ZVhiMmNxUzR0eDFYaFlqWlhjRzlsemhMUlRoc3JoS2R6MkdEM2cwS0JLQTRtYmJRdkFIZUNfV0hpWXJ0MFBleFZMWkw3QUw1X1VnVjNnMEpBaUp2aFhZSXZIX0c3TWt3YUZwRjZXOGxBbEI5WnZJSVZrWUhPUGRBTG1BaXlOOElSSXlVQ3B2X0pYWHVRTlpfSnJHek56Q1NoOEZ5ZGpMYU96VkJmNnZOd3NKZnRDZ05INnU1QmJ6eDUwN2pwSndFMk1LOUZyWmlaNFk1eVFncEtOQUlJSUh3SlFWUQ?oc=5",
       "snippet": "Adnan Sami on Scam Se Bacho: Sung plenty of songs in my career, but this one was fun and important Lokmat Times",
@@ -1202,10 +1307,10 @@
       "corroboratedBy": 1
     },
     {
-      "title": "The Range Data Breach: Wilko, Homebase Data Accessed - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTDM4Mno0RlhIMkZEdTktb3dfRHNrVlRxVndMLVIwZ2F0TjhDeU1uVW41NWx2aU0yd2tvd2s4TEtzWW53S3dvaThGNFlhY3RaZVFqTTlLQ0I2dUU3QThkbzRIeGhyUFdXVVhYa1FpVkNWVGVfV1RuZ1l3N3RlNXRPbm50ekw5UmMyRFNHQTJodGk0QWhvSzQ3R3hFVjY1MG5BTmNn?oc=5",
-      "snippet": "The Range Data Breach: Wilko, Homebase Data Accessed shattered.io",
-      "publishedAt": "2026-12-16T18:25:57.000Z",
+      "title": "Coruna and DarkSword iOS Exploit Kits Served From Major Brand Landing Pages via Hijacked Optimizely Script, ADEX Finds - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZmt0VU1pZjB2QjRqNDRUNVM2TVQyeW1NZ2N6QzAxSENSQm14NHBfT01PVU5oZXN6T241ZVNUbGlzb3QwbjMwWGQwWjVNU2VGcDRlU0JheGZ2SFE1OXJHcGVCeE0ta3hWaVF1UkFfdTY2NGEzU1RTSGszcWl0UnlPLTV3NkZZTzROR0loenlsN3EwSjdOX3lYWUNUY0dkNDZJT0FEbnhDclR3dXF5Y2hyNjZLOGlIdnRTWnJNYlRrY1pyZWlaRmhVLS15ZEplalhZY0dVTnBNeU9YZG1EOUFNVTZR?oc=5",
+      "snippet": "Coruna and DarkSword iOS Exploit Kits Served From Major Brand Landing Pages via Hijacked Optimizely Script, ADEX Finds CyberSecurityNews",
+      "publishedAt": "2026-12-16T16:25:43.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
