@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:24:36.243Z",
+  "generatedAt": "2026-12-17T08:19:58.786Z",
   "windowDays": 7,
   "endDate": "2026-12-17",
   "collectedDays": 7,
@@ -7,12 +7,12 @@
     {
       "theme": "cybersecurity",
       "label": "Cybersecurity",
-      "totalArticles": 116,
+      "totalArticles": 123,
       "distinctSources": 4,
       "highRiskArticles": 0,
       "trend": "Stable",
-      "changePercent": 5,
-      "reason": "Last 3 days averaged 17.0/day vs 16.3/day before.",
+      "changePercent": 19,
+      "reason": "Last 3 days averaged 19.3/day vs 16.3/day before.",
       "daily": [
         {
           "date": "2026-12-11",
@@ -36,11 +36,11 @@
         },
         {
           "date": "2026-12-16",
-          "count": 24
+          "count": 25
         },
         {
           "date": "2026-12-17",
-          "count": 4
+          "count": 10
         }
       ],
       "topArticles": [
@@ -50,6 +50,22 @@
           "source": "Google News • Misinformation (India)",
           "publishedAt": "2026-12-11T06:35:02.000Z",
           "riskScore": 56,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Hackers Use ARTEX AI to Hunt for Security Flaws in Corporate Networks - CyberSecurityNews",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VSS0yNWoxOWZ1LVVBRS00ZTNqTUVGYmRncHZKenNPQmNfMlNvaTNsTVNpUnoyOVkwakJ2V0ZxYm5iSkhLZi1LOHRFTHJUWmFnQms4Z2RrUWtwSXQyeDVjY2laUdIBaEFVX3lxTFBmZmdlRFdHcktVTkVfT3VSQTdvYlVGbkVTeUIyTDN1NGhiQ21NazIwMFFSb09FdmpzVF9DLVJKOGNhWVRCZV9ibElYREM5Qy0wT2JTQlg4SGd0YURYR081WmhreGNjeGND?oc=5",
+          "source": "Google News • Cybersecurity Incidents",
+          "publishedAt": "2026-12-17T07:40:24.000Z",
+          "riskScore": 48,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Major Cyberattacks And Data Breaches Of 2026: SBI, Tata Electronics, Canvas And Others - ETV Bharat",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd1g1YTdvdlF2M04yRzAyMDlQX1owU3NJNlRCeFllN3Fodmd2S0VIb1h4cnFzVXMzWGEwc09KS25qaG9CZ3BRbFJ5Vl84N01WZ3d5SUFDU2cwOVBOQnBBTGhvZW9meVpwZl9aT1hqeEVfcG1tREFDVUpjSlkyVHpydUh1WEVSRHZMUGdidHhpR24tdEdHSDhwVTE3VGVVT2pORTBRZHFlbl81Vkhlc1N3S2x0TklUd2pIR3JNctIBwgFBVV95cUxOaUNJZTFWR2I3WjgtOF9ucWtuWFowSHRnbnczUGVRRDA2Ml9kWFhOdEtrdDlQOHFxZ0V1ZDVobW4yMy00WnFXeFpzSGJndElBRmhucFlhel8zRTh1blRhc1VMdi11VV8ydG13WUpLMnEySF9hYW1xeHZqdFhKSGozYk9razVvSnpHa1c5b0xRVE9FbDNLUW9yeW9aZkoyczJEbmxiZllLNWhRRmExRnNBc2NEQkp3NEUyNXdFWnZOdng2Zw?oc=5",
+          "source": "Google News • Cybersecurity Incidents",
+          "publishedAt": "2026-12-16T15:30:37.000Z",
+          "riskScore": 48,
           "corroboratedBy": 1
         },
         {
@@ -91,34 +107,18 @@
           "publishedAt": "2026-12-15T15:37:47.000Z",
           "riskScore": 48,
           "corroboratedBy": 1
-        },
-        {
-          "title": "Insurance Gaint MetLife Confirms Data Breach Exposing Information in US Group Benefits Portals - CyberSecurityNews",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKalJlTlVvMXNMaFNldVU0TGR4REFpZEdPTjRYamMwNjY3MXJOT0lycFV6MHZzc05DVllYVkZOSFdwOFdFa0hGTkswVUxyTjdXQ3FMaE1JS1NxUUFReVJF0gFkQVVfeXFMUGZid25DQmJkNEo5X0g1bnFRenk5X1dkSHJvekFIN21NOHBGYUdGaDU4dlAtMHY3WldJTEw5ckc0NlZBcE5PcDF3YVRXa21XdENkQ0g2UlpYYVlMeFJZcnZUQXYzVg?oc=5",
-          "source": "Google News • Cybersecurity Incidents",
-          "publishedAt": "2026-12-15T14:45:35.000Z",
-          "riskScore": 48,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Retailers urged to strengthen cybersecurity amid data breaches - Jeweller Magazine",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT1NSeF9EdzNIb2JOc1dHRS04ai1Jd1R0bDV5MXdKSFd6VXNKV2RWQ1RXeVdFMDRCTGUzTFRQdlpCMThZcE0tSm1nYlJPUlBLT2l1TDFUVmlFb0k5WWQ0YnZGR0xEdFJCOC12QkZIQzdEYzBweXZmb1N3MXJlTVhpclhvTXE0TFVVSDB4UnY5SnlNZjk3TWlMMURVWFJ6eVVVcl9KZFNqWkhjOTAtV2c?oc=5",
-          "source": "Google News • Cybersecurity Incidents",
-          "publishedAt": "2026-12-15T03:44:38.000Z",
-          "riskScore": 48,
-          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "dangerous-misinformation",
       "label": "Dangerous Misinformation",
-      "totalArticles": 114,
+      "totalArticles": 120,
       "distinctSources": 3,
       "highRiskArticles": 0,
       "trend": "Stable",
-      "changePercent": -6,
-      "reason": "Last 3 days averaged 15.7/day vs 16.8/day before.",
+      "changePercent": 5,
+      "reason": "Last 3 days averaged 17.7/day vs 16.8/day before.",
       "daily": [
         {
           "date": "2026-12-11",
@@ -142,11 +142,11 @@
         },
         {
           "date": "2026-12-16",
-          "count": 25
+          "count": 27
         },
         {
           "date": "2026-12-17",
-          "count": 3
+          "count": 7
         }
       ],
       "topArticles": [
@@ -219,12 +219,12 @@
     {
       "theme": "fraud-impersonation",
       "label": "Fraud & Impersonation",
-      "totalArticles": 97,
+      "totalArticles": 103,
       "distinctSources": 6,
       "highRiskArticles": 0,
       "trend": "Stable",
-      "changePercent": 6,
-      "reason": "Last 3 days averaged 14.3/day vs 13.5/day before.",
+      "changePercent": 21,
+      "reason": "Last 3 days averaged 16.3/day vs 13.5/day before.",
       "daily": [
         {
           "date": "2026-12-11",
@@ -248,11 +248,11 @@
         },
         {
           "date": "2026-12-16",
-          "count": 17
+          "count": 16
         },
         {
           "date": "2026-12-17",
-          "count": 5
+          "count": 12
         }
       ],
       "topArticles": [
@@ -270,6 +270,14 @@
           "source": "Google News • Fraud and Impersonation",
           "publishedAt": "2026-12-11T01:46:48.000Z",
           "riskScore": 60,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "US unseals charges against Chinese national accused of wiring Burma's scam compounds to American fraud victims - The Online Citizen",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeTNDYzg0em9CTjZEb2RYT09fVTNvWF9IQXctbWI0VE45aWhBdFVRRGt6cjBpRXFsMVM0eFpLNXVtSHdzU0xSMmtxQ3ZCb29CMHhmZGRiN2czMnZaSnBrY0l6TS14VnZ5Ynk0bjZ1WXZyMkdNUGREcUxueWh5UThOaTFtMFJyYnk3SGFDbEQtZ3ptVXM5ZmQ3Tm5FWVJURGJkUTQ4REVfbWstZVF4YUlmSW5iYlJqZmpjU1RRRUo3LVZIZXpvZkVFQWlJX0VRaF9GRm1mUE9GTzRuRWpPMm16ODJPX2E3a0xvSmhj?oc=5",
+          "source": "Google News • Human Trafficking (South Asia)",
+          "publishedAt": "2026-12-17T03:05:19.000Z",
+          "riskScore": 52,
           "corroboratedBy": 1
         },
         {
@@ -311,26 +319,18 @@
           "publishedAt": "2026-12-15T15:22:21.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
-        },
-        {
-          "title": "Adnan Sami takes on a double role in new song ‘Scam Se Bacho’ to raise awareness about online fraud - Bollywood Hungama",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTUVYOHJXV2hBSWhmSkw5dTh5bFRZbFRPNnQ2OVpxYTUwZDlhRXhFUVVBX3ppTWRib3lzVmhjUVJIa1pta0lOTWVRSV9yRXRmd1FFSDF6VXJSdDNWWWN4ZUc4Rkg4cV9LRnMzbVNpdTJOQzA2UHJ4M0dZUXRPOUlwdXVOQnVzeFR5MnJXVEEyT2cxYjA5QlFmWkxZcEZlM1hlZTdCUFBqdEEyX05UdUh0dGJ5eFZYVHJvdm5DZ1NycTd1ZHR1b2FqUXVERFYtSHl1enRaVHlXWVQtRUNiSXfSAeMBQVVfeXFMTWlrX2FtNVQxZjBFQjltUkNfUTNUN1hRUGNCTkp1YTBJOEVaUnRIZG9JMXlPSWQxZVV2RndLQmJLd2pnQ285bG1CZ3lqUVF3TERMak9aNzBVYVVIQ09pNUNUMk5Za19sQXZVZ3hQUkFvYXpjVFFZYlZlaFlIVlA4OERxRUNheDM5bkpQUXpueXhzb2hBeTJGLXNkcnlzaGVoQi15NUNBUi12bThBYVg0c1FFNENLcmJQRHlxcnB6U1lrclc0X25IcXN1c2E5ODRSVldfckRKSmVKc0ZMRDY2cHFubDA?oc=5",
-          "source": "Google News • Fraud and Impersonation",
-          "publishedAt": "2026-12-15T13:50:16.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "child-abuse-nudity",
       "label": "Child Abuse / Nudity",
-      "totalArticles": 61,
+      "totalArticles": 62,
       "distinctSources": 3,
       "highRiskArticles": 0,
       "trend": "Rising",
-      "changePercent": 57,
-      "reason": "Last 3 days averaged 11.0/day vs 7.0/day before.",
+      "changePercent": 62,
+      "reason": "Last 3 days averaged 11.3/day vs 7.0/day before.",
       "daily": [
         {
           "date": "2026-12-11",
@@ -358,7 +358,7 @@
         },
         {
           "date": "2026-12-17",
-          "count": 2
+          "count": 3
         }
       ],
       "topArticles": [
@@ -643,12 +643,12 @@
     {
       "theme": "violent-speech",
       "label": "Violent Speech",
-      "totalArticles": 17,
+      "totalArticles": 19,
       "distinctSources": 4,
       "highRiskArticles": 0,
-      "trend": "Falling",
-      "changePercent": -27,
-      "reason": "Last 3 days averaged 2.0/day vs 2.8/day before.",
+      "trend": "Stable",
+      "changePercent": -3,
+      "reason": "Last 3 days averaged 2.7/day vs 2.8/day before.",
       "daily": [
         {
           "date": "2026-12-11",
@@ -676,7 +676,7 @@
         },
         {
           "date": "2026-12-17",
-          "count": 1
+          "count": 3
         }
       ],
       "topArticles": [
@@ -729,18 +729,18 @@
           "corroboratedBy": 1
         },
         {
-          "title": "Plea seeking FIR against Kharge over ‘hate speech’ dismissed by Delhi court - The Tribune",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRElLUXRqNkRPNEpQa0ZDUGhoYTBiLVh2NEFxZFV4MzM3cHVSOVV4dzYyT3hXd3ZtcThNZ3dHUVlsUTZ1dnpNdHRzUmFPb1A1WVc5bkZTYktiMGNHS3h3WUNCQmpmMUFYQUw5Y1Q4eFdXaHR6QnVDLVU4NDVPWmtTU040OXVUSWRQdGJXNEYycWxubmVIVWtqSHF0ZFJYYmk5bEY5RzRxaXdfeWZBZkdVZmlpNG3SAbgBQVVfeXFMUFotaEZaaVpoUDBsSzFTaWltWjNldXlMcm9oRG5FUEJ5Mzl5U0lvakwyVFBxaGk1V2ZVOW1PbmFmOXFMOGFMd2lBdHdMMlhJUkM2bzFHdjlweVlhT3d1NlNERzZiNkY3YWRtbDFGek1zdnNQZWhkc1dCYVRJOFh2U0t4ZmxxZEJicFpURlpNMjJXSFFzVHpKa1E1VlBMa29LelFENF9XOU1lbEtTZFUwUlgyaXF6b3lJLQ?oc=5",
+          "title": "Krishnamoorthi Presses FBI Over Absence of Hate Crime Charges in Hindu Temple Plot - INDIA New England News",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQzUycmVRTjdCZ3VmemJTN0xDUnAzNVpIazRhRkxMbnF6YXh1S1pydTU2QjFkYkVkQkFKZTZ2a2VELVBrSjlsVkhzc041dTBQenBJdkFLcUpma3VFVTJEMHJ2d2hWOXljSk1mM281ZldSRnNxNng5bm1ZWUxrZ3BfUGdUSjhmUXA0eW9objM2bEkwVFU5TmM3R04tTldMd1czSkxBZ05Ba3BjUkhNc0ttZw?oc=5",
           "source": "Google News • Online Hate (India)",
-          "publishedAt": "2026-12-16T00:16:30.000Z",
+          "publishedAt": "2026-12-17T03:00:23.000Z",
           "riskScore": 44,
           "corroboratedBy": 1
         },
         {
-          "title": "The European Commission’s Strategic Turn on Hate Speech - Verfassungsblog",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FNHE2Mi1lZC1fekhfOFQ0ZkwwNG1KSlFwUTVWcGpwU2pjUVBOS3VDZ29kMFlfZzRDdU1GdnI0ZHNzc1V2dFBfakdveE43clFaR3BnQw?oc=5",
-          "source": "Google News • Violence and Violent Crime",
-          "publishedAt": "2026-12-15T11:25:27.000Z",
+          "title": "Congresswoman Meng Condemns Milwaukee Mosque Attack And Anti-Muslim Hate - News India Times",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ1hISXF2RGxnbm5PZEd3VUJVcHMyd0w0ZmFudGFaS1dCb2JvZEFnNUptZmxLUnYtUUVITkxtMjhaUm5JUERkV08wc08zYzlXSkpPaUNQbHJJdG9uLXVrNUFvVWJaTnQzQ2F2OVEtUkdsdWFHajB5OFF1b04xVHBKY3EtNVpJNmEzWjVNc3ZoM1JMLXZWcE1KNTVPS2FSQ2J0Q3c?oc=5",
+          "source": "Google News • Online Hate (India)",
+          "publishedAt": "2026-12-17T02:06:12.000Z",
           "riskScore": 44,
           "corroboratedBy": 1
         }
