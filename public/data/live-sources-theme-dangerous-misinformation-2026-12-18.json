@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:45:14.612Z",
+  "generatedAt": "2026-12-18T22:41:52.392Z",
   "snapshot": true,
   "date": "2026-12-18",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 17
+    "total": 22
   },
   "message": null,
   "sourceStatus": [
@@ -15,148 +15,148 @@
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 77
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
       "theme": "child-abuse-nudity",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 68
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Online Hate (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Online Exploitation (India)",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 68
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 77
     },
     {
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 75
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
       "theme": "ncii",
       "type": "News",
-      "status": "offline",
+      "status": "online",
       "itemCount": 0
     },
     {
       "label": "Google News • Dangerous Criminal Organizations",
       "theme": "dangerous-organizations",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 68
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 76
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
       "theme": "malware",
       "type": "News",
-      "status": "offline",
+      "status": "online",
       "itemCount": 0
     },
     {
       "label": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 76
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 79
     },
     {
       "label": "PIB Fact Check",
@@ -193,6 +193,51 @@
       "feedTheme": "dangerous-misinformation",
       "riskScore": 56,
       "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: Posts saying mother of UK student's killer 'walks free' miss her detention under immigration laws - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOGd4cGtUbmY1d0F2d3c0VU9iRVlTbVFHYTJRZllZUmV3VHRsbzJBVF9MSDVWVEFNM3NqTDZMR3Nqb1VmTF83QkNqRjVLbkV4YVhFeU14SzFMMmNsTlVQMDhVbU9fd1o2U2VXR01vMUx6eks1NFFRbE11LVFUMHlabFZFNTE2d05aQTRKZWpMalI2VjRhd3dPYUNRNTlkUTlYTWVhUVJhZnZpazI2alAzWFg3dEVwMjR4NzNoNDdB?oc=5",
+      "snippet": "Fact Check: Posts saying mother of UK student's killer 'walks free' miss her detention under immigration laws Reuters",
+      "publishedAt": "2026-12-18T17:17:09.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "FACT CHECK: Are New RBI Cheque Book Rules Coming Into Effect From January 1, 2027? Hereâ€™s the Truth - LiveChennai",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQa29teDd1MmlRQU85aVdlLWxZM0hTTHZfZ2RESHJpZGp0U0M0S1hOcVk0R2ZURm9ZTGppYmZXX3czR0xkbWhtVmRLV2dQMGs3S3dxNWtfSTdMRE8tOGtjbHFDRmg3MmpBclQwZHdabndKZw?oc=5",
+      "snippet": "FACT CHECK: Are New RBI Cheque Book Rules Coming Into Effect From January 1, 2027? Hereâ€™s the Truth LiveChennai",
+      "publishedAt": "2026-12-18T17:14:31.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact check: Old, unrelated video shared as recent claiming to be that of PM Modi's convoy in Canada - lighthousejournalism.com",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVUlIRmVsbGNQOEZrU0RWWW9BekNjdER0MmZOS18xZXhDZmtOLTRPY3pyM0xDYlB4TlBESndsQ3M2MzMtdUo2VUVBdHNJdDR5T2dIUjJSYk9RYm5pZDhKNVQzSUdsRk5CVWltZkpaR3A4TGk3N2w4aGZXRDBDWV96ZUJKZjZiUTJEd0FTdjhfVDFWeVdxOGJDR2t1dGlZYW50X2VzUlV0aG5iOFlwb3lweWlaWGVSS0M1YVVrUkJzeWNjYncxSmdfTk80RUZqWVVuRzdvN1QtN1p6eUprellzdm9n?oc=5",
+      "snippet": "Fact check: Old, unrelated video shared as recent claiming to be that of PM Modi's convoy in Canada lighthousejournalism.com",
+      "publishedAt": "2026-12-18T15:14:31.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
     },
@@ -272,6 +317,21 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Ministry of External Affairs Debunks AI-Generated Fake Claims on 'Trump's Trust in Modi' Viral Posts - The Sentinel - of this Land, for its People",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQREJ6UXpfeTAyVDRETDVEdHViYkZ6YlY5UlVHMEhQNkFoZjRWTkhyblVNZE9Sa01zM1lHRmczX1JmT2JKMUljY2FtNzY4Y25idmhKZmlHMzY0RkxjSWctQmlLUnJpUklsOVpzYzJ3T2YteWo5Qml3N2pJZVh5bTZiaktNMnZlQTJRVzZEUDdqaGtLTzJyVWVwNDVJTVJXZi01Q1RlcWMtWS1xaDZpVllhM3FIRGRncG1kdzQ2MGF0S2JadkFNbG5fVllXNmN4Uk5MZ19HVDdpWdIB5AFBVV95cUxQSXlOeWhwUGZDTkQ2Snd6ZXdqSTAzZjFjS29BZjZzRWdIUV9qZThtVW5LYWV0azF5RUJhb3RYYnpVcDJTRlFCb2hkRkNyWFFhZHVONlpqeDJjUElCMzdoc0hIWDFaR3M2Qi1lVjBqb1F2UVQ2ZmlqSUZwQVJPcUhHT1RPSjU0WldYOWo5UFNRQ1JZMFU5N1Y5M0lpdlZCUUk0cFJ6ZXJRSW5LQ3VNc09HTEZDMUsxUGptVW0wSVZhZnVnelB1cU9vZ2V2WkhxUjhuLXZLYWFwc2F4RHB5ZVhsa1dVZ2w?oc=5",
+      "snippet": "Ministry of External Affairs Debunks AI-Generated Fake Claims on 'Trump's Trust in Modi' Viral Posts The Sentinel - of this Land, for its People",
+      "publishedAt": "2026-12-18T02:01:56.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "FACT CHECK: Are New RBI Cheque Book Rules Coming Into Effect From January 1, 2027? Hereâ€™s the Truth - LiveChennai",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzbkpIMExCS3RlaVlLTEhsY0FSZzVWNGxjMjNsVkRQUTJPaXItbGxyTHhlUzBLWkZINUZxX0VJbGtBcFRpRGJ6cHVZS3hSUkNfUUR5S3hvV0Y3V01KTEZTdERDd2lTb2JlVE91T2RrbVRUMkU?oc=5",
       "snippet": "FACT CHECK: Are New RBI Cheque Book Rules Coming Into Effect From January 1, 2027? Hereâ€™s the Truth LiveChennai",
@@ -342,6 +402,21 @@
       "provenance": "historical-archive",
       "feedTheme": "dangerous-misinformation",
       "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "'Misinformation': RBI warns against fake Rs 10 plastic note circulating on social media- Moneycontrol.com - LinkedIn",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeU1VR2I4c205RXNvWldsVS1wU0hKSmpwQjJSNl9rQ3k0MnBXcEZBSmY2WlhFWV8tR1lLVzI2QkdTWDYyTWU4dFhXZWFPSlJvTHlqaGV4VmxhVWJjUTEyYjczbkZfM0J6aGtnWkFLLWZ6b3FHb3pLaWdSbU1BZ2xCejJuNGc5N0p4dWNIRC12LUlIelQ0RFJkZXNrVzFocVB1MzJ5Z1R4SS1TaWVEYUhveFo4M2xQQQ?oc=5",
+      "snippet": "'Misinformation': RBI warns against fake Rs 10 plastic note circulating on social media- Moneycontrol.com LinkedIn",
+      "publishedAt": "2026-12-18T12:30:01.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
       "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:45:14.612Z",
+  "generatedAt": "2026-12-18T22:41:52.392Z",
   "snapshot": true,
   "date": "2026-12-18",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 1
+    "total": 7
   },
   "message": null,
   "sourceStatus": [
@@ -15,148 +15,148 @@
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 77
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
       "theme": "child-abuse-nudity",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 68
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Online Hate (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Online Exploitation (India)",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 68
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 77
     },
     {
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 75
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
       "theme": "ncii",
       "type": "News",
-      "status": "offline",
+      "status": "online",
       "itemCount": 0
     },
     {
       "label": "Google News • Dangerous Criminal Organizations",
       "theme": "dangerous-organizations",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 68
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 76
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
       "theme": "malware",
       "type": "News",
-      "status": "offline",
+      "status": "online",
       "itemCount": 0
     },
     {
       "label": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 76
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 79
     },
     {
       "label": "PIB Fact Check",
@@ -182,6 +182,66 @@
   ],
   "data": [
     {
+      "title": "Package theft sting in Baltimore leads to arrest, potential human trafficking discovery - WBFF",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY2hEUlBtMEZvalVxSW42Z003S1REb2FVN3hKcE1Fck1wc3pYRnpmeHlrRlM1bGdmVWhMbE9VWUw4Sm53d0paREpVZllDcG04VXhWamhJUzdyZEVVYWFjeWtDeGkzRVk2aGU3UzRJVXR2dmRMWWx1RTFhUURxUC1yNmFCTWZYTUZsWmZ4eHZ5dURURmpJMWZIYTdMckxJNTh3VHpXcHhtYnh0ZHdxODNvRlJFMGxDV1NvSTB4eTl6OV9pNDQ?oc=5",
+      "snippet": "Package theft sting in Baltimore leads to arrest, potential human trafficking discovery WBFF",
+      "publishedAt": "2026-12-18T16:33:55.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "human-trafficking",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Georgia: GRETA warns of risks of human trafficking in the context of surrogacy, calls for urgent steps to amend the legislation and prosecute cases of exploitation - www.coe.int",
+      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPZ3lrTEhiSEpPWVVOS2JJRkdGSWtZeF9wbUFmTHpSc19waXU4TkhrOTlDX2toTmNfUUswSTBwdXFFYlVaR2ZXMzBsTjVmemVsVTRuRVRCX1NNbTVTcHdxZnE5NDE2T20wWnNDUnh3RG5BN0luQkt0bUZVSkg2UnMxSTJDQ3docjhTbUdOdUhLVEEtOXprY1Q1aTlnel9zbWxic1NwWjRPLUZOUTBuRHYyaXlDUkhYUUVaYW40NlNTMHdMRE8wUmRYWUdjZTQ3NzVhdHM4dnlPYkxYRDhSWlRlTUU5ZEF0RkZNZFpUb3h1SlNldi1xNDJ0Wm1GNnR2ZFJMbFJ1bGlvMGQteFlSSUV4NE1jRnZTdTd3ZmQwWFprMXphWHhJWkUzeS00MGlTS0tZdFhZR0R4amw?oc=5",
+      "snippet": "Georgia: GRETA warns of risks of human trafficking in the context of surrogacy, calls for urgent steps to amend the legislation and prosecute cases of exploitation www.coe.int",
+      "publishedAt": "2026-12-18T16:13:01.000Z",
+      "source": "Google News • Human Exploitation Abuse",
+      "theme": "human-trafficking",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-exploitation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "NBI rescues eight trafficking victims, arrests suspect in Pampanga - Daily Tribune",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON0ZKek41MHQwMTZ6MzFHRG5fYWVTLTViTW8tUlJFTlM5VGdpZjdqM3BtOWhGUm5MNTYwZlQ1M05iYjYtRDZyR0V6S3ZZYmM4WFl1bk50OGdwUXhBcEs2VFhRd3FEWnFjeWtpaVg2TnBUcFkxNnRrT3llU1B3THA5RDFBRkJfQlBScUxtNklXaFdkZm43Z2M5d3FZVU4zVklLektsUHdiNksxcl9ubHZz?oc=5",
+      "snippet": "NBI rescues eight trafficking victims, arrests suspect in Pampanga Daily Tribune",
+      "publishedAt": "2026-12-18T09:16:55.000Z",
+      "source": "Google News • Human Exploitation Abuse",
+      "theme": "human-trafficking",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-exploitation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "PERSPECTIVE: How U.S. Demand for Commercial Sex Can Fuel Tren de Aragua and Human Trafficking - Homeland Security Today",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUU12NHM5TVpNcEdLVGlndmRyRFlaekdkbXpaZGtWTWw2RDl0aTRPdU5vSXZCMjMwY2xFUkJpYm9PbllxTnVEUk43WnFSMTF5UlRKWnl3Y1BBUGl6azNRMkF2MUdEV0JVaDNJNXhFSTlwWTM1R2VGUGF0MlhqMXdONjgzR0RuVi1MOEJRRVhlcUFhRm9xU1JXSlFBcEVLcmhXanZXUDF3amVTQVByZ2Etd2NtaHlndkJJcF9rYUxMbW5JOGlqTmE5TkxlTVhMTFFMSHBSdVJXV2xvdWYxaXRCOHYySEI1dWp3MXc?oc=5",
+      "snippet": "PERSPECTIVE: How U.S. Demand for Commercial Sex Can Fuel Tren de Aragua and Human Trafficking Homeland Security Today",
+      "publishedAt": "2026-12-18T09:06:45.000Z",
+      "source": "Google News • Human Exploitation Abuse",
+      "theme": "human-trafficking",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-exploitation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Experts call for centralised digital platform to combat human trafficking, online scams - The Business Standard",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOVVPd3NobXdoNy1zMXZWcEprY1pYd3B1ZWdTSFc0Y1czTTFMMmpZQ0ExRURWUVpWbG0yZkQ2NmpvSjBqc3REOU9LTTJ3LWdaeFlzOUFibUhjV2ladmJrM04zeER2Z1dSUjBtZFlIdEF4RFRhUWl5QkQ0WkRDQnRQMTRWT2ZkWXBYREoyTjdWaTdrdE81bHJockVnaEVDZm9hbkx4N3JFSEpNMVNBVWF1bHdkV3Z3YTNtTnI4TVpxZw?oc=5",
       "snippet": "Experts call for centralised digital platform to combat human trafficking, online scams The Business Standard",
@@ -191,6 +251,36 @@
       "type": "News",
       "provenance": "live-feed",
       "feedTheme": "human-trafficking",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Petition · Human Trafficking In Canada: Recognize The Signs And Help Prevent Exploitation - Canada - Change.org",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRzZmLW9wMmZRQ0pZWWRGdy15cG5sT3RLczZfX1FvOTdIWDZPQld1WGp2a1FrNzQxUTMybm1Kc1FhcWlKU3hkN3lTdWl3Mk1nTGpfd3lack91VVZScjNSUVczX0lBTU5WdzQzRkRRaTV4TmpIQzVRVEo1S3pqVGVGNFhjZWNGYnNYVHh1MDZyeVRtZ3Y2aUZubHFfNjByMEdVQVVaRQ?oc=5",
+      "snippet": "Petition · Human Trafficking In Canada: Recognize The Signs And Help Prevent Exploitation - Canada Change.org",
+      "publishedAt": "2026-12-17T20:00:10.000Z",
+      "source": "Google News • Human Exploitation Abuse",
+      "theme": "human-trafficking",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-exploitation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Beamsville, Ont., man faces numerous charges in alleged human trafficking case - CBC",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZkptWldpY01QYzVJUlNuUXRNVUdzemNXVnZLbHR4ZFJxLXduMkpUTkp3VXZ2ZnVIQkhqeGdBa29wbWdMeXg3WGtrQ0kteTZMOUwyd1lpcl9FUGNrOFoxZUhGNjBJM0IxR0UtN0I3NWw2UzNncnE0YVM5UGp3c0JBQ055MllVY2oyZy1VcGRKZGFLNmRydk5jZ1FlQWp4LUxx?oc=5",
+      "snippet": "Beamsville, Ont., man faces numerous charges in alleged human trafficking case CBC",
+      "publishedAt": "2026-12-17T19:14:58.000Z",
+      "source": "Google News • Human Exploitation Abuse",
+      "theme": "human-trafficking",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-exploitation",
       "riskScore": 52,
       "confidence": "Low",
       "severity": "Medium",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:45:14.612Z",
+  "generatedAt": "2026-12-18T22:41:52.392Z",
   "snapshot": true,
   "date": "2026-12-18",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 1
+    "total": 2
   },
   "message": null,
   "sourceStatus": [
@@ -15,148 +15,148 @@
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 77
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
       "theme": "child-abuse-nudity",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 68
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Online Hate (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Online Exploitation (India)",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 68
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 77
     },
     {
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 75
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
       "theme": "ncii",
       "type": "News",
-      "status": "offline",
+      "status": "online",
       "itemCount": 0
     },
     {
       "label": "Google News • Dangerous Criminal Organizations",
       "theme": "dangerous-organizations",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 68
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 76
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
       "theme": "malware",
       "type": "News",
-      "status": "offline",
+      "status": "online",
       "itemCount": 0
     },
     {
       "label": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 76
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 79
     },
     {
       "label": "PIB Fact Check",
@@ -186,6 +186,21 @@
       "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWFVlODBReGlLbzVETkJQWnNTUUdrOW5Ddi14b1VTVEg1TUlrRnVCVDlDUmwtWmpWQnJrNGpLTFdhcHBNOExuZUJxdTZUSWxGbGJ2eFFsaU92U0dCYzAyZmNDcTA1RzgwZ01jMmZ0ajhDdzBGR0kyb21vdFhnUGF1UC0wVGJrVlhpSUpiVktFUUdBY0hKbmJ3MDJkMTJ0TDBPR3BqT2ZDR01fLWdBOWNfRlAwR2hoRk92MXFSNDQxUExyMmtiQ2V0Rlc3SEZmY2ROTUQ2RVI1VzRtRWlHamZlM0JNX0xtazdnRVFBTmozckdSYkpDcTdHek5qbDJVd9IB_gFBVV95cUxNWFVlODBReGlLbzVETkJQWnNTUUdrOW5Ddi14b1VTVEg1TUlrRnVCVDlDUmwtWmpWQnJrNGpLTFdhcHBNOExuZUJxdTZUSWxGbGJ2eFFsaU92U0dCYzAyZmNDcTA1RzgwZ01jMmZ0ajhDdzBGR0kyb21vdFhnUGF1UC0wVGJrVlhpSUpiVktFUUdBY0hKbmJ3MDJkMTJ0TDBPR3BqT2ZDR01fLWdBOWNfRlAwR2hoRk92MXFSNDQxUExyMmtiQ2V0Rlc3SEZmY2ROTUQ2RVI1VzRtRWlHamZlM0JNX0xtazdnRVFBTmozckdSYkpDcTdHek5qbDJVdw?oc=5",
       "snippet": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide The Economic Times",
       "publishedAt": "2026-12-18T03:16:00.000Z",
+      "source": "Google News • Suicide and Self-Harm (India)",
+      "theme": "suicide-self-harm",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "suicide-self-harm",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "'Insurmountable' debt, then suicide: Family sues Elon Musk, SpaceX over Grok’s 'advice' to father of two - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSVpWNTVISzZOYzBXS0h4OFJEQlVfRFRwMG9jSGRrVC1jZG5jWlpLcVN6SWtwbmZncy1CaWNRTWpJclAtWlJTcHdVSWxXa0tzUjhmMzR5dHAtdzl2eEZFXzVlMlozVzNVX1pzaTFhRDNxM3h6Q283cjBWM0MwcnFnT2ZlNHBqMjJHSGFTdUVNWjlGbk5ReHFKb0RIUUdNaTB1NU12cUp1bEFXUF9oQmZXU3dod1ViR05HTkJKV2JMVEdGMmFaa2h6Y0FVTWZUQmRid2ItR1ZoN3NKdlBtRlpmQmVvSzB0Nk5Kek5INWRLZnk5WkNBM1g1bW1OZ9IBgAJBVV95cUxPRFdJQnp6NkpOYWlMWWg2N3pXenFLcUJ3aFZIdGk1NWVXWnFpMHFFMFN5MmR3ME9uRXQyT3JCWU03cDNIanpBYkxzbUVBU0dfbjkwMXM0dkxmaG5BYk45Y0pqQ3drdzNDbmtBNVNlSXQzOTc1RnVGUnpBNFBsc0hKSlByQk50Z01HUEZ1T1RJQnFnSkpJYktGUFllRVhHQ3pCQmtqcEFpRTZxYmNJT2d0Q2U4TjVPeTV3amo0ekJJVTludEl5UlJONC00ZjFmcjBvUFNNSU9kLXRCeWNpZ3BibmNDaWNfOWFGTC1HVXpNS3htVnRTQXlOMXR4cTZvb1dC?oc=5",
+      "snippet": "'Insurmountable' debt, then suicide: Family sues Elon Musk, SpaceX over Grok’s 'advice' to father of two The Times of India",
+      "publishedAt": "2026-12-18T01:42:00.000Z",
       "source": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",

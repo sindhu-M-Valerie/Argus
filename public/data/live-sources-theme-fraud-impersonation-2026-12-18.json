@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:45:14.612Z",
+  "generatedAt": "2026-12-18T22:41:52.392Z",
   "snapshot": true,
   "date": "2026-12-18",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 7
+    "total": 17
   },
   "message": null,
   "sourceStatus": [
@@ -15,148 +15,148 @@
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 77
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
       "theme": "child-abuse-nudity",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 68
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Online Hate (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Online Exploitation (India)",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 68
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 77
     },
     {
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 75
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
       "theme": "ncii",
       "type": "News",
-      "status": "offline",
+      "status": "online",
       "itemCount": 0
     },
     {
       "label": "Google News • Dangerous Criminal Organizations",
       "theme": "dangerous-organizations",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 68
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 76
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
       "theme": "malware",
       "type": "News",
-      "status": "offline",
+      "status": "online",
       "itemCount": 0
     },
     {
       "label": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 76
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 79
     },
     {
       "label": "PIB Fact Check",
@@ -182,6 +182,126 @@
   ],
   "data": [
     {
+      "title": "Kerala Police flag phishing scam targeting OTT subscribers - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSlEwdGpyWVdFNFVTajdiQ2hyVi1BaWVjSlRpWXpsMnRncV8zNjM5NlppVFNKSEdyQTJOTlN6bFVoSG8xOThOaXpGN3NHa2s5RDdzRlV6clh0SnVrbEZlYlRhSTdmQWZONXFrSTdnM3p0bEVKZkJtVS0xUk9XQ2J1cXF1V1NseU1udm5kaXlsRkJ1WllUejV0T3EwRHNVSnJMOGcwNWJia0NXMmJieVRlU3hNallKQ0FGZ2s2ejdxN1NoQdIByAFBVV95cUxQdmxpTmdqWjdLV0VQeldzZURSUzZxdTJEelVkMGJUVEkwejQ5UzBlMnFNM2YtQnJDSnpfUmdwbG5QX2R5b2JJa2x3ZlMwQ1NXa05RazJ6SVZrdGFoT3BUSmlEWEVINE9sWEZMY2dETHNTZnJxb3pFRHdfc09FekJiNktPaWVPdkR0c1YyN0dyZEJXeEY5QjhXR1NWb1c5dHl3S2JPeW5iUExUVUYwVlJYbWU2VlhsR1NkRGFEdGoxZDc2dXBlczFmUg?oc=5",
+      "snippet": "Kerala Police flag phishing scam targeting OTT subscribers The Hindu",
+      "publishedAt": "2026-12-18T08:32:18.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 52,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Southeast Asians duped into Russia's fight - https://dailyasianage.com/",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY2ZkU2Nzd1lIdkV3OUVHYlpQZWFHNHdDQjJ5LU5tQk1NRW9xNmJZc0U3MzFiWVo3eDIzczFnS1V1ZVFkbnZIRzdqNm1oTXg2anRjUWpzSGNhcm95VWp0M3lDc1N5WlNjQXdXaGlMTHplTWlwQmRndlVmeWhRZGtMdlhLOGhQUQ?oc=5",
+      "snippet": "Southeast Asians duped into Russia's fight https://dailyasianage.com/",
+      "publishedAt": "2026-12-18T17:38:00.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Woolworths and Australia Post Shoppers Warned Over SMS Scams - https://streamlinefeed.co.ke/",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZTVycVliR2Rqczk3elM4Y1RvdWtzUFFmZFNHWTBnMXhjZWs2TW1sbGJ1a0xFcm9kMkVBczZCUm5nbk00N3F2czNpd2tlemJPakRERFBmd044aTdiZUY3ekYxcWJLQXhBemUtY1d3R1BaZTAzdlRpNmE0dlZxcmpOVHJXakVya3NWNXNId0xTVGJCNjZQVXRwRHJR?oc=5",
+      "snippet": "Woolworths and Australia Post Shoppers Warned Over SMS Scams https://streamlinefeed.co.ke/",
+      "publishedAt": "2026-12-18T15:03:00.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "PhishingEyes - a digital shield protecting the financial security of all citizens. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONUJtdXNNbWhsNlo4R2lOdDYzRG1ka2w0M0pLWThaNDlxQnZ6MTJuS2FHTHZJSWhSOENFTzUtck80QkZMUXhzSlo4ZUp3UW1mQmRJbll3UzRxZ0pyd3NxRlh4UG1LeU93YzduRWtiVmlnVHhRSGt5WHl3cm43bVZoRGxEZFZqeFBBQWlF?oc=5",
+      "snippet": "PhishingEyes - a digital shield protecting the financial security of all citizens. Vietnam.vn",
+      "publishedAt": "2026-12-18T13:49:48.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "EU Payment Fraud Rules Meet a Wave of AI Cyberattacks - FinanceX Magazine",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUxIRVowYmN0U2tUZmQ1TDBGWnAzSkF3c3k0R0pTREIxczhPMFppUXhUa2VONHFyUkdMN3Q1NWlySTRTLUJIS1dRY0F5Z0RzSzhneXhpMV9kcXdYMmxsQ3ZXZy00Qmw3WW92eVZQLXhvcm0zX3pkZzNoTUhfZ29NS2tvZU1mMndFQmdrZ0JDUjJtTXAwY1E?oc=5",
+      "snippet": "EU Payment Fraud Rules Meet a Wave of AI Cyberattacks FinanceX Magazine",
+      "publishedAt": "2026-12-18T13:04:24.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "AI Cryptocurrency Scam.. Fake Platform Lures Investors with Fake Profits - arabcanadanews.ca",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWkV0VktKMW5CY1hnQ0loaURNUW1jUWM2c0tNNTd1UnB3Wlpyc2VYS3pXVFhJMW9MNV9LVGFqOW1WQmdwd1lyeVRkR24zT2dLdjVvTllET1FNdXdoWmtZelg0VVpIMURZYTMwLWpOSnFSY1VMU0NGTE1fOFc5a3o2UTV2cWVCRjFneFFTV0lLMFlDR1pxNHNWQXJNZVBOeFZYNWhQVlV1SHpRSUE?oc=5",
+      "snippet": "AI Cryptocurrency Scam.. Fake Platform Lures Investors with Fake Profits arabcanadanews.ca",
+      "publishedAt": "2026-12-18T12:46:03.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Don't let fraudsters steal your Christmas - Daily Monitor",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNGR3czNkQlhGaF93UHJsbjVTZGY3Y2VQSG5OQjFrLWFLYThGODVSQUNiSjk3OTN5Y2YxVVlRVThteGN5QXlJRTl2WXFFU2U5RTlsY19HOFNENVpsNk9iYzNRajlBY2tPRngyV0Y0UWt6TDdERDF4TFVJMGxUOVJWdGFyS25nTU9ZR0RZbDRpTnJiOWdOYk1hWUlpdElRNGJpRWM2Ymt3?oc=5",
+      "snippet": "Don't let fraudsters steal your Christmas Daily Monitor",
+      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Korea Fair Trade Commission refers six ad agencies for investigation over fraud - Digital Watch Observatory",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIdlQ3RnNYZnJyS1UzekMzMzJ0azlyYTJOXzVjWFp5YW9UQ05XMGhoYWtmWXpBY0MtZXJuYjlUU3lsODJ1QjNzeDF4REFBRFZpYzNWd055a2NOSUVEbzE3VzZUTV9QcHU0ODFhLU00NkFOUXd1SVg0?oc=5",
+      "snippet": "Korea Fair Trade Commission refers six ad agencies for investigation over fraud Digital Watch Observatory",
+      "publishedAt": "2026-12-18T09:46:51.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "‘Offered a job, not a war’: Southeast Asians duped into Russia’s fight - Philenews",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS0FrcEZ3X053ZlVNeVVQcktfc1RzeWVnWUtQUFI4TVQxTTFqelZXY2R6UTAxWXB1bUs3M0xmVDI5Q1V1X1psa094b1lGeWI2YVVtOWpkci1EeEh4TW9WNXBRSVdCRGQ4MGhOekRZMEpiTW9OMkRveFlUamU0d0xQdFlaZDVaSHZVRnR4REJfaVBnS3F2Z2ozMGlxUGtDZ0pMbFhOcm1GWlk?oc=5",
       "snippet": "‘Offered a job, not a war’: Southeast Asians duped into Russia’s fight Philenews",
@@ -191,6 +311,21 @@
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "human-trafficking",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "OTT subscribers targeted for financial scams, Keralam police issues cyber alert - Rediff.com",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORG9kbnEyczlsdUg5RmtJaFlFdjF4VEFzNE9UbW5KaDV6S2VfSndWdlZ0dmZBNVZmMzB0WnBRTFlTMW1fbkhhcGdla0lPZ1B3Z2oxdGQxNWdldzBYdlpnTXMxblRkcXhrRFpFdHVvbGo3ZU1jSlRWcnZWTTlDVWZTRm4xTkJNVjJ3WHRqSVJ3R1VnNTNGUFBBSGVIdUktS0RBekpENF83Tmxqcm80ZFNSTHE4X1R5UHpWRGdKNXdTa19jZ19fSGpER2FTSVo3NW54R0pENHRXc1JjNzBzbzBOUUs3NXc0WEZxWC1EaFR4Zkd5bExT0gH3AUFVX3lxTFBaV1VJSDdUeFBBaFVsc081N2Q2Y2plamV1U25UaFZwMlp4QUZQRWtDRlJPTk9OYlF4ZkIxaUNzQnFSRFdock5VcE1pUzMyckpqMW1Pd2M5SzJ2bEVuOHRzYUJOb0dXUXZ3N0prVFNLUFJXWEh5ellISkZpVm9CV0EzOVF0Y2d4cXFSVzdmSGtQbDlGNi15RjV2QVhmRVAxd2JVUWM2c2xLaXBWdC1kRXBzdjVDMjFWRFVjVDdfRnlwZTQtcHowbEQwRHFrUXlmTlpMUlV4X25BRF9ybGlHeUU0OHREa1hkTUdIMXVONHVscVQtc09Kd0k?oc=5",
+      "snippet": "OTT subscribers targeted for financial scams, Keralam police issues cyber alert Rediff.com",
+      "publishedAt": "2026-12-18T07:31:12.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
       "riskScore": 44,
       "confidence": "Low",
       "severity": "Medium",
@@ -212,10 +347,10 @@
       "corroboratedBy": 1
     },
     {
-      "title": "MTN trains students to tackle AI-enabled fraud - Punch Newspapers",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SX3VtMFpObjdUWTdqWW5YbkxpUjV0YTROUFl2SkhrR0hCTDhncDN0ZF9tLUhPcHY1cTFzMWpVcWpVNjh1TEVlelk0QkVSbWJQVUE1UnZZQS1UT1VNVVJ5cno1QlQxWWVaanl6VjRXeFdzcmI0S0E?oc=5",
-      "snippet": "MTN trains students to tackle AI-enabled fraud Punch Newspapers",
-      "publishedAt": "2026-12-18T00:26:26.000Z",
+      "title": "Online therapy company sued over man impersonating psychologist - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQTRxaGdTNXRiVmNHaTk4VDM4UnQxd1dYMEozUkk4cC1YV2tZdkVkQXRaenJIbUItNGVaM3RLbEs5SXN2OUJwVW94SHM1RHl0UmtqOThNaFRMczBlVktwbEF2SDJ0akVTNlhoOW5UY3BITTBWLXpRTnRTeEJVcXFnR283eUwxZXhONWpxdVVzTEloeDRf?oc=5",
+      "snippet": "Online therapy company sued over man impersonating psychologist CBS News",
+      "publishedAt": "2026-12-18T05:26:34.000Z",
       "source": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
@@ -227,10 +362,25 @@
       "corroboratedBy": 1
     },
     {
-      "title": "Korea Fair Trade Commission refers six ad agencies for investigation over fraud - Digital Watch Observatory",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIdlQ3RnNYZnJyS1UzekMzMzJ0azlyYTJOXzVjWFp5YW9UQ05XMGhoYWtmWXpBY0MtZXJuYjlUU3lsODJ1QjNzeDF4REFBRFZpYzNWd055a2NOSUVEbzE3VzZUTV9QcHU0ODFhLU00NkFOUXd1SVg0?oc=5",
-      "snippet": "Korea Fair Trade Commission refers six ad agencies for investigation over fraud Digital Watch Observatory",
-      "publishedAt": "2026-12-17T21:59:26.000Z",
+      "title": "Vietnam steps up fight against cross-border online scams through international cooperation - VOV.VN",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeXA5dk5zM2dfWExEOUNHdHdQeGlSVDNOLXRkM2szZVk0SUtYY2ZRWmh0RkN0MmtoWnpPWHdhR0JhLWJZNmx4aVU0eFFZbE1keWF4eDZiYjc3WXVNVmRkUldjLUl4VTZSRkJ5ZUluUzF1UnBVQ1NJVTZvYjhZbXZHaGVJTzZXUWQzcjZoR2Zfd1VQNmExallYLWQ4QUFpQVBWUk5PMDktZVpLVVhaM1lXMkNMQ292c1dEZklzV3JuTE1rdlJhSklMdUZ3MEhGaGU2VFZYUFZfYw?oc=5",
+      "snippet": "Vietnam steps up fight against cross-border online scams through international cooperation VOV.VN",
+      "publishedAt": "2026-12-18T02:14:00.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "MTN trains students to tackle AI-enabled fraud - Punch Newspapers",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SX3VtMFpObjdUWTdqWW5YbkxpUjV0YTROUFl2SkhrR0hCTDhncDN0ZF9tLUhPcHY1cTFzMWpVcWpVNjh1TEVlelk0QkVSbWJQVUE1UnZZQS1UT1VNVVJ5cno1QlQxWWVaanl6VjRXeFdzcmI0S0E?oc=5",
+      "snippet": "MTN trains students to tackle AI-enabled fraud Punch Newspapers",
+      "publishedAt": "2026-12-18T00:26:26.000Z",
       "source": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
