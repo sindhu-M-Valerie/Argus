@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T06:26:38.277Z",
+  "generatedAt": "2026-12-18T13:44:58.662Z",
   "snapshot": true,
   "date": "2026-12-17",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 20
+    "total": 21
   },
   "message": null,
   "sourceStatus": [
@@ -16,7 +16,7 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 67
+      "itemCount": 68
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -72,14 +72,14 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 75
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,7 +114,7 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Harassment and Bullying",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 75
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -231,6 +231,21 @@
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSnJzdjF4dElsTmFNc3FQUVMwb1p3OVpEeXdjU3F0UnRIVWpuZG1GSDJyMGNzQ2k3VnVzbXpXRmpjRDM4VTV1OEhpOTlVdmdyUWc4STFwcllfM2FxSWlyN3E1YWxOUGw4N3c3YUVQaEtSSV8xa2VvVUphendmdEZVSFhUMGtzNjVHblJBN2tJTVNUSXpueUhHamJsbXRTVUhuNjFrRFo2UXdSZzdWc3Y3d0xDYzlVLXBR?oc=5",
       "snippet": "MEA fact-checks malicious claims in ‘Trump’s trust in PM Modi’ post, flags AI content IANS LIVE",
       "publishedAt": "2026-12-17T12:26:00.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "MEA fact-checks malicious claims in ‘Trump’s trust in PM Modi’ post, flags AI content - Social News XYZ",
+      "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPQm5PYWVTN3BacjRHRm13YnhJYTRDVFlKbGdpQUV2ZTRtUDZDNEhqVXJIZ1Q4bWlmbklzUmZOWUs4bVM5MTJLOFg1ZGxXVEN5MGJDTzhCLTh5RXllMHpyODh3aVlFN2dOTjFzRC1uRkFwdmRFanpJVkJiODdwN1VxazJTOU5fTDhRMXlWXzFDQWI1OTNxSzFGMlJicFhzbWxWZjlBdW1LaC1nMElJOXhFeTQtaUNiX2hSRlN0YjRlR3hYUk8wSE5LWjRUbUlRQUNtdXgxejNESnVZV0t0ZTJvdzlGcjRvSHRHZm45U0lndElQLXhUR1pIa09xckQtSmt4ck1GZnV2eXUxWHF1SlNxWk1LS2RxOTNiNGktZHlNXy1Bc1lycllRTVp0b2J3X3kxdnNhNEh1WGRRUTFoTXhIOHJrNGlzbDlFeklRTkJISkRYWWVTT184OXZJTXFhOUIyQ0VB0gHjAkFVX3lxTE9Cbk9hZVM3cFpyNEdGbXdieElhNENUWUpsZ2lBRXZlNG1QNkM0SGpVckhnVDhtaWZuSXNSZk5ZSzhtUzkxMks4WDVkbFdUQ3kwYkNPOEItOHlFeWUwenI4OHdpWUU3Z05OMXNELW5GQXB2ZEVqeklWQmI4N3A3VXFrMlM5Tl9MOFExeVZfMUNBYjU5M3FLMUYyUmJwWHNtbFZmOUF1bUtoLWcwSUk5eEV5NC1pQ2JfaFJGU3RiNGVHeFhSTzBITktaNFRtSVFBQ211eDF6M0RKdVlXS3RlMm93OUZyNG9IdEdmbjlTSWd0SVAteFRHWkhrT3FyRC1Ka3hyTUZmdXZ5dTFYcXVKU3FaTUtLZHE5M2I0aS1keU1fLUFzWXJyWVFNWnRvYndfeTF2c2E0SHVYZFFRMWhNeEg4cms0aXNsOUV6SVFOQkhKRFhZZVNPXzg5dklNcWE5QjJDRUE?oc=5",
+      "snippet": "MEA fact-checks malicious claims in ‘Trump’s trust in PM Modi’ post, flags AI content Social News XYZ",
+      "publishedAt": "2026-12-17T12:23:57.000Z",
       "source": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
