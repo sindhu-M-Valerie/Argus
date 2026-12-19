@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:41:52.392Z",
+  "generatedAt": "2026-12-19T07:43:25.440Z",
   "snapshot": true,
   "date": "2026-12-18",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 1
+    "total": 2
   },
   "message": null,
   "sourceStatus": [
@@ -37,7 +37,7 @@
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -79,7 +79,7 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -93,7 +93,7 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -121,14 +121,14 @@
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 67
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
@@ -149,7 +149,7 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Fraud and Impersonation",
@@ -191,6 +191,21 @@
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "illegal-goods",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Properties worth Rs 1.02 crore linked to drug trafficking frozen in Himachal's Bilaspur - ANI News",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcEpWVVQ0aUg3akdkeThnelNkR3h4Z3UydFlUNHNfRmdTRUFsblFtMUtxVi1VN3Z3SUQ0Wi1BMGJpeUlyRW1laG1NV2dlZ204eU11cDBIdDl2QkxLTWxxUVhySHlXaGc1bVFOSUI3VDJydGd3OV9udXpKaDVJV0pCb2h5VGlwMU5MSjIyazZlallUZXpwQ3hDN1l6WllUdHpTeGF2WkFWOVMxZ3hKbFliaThlM2xqSFpDYnppTHp2bkF5aDlIaWRiT2o4bHVPcnk4aHI4Q2VZcGtLbmd2TFhZaElEb0Q?oc=5",
+      "snippet": "Properties worth Rs 1.02 crore linked to drug trafficking frozen in Himachal's Bilaspur ANI News",
+      "publishedAt": "2026-12-18T00:22:00.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "illegal-goods",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
       "riskScore": 40,
       "confidence": "Low",
       "severity": "Medium",
