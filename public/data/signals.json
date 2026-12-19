@@ -1,23 +1,19 @@
 {
-  "generatedAt": "2026-12-19T18:14:49.282Z",
+  "generatedAt": "2026-12-19T22:00:22.828Z",
   "windowDays": 7,
-  "endDate": "2026-12-19",
+  "endDate": "2026-12-20",
   "collectedDays": 7,
   "data": [
     {
       "theme": "cybersecurity",
       "label": "Cybersecurity",
-      "totalArticles": 184,
-      "distinctSources": 4,
+      "totalArticles": 191,
+      "distinctSources": 3,
       "highRiskArticles": 0,
-      "trend": "Rising",
-      "changePercent": 52,
-      "reason": "Last 3 days averaged 32.7/day vs 21.5/day before.",
+      "trend": "Falling",
+      "changePercent": -25,
+      "reason": "Last 3 days averaged 23.0/day vs 30.5/day before.",
       "daily": [
-        {
-          "date": "2026-12-13",
-          "count": 4
-        },
         {
           "date": "2026-12-14",
           "count": 31
@@ -40,7 +36,11 @@
         },
         {
           "date": "2026-12-19",
-          "count": 18
+          "count": 26
+        },
+        {
+          "date": "2026-12-20",
+          "count": 3
         }
       ],
       "topArticles": [
@@ -48,7 +48,7 @@
           "title": "Kmart Yotpo data breach exposes customer details amid cyber attacks in Australia - Beinsure",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNak1JNjQtX0tiM0ZUNWRKa2s4b2N3aHp6SGdWWGZJbjloNXJ2TEEwZzlWYU9BM1dNb2phQ2tvMGpRdHdfOXhxMkFITXNkcGlwTVZsQ192RkNaZzhoVXkwOWR1eEtTc1N2bUtuWlI0bm5oQXRmYndiZjR0OGwxeW1PM2RSUVhTMlI3YWhIRmVPd3JlZ3hiM2RqX3lRc2tFZ1VyTkF6ZFpyNE5wNDg?oc=5",
           "source": "Google News • Cybersecurity Incidents",
-          "publishedAt": "2026-12-19T14:29:44.000Z",
+          "publishedAt": "2026-12-19T16:57:05.000Z",
           "riskScore": 48,
           "corroboratedBy": 1
         },
@@ -113,17 +113,13 @@
     {
       "theme": "dangerous-misinformation",
       "label": "Dangerous Misinformation",
-      "totalArticles": 136,
+      "totalArticles": 124,
       "distinctSources": 4,
       "highRiskArticles": 0,
-      "trend": "Stable",
-      "changePercent": -9,
-      "reason": "Last 3 days averaged 18.3/day vs 20.3/day before.",
+      "trend": "Falling",
+      "changePercent": -45,
+      "reason": "Last 3 days averaged 12.0/day vs 22.0/day before.",
       "daily": [
-        {
-          "date": "2026-12-13",
-          "count": 14
-        },
         {
           "date": "2026-12-14",
           "count": 20
@@ -146,7 +142,11 @@
         },
         {
           "date": "2026-12-19",
-          "count": 11
+          "count": 12
+        },
+        {
+          "date": "2026-12-20",
+          "count": 1
         }
       ],
       "topArticles": [
@@ -159,22 +159,6 @@
           "corroboratedBy": 1
         },
         {
-          "title": "Fact Check: Viral video of elephant being attacked is from Bangladesh, not India - Organiser",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQkl6eDlPQ0NncDl0M0ZzaFNacjI3cjJqQ0d0RFlYaWpNRXhMMlNoTm1sWnJLWTlhY0pRWldJNTFEYzRNSW1tbko1bWc3SFdlUXlWYXk0Z0toSTJ0cHZ4NUR4VGt5QWtMZnF3WUFEUXgwRlV5bHhFSEFTZ0VGNlVYcXJtQ2toZFJCVk9MRnpYRzlrVS1BQUlERktweEx6WEdsZVlJS1pwTG93Q0VKT0pQanc2dUMtRUx2eGNuTDQyY2pURGlq0gHKAUFVX3lxTE0zb3pIRGhhV2FtWkVxVG1VNV9fWUQ1MWNLaG9iUHpidWFuTmtHbmNlOHdEY1c0b0RmUi1zNUIwbzd5TWdLVERhVHQ5T0RyOWM0V3ppcGZ5bEh6Zkh5NEllWDI3dk5uNUhxSFJFRjNnN1RzUDdBLXhsQWdFTjBSc3hSaWFZMnVoWV8xZ2dxN2V0Tzg4TGU0ODA1V3ZTTE1qTXRRNU5ySnV2ejFva2VkS3ZSVFdIZDVEd2pOdndhRjVVRHFwUmFyNWdXUmc?oc=5",
-          "source": "Google News • Fact Check (India)",
-          "publishedAt": "2026-12-13T09:49:14.000Z",
-          "riskScore": 60,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Fact Check: Viral video showing Bhagat Singh, Subhas Chandra Bose on new Indian banknotes is misleading - Organiser",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQUZCTGNjeFB3Rlk4ZExOa1l2YWd0SnhVeHl5YXFyRW9mMlY2TVo2VU1FeEFXS25pLTNxWGZZNHFJZGQxVGxIZWJDZU1VMXc2d3VRS3BlclViTUx3YmY1bml0OEplRjIzQ1VBSjFBblIwMzNkRFR2RFNXUkZSbEdzNGt2TTYxS2thQlJaRUZCelVPdGxHLTVtN0p4SUgzb2w3S05pNDBwY3JETUtSS3E5WXRiMWtETktZU1pLaGFkUjdkRDdfOHlhcG9Vc0xtNjR6cVMxSXZDR0ptY1g4SjNjZXplVdIB6AFBVV95cUxOd0JfZmhnQ2JIQU9JdThsWHdpcVJ6c0x0UTE0cnZ6Mks4T2cydnJhT28xSHZ5NURQaUlwRmVzdktRaXdQMnpZTjJTaHpmZ3RwTk93UXNpNHdEVF9FYUZQMW5mVk5JUW94TlJrY0lXYTZHZHREWW01OU9OTGZ3Z0RLLU9hQUNKZDVaQVJBYXVpODgwRjl2cC04Ml9EdVRGNzNHdENSWXg3ZnN0WDRPZm03dnphOGQ0bkFSQ1FYZXQ0NFRyZWtzMlZaVmRPNXBNRHMxVFJpZkwwZVlNR1F3Q2pIbldlV0dpTS1B?oc=5",
-          "source": "Google News • Fact Check (India)",
-          "publishedAt": "2026-12-13T08:34:02.000Z",
-          "riskScore": 60,
-          "corroboratedBy": 1
-        },
-        {
           "title": "Fact check: RBI rejects viral claims of new ₹10 polymer notes, calls it misinformation - Business Today",
           "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdzBwU2QwQ1JRem9CYVE4RlAwQWl6eXotTFpUWU9lWURUQ1NWZ2ZyY1NacGlKMTVxVmpDT0hjUXlqTmExQ3RRSHFuTWgyZWc0SkxONjRWQ1k5S2dNa25CNXg0SF9URFVtVFRIUGxuRGxrSEVVWEVQSWtKMmhxUDd4WjFVRWhxQTRNdUFLanZuajN5VGttU3oweF9CX01QUVpPRjNiby1IbVVwR3hIUzE2aDB0RVBYRHQ5XzNUMElGaC1fUTd4a1JGeTBjamZuQjhqNXZDVmphZDB4cWxz0gHiAUFVX3lxTE1TN2x5ZU14d0dqbXY4cE5uN01xQl9UNEQzQWo3OGlCd2ZQNHdVTjYtbGR5ZzhUVXFQVW9oa2tMRlE4UGIyRDNySlNOSXZwZ0NlOXJhSnh6aFBvX0wzZ1dzbUhxZXVfOVJOS0lKc1hLTWN5ZnkxQWx6ZV95aGtSN1o5Ujd3NEt2TDB3Z2lpdWJxNzZRZkFuX0NjalQ4NTJNN3pKVGhLOWs0emVtR1RTak1OVkczS3pBalpNX3pJUGtNWDdKblRWbGM3a19MaHYyUUhTbDZuNzBrZVE4MEFfcUk0Nmc?oc=5",
           "source": "Google News • Misinformation (India)",
@@ -183,19 +167,11 @@
           "corroboratedBy": 1
         },
         {
-          "title": "Bust Fake News With Bangalore Mirror: PIB debunks viral claims about new banknote designs featuring free - Bangalore Mirror",
-          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNZExrSWYxT1poOUhSdVR6Y043S0tMMmxpVXZNSVhkVWFyS05KeGZlYUZvQkV3QXVoWjZ2ZzcyTUhCWEN4dnMwVld2N0N1aGFKUHF0NEM3SUtqbWFfalhjbmViTmJPTjJ5X2RFS1hRQVhWMWNjTDFGb1AtNWFqSGlYNkNnMnl3eXU2ZXU2WWJtY1JKSDhRQ1k2TEVkNjlWbmFLLU5pZTRaSkQybzU2YVJxQUxjcTNtREhhaUpqY0VNaW93U0NoNTlnQUxoa2ppYk5EWkJKbVlpS3pseG5YVnFQZXFNTjdpM0R2a3ZIMUJ3UGw4WFlBcnF1R3Nzb0ppZ2dkMkdNajFtY25TSTVsTVpmWVJLS2lWSlF5cnVTMVF0aXNqbnPSAagCQVVfeXFMTXhFWk1KaHg3WVYxRFRQTUQ5b3BMZnBzUmNKSFJBZWQ2UV9jLW5tMXhCTm96dVlWT2Z6WnZrcTdha0ZzYUVLVGVyRTdJTTFVSHVPdVM1dzdoam9aNGRQYzFQSHVhSWxuX2dUZ0w3Y2xvaGZtYWw5X1IwX2FXWG1hMnViakJOT1RYSTBMOGNLQWpvNHpLVzR6Rml5Y2hOMXc3d1FEU2hkS2w0eHFDbVBQZDJRSE1rVllLR05WemxBTlRHcmpFUXgzQXVoN213YmduNWkxdDJ4YkdLYThISmJlYXF3c2F3UTFDLURGVC1acC1Wb0M5b1FPcWlyWHFPeUM0Qm1ZM3ZRNl9OMlZwU0pablpIazdya19rY2RiS0NpNE1mMzJ0eDlxTzE?oc=5",
-          "source": "Google News • Misinformation (India)",
-          "publishedAt": "2026-12-13T00:30:00.000Z",
-          "riskScore": 56,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Government debunks misinformation on ethanol-blended petrol, says E20 fuel is safe and scientifically validated - DD News",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUlNTQWt0X1JRdnBpdzhOM24zYU1GTHo1UERkUFhWNTI0eFhlLXJZTVVZU3RJdXI1TjZUdDVTZ2VBOW5XeHJGb2NTNVlrY3JKMHRScVFfWXMyWVBzMmVfTVF2c0VHdWdlNmF3N3QxQnVLRGh2RkVReVNUTUwyamV3WkRuM0s3WDFkM1hfaU51Z1c1YmF1OVdoY3draXl2WDBhQmEzSjlzbzRYNWpCNkpVdThFZVJscDM3MlhmVDZEclNrUjVUeHUzYUlncXVkZERZbUE?oc=5",
-          "source": "Google News • Misinformation (India)",
-          "publishedAt": "2026-12-12T18:37:41.000Z",
-          "riskScore": 56,
+          "title": "Fact check: No, Jeffrey Epstein's Little St. James Island did not burn down in a fire | Hindustan Times - Hindustan Times",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQLVVaYUYteXhZemVTOWNOX0JMb0FtdWQyMnJveUlUUmoxNDA3TlVzTmx6UjVMT2MyOHp1azY0c0NCdktsMlROdjF6VXp2clZPYjJzam9ld1ZTbkMyVnhNY0MyNE0yd21DUHhyV0RsUGxSektUMHFDclBoWUM0dWhEOHJNMUJUalVQdFQ5N0wzb3ROTHhJOEZqalhiX2Q3ZUVHN3ZiSm1qQmd0X1BNeGZIUDVYNkNYcWZqLVlxb3UtajF0aDJqTjhBVVo5eG85cjREYU1BbGdUNlowQjQtclZDZ3dNUjQwTknSAewBQVVfeXFMUFNhU0F5enZYVHAzRlR4dDFYcUpxSUpNWloydnFjY1lRa3JWLXcwS1JSWFNMTE9yLW4ybFA4QTNTSmpkdnBGRXJhOThPQ0JrY2kzSV9zMzJpVGQtbllYY0wtbms3blFibmVZODQ1RHpkMEN2d19UdGZzMjRyRk5ITVlqQ25Fdkk1bkQtZHNkV2c1ZG1MZHVFNF9zY3ZTOXdHdWo0RWpFQ3hnRkh5VFc2azRpLU9US3h6eTNkbEt1WnVKc1BCc3d6dVVJT2d3alc2YVdPdVBENzQyY2dVMms5bU0xXzFPWjVLVnREVHU?oc=5",
+          "source": "Google News • Fact Check (India)",
+          "publishedAt": "2026-12-19T18:59:41.000Z",
+          "riskScore": 52,
           "corroboratedBy": 1
         },
         {
@@ -207,10 +183,34 @@
           "corroboratedBy": 1
         },
         {
+          "title": "CDF Asim Munir did not claim army negligence after Reko Diq attack - Soch Fact Check",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbzNOVjhSRG9BUjNpVXVMWko3QUtBYU4xVkpEU3pMZE5tNkRzYlVjajRmem5wcVRfTFRoS2h3QVZ2WVR3OVczUWxtU1F5cnNMV2lFdFBOYl8ydm1mYU9WZVk2UHdIZ3lETU9PXzBOZWRGdTN4RXUtd3haTEkyVUFRUlVEWUdGTnZQZnYwUGFvRm5Pcm1wVUtWUjQzb19jdw?oc=5",
+          "source": "Google News • Fact Check (India)",
+          "publishedAt": "2026-12-19T10:58:28.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
+        {
           "title": "Has RBI issued Rs 10 plastic notes? Here's what the central bank said about viral video - India TV News",
           "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdGowTE90d1RFS3h0Ti00c2pkSkVQaElYSWdjM1I0UU5uUGRpQ25iZkVuaWNrelUyYXRFUFR5UXNQUDJHcUdjcDBIVlJaemFmd3RkMnlpclItSjlvekZJdHViRFFmZWRLUjdWTXJqcVRCWDI5UDJ2bGhZMnVyM0g3Vm53TlNvSE1SYU1FQVJObWdNN1lERUUtQ240RjhidUdYUm9YaEVVYUZYXzVsdlBIS01EU0w5RzdxaDhiSlAzVzhvSGhBVW1EZXc1U1NZOHlSaU5sUjJTWW1nUk1B0gHiAUFVX3lxTE5sUWV0ZGUwN0NjOTZybEk0cmFQTHRCem5zNVFfS2tVanFhMDBxUE9wMEdlWmEzZkJQeFJ1ZkoxaXVFMUlSZGhHcnpmUjdLQlBodU5kLTZoUmdzU0h6UERvVzdmMUNxc3lPOGx5Vy0tM05nY2lnbUJXY3pPb0xBMVhPb1UxMy1POEJRc2RGVzc1YUoxUmJXaXUtbWlodmZtQTJxajN0MzU4RkpqQXVCVFhvLWFGRmR0dGwydUhPcWV5VHhZVE9oWjN3R1M5ek9tMkMwcEk1WFM0cEgxb2lxcElGcVE?oc=5",
           "source": "Google News • Fact Check (India)",
           "publishedAt": "2026-12-19T06:43:54.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "India Considers Updating Cyber Laws as Deepfakes and Digital Fraud Evolve - The 420.in",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sUHktWG5hSm01dklBTEtYcm5QMXR6UXZ6aDlCQVF0YmxuNk9VbEpKSy1DS1UxcmZZZXc5UDVZQXlEaEZsZko5MUE1dGplcjdIcWpKOXpNdVhTcS0zejVmcw?oc=5",
+          "source": "Google News • Fact Check (India)",
+          "publishedAt": "2026-12-19T04:25:13.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Air India Crash Investigation: Supreme Court Seeks Sealed Report, Pilot Suicide Claim Fact-Checked - The United Indian",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaXplakpHajdPODR1UzdYVHR1blJCT2RuNlVKb0RZVm0tbjhzYXA0R3gyc1I2Sk9BNTV2bWpSTmJkX0J2QmwyZU9DcVVzMHhOaWFpTzdza2lWS1VsdFF4RjhMd3pRcm94emFHcTZLMDMxZHZlbDNEaEVyTGUzSUJrRW1LelhNRVFxdm5yV3NDY3h3cndJdlE?oc=5",
+          "source": "Google News • Fact Check (India)",
+          "publishedAt": "2026-12-18T21:33:30.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
         }
@@ -219,17 +219,13 @@
     {
       "theme": "fraud-impersonation",
       "label": "Fraud & Impersonation",
-      "totalArticles": 113,
-      "distinctSources": 6,
+      "totalArticles": 105,
+      "distinctSources": 5,
       "highRiskArticles": 0,
-      "trend": "Stable",
-      "changePercent": 10,
-      "reason": "Last 3 days averaged 17.0/day vs 15.5/day before.",
+      "trend": "Falling",
+      "changePercent": -36,
+      "reason": "Last 3 days averaged 11.3/day vs 17.8/day before.",
       "daily": [
-        {
-          "date": "2026-12-13",
-          "count": 11
-        },
         {
           "date": "2026-12-14",
           "count": 14
@@ -252,10 +248,22 @@
         },
         {
           "date": "2026-12-19",
-          "count": 10
+          "count": 12
+        },
+        {
+          "date": "2026-12-20",
+          "count": 1
         }
       ],
       "topArticles": [
+        {
+          "title": "Chinese Embassy in Belgium warns citizens of telecom fraud impersonating diplomatic staff · Ministry of Cyber Affairs - Howl.link",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB2MXBQTXJRUEdXbGpkTFQtVXNKN2ltMjdzY2E4NDdpdkNRUGJQNkNTYnlGRnFwbjN1X29J?oc=5",
+          "source": "Google News • Fraud and Impersonation",
+          "publishedAt": "2026-12-19T19:06:04.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
         {
           "title": "Holiday Delivery Scam: How Fraudsters Use Fake Package Alerts To Steal Personal And Banking Details - News Mobile",
           "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTjV0OHVXMV9HWE40YnFGVnNnZlZneFZWSzREMmZqZEpRNjd0b2h1dHlnWVZZUnRBYi03SDR2bjdCX1F5ZGRQLV9yQXRuNzNnTWtKZUx6UTdGWkpOdi1LeWVydWp1NWZvOFR1aHBCRmxUcVRUc2luNjZMcnNXaVp4TEJYQWRRV1VfN2lLUEEzcGJ2YTA3UWhrdmZPR3VoWGp6bURod0x6R21Bb0MyU21Jd21NTGo5cFhQdHpNalp1U2NOYTVwMVNab08zSl9qR2R4dzFCMHFVTQ?oc=5",
@@ -269,6 +277,14 @@
           "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZHBSZlctYVcxVE1uanpQWWpGQjVOcHJIcHl4V2dvT1ZOZmhILUtJc2pkOVdFUzRsTnhoWGR5emJTWW1NcEFsTWc5VzJZcjFuS2xpTGxzcDR0Tld3MDhyTFVWMWNycU5JRTdlLU03dEsybDZYanJLMGN3LUl2NFZmalFqVE1STjJIbmNla0FqT2FCQm5ZQzdvRnhjN05pTjFHZWJpRy1rTmVodmxZUnVvQ3BrSzVsT21Ha21YRFF3dEl5UnllQXVsRC0yRUhGams?oc=5",
           "source": "Google News • Fraud and Impersonation",
           "publishedAt": "2026-12-19T07:22:18.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Chennai Police Warn Businesses About â‚¹17.57 Crore â€˜Boss Scamâ€™: How Cyber Fraudsters Target Companies - LiveChennai",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQbjM0OE01ejlHUTM4RjZTcDIxQVhFeDBxbmo3VjBMMkpuNHROZmJHZDEzYVYyOUJGVG5MTGdCY0FKb1A1cnF6cmZYbFFwbW83QzgzSjFleTNkdndJLXBGYjE4VHBkQVlBOG0zSFBuMXYzbmM?oc=5",
+          "source": "Google News • Fraud and Impersonation",
+          "publishedAt": "2026-12-19T01:23:52.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
         },
@@ -303,39 +319,19 @@
           "publishedAt": "2026-12-18T08:32:18.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
-        },
-        {
-          "title": "Ourbit Official Website & Channels: Avoid Crypto Impersonation Scams - Coingecko",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZGY2bERCOVdkQjBPc2otdGczX2tkVi1KSDBBQ292STBFLW1KRXlrdWp6OFN2WGdJelhDNmF5S1pMNU9qN2xzUjRZMzJEOThvdmM1VDVLY2g4SVEwMHlzQXl2VzVMeUFUXzFzNmI1YTVBT3l6M1FIY09zTzFocWRUV2xn?oc=5",
-          "source": "Google News • Fraud and Impersonation",
-          "publishedAt": "2026-12-17T09:08:01.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "US unseals charges against Chinese national accused of wiring Burma's scam compounds to American fraud victims - The Online Citizen",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeTNDYzg0em9CTjZEb2RYT09fVTNvWF9IQXctbWI0VE45aWhBdFVRRGt6cjBpRXFsMVM0eFpLNXVtSHdzU0xSMmtxQ3ZCb29CMHhmZGRiN2czMnZaSnBrY0l6TS14VnZ5Ynk0bjZ1WXZyMkdNUGREcUxueWh5UThOaTFtMFJyYnk3SGFDbEQtZ3ptVXM5ZmQ3Tm5FWVJURGJkUTQ4REVfbWstZVF4YUlmSW5iYlJqZmpjU1RRRUo3LVZIZXpvZkVFQWlJX0VRaF9GRm1mUE9GTzRuRWpPMm16ODJPX2E3a0xvSmhj?oc=5",
-          "source": "Google News • Human Trafficking (South Asia)",
-          "publishedAt": "2026-12-17T03:05:19.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "child-abuse-nudity",
       "label": "Child Abuse / Nudity",
-      "totalArticles": 60,
+      "totalArticles": 59,
       "distinctSources": 3,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -33,
-      "reason": "Last 3 days averaged 6.7/day vs 10.0/day before.",
+      "changePercent": -62,
+      "reason": "Last 3 days averaged 4.3/day vs 11.5/day before.",
       "daily": [
-        {
-          "date": "2026-12-13",
-          "count": 1
-        },
         {
           "date": "2026-12-14",
           "count": 8
@@ -359,6 +355,10 @@
         {
           "date": "2026-12-19",
           "count": 5
+        },
+        {
+          "date": "2026-12-20",
+          "count": 0
         }
       ],
       "topArticles": [
@@ -431,17 +431,13 @@
     {
       "theme": "tvec",
       "label": "Terrorist & Violent Extremist Content",
-      "totalArticles": 53,
-      "distinctSources": 9,
+      "totalArticles": 49,
+      "distinctSources": 8,
       "highRiskArticles": 0,
       "trend": "Rising",
-      "changePercent": 88,
-      "reason": "Last 3 days averaged 10.3/day vs 5.5/day before.",
+      "changePercent": 175,
+      "reason": "Last 3 days averaged 11.0/day vs 4.0/day before.",
       "daily": [
-        {
-          "date": "2026-12-13",
-          "count": 7
-        },
         {
           "date": "2026-12-14",
           "count": 8
@@ -464,7 +460,11 @@
         },
         {
           "date": "2026-12-19",
-          "count": 25
+          "count": 28
+        },
+        {
+          "date": "2026-12-20",
+          "count": 0
         }
       ],
       "topArticles": [
@@ -537,17 +537,13 @@
     {
       "theme": "sexual-exploitation",
       "label": "Sexual Exploitation",
-      "totalArticles": 40,
+      "totalArticles": 38,
       "distinctSources": 3,
       "highRiskArticles": 0,
-      "trend": "Rising",
-      "changePercent": 33,
-      "reason": "Last 3 days averaged 6.7/day vs 5.0/day before.",
+      "trend": "Stable",
+      "changePercent": -13,
+      "reason": "Last 3 days averaged 5.0/day vs 5.8/day before.",
       "daily": [
-        {
-          "date": "2026-12-13",
-          "count": 2
-        },
         {
           "date": "2026-12-14",
           "count": 5
@@ -571,6 +567,10 @@
         {
           "date": "2026-12-19",
           "count": 7
+        },
+        {
+          "date": "2026-12-20",
+          "count": 0
         }
       ],
       "topArticles": [
@@ -643,17 +643,13 @@
     {
       "theme": "human-trafficking",
       "label": "Human Trafficking",
-      "totalArticles": 22,
+      "totalArticles": 23,
       "distinctSources": 4,
       "highRiskArticles": 0,
-      "trend": "Rising",
-      "changePercent": 133,
-      "reason": "Last 3 days averaged 4.7/day vs 2.0/day before.",
+      "trend": "Stable",
+      "changePercent": 22,
+      "reason": "Last 3 days averaged 3.7/day vs 3.0/day before.",
       "daily": [
-        {
-          "date": "2026-12-13",
-          "count": 0
-        },
         {
           "date": "2026-12-14",
           "count": 1
@@ -677,9 +673,21 @@
         {
           "date": "2026-12-19",
           "count": 3
+        },
+        {
+          "date": "2026-12-20",
+          "count": 1
         }
       ],
       "topArticles": [
+        {
+          "title": "Human Trafficking Victims, Criminal Prosecutions Jump In Indo-Pacific, UN Says - Eurasia Review",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeVVoc1d1emtzT1BIaldlbXYteEc5bk5oUlI0S3FyUmt4RzIyV3FzLUlJbEVJcjZuTEJBNXFUd3R5VThqWUpGSjBVZl8zQmxFd0I1bTJORjRPeW1qQVk2ai1UZll4R2ZNV2RqNHh6SzZtRmhFdmVKU0FWeldPXzhpT0stdURxdDZyRUc1SWlEUWMxQVNWa2h3bDVaQVg2S1RhaXk1ZjlxYXhZOGVmQWFDVHJzamM0Vjg?oc=5",
+          "source": "Google News • Human Trafficking (South Asia)",
+          "publishedAt": "2026-12-19T19:29:25.000Z",
+          "riskScore": 60,
+          "corroboratedBy": 1
+        },
         {
           "title": "Human trafficking victims, criminal prosecutions jump in Indo-Pacific, U.N. says - Indo-Pacific Defense FORUM",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVWZVbUNqSy0zNTRiQTcxd1A4b1B6YW9hN0JIRDBIR3gtZFNpajllU2xjeVFzVlhMN0lkZTlPQlE1QTFxVzUyeWhCVnctTlhYbFBJTWZtM01HUXBRLVI1S3VEWFF2cjVxX0N3VmlMWERBTzBvUEQxQ0xOZmVKNTM0MUFIVHo1RC1KVW1sVW5tN21lZGZwaW5uQ1lHSzNsTE1YWjljRDhONDlST042clFPNjl4dw?oc=5",
@@ -735,31 +743,19 @@
           "publishedAt": "2026-12-18T09:16:55.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
-        },
-        {
-          "title": "PERSPECTIVE: How U.S. Demand for Commercial Sex Can Fuel Tren de Aragua and Human Trafficking - Homeland Security Today",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUU12NHM5TVpNcEdLVGlndmRyRFlaekdkbXpaZGtWTWw2RDl0aTRPdU5vSXZCMjMwY2xFUkJpYm9PbllxTnVEUk43WnFSMTF5UlRKWnl3Y1BBUGl6azNRMkF2MUdEV0JVaDNJNXhFSTlwWTM1R2VGUGF0MlhqMXdONjgzR0RuVi1MOEJRRVhlcUFhRm9xU1JXSlFBcEVLcmhXanZXUDF3amVTQVByZ2Etd2NtaHlndkJJcF9rYUxMbW5JOGlqTmE5TkxlTVhMTFFMSHBSdVJXV2xvdWYxaXRCOHYySEI1dWp3MXc?oc=5",
-          "source": "Google News • Human Exploitation Abuse",
-          "publishedAt": "2026-12-18T09:06:45.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "violent-speech",
       "label": "Violent Speech",
-      "totalArticles": 17,
+      "totalArticles": 16,
       "distinctSources": 5,
       "highRiskArticles": 0,
-      "trend": "Stable",
-      "changePercent": -7,
-      "reason": "Last 3 days averaged 2.3/day vs 2.5/day before.",
+      "trend": "Falling",
+      "changePercent": -81,
+      "reason": "Last 3 days averaged 0.7/day vs 3.5/day before.",
       "daily": [
-        {
-          "date": "2026-12-13",
-          "count": 1
-        },
         {
           "date": "2026-12-14",
           "count": 4
@@ -783,6 +779,10 @@
         {
           "date": "2026-12-19",
           "count": 1
+        },
+        {
+          "date": "2026-12-20",
+          "count": 0
         }
       ],
       "topArticles": [
@@ -799,14 +799,6 @@
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56emp5ejRjM2dYSzYzZnFLRUhQOW5XR0xSVXpsdDFKMDkyN0I4WHZmQmdCbVRTbFNTQTNhNEY5dW9GTlVUYi1fSHhrczNKTWpna3Z6OFU0bVdJMko3X2hpZ21BdjlzWXFnOFozdVR4MERUbkw3T3NaWE1UNG0?oc=5",
           "source": "Google News • Violence and Violent Crime",
           "publishedAt": "2026-12-16T19:06:04.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "FIANZ raises alarm over rising anti-Muslim hate crimes in New Zealand - The Siasat Daily",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT3IxYnduUVA1S1N6YlhZUTdRR09ZTTVTRjRrQ1ZxYUd4SHowS052c0cyUFRLWnl6R1NkUzRXUzRxWm05MlJQcHJGaHhEUWt4Q2NoMG44T014X3EyUkZYUmZ0SFdxaHpubF9vbkd0YzVlbGNVTkhhTHdSWHJRb1pqd2g5cmlsQkt4RTBhNlZCd1FxWUc2ZGNtOE4tNGRUN3NYTmRn0gGoAUFVX3lxTE9vSjNXTXJtYmFoUFhSWGNuZUt2WDIydUdSNElKcDRTcV9UUXlhWlM1N2t1bmFOUWZwYW9GNUFBRnRzSEVXTEdkLUlCeXZycFU4d2dUMVJtUHVfdHVYbkt6NjNJUllsVm9GeGcwd0ZTbnl2VXQ4TWZmSjctcDYwY3RCQjdvb254VzA4MmY2WVoxMkFROUZmQTJ5NXJZVFRfczBKN2ZxMUxOTQ?oc=5",
-          "source": "Google News • Online Hate (India)",
-          "publishedAt": "2026-12-13T06:58:06.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
         },
@@ -849,23 +841,27 @@
           "publishedAt": "2026-12-18T17:43:43.000Z",
           "riskScore": 44,
           "corroboratedBy": 1
+        },
+        {
+          "title": "JCF: threatening someone online is a crime - nationwideradiojm.com",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JczZfUFJuWG1obFZLUTI2dDJsVmVINlVodmpwcWNOSjZCc2xaM19zc2VjWW4wSFVjOW5XcHQ1aTJBVWk4dG5sRF9vRUQ3dHVlY1FyTDRiOGRtV09McUp6MXVBanhGb1FzMGw5Nl9ZRUU3RWZ5TDQ0UUxIcVI?oc=5",
+          "source": "Google News • Violence and Violent Crime",
+          "publishedAt": "2026-12-17T13:34:10.000Z",
+          "riskScore": 44,
+          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "violence",
       "label": "Violence",
-      "totalArticles": 9,
+      "totalArticles": 8,
       "distinctSources": 5,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -62,
-      "reason": "Last 3 days averaged 0.7/day vs 1.8/day before.",
+      "changePercent": -81,
+      "reason": "Last 3 days averaged 0.3/day vs 1.8/day before.",
       "daily": [
-        {
-          "date": "2026-12-13",
-          "count": 1
-        },
         {
           "date": "2026-12-14",
           "count": 5
@@ -889,6 +885,10 @@
         {
           "date": "2026-12-19",
           "count": 1
+        },
+        {
+          "date": "2026-12-20",
+          "count": 0
         }
       ],
       "topArticles": [
@@ -961,17 +961,13 @@
     {
       "theme": "illegal-goods",
       "label": "Illegal Goods",
-      "totalArticles": 8,
-      "distinctSources": 5,
+      "totalArticles": 7,
+      "distinctSources": 4,
       "highRiskArticles": 0,
-      "trend": "Rising",
-      "changePercent": 33,
-      "reason": "Last 3 days averaged 1.3/day vs 1.0/day before.",
+      "trend": "Falling",
+      "changePercent": -47,
+      "reason": "Last 3 days averaged 0.7/day vs 1.3/day before.",
       "daily": [
-        {
-          "date": "2026-12-13",
-          "count": 1
-        },
         {
           "date": "2026-12-14",
           "count": 2
@@ -994,6 +990,10 @@
         },
         {
           "date": "2026-12-19",
+          "count": 0
+        },
+        {
+          "date": "2026-12-20",
           "count": 0
         }
       ],
@@ -1053,14 +1053,6 @@
           "publishedAt": "2026-12-14T02:51:59.000Z",
           "riskScore": 40,
           "corroboratedBy": 1
-        },
-        {
-          "title": "Epstein Files, Dark Web & AI Scandal: NCCIA Arrests 16-Year-Old Lahore Student - Bloom Pakistan",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYXBXU182bHdDQjM2VGlDUG1SSEtZbFB4ak1sUWVEZ1BxMFhsNmZRaXBEcFp3VXZkSHhDQ1lpSi1vTzZDeWZRYUNGVk03Y1hLbkIwQVhlQ0xFVWFPMmRPdHp2ME9JekdHbTlBa3I2V3dkV3FURFlLekR2dF9PdkUtZ3hn?oc=5",
-          "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-12-13T07:43:20.000Z",
-          "riskScore": 40,
-          "corroboratedBy": 1
         }
       ]
     },
@@ -1070,14 +1062,10 @@
       "totalArticles": 6,
       "distinctSources": 4,
       "highRiskArticles": 0,
-      "trend": "Rising",
-      "changePercent": 167,
-      "reason": "Last 3 days averaged 1.3/day vs 0.5/day before.",
+      "trend": "Falling",
+      "changePercent": -100,
+      "reason": "Last 3 days averaged 0.0/day vs 1.5/day before.",
       "daily": [
-        {
-          "date": "2026-12-13",
-          "count": 0
-        },
         {
           "date": "2026-12-14",
           "count": 1
@@ -1100,6 +1088,10 @@
         },
         {
           "date": "2026-12-19",
+          "count": 0
+        },
+        {
+          "date": "2026-12-20",
           "count": 0
         }
       ],
@@ -1165,10 +1157,6 @@
       "reason": "4 articles in 7 collected days.",
       "daily": [
         {
-          "date": "2026-12-13",
-          "count": 0
-        },
-        {
           "date": "2026-12-14",
           "count": 1
         },
@@ -1190,6 +1178,10 @@
         },
         {
           "date": "2026-12-19",
+          "count": 0
+        },
+        {
+          "date": "2026-12-20",
           "count": 0
         }
       ],
@@ -1239,10 +1231,6 @@
       "reason": "4 articles in 7 collected days.",
       "daily": [
         {
-          "date": "2026-12-13",
-          "count": 0
-        },
-        {
           "date": "2026-12-14",
           "count": 1
         },
@@ -1264,6 +1252,10 @@
         },
         {
           "date": "2026-12-19",
+          "count": 0
+        },
+        {
+          "date": "2026-12-20",
           "count": 0
         }
       ],
@@ -1313,10 +1305,6 @@
       "reason": "1 article in 7 collected days.",
       "daily": [
         {
-          "date": "2026-12-13",
-          "count": 0
-        },
-        {
           "date": "2026-12-14",
           "count": 0
         },
@@ -1338,6 +1326,10 @@
         },
         {
           "date": "2026-12-19",
+          "count": 0
+        },
+        {
+          "date": "2026-12-20",
           "count": 0
         }
       ],
@@ -1363,10 +1355,6 @@
       "reason": "1 article in 7 collected days.",
       "daily": [
         {
-          "date": "2026-12-13",
-          "count": 0
-        },
-        {
           "date": "2026-12-14",
           "count": 0
         },
@@ -1388,6 +1376,10 @@
         },
         {
           "date": "2026-12-19",
+          "count": 0
+        },
+        {
+          "date": "2026-12-20",
           "count": 0
         }
       ],
@@ -1413,10 +1405,6 @@
       "reason": "1 article in 7 collected days.",
       "daily": [
         {
-          "date": "2026-12-13",
-          "count": 0
-        },
-        {
           "date": "2026-12-14",
           "count": 0
         },
@@ -1438,6 +1426,10 @@
         },
         {
           "date": "2026-12-19",
+          "count": 0
+        },
+        {
+          "date": "2026-12-20",
           "count": 0
         }
       ],
@@ -1463,10 +1455,6 @@
       "reason": "0 articles in 7 collected days.",
       "daily": [
         {
-          "date": "2026-12-13",
-          "count": 0
-        },
-        {
           "date": "2026-12-14",
           "count": 0
         },
@@ -1488,6 +1476,10 @@
         },
         {
           "date": "2026-12-19",
+          "count": 0
+        },
+        {
+          "date": "2026-12-20",
           "count": 0
         }
       ],
