@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T07:43:25.440Z",
+  "generatedAt": "2026-12-19T14:00:00.073Z",
   "snapshot": true,
   "date": "2026-12-19",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 20
+    "total": 22
   },
   "message": null,
   "sourceStatus": [
@@ -37,7 +37,7 @@
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 80
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -86,7 +86,7 @@
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Illegal Goods (India)",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 76
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -128,14 +128,14 @@
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 75
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -149,7 +149,7 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Fraud and Impersonation",
@@ -201,6 +201,21 @@
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOW8zTWs5Tzc3dWJ6T016b3VVNmJtekVsZjhLZVJZVHBnRnhLekRuclRZWmZpRFNXak1IaXJ1ekJCejRtSUxUd0xsa05wNl80WmkxNHdxVUZWcVo0ZzVfeVBESW9nY2czTW9CUFpoTkJueVd3MS1PblF4cC1pZTdGLVItOUlvanQ2Yk5wNUVjc2YyQQ?oc=5",
       "snippet": "US hits online extremist group Maniac Murder Cult with foreign terrorist designation wvtm",
       "publishedAt": "2026-12-18T21:38:00.000Z",
+      "source": "Google News • Dangerous Criminal Organizations",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-organizations",
+      "riskScore": 64,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "‘Nihilistic violent extremist’: U.S. labels neo-Nazi group as foreign terrorist organization - CTV News",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUXdPYUhGN09yOFY2YVQ3SDQ4V0dHZnJqYk13MTNtRHZyOXNEdUhyQWo5RF9GWkJmN0dRTl9iWXdwWUhPc3ZGaFk3VVhqSzdSYWJ6U2I1bG5LRVFHZXN4cTJ6NjlzcmVGOTJZWUNkS2RrX2l3X3lxMFJtMDVDZ0VKQ21UNm4tV05ZeS1rM09XTU9HdlFCUGpFSkJrV1haUEhscExfZS1lSXlYbzVkWFFMZnU1VzlkbEhUSXc?oc=5",
+      "snippet": "‘Nihilistic violent extremist’: U.S. labels neo-Nazi group as foreign terrorist organization CTV News",
+      "publishedAt": "2026-12-18T20:58:46.000Z",
       "source": "Google News • Dangerous Criminal Organizations",
       "theme": "tvec",
       "type": "News",
@@ -317,16 +332,31 @@
       "corroboratedBy": 1
     },
     {
-      "title": "‘Nihilistic violent extremist’: U.S. labels neo-Nazi group as foreign terrorist organization - CTV News",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUXdPYUhGN09yOFY2YVQ3SDQ4V0dHZnJqYk13MTNtRHZyOXNEdUhyQWo5RF9GWkJmN0dRTl9iWXdwWUhPc3ZGaFk3VVhqSzdSYWJ6U2I1bG5LRVFHZXN4cTJ6NjlzcmVGOTJZWUNkS2RrX2l3X3lxMFJtMDVDZ0VKQ21UNm4tV05ZeS1rM09XTU9HdlFCUGpFSkJrV1haUEhscExfZS1lSXlYbzVkWFFMZnU1VzlkbEhUSXc?oc=5",
-      "snippet": "‘Nihilistic violent extremist’: U.S. labels neo-Nazi group as foreign terrorist organization CTV News",
-      "publishedAt": "2026-12-18T18:38:08.000Z",
+      "title": "Israel, India face same challenges from cross-border terrorism: Israeli Consul General backs Amit Shah's remarks - India's News.Net",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOEpUdDZnOGhiZ3VHczJBQ2RSNVJKa1ZwRVZ2cV9mTmdJemNGa2s2bnJKaVJ0RVMyeXMxako0b1psbmZTYkxWeW1KX3JrclQyOVhYalZyV25vVGdDSVFYOEotUndsRHA0aURQTHp6M2gxalJTYnB1c1h2SVZvN05BbUJlM2ZuSjlJT21kR3ZmX19pcmtXUFhVVzVKUUZhbUJscHczOUVxYVM4TDJBdEItRlhSaHR5c2lsT0hnbU51OUl0NGVYOGpHVWhJNUZWZkotaFUwdzFaZXFlS084QlgyUElRQlM?oc=5",
+      "snippet": "Israel, India face same challenges from cross-border terrorism: Israeli Consul General backs Amit Shah's remarks India's News.Net",
+      "publishedAt": "2026-12-19T12:13:10.000Z",
+      "source": "Google News • TVEC Terrorism (India)",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "tvec",
+      "riskScore": 56,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "US designates neo-Nazi Maniac Murder Cult a foreign terrorist group - MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbnQ0MkFHY1dtN1ZacWU4dVBBZFhUZGxmTy1jdU5CZ0dJd2QzOUtMcEVOZ0JwazlzWGF3Rm16Zl81bXZRTi1idW9xbkRHLUJ1T3Zxbmp0RkZsODRhcks1T3QtZHFVSzV3NzJ3aW9adm80ampWRFFhdmRjR3BTQ0dCanRmdUg0UlhIQXcwbjBXSjVDQQ?oc=5",
+      "snippet": "US designates neo-Nazi Maniac Murder Cult a foreign terrorist group MLQ.ai",
+      "publishedAt": "2026-12-19T07:21:07.000Z",
       "source": "Google News • Dangerous Criminal Organizations",
       "theme": "tvec",
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "dangerous-organizations",
-      "riskScore": 64,
+      "riskScore": 56,
       "confidence": "Medium",
       "severity": "Medium",
       "corroboratedBy": 1

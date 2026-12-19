@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T07:43:25.440Z",
+  "generatedAt": "2026-12-19T14:00:00.073Z",
   "snapshot": true,
   "date": "2026-12-19",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 5
+    "total": 6
   },
   "message": null,
   "sourceStatus": [
@@ -37,7 +37,7 @@
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 80
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -86,7 +86,7 @@
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Illegal Goods (India)",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 76
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -128,14 +128,14 @@
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 75
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -149,7 +149,7 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Fraud and Impersonation",
@@ -223,6 +223,21 @@
       "feedTheme": "human-trafficking",
       "riskScore": 52,
       "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Recruited for work, forced into fraud | Daily FT - newspaper - Magzter",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQnNMQzBHLUZtcUhsVVk4dW9NNEU2aDdmRVdJcDZSQmk4VTNzemU0Wk01dnFpX0RyOGZuREI5WVFkbE03UmJLbjV3VjZkRDdtQTB0REN1aXVLR3BZT3pxNmVraWRTcVNqM0hhbHFUd3VJZlhHUWlPME5MdmFPOWdRUE8tYTA2UmowN3hLQTBuTTM?oc=5",
+      "snippet": "Recruited for work, forced into fraud | Daily FT - newspaper Magzter",
+      "publishedAt": "2026-12-19T03:38:14.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 44,
+      "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
     },

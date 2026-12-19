@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T07:44:40.692Z",
+  "generatedAt": "2026-12-19T14:01:15.223Z",
   "windowDays": 7,
   "endDate": "2026-12-19",
   "collectedDays": 7,
@@ -7,12 +7,12 @@
     {
       "theme": "cybersecurity",
       "label": "Cybersecurity",
-      "totalArticles": 174,
+      "totalArticles": 179,
       "distinctSources": 4,
       "highRiskArticles": 0,
       "trend": "Rising",
-      "changePercent": 36,
-      "reason": "Last 3 days averaged 29.3/day vs 21.5/day before.",
+      "changePercent": 44,
+      "reason": "Last 3 days averaged 31.0/day vs 21.5/day before.",
       "daily": [
         {
           "date": "2026-12-13",
@@ -36,14 +36,22 @@
         },
         {
           "date": "2026-12-18",
-          "count": 37
+          "count": 38
         },
         {
           "date": "2026-12-19",
-          "count": 11
+          "count": 15
         }
       ],
       "topArticles": [
+        {
+          "title": "Kmart Customers Hit by Data Breach As Hackers Access Emails and Purchase Histories - International Business Times, Singapore Edition",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM2VQMWRWRmtWX18xRUE2Y2NPM1g5TllNMUxiOURMdUxRNlJIOW9tdlpFNFl5TUI2cTU0V2NHeVB5RjQzMDdaR0ZERFV4VFU4WmN0QVV5NXVEMlpDM0JyV3Q5QTBVUnB3ZU9UYmZSdTd2VDhkeEtMVkVlZ0VPdzNTdUQ2bXhQQllQRG43VWxjbldleUdRTXhvWHE3bGJXRmFvZWtPWG5qMA?oc=5",
+          "source": "Google News • Cybersecurity Incidents",
+          "publishedAt": "2026-12-19T11:11:01.000Z",
+          "riskScore": 48,
+          "corroboratedBy": 1
+        },
         {
           "title": "Poor cybersecurity awareness tops cyberattack risks in Vietnam - Báo VietNamNet",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVkMwTmdYNmJ2cmt2Rjl0cjBYcDFCV3ZLdkxOZHdCREJQelFzWUE2ZGEtV1BuVlZmWWVyaEVLSHNvcjkyNVRzanMzWXh2NE5tb0NoQ2VXV2ZMSzdFYlJYZFd2MVV4S3d3N2VJNG9yenpJOFM3R01hZV9oT1h6TVNoMTdyQzFtZC1ONDZ2U0dGcUpZS01PMEVnVVo5dVRUbWtPUWc?oc=5",
@@ -99,26 +107,18 @@
           "publishedAt": "2026-12-18T06:33:26.000Z",
           "riskScore": 48,
           "corroboratedBy": 1
-        },
-        {
-          "title": "Canada issues Cyber Attack preparedness Checklist: 12 Steps to stay safe during Digital Disruptions - Cybersecurity Insiders",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTHRJcm12NnpHalNsYmVTdXhlS2gxWFNVTHFVc2t1YkQxMXdyTlp4NmgzaTNONlFNTUdyejJlSVJzWDhDRHNhUnNHbVFzOVlJWjB6VEtzQVlxTzkwZU1lTlpsdzVfYWRNNkFyME5hSTFGWmJEQTR0MTJRcnNOeDlBYnNibWdSZFJseUFZVG92bGtDeS1LSXpIQU9mQ1d3bnY2OEM5dnFseE9vQ1Z0aW1xLWpqU0ZKUkxyN2tmZVMzTlVfaks5VkYwWWgzZW00YW9kTC1QSA?oc=5",
-          "source": "Google News • Fraud and Impersonation",
-          "publishedAt": "2026-12-18T05:52:33.000Z",
-          "riskScore": 48,
-          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "dangerous-misinformation",
       "label": "Dangerous Misinformation",
-      "totalArticles": 130,
+      "totalArticles": 131,
       "distinctSources": 3,
       "highRiskArticles": 0,
       "trend": "Stable",
-      "changePercent": -19,
-      "reason": "Last 3 days averaged 16.3/day vs 20.3/day before.",
+      "changePercent": -18,
+      "reason": "Last 3 days averaged 16.7/day vs 20.3/day before.",
       "daily": [
         {
           "date": "2026-12-13",
@@ -146,7 +146,7 @@
         },
         {
           "date": "2026-12-19",
-          "count": 6
+          "count": 7
         }
       ],
       "topArticles": [
@@ -219,12 +219,12 @@
     {
       "theme": "fraud-impersonation",
       "label": "Fraud & Impersonation",
-      "totalArticles": 106,
+      "totalArticles": 107,
       "distinctSources": 6,
       "highRiskArticles": 0,
       "trend": "Stable",
-      "changePercent": -5,
-      "reason": "Last 3 days averaged 14.7/day vs 15.5/day before.",
+      "changePercent": -3,
+      "reason": "Last 3 days averaged 15.0/day vs 15.5/day before.",
       "daily": [
         {
           "date": "2026-12-13",
@@ -252,7 +252,7 @@
         },
         {
           "date": "2026-12-19",
-          "count": 5
+          "count": 6
         }
       ],
       "topArticles": [
@@ -431,12 +431,12 @@
     {
       "theme": "tvec",
       "label": "Terrorist & Violent Extremist Content",
-      "totalArticles": 48,
+      "totalArticles": 50,
       "distinctSources": 9,
       "highRiskArticles": 0,
       "trend": "Rising",
-      "changePercent": 58,
-      "reason": "Last 3 days averaged 8.7/day vs 5.5/day before.",
+      "changePercent": 70,
+      "reason": "Last 3 days averaged 9.3/day vs 5.5/day before.",
       "daily": [
         {
           "date": "2026-12-13",
@@ -464,7 +464,7 @@
         },
         {
           "date": "2026-12-19",
-          "count": 20
+          "count": 22
         }
       ],
       "topArticles": [
@@ -481,6 +481,14 @@
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOW8zTWs5Tzc3dWJ6T016b3VVNmJtekVsZjhLZVJZVHBnRnhLekRuclRZWmZpRFNXak1IaXJ1ekJCejRtSUxUd0xsa05wNl80WmkxNHdxVUZWcVo0ZzVfeVBESW9nY2czTW9CUFpoTkJueVd3MS1PblF4cC1pZTdGLVItOUlvanQ2Yk5wNUVjc2YyQQ?oc=5",
           "source": "Google News • Dangerous Criminal Organizations",
           "publishedAt": "2026-12-18T21:38:00.000Z",
+          "riskScore": 64,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "‘Nihilistic violent extremist’: U.S. labels neo-Nazi group as foreign terrorist organization - CTV News",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUXdPYUhGN09yOFY2YVQ3SDQ4V0dHZnJqYk13MTNtRHZyOXNEdUhyQWo5RF9GWkJmN0dRTl9iWXdwWUhPc3ZGaFk3VVhqSzdSYWJ6U2I1bG5LRVFHZXN4cTJ6NjlzcmVGOTJZWUNkS2RrX2l3X3lxMFJtMDVDZ0VKQ21UNm4tV05ZeS1rM09XTU9HdlFCUGpFSkJrV1haUEhscExfZS1lSXlYbzVkWFFMZnU1VzlkbEhUSXc?oc=5",
+          "source": "Google News • Dangerous Criminal Organizations",
+          "publishedAt": "2026-12-18T20:58:46.000Z",
           "riskScore": 64,
           "corroboratedBy": 1
         },
@@ -523,26 +531,18 @@
           "publishedAt": "2026-12-18T19:46:13.000Z",
           "riskScore": 64,
           "corroboratedBy": 1
-        },
-        {
-          "title": "US hits online extremist group Maniac Murder Cult with foreign terrorist designation - Traverse City Record-Eagle",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQcWxBUlJ3WTVMQ05BTEZobmhmVkFoMXZXQVJaNmJEYnBjLV8zZzNoanJmQkJlbXktMGJFd19CMDVfQWRYYlhzUjhuQ01PMmJrWElweUJRY2JsTVViREhacWNuOHpXRkZISkhXd2ZQOWRYYVJKa1Vid1hZd3FMN1lvOGNkU2pxNklCS0NKNEtXdU1uNXlkOVNHR28tRDRNV2poMlNGbFhYZzhKRWNXMXBhQk02cTdQZFZqRU1zX19aSmFtTjZvcFJnbjIxeUZZUDM4T3kxRTJweE1jMEVhM1VhTVc3Q0dNYUQyN3Vxc3pmZGJxZXlCWXM5b1ZvNHBIZzduWTRpWDhjRHk?oc=5",
-          "source": "Google News • Dangerous Criminal Organizations",
-          "publishedAt": "2026-12-18T19:46:13.000Z",
-          "riskScore": 64,
-          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "sexual-exploitation",
       "label": "Sexual Exploitation",
-      "totalArticles": 38,
+      "totalArticles": 40,
       "distinctSources": 3,
       "highRiskArticles": 0,
-      "trend": "Stable",
-      "changePercent": 20,
-      "reason": "Last 3 days averaged 6.0/day vs 5.0/day before.",
+      "trend": "Rising",
+      "changePercent": 33,
+      "reason": "Last 3 days averaged 6.7/day vs 5.0/day before.",
       "daily": [
         {
           "date": "2026-12-13",
@@ -570,7 +570,7 @@
         },
         {
           "date": "2026-12-19",
-          "count": 5
+          "count": 7
         }
       ],
       "topArticles": [
@@ -615,26 +615,26 @@
           "corroboratedBy": 2
         },
         {
+          "title": "Expert warns Sri Lanka has long been a target for child sexual exploitation - Hiru News",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQalVPQndGbHhmNU1BdUp1MncxMjJrU054WktmSzVONTdjeGQ0OURKWVExZUl3U0w2MnQ5WFluS1FtX0FWVXA3WUIxQ29PbF9pMkZkeGhsc1o1ZXRsTFFGVzNzVWJiUTE3S1F0RFQ5MUgzVDRGaGk5ZklMaHZUc3pxV1UzeVJERkJMbDZxOVVBYXkzM1pHN3J3X3FJdGo3NXd3d1NhN0x5ZDh0OXpLM0U5dHVqNA?oc=5",
+          "source": "Google News • Sexual Exploitation Online",
+          "publishedAt": "2026-12-19T09:50:04.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Nigeria Police Arrests Two Suspects Over Sextortion, Death Of 14-Year-Old In Texas - Arise News",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUWFmOWNENF9nUTlMdEpnZ0JKOEtQZy1jbV9wTEQzTmhNYUNIbG1ZU0VKNnVrVlJ6UTlEeTI3TzlMbkhwNUFveEh6TTJrd2VZbDEyQUR6eXhFbl9CRG9NWXRfY193b0VZRTRnSjFFZkxoVXJ0cGVLRU9kS1U1OGhtWmJxOUZhNjBLVmJDeVF5YkRKWEVYNkJSdUpLQUlVQTE3azh1cWhn?oc=5",
+          "source": "Google News • Child Abuse and Nudity Safety",
+          "publishedAt": "2026-12-19T08:06:05.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
+        {
           "title": "War leaves Ukrainian children vulnerable to online sexual exploitation - Operativ Məlumat Mərkəzi",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOamdFRkRRa1NlVXhabkgxVGF5RUk3UmhQQmd5Mm9OZEpjZG5Tbk43MVg0Q1QwYlk5ODd6VjdqRGdKQ0gzTG9zV3ZsZ1k0ekJVS2NhX1pPT002czJidUxkUmZ4cFJQNnd6SWFuZGFyRmxuZkJWU3dPUWxiRGRkZjFVN2dDUlVZSFByYjFPS3ZqS2pZQ0lLWGs2UW1JZndTeHhCblA3dm5jcW1Kdw?oc=5",
           "source": "Google News • Sexual Exploitation Online",
           "publishedAt": "2026-12-19T05:05:04.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "NPF-NCCC Nabs Two Suspects Over Sexual Exploitation, Death of Minor in Texas - THISDAYLIVE",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOczdmanVJV1BMa0Y4VWhsVU1nYXZqbTJtR3I2U3d1M3lDTEkxUDlESWhKbDRxaDEzaGpDWV91ZGNUNzhmVTRWanFiU2pQOC1uN1U3UERqaGh5RmlvMDV5M0VwdTNMbzJDQ2dzMlYwZ0VRRmFFcTJJZENrSUl0anBPSUh3aENfWkd2c0V2TEJSM3lzRkplMlpRUTVyVVV5SDMyMWlvTUVLOVVZNC11eS1lYmw3VDR3UQ?oc=5",
-          "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-12-19T02:36:07.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Central Valley mother sues Discord, alleging online grooming led to child's sexual assault - 23ABC News Bakersfield",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMngzYWp5d1lEb2djU1BPcS03U0FqaEhRdmxhVV81N3lvWmVtWmUzQUZZdFB5akxGMEVkZFVKdGIteDRYenVCRXYyd3JLZE81c2dWdzR6bEx1dGZKTWFzeWI3TjFaSVRDNnFtcnZxVkdSLWgwUmJYQ3JPbWFwQUliX0VvMGJiOTk2SmRDTFl4YkZUQmNVcXNwX2JXcTZ5eXdNLU42ck1BU2xqNTB1TEpQMVpBYjRqcWNUcTNYNVJTb3NaQ1dWSmN4cENVelhBNjlOUUgwTXl6Ri1sS3lyOEZSMk8tNzVGQQ?oc=5",
-          "source": "Google News • Sexual Exploitation Online",
-          "publishedAt": "2026-12-19T01:00:00.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
         }

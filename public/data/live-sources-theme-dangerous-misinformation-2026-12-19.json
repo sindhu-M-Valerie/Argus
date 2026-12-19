@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T07:43:25.440Z",
+  "generatedAt": "2026-12-19T14:00:00.073Z",
   "snapshot": true,
   "date": "2026-12-19",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 6
+    "total": 7
   },
   "message": null,
   "sourceStatus": [
@@ -37,7 +37,7 @@
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 80
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -86,7 +86,7 @@
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Illegal Goods (India)",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 76
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -128,14 +128,14 @@
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 75
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -149,7 +149,7 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Fraud and Impersonation",
@@ -252,6 +252,21 @@
       "provenance": "historical-archive",
       "feedTheme": "dangerous-misinformation",
       "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Weekly Wrap: Misinformation On Rahul Gayari Case, Punjab CM Bhagwant Mann & More - Newschecker",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXdJa3JxWFJoQTVpQXRqeFAyTi1EV2w0TXlaaGpaQmpIbXlMZ3FKdlBqTWYxWE8zTFB0dy1KRUdKLTE2U0oyT3h3RHZoM1ZxdlhGTUlVSVlYWW9sd2NOUHNaQk5iZ3pUNWNxdzh2UUh3ZDRsT3V6RmU5c3ZnMjhyV20zVmpYMHUzMTVzNWx1YVptcFJwWXpzaUxuM1ZiUE5abHZOdFRjVE9wZE9aZHIyMA?oc=5",
+      "snippet": "Weekly Wrap: Misinformation On Rahul Gayari Case, Punjab CM Bhagwant Mann & More Newschecker",
+      "publishedAt": "2026-12-19T10:28:56.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
       "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
