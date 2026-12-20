@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T06:03:28.402Z",
+  "generatedAt": "2026-12-20T11:57:06.200Z",
   "snapshot": true,
   "date": "2026-12-20",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-20 on suicide-self-harm.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -72,7 +72,7 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -121,21 +121,21 @@
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 65
+      "itemCount": 64
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 74
+      "itemCount": 65
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "India’s Mental Health Crisis Cannot Be Treated in the Clinic Alone - Countercurrents",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdm1iUEZ3a25mWDZJZDUzUnY0dnhIZjlXR1hfZnF5Mmx2RzlTVC1oQ2d1VWJhT3FFMUxYUE5lQlZYOWNrUUIzOXU2T2pLOVdoM2RTbVhKNzMzczJyYTh4WklNOGUwd0hIS05MQUJpNy04MjZqQW5MaEhFX0xSMUVjX3piaDhPMkpDZEM0YWtmWU5LMWNWb1VHVW5aTXg4TVJ6UjZpVw?oc=5",
+      "snippet": "India’s Mental Health Crisis Cannot Be Treated in the Clinic Alone Countercurrents",
+      "publishedAt": "2026-12-20T09:46:25.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "suicide-self-harm",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
