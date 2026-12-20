@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:59:14.566Z",
+  "generatedAt": "2026-12-20T00:42:29.299Z",
   "snapshot": true,
   "date": "2026-12-20",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 3
   },
-  "message": "No verified news was found for 2026-12-20 on tvec.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -37,7 +37,7 @@
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 80
+      "itemCount": 79
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 69
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -121,7 +121,7 @@
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 65
+      "itemCount": 66
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 75
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -180,5 +180,51 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "US Designates Maniac Murder Cult as Terrorist Organization - Limapagi",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83dUc3Um84SS1Gd3k4NHE5SmNfRkRxUlFCM2dFeEc4WXJscUZkeU1jdHBSbUtYbUh2YmZxMlFfeEV2YWFUT0ZGbkdaaXBzX0Fuemprc1VGWkY0emhwdmxWNWI2Tmd6eGhrc2l3?oc=5",
+      "snippet": "US Designates Maniac Murder Cult as Terrorist Organization Limapagi",
+      "publishedAt": "2026-12-20T00:28:58.000Z",
+      "source": "Google News • Dangerous Criminal Organizations",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-organizations",
+      "riskScore": 56,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Trump Administration Designates Maniac Murder Cult Terrorist Group - cwibc.co.id",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ubm1sWjZQUlZPR3pjWGZTTVlGNnBPUXlWRlZNWWNWNm5SSlFKZHEyU0dNZ01zSWtnMElhdFpwQmFKWHhhRUFLWURYT09hUlpMQUczMkFScHR6dng1LVpIYlVlczJINEFEYTRYcHhkUjY?oc=5",
+      "snippet": "Trump Administration Designates Maniac Murder Cult Terrorist Group cwibc.co.id",
+      "publishedAt": "2026-12-20T00:05:00.000Z",
+      "source": "Google News • Dangerous Criminal Organizations",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-organizations",
+      "riskScore": 56,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "US Designates Maniac Murder Cult as Foreign Terrorist Group - Demokratis.co.id",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JTkdhYkdwUV83M0xTVElqSjkwcGF1MWNreFNzSmhoMkZVVnVoNEdmMURNYkxCNTN1cFZWSTk3NXlJcERzeDA4bFc1TjhUMkI4ZEVDQzY1MU91bnVURUxZejI1SDdPQTRlVlhiSQ?oc=5",
+      "snippet": "US Designates Maniac Murder Cult as Foreign Terrorist Group Demokratis.co.id",
+      "publishedAt": "2026-12-19T23:59:00.000Z",
+      "source": "Google News • Dangerous Criminal Organizations",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-organizations",
+      "riskScore": 56,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
