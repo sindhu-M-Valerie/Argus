@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:57:06.200Z",
+  "generatedAt": "2026-12-20T17:09:17.303Z",
   "snapshot": true,
   "date": "2026-12-20",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 8
+    "total": 11
   },
   "message": null,
   "sourceStatus": [
@@ -72,14 +72,14 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -121,21 +121,21 @@
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 64
+      "itemCount": 65
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 65
+      "itemCount": 63
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -182,8 +182,53 @@
   ],
   "data": [
     {
+      "title": "UCHealth Notifies Individuals of Data Security Incident - UCHealth",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUFExclJ4cFJoemRHd092dkFtamVaZjhUb3phcF9jcmtPZC02WW5jUGtnYnBHQmlac1NpSEIzdXJENHdBMGpXRUUteTVrOFJBcFRKZUlfMTFGTDV5ek1pUm93U2hvckRYOXBkRzkwUFlVR2JndmxJSG5QYlRHemwwTVRMSHU2NFgycXRaR0NNS2d2OXM4M05ZdTJCSQ?oc=5",
+      "snippet": "UCHealth Notifies Individuals of Data Security Incident UCHealth",
+      "publishedAt": "2026-12-20T16:04:13.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "How much damage can hackers do with your passport? UAE experts explain the risks - Gulf News",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSkYxSTNFWmx5dlpnRFpUQ2JhOWgtZ2F6T1Bha1NTTlhldW42NWxGSEVFZnN6ajF1QWhvdS1keC01Y19ZbXdWeFUyR2VHNjczLWFJQ2J5cjVDOHRTcE1rbkhaaDB5ZklQclFMMGM1U3N1OEx4emJycmxvYVJfLWhiQUhFUzBBTnY2YUxVRUszMW5oUUpkX1JtNWUyTE1zMUNUTE44ME5hRzExNHhFMWc3VWVnSkdzbDlqa05Jbnl2dGszTHN3VmIwWFo5TFk2Z9IB4AFBVV95cUxQSk5oRmNfM2hoZWRiRTgtZDY2amhFMWtGUGZmWlZsRmd5N2FDWmw0OHZSXzJGWGgzcmVXWlpST1Y1NGdDZmdRLWtPd0xEeUpyNGx6ZmJUUG9tV3Q4LUR0WWNSVE1ZUUcwTkYwbFU1bTJOSXI3N19kZExQR3gtZVhpQmlLSS1wVUFxeUhlS0JGVFEtUUJzalVzOWN4MTlLUHEyNHVzNFdYcVotWnA2MkJwMlp2VkFSbmk1QUZadDI1MHgtTGw2VTd6ZUF6OXdieVdCNEdhYXRBX1FTUWpqZlRkMA?oc=5",
+      "snippet": "How much damage can hackers do with your passport? UAE experts explain the risks Gulf News",
+      "publishedAt": "2026-12-20T12:13:06.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Biggest Cyber Attacks in India in 2026 From SBI and Tata Electronics to Kudankulam Leak and Bank of Baroda - Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRkhPRk9ZMlUzWmlOSHAyODBSY2M5QmdHNGJUN2dBN3BtajJCaVVFalYzVG90UWFid3AxZEFQd05RQkIwdG1MTVBFbmxueG9HYnpHUXFzZGNhbVJ1WHJVT0NUZEtKbjRLeTZPVjl5cTBLcGJfb0Y2QnJ0UUZZYVhSY2pSTlQ4dkRGdVRrS0JVNmdsMUkyNS0wMWZlZE1aS1dYRWNZZ2NJVkJXNmtGMmdLWHZjYVBUUzY1dEpCbmtVNzZIcTFtci1fVjM1Z05scXNhZThkZ3FpcWNZVldDT3NZY2NR?oc=5",
+      "snippet": "Biggest Cyber Attacks in India in 2026 From SBI and Tata Electronics to Kudankulam Leak and Bank of Baroda Kotak Neo",
+      "publishedAt": "2026-12-20T09:04:35.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Biggest Cyber Attacks in India in 2026 From SBI and Tata Electronics to Kudankulam Leak and Bank of Baroda - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORmw3QlpxdGd5TWdjcUE1OHdFV0pmMFpVRmwzNDhVWlNrY1ctRVd4emZhSThfcmdZNHRPam5tNUxzalNDdkM4Q3pNbEhMT2dKQklJVmhpakdXTUFZR2pybTBXbzFpb1FHWTQ5b2JfbHVRam9OVkxtemU4c0syQVZLY29qVHEtU3FiSU1uSk5XRkRjcnFwVVlpTHZuLXljX1U4b3J5MmRBU2xrc1NqakhUeXBKM1ZVMU9CMW9wLVFnNEx0UkRwb1U3X1k0aG01bHJRYm1aelhGTDZ5MGNzZlQ0THdkYw?oc=5",
       "snippet": "Biggest Cyber Attacks in India in 2026 From SBI and Tata Electronics to Kudankulam Leak and Bank of Baroda Kotak Neo",
       "publishedAt": "2026-12-20T09:04:35.000Z",
       "source": "Google News • Cybersecurity Incidents",

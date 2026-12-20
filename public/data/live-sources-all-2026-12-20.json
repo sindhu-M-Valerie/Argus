@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:57:06.200Z",
+  "generatedAt": "2026-12-20T17:09:17.303Z",
   "snapshot": true,
   "date": "2026-12-20",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 40
+    "total": 59
   },
   "message": null,
   "sourceStatus": [
@@ -72,14 +72,14 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -121,21 +121,21 @@
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 64
+      "itemCount": 65
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 65
+      "itemCount": 63
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -207,6 +207,36 @@
       "provenance": "live-feed",
       "feedTheme": "human-trafficking",
       "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "US designates neo-Nazi group Maniac Murder Cult as a foreign terrorist organization - The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mTnB6TDZfbksxRXhaYm5sSDZURnlMLUVaX3o4ekJvc2htRnpvclVwMWF0bU9BUUpJWlBFY0J6NTFlTDZBYXI4OVI4cEJBMmpFbW5JSzlTbUNWR21mYjFQa1dsUWxRXzdicWc?oc=5",
+      "snippet": "US designates neo-Nazi group Maniac Murder Cult as a foreign terrorist organization The Jerusalem Post",
+      "publishedAt": "2026-12-20T16:23:02.000Z",
+      "source": "Google News • Dangerous Criminal Organizations",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-organizations",
+      "riskScore": 56,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "What is Maniac Murder Cult? US just designates the neo-Nazi group as Foreign Terrorist Organization - Indiablooms",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMV93LVF2MHB0cjBfYUM0UXkyYlAtcUYtd2ozSWw4Ym5EZERNM2Rwd2NFbmlnVzlsb0dzeTUyeW9ZYXV6N0xyenNGMXp2a01Wak9adUJRLW80S196UjZvb0tPZXJqdkFWRHpiR042VE5iWHIzRUZVQV9lWmo0WF8zQWVPa2Jlb0lpV0ZVQmdJS1REd2trNlpxQ1pXczBuWlJIbFlTcXhxQ0pvWVpDRHBRUkRncXZYNDZ5Y2VGVmtvc05PVWQwT3pMLXRYeldGVUJZX0g3QVZn?oc=5",
+      "snippet": "What is Maniac Murder Cult? US just designates the neo-Nazi group as Foreign Terrorist Organization Indiablooms",
+      "publishedAt": "2026-12-20T11:30:11.000Z",
+      "source": "Google News • TVEC Terrorism (India)",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "tvec",
+      "riskScore": 56,
       "confidence": "Medium",
       "severity": "Medium",
       "corroboratedBy": 1
@@ -332,6 +362,21 @@
       "corroboratedBy": 1
     },
     {
+      "title": "U.S. designates neo-Nazi group a foreign terrorist organization - upi",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLS1scG1RdDZxWnRRcHVlSHVSb21TaDR4WmNMMGpyaUJIT1dzVHMxbDNxdXpaQVkzYlNXaVdIcXczNGg4RlhoTjgyWHU2X3FDNnZNZWNhZF9XNXNFbmFjdm04LUFMV3Btek9GTTdLOFBKdVZiYXRkZjllY1BnRW1taWhWdTlJU3Z3ck9WRVJJaFdZM3ZtTGlpT2RCMWpZWFlncTZ4aUVpbzRNc2RRWmFyOTdGWUh2V0RLdjRpYjJuMFVGcW_SAcgBQVVfeXFMTU5CcnpXa0VwblBQN1VCTXdfeDA5NmhfOFFUcTF5UVFEaXdiVWZwLUJsZUNmVDRhSHZSZ1ctM0NmcVEzWnM4cHJVQ2hRM0pfZVNpX0FIbGtDOW54Yl9wX1FWdTRKcElJMDd6QVpfMmV2bUpqanFFZkdvY0xMV3JleVZxNWdndUEyZkNESFVUem5yeXdQLS0zRlNsSmswYmZVLXFGXzYteTJrMWhYYk5oRkNHUFF4YkY4OTdoUkR5VmtxeVd4WFduelE?oc=5",
+      "snippet": "U.S. designates neo-Nazi group a foreign terrorist organization upi",
+      "publishedAt": "2026-12-19T22:10:35.000Z",
+      "source": "Google News • Dangerous Criminal Organizations",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-organizations",
+      "riskScore": 56,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "US designates nihilist group a foreign terrorist organization - USA Today",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbUZkcFRCRWVqZlo1cVYxRnBQdEEteHUzNEgtRGtnbzdzLU9VdzFqd1RjZ0ExM0J0Q183Y0U5ckdCd1VuQ0VQSjdsSmVyQldkQ2xoN0dZZkkxN3NsVjA5VUJtT2V1YXhGNjFLVzFiTVIwcWZLU3RTQzlBdTBBLWZSZnRFMVBxdUVIMkZWVm1SRmlpN2FrcGhXckJPZ2o5djV2ZjRYYll5NTNpd0FNbjI0ZWQwdWN0V1BNQUc0?oc=5",
       "snippet": "US designates nihilist group a foreign terrorist organization USA Today",
@@ -347,6 +392,51 @@
       "corroboratedBy": 1
     },
     {
+      "title": "UK grooming gangs made girls dig their own graves at gunpoint, inquiry told - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQVNEYU5teThCR3hPbkk2RUpnS2RuTkRVaW45NnBWbU1KY1BjOGQ1RmNKWDBoZG9FY0ExOHlPM3Z5aXlWeXhJNVV5UkF0akhTXzhhdUZOS19uZHBpU3R1Y05ybldJYnNFN3J6RTNhZWJKS1lPZUs5MHROQ3NSd0VhTVlMNGZnX0FBMGNiam9yR09ZU01DSTB1Z2JvYkt5c1lJcWVVekVmdFgwcjVCbUhHQV9XNld1UVo2NkZTUUx1TDRhN1hRLVczcmpJbTNSLTUxMnFwTE1nMkRNS29oZjRz0gHmAUFVX3lxTE91WExibUhLVzlPWGExUTdfOFBzTzg2dkNPUmJjbGl2VWxfN3RHUXF5dE5OZkM5anNZN3liTWQtWXhxdmRrcnlRZmJsTUF1MFp4Y1lseWEzaDQtQk5DQXAwcUtjRTJzQmVWMzRKWjJLTWVzSWxaSTZxVUVKNDNzOHdHMjhwMmw2R1QxQTU2dHFiSS1OVkF2TjcyTWJWdXAyU0JlcW9TSUFnRHBVU2VlakppWXdLLTNmdW9NY1V0S0VWYWU3Z3dSMHlsR0x6X3EtVXJMUVJmU0lqRC1tRDBpYWl3RW5ITE5B?oc=5",
+      "snippet": "UK grooming gangs made girls dig their own graves at gunpoint, inquiry told The Indian Express",
+      "publishedAt": "2026-12-20T15:16:18.000Z",
+      "source": "Google News • Online Exploitation (India)",
+      "theme": "sexual-exploitation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Was Doomsday Cut From 3h 45m to 2h 31m? Fact Check - TechnoSports Media Group",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVQ5eVpPWUY2X0p4UVhnTExsN0V5U21QaVdlOFJ0eEdrUTIzendkWVBneXY4RTVSNE1kVW4zWEJRV0tWNFR6Q2ctTWdoT2NQc3M2Unp0LU4yTEJzVV9oODRGVk8tcXlpSUxHcmZ5dUs5MVdRWlpRM0t1UDF4d3lnWUQ5NVV4bEdf?oc=5",
+      "snippet": "Was Doomsday Cut From 3h 45m to 2h 31m? Fact Check TechnoSports Media Group",
+      "publishedAt": "2026-12-20T13:49:49.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Watchdog calls on AG, prosecutors to open criminal probe into Netanyahu for incitement to violence, sedition - The Times of Israel",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPT0I1NV9rUlZBbDd6WDZUM0V1MEtJWm1BNUpvR1A1NXhjRGRGRVZRQmpUeVJ1UjlPVjYtZDlzU044NENmbEx6dDgtZU9lQzE2c1habkRTZEUxSFZZaWNxeFIxRFdhaTdmNFVhODZ4SnRZd1FKek8zTDlmaWIzSHZQazZhQ0EzemFEUk94aW5zdGlDc2pIeW5kb1RpM1g1SGtxeWFvMWprM2twcndlcF9yc1E1MTVQRVBaWElrckJDdktyZmNBUEg3U0NSSTh1bHRjekxaVDNQazc0SDljZW8wbk5kVWZqNEU?oc=5",
+      "snippet": "Watchdog calls on AG, prosecutors to open criminal probe into Netanyahu for incitement to violence, sedition The Times of Israel",
+      "publishedAt": "2026-12-20T13:36:40.000Z",
+      "source": "Google News • Violence and Violent Crime",
+      "theme": "violence",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violence",
+      "riskScore": 52,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Claims of low employment, pending wages under VB-G RAM G misleading: PIB Fact Check - The Hawk",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS0dPdmZsUGw0WG53Uk9FRDJzLWpEWWVJbWtDdXQzMWZPVmg1M3h6YU9SWmhYRHhrbXBUZ0FCdE02UUZpX0ptRWFMMG90SUFrWXFTeFVrTXgwcWx2dXA0S2FwZGdfV2FuVmRlQ0FSV01kekxzVTBzNW5BczBVLU95cnBZTGxyUHBVald3elRISWRCMWNlVWNnTy04OVh5ZWVCQVU5Z3lNT0x2Y3NxM1VOT25oR0hUZw?oc=5",
       "snippet": "Claims of low employment, pending wages under VB-G RAM G misleading: PIB Fact Check The Hawk",
@@ -355,6 +445,21 @@
       "theme": "dangerous-misinformation",
       "type": "News",
       "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "VB-G RAM G: PIB Fact Check calls 25-day work claim misleading - Howl.link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9TNnhCMklJYk9tejd3OU9STXlTMHBsR3BHQjM2MGx0T2JvZUluVkc0RHBqeUtNYXlMMEJv?oc=5",
+      "snippet": "VB-G RAM G: PIB Fact Check calls 25-day work claim misleading Howl.link",
+      "publishedAt": "2026-12-20T11:23:06.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
       "feedTheme": "dangerous-misinformation",
       "riskScore": 52,
       "confidence": "Low",
@@ -392,6 +497,36 @@
       "corroboratedBy": 1
     },
     {
+      "title": "ONLINE PROTECTION Five Eyes police chiefs call for stronger protection of children from online predators - UKNIP",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdkJBT0NzM1p5TTB3QjI5WWRlYlE0NGY1T3kxQ1hLRzUzclBQeGRUYWFKQ21VdUZwOHFPZ2RNejluWVFSSXBFVlFZcWhuT0JleGpzTDhnNVJqaE9XZkZVN0dpYThsYnNad2NubnlmVnZob2E3THFOYmJEOG9nNS1kNlc2VlZZUVRGeHI3VDRsUmhLLXMtdlE?oc=5",
+      "snippet": "ONLINE PROTECTION Five Eyes police chiefs call for stronger protection of children from online predators UKNIP",
+      "publishedAt": "2026-12-20T09:24:00.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "sexual-exploitation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: Can berberine and dalchini cure diabetes? - The Healthy Indian Project (THIP)",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa3BZRGlpRHpIaXlIN3ZMUDV2U3YtX0FLOE5TQ2VWVExQbXEwUGM0VXUyQUhxdnUzcWRZZHJockN5MVRzU2pMVTBwQWtCQ3Y5bnBKVlRZUUJ2c2pfUEJaQjdlOVYxVVBTd0NTSlZRbVZ1XzQxM1d3V0FwS0Q4bklSSWdUd21kdDVFSHR0a0RMZlVYZE1VWktlcmpWTWZjR09MbVRMejg3Rl8?oc=5",
+      "snippet": "Fact Check: Can berberine and dalchini cure diabetes? The Healthy Indian Project (THIP)",
+      "publishedAt": "2026-12-20T09:13:00.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Made to dig own graves at gun-point: Horrifying details in UK grooming gang probe - India Today",
       "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPTGhwRjQ2VS1SdUNZdXZWN1JsMlZ0MlJ6YnZqamVkdFFyNGpIRGZWRElxOE1ad3plcElIdGc1bjJXTjJ5VGZVNzBVa3hRNWYweFIwVWFlZm44eE0wQlRhRW5RM1ZkcUZ4YjFORWJWSWpwTnR0UWdYcmJ4b2VlZkNLdGJjVWdyRDBpOGxKZThxclpPQnE4cjJtZWxncm83SnF1Unk3SnQyZktkbUF4cmhXd0x3NWgyWl9MRmw2MnZZTlR0TUlJcjdJa1dTbVBRNmEzWjNySUVqWWROSUFQM1U0U2R3QVFqaUtSV3RZTW1vVEliUS1xNEY5SVFJLVRtZmZXMG1RVGxZenlmZmZKand2R0tQSWlCUdIBmwJBVV95cUxNLWdaNkRhcEdOVFZDc3lDLWFESF9yWGU5SjgtcEFDQmJwTnhHcGFaMlhob2hvdjY2YVlsQWpOdHlfY1lBQXNaZ3RCMXJhSndacW1IS09NRXBTcWxnby1tS2xWaUJZSG9LZUwxdVhza0U4V2gxVjg4U1hYVldEdEdycUhvSE5xSzJERG1OUDF3dHdWWWp4RnhtOHhFb1VZZDlaaVlBQlJjMTRqRWI5Nkd5RjdpbWpWQ1hPLUUyS2N1TDBrZm52N05uT1dkMzJoWmo1NVZNd3JVN3ZDdDhQV05fQnNnX1RreHVKclZDX1lncXpnRTBkMmFoMFNxSG1kTnFZbW5EZERFYUh6YUdwMWxmRUVycmZQR25jMTNv?oc=5",
       "snippet": "Made to dig own graves at gun-point: Horrifying details in UK grooming gang probe India Today",
@@ -401,6 +536,36 @@
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "sexual-exploitation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Made to dig own graves at gun-point: Horrifying details in UK grooming gang probe - India Today",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNLWdaNkRhcEdOVFZDc3lDLWFESF9yWGU5SjgtcEFDQmJwTnhHcGFaMlhob2hvdjY2YVlsQWpOdHlfY1lBQXNaZ3RCMXJhSndacW1IS09NRXBTcWxnby1tS2xWaUJZSG9LZUwxdVhza0U4V2gxVjg4U1hYVldEdEdycUhvSE5xSzJERG1OUDF3dHdWWWp4RnhtOHhFb1VZZDlaaVlBQlJjMTRqRWI5Nkd5RjdpbWpWQ1hPLUUyS2N1TDBrZm52N05uT1dkMzJoWmo1NVZNd3JVN3ZDdDhQV05fQnNnX1RreHVKclZDX1lncXpnRTBkMmFoMFNxSG1kTnFZbW5EZERFYUh6YUdwMWxmRUVycmZQR25jMTNv0gGbAkFVX3lxTE0tZ1o2RGFwR05UVkNzeUMtYURIX3JYZTlKOC1wQUNCYnBOeEdwYVoyWGhvaG92NjZhWWxBak50eV9jWUFBc1pndEIxcmFKd1pxbUhLT01FcFNxbGdvLW1LbFZpQllIb0tlTDF1WHNrRThXaDFWODhTWFhWV0R0R3JxSG9ITnFLMkREbU5QMXd0d1ZZanhGeG04eEVvVVlkOVppWUFCUmMxNGpFYjk2R3lGN2ltalZDWE8tRTJLY3VMMGtmbnY3Tm5PV2QzMmhaajU1Vk13clU3dkN0OFBXTl9Cc2dfVGt4dUpyVkNfWWdxemdFMGQyYWgwU3FIbWROcVltbkRkREVhSHphR3AxbGZFRXJyZlBHbmMxM28?oc=5",
+      "snippet": "Made to dig own graves at gun-point: Horrifying details in UK grooming gang probe India Today",
+      "publishedAt": "2026-12-20T07:34:38.000Z",
+      "source": "Google News • Online Exploitation (India)",
+      "theme": "sexual-exploitation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Child sexual exploitation in Ukraine surges amid conflict and poverty - RT International",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVDBCUDVHb0dMbFRENUgzV2pjVzJEd01Ta2Zob3FpY1pheDdmNzJuZ19DVUdSUl8wTHNCYmJZRVB2TUZlelZCZXlNYmoyVHJZcFI3ZlFkcjc0OWJSZENUWkJZUlZVMzI3clNLYnp1YmFHUkNRMXBWVTVJejFxM1BnUWdFWdIBiAFBVV95cUxORDRlbk1Mc2w0QUVfc2ZIeGdCcDF3TjRjVGprbHZtbmtJTU0zcGxXeDFrS2FKUHUtbENUQ014VTdsUUFFaXVVbzIwNjZPZTFhZmhkNzBHMzU1cWVFY3FqVTN3blBfVVFUa1N6cjAzN3FGZFpYY1BnOHRlUTYtVnptUU9ydHQxVlk0?oc=5",
+      "snippet": "Child sexual exploitation in Ukraine surges amid conflict and poverty RT International",
+      "publishedAt": "2026-12-20T06:26:10.000Z",
+      "source": "Google News • Human Exploitation Abuse",
+      "theme": "sexual-exploitation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-exploitation",
       "riskScore": 52,
       "confidence": "Low",
       "severity": "Medium",
@@ -542,6 +707,66 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Tough new laws to protect you from online scams – eventually - Townsville Bulletin",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPS0dqSlBQcG9MNzBSYk5PY21qcEhlaVdFSExqbVo1c3d2NXc2cEtxb3JtdjZMNTlIbVdCenlEa25EQ0x3RmVSaE9EWVBPaUJJX2VPV25MRmhqNE5lLUw5d3FyZEE3VVJTTk04MG8tMERsZUloaXB1M0QtMTVDQ3o4S0lYZEZtLTd6UElQRG9XYlh0U0phbF9EdlplakN4bkR5dnF2QUphV3F4VG84RjNmckh5QnIxMGJTQy1uS1BhNnlLYTJ5YjVwbjRxcllwaFUxUXIyMnVWQUtfaFptSlloWHVsazd6TURpRlJGRU5sWms5aWVHZnRWSFhBUlBnWndLOGE4a0piZw?oc=5",
+      "snippet": "Tough new laws to protect you from online scams – eventually Townsville Bulletin",
+      "publishedAt": "2026-12-20T14:03:16.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Cyber Fraud of ₹92.54 Crore at Bank of Maharashtra - Udaipur Kiran",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeUE2UWhyaEthVnhZRmV2MHhWc0tBbGZ4T0NnTXNVVlhZNmdnUGN5QnFzOG4zWDRVM2pOUmRnVUwwU015LVdJWGR1ZzRfYUZCWTFhdmRGOTBZYzIzTjJ1d25YRVBZMEJhV2c0YWo3M28zUUxRcmx5cHdwdVl3NThoaWNBemxKRS1zZXhKTQ?oc=5",
+      "snippet": "Cyber Fraud of ₹92.54 Crore at Bank of Maharashtra Udaipur Kiran",
+      "publishedAt": "2026-12-20T13:03:50.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Bank of Maharashtra Hit By Rs 92.54-Cr Cyber Fraud; BCCI, Maha Govt Accounts Targeted - Dailyhunt",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNRjAwdmJxX3RNV25zMnBKckg0RFJxU3JFVXlFWEZXeTVkdExockVJMFlyMEtTc29qYVB0OGZLNGY4bUxsa1hYeldpTnQ1OUt5d3Y4bnZGdGVEeVpocFhqM3RzS1RiczBkZ2h4MGh2aDltTXdHbjI2MU9rS25PZm15YlBzOHVqXzl1Ykw4dm5PekNhUEwxYzJXM3dTZ1p2bE1sajZiWnFzTWZrazh2WTlDcDFzMEhvUnp4cW1lMFhDdUZsbTlsMjVrOW1jcWJjYk9zcGZEV1QweHNkclBsaEdTVXJDTTdjWTBXZFlVcTRNWGNzV0JLSDhJanA1bjAyeFBCNVlfLTFaZm5BQQ?oc=5",
+      "snippet": "Bank of Maharashtra Hit By Rs 92.54-Cr Cyber Fraud; BCCI, Maha Govt Accounts Targeted Dailyhunt",
+      "publishedAt": "2026-12-20T12:23:25.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Metrobank warns consumers against holiday shopping and travel scams - Newsbytes.PH",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTmhzRDU0dGY5cUFEbnpZbzg1UUJCR3BON0JwWjFvT2FxUDBGWDkzNEFXYWVRS292T1BrTnBPb1BIUnBuZHp5UTJYc0VVNFpsWUFmMW1rc1FxbHFIdFdZTDlBOXVzM0RzaXZ2dVZzSlFQUWVFVndPZk1ONEtmWV9WNl9seGp6T2dtLUJCSUVsV3h3ZEJQR2dkUzhnQnlaaFg3dlE?oc=5",
+      "snippet": "Metrobank warns consumers against holiday shopping and travel scams Newsbytes.PH",
+      "publishedAt": "2026-12-20T12:20:13.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "OTPs, maker-checker controls failed? Inside the Rs 92 crore Bank of Maharashtra cyber fraud - Dailyhunt",
       "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOb3RycWpIV1JsV0M5dWlpVmQ0WmxaYzZWOWRranJPVmxiLUotZEt0bkZQVG1FdVhVbDBzZ0JEMWVra2RzZWFQM0ZfU081OURMRjdmNU5BS3VBMUVLbldwc3MxbHQ3aGJMUW82YkNYcS1HSlJHSVdMUDhzVzVSQWJyQTRfMXJnd3BvaG56YjlWanRMMXAwMHJ5dEpDdVVoM3ZaZkI0SHlIUFZoaDRuVHlnXzhidzQxMmVpNG1mSHptaVQtSi13MHZSbFM2S3NabXR3V211QmRCeW13cGRFNmRZUFg2Z29CcDZyMmRxRXFGeFNza1NOQjAxWGNxM0xCa2x6T3p2SUdoT3JBNDJHYkFGbg?oc=5",
       "snippet": "OTPs, maker-checker controls failed? Inside the Rs 92 crore Bank of Maharashtra cyber fraud Dailyhunt",
@@ -596,6 +821,21 @@
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "cybersecurity",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Festive season scam warnings to protect your wallet this holiday - LNN - Network News - The Citizen",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUmRfYTFRQ2FQeGs4WlhmNlgwX0dGdGlqRTR0S04ycHpBR0gteGdJUXhYWWFjbGNrSG1icDMzS21QZWE3VzVEN1ZHb05GamFncjRSaTR4TTRmd1dnSEJPQ2FrT1lfWEhqV0IxT21ZekEwaFI1bHpCQy1vbEsxcnJqampkU0JmY2lGbEE5dDBESklUQnVuR0xJSTVBUFkwdTZ6OEJSTHpiQllZb3MwM0RmWmhKM1JPZFk?oc=5",
+      "snippet": "Festive season scam warnings to protect your wallet this holiday - LNN - Network News The Citizen",
+      "publishedAt": "2026-12-20T03:10:20.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
       "riskScore": 44,
       "confidence": "Low",
       "severity": "Medium",
@@ -662,8 +902,53 @@
       "corroboratedBy": 1
     },
     {
+      "title": "UCHealth Notifies Individuals of Data Security Incident - UCHealth",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUFExclJ4cFJoemRHd092dkFtamVaZjhUb3phcF9jcmtPZC02WW5jUGtnYnBHQmlac1NpSEIzdXJENHdBMGpXRUUteTVrOFJBcFRKZUlfMTFGTDV5ek1pUm93U2hvckRYOXBkRzkwUFlVR2JndmxJSG5QYlRHemwwTVRMSHU2NFgycXRaR0NNS2d2OXM4M05ZdTJCSQ?oc=5",
+      "snippet": "UCHealth Notifies Individuals of Data Security Incident UCHealth",
+      "publishedAt": "2026-12-20T16:04:13.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "How much damage can hackers do with your passport? UAE experts explain the risks - Gulf News",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSkYxSTNFWmx5dlpnRFpUQ2JhOWgtZ2F6T1Bha1NTTlhldW42NWxGSEVFZnN6ajF1QWhvdS1keC01Y19ZbXdWeFUyR2VHNjczLWFJQ2J5cjVDOHRTcE1rbkhaaDB5ZklQclFMMGM1U3N1OEx4emJycmxvYVJfLWhiQUhFUzBBTnY2YUxVRUszMW5oUUpkX1JtNWUyTE1zMUNUTE44ME5hRzExNHhFMWc3VWVnSkdzbDlqa05Jbnl2dGszTHN3VmIwWFo5TFk2Z9IB4AFBVV95cUxQSk5oRmNfM2hoZWRiRTgtZDY2amhFMWtGUGZmWlZsRmd5N2FDWmw0OHZSXzJGWGgzcmVXWlpST1Y1NGdDZmdRLWtPd0xEeUpyNGx6ZmJUUG9tV3Q4LUR0WWNSVE1ZUUcwTkYwbFU1bTJOSXI3N19kZExQR3gtZVhpQmlLSS1wVUFxeUhlS0JGVFEtUUJzalVzOWN4MTlLUHEyNHVzNFdYcVotWnA2MkJwMlp2VkFSbmk1QUZadDI1MHgtTGw2VTd6ZUF6OXdieVdCNEdhYXRBX1FTUWpqZlRkMA?oc=5",
+      "snippet": "How much damage can hackers do with your passport? UAE experts explain the risks Gulf News",
+      "publishedAt": "2026-12-20T12:13:06.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Biggest Cyber Attacks in India in 2026 From SBI and Tata Electronics to Kudankulam Leak and Bank of Baroda - Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRkhPRk9ZMlUzWmlOSHAyODBSY2M5QmdHNGJUN2dBN3BtajJCaVVFalYzVG90UWFid3AxZEFQd05RQkIwdG1MTVBFbmxueG9HYnpHUXFzZGNhbVJ1WHJVT0NUZEtKbjRLeTZPVjl5cTBLcGJfb0Y2QnJ0UUZZYVhSY2pSTlQ4dkRGdVRrS0JVNmdsMUkyNS0wMWZlZE1aS1dYRWNZZ2NJVkJXNmtGMmdLWHZjYVBUUzY1dEpCbmtVNzZIcTFtci1fVjM1Z05scXNhZThkZ3FpcWNZVldDT3NZY2NR?oc=5",
+      "snippet": "Biggest Cyber Attacks in India in 2026 From SBI and Tata Electronics to Kudankulam Leak and Bank of Baroda Kotak Neo",
+      "publishedAt": "2026-12-20T09:04:35.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Biggest Cyber Attacks in India in 2026 From SBI and Tata Electronics to Kudankulam Leak and Bank of Baroda - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORmw3QlpxdGd5TWdjcUE1OHdFV0pmMFpVRmwzNDhVWlNrY1ctRVd4emZhSThfcmdZNHRPam5tNUxzalNDdkM4Q3pNbEhMT2dKQklJVmhpakdXTUFZR2pybTBXbzFpb1FHWTQ5b2JfbHVRam9OVkxtemU4c0syQVZLY29qVHEtU3FiSU1uSk5XRkRjcnFwVVlpTHZuLXljX1U4b3J5MmRBU2xrc1NqakhUeXBKM1ZVMU9CMW9wLVFnNEx0UkRwb1U3X1k0aG01bHJRYm1aelhGTDZ5MGNzZlQ0THdkYw?oc=5",
       "snippet": "Biggest Cyber Attacks in India in 2026 From SBI and Tata Electronics to Kudankulam Leak and Bank of Baroda Kotak Neo",
       "publishedAt": "2026-12-20T09:04:35.000Z",
       "source": "Google News • Cybersecurity Incidents",

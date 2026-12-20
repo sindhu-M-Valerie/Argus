@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:57:06.200Z",
+  "generatedAt": "2026-12-20T17:09:17.303Z",
   "snapshot": true,
   "date": "2026-12-20",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 4
+    "total": 7
   },
   "message": null,
   "sourceStatus": [
@@ -72,14 +72,14 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -121,21 +121,21 @@
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 64
+      "itemCount": 65
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 65
+      "itemCount": 63
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -182,10 +182,55 @@
   ],
   "data": [
     {
+      "title": "Was Doomsday Cut From 3h 45m to 2h 31m? Fact Check - TechnoSports Media Group",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVQ5eVpPWUY2X0p4UVhnTExsN0V5U21QaVdlOFJ0eEdrUTIzendkWVBneXY4RTVSNE1kVW4zWEJRV0tWNFR6Q2ctTWdoT2NQc3M2Unp0LU4yTEJzVV9oODRGVk8tcXlpSUxHcmZ5dUs5MVdRWlpRM0t1UDF4d3lnWUQ5NVV4bEdf?oc=5",
+      "snippet": "Was Doomsday Cut From 3h 45m to 2h 31m? Fact Check TechnoSports Media Group",
+      "publishedAt": "2026-12-20T13:49:49.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Claims of low employment, pending wages under VB-G RAM G misleading: PIB Fact Check - The Hawk",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS0dPdmZsUGw0WG53Uk9FRDJzLWpEWWVJbWtDdXQzMWZPVmg1M3h6YU9SWmhYRHhrbXBUZ0FCdE02UUZpX0ptRWFMMG90SUFrWXFTeFVrTXgwcWx2dXA0S2FwZGdfV2FuVmRlQ0FSV01kekxzVTBzNW5BczBVLU95cnBZTGxyUHBVald3elRISWRCMWNlVWNnTy04OVh5ZWVCQVU5Z3lNT0x2Y3NxM1VOT25oR0hUZw?oc=5",
       "snippet": "Claims of low employment, pending wages under VB-G RAM G misleading: PIB Fact Check The Hawk",
       "publishedAt": "2026-12-20T11:25:51.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "VB-G RAM G: PIB Fact Check calls 25-day work claim misleading - Howl.link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9TNnhCMklJYk9tejd3OU9STXlTMHBsR3BHQjM2MGx0T2JvZUluVkc0RHBqeUtNYXlMMEJv?oc=5",
+      "snippet": "VB-G RAM G: PIB Fact Check calls 25-day work claim misleading Howl.link",
+      "publishedAt": "2026-12-20T11:23:06.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: Can berberine and dalchini cure diabetes? - The Healthy Indian Project (THIP)",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa3BZRGlpRHpIaXlIN3ZMUDV2U3YtX0FLOE5TQ2VWVExQbXEwUGM0VXUyQUhxdnUzcWRZZHJockN5MVRzU2pMVTBwQWtCQ3Y5bnBKVlRZUUJ2c2pfUEJaQjdlOVYxVVBTd0NTSlZRbVZ1XzQxM1d3V0FwS0Q4bklSSWdUd21kdDVFSHR0a0RMZlVYZE1VWktlcmpWTWZjR09MbVRMejg3Rl8?oc=5",
+      "snippet": "Fact Check: Can berberine and dalchini cure diabetes? The Healthy Indian Project (THIP)",
+      "publishedAt": "2026-12-20T09:13:00.000Z",
       "source": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
