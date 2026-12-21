@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T07:08:11.625Z",
+  "generatedAt": "2026-12-21T17:48:59.188Z",
   "snapshot": true,
   "date": "2026-12-21",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-21 on violence.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 67
+      "itemCount": 68
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -65,21 +65,21 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 69
+      "itemCount": 68
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -121,7 +121,7 @@
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 64
+      "itemCount": 63
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 63
+      "itemCount": 69
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Bangladesh: Alarming surge in violence against journalists as political tensions rise - RSF",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSG10QlpfRWR4a2FlcVJnZ090OXNHOTRJdXZmV29iMFFEaGxRTnpYaXBfSUx6Q1F0V0Y3aktsUGpqODhTMFViNXZkd3hNa0RtYldBNlhxbi1CZEFNd0RFUnFCNG5CWWtPZ213VzlnMUY3blJ3N1lYeENteEk0MUVnZjBBTUt3aVFFczgwRHk4MjRWNGFYWXFpTXZwN3B2UQ?oc=5",
+      "snippet": "Bangladesh: Alarming surge in violence against journalists as political tensions rise RSF",
+      "publishedAt": "2026-12-21T14:17:06.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "violence",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

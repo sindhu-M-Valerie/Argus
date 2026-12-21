@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T07:08:11.625Z",
+  "generatedAt": "2026-12-21T17:48:59.188Z",
   "snapshot": true,
   "date": "2026-12-21",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 5
+    "total": 11
   },
   "message": null,
   "sourceStatus": [
@@ -16,7 +16,7 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 67
+      "itemCount": 68
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -65,21 +65,21 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 69
+      "itemCount": 68
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -121,7 +121,7 @@
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 64
+      "itemCount": 63
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 63
+      "itemCount": 69
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "PIB Fact Check",
@@ -182,6 +182,21 @@
   ],
   "data": [
     {
+      "title": "#FactCheck: Old Claim Debunked as Gurugram Fire Video Linked to Bangladeshi Ambassador’s Apartment - CyberPeace Foundation",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMHNCM0trbjI2VDJIalVOSFUyWURHeW5TN1lUOU5zd0h2Qmc5ZzEwNVhtbVU4Q25udWZudGZOb0J6Wk92TGZueThjcktfSE5tSU1DeHpnNHYzY2tBNGxmcjllZUtKcUQ2STU1VFk0engyNktaU0ZIajBEUUJ5VTdKaW9nQXRFNHdWMW9pbDdDWFNsYXpfRDJRVk41YnVIUXRsa0pCTEtFZy11UVNSQzBjZkZRa05HWEdtMTNYTWU5TUJIMVNDVHk3UlZCYXJOYlk?oc=5",
+      "snippet": "#FactCheck: Old Claim Debunked as Gurugram Fire Video Linked to Bangladeshi Ambassador’s Apartment CyberPeace Foundation",
+      "publishedAt": "2026-12-21T11:04:37.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Fact-check: The viral video claiming a person died in a thresher machine accident in Nepalgunj is from India - TechPana",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeTBpWmZWLWlaa2FXNTdvVjdRUF9ETWRZcVU2Rmc3Z3VsbWFrZVF1VnIwZTF2cDBnWXZXR0RBbjlScHh3bnAxZDJrakxHbEJjYVJJanBtbzRPM2F5amZYQ3RuZHB0aUhvNy1qUm9FNXVGVUkxNjFadGRGZlM3a0QwMGxpa2xzOGw0QXZORU5nV1cwOTJTNFRMSmNBbkNqZk93aWF3NTZfMm91NVZSaEFSY3N1Z3M?oc=5",
       "snippet": "Fact-check: The viral video claiming a person died in a thresher machine accident in Nepalgunj is from India TechPana",
@@ -193,6 +208,51 @@
       "feedTheme": "dangerous-misinformation",
       "riskScore": 60,
       "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: Did Irfan Pathan Criticise IPL And Praise PSL? Heres What He Actually Said - Free Press Journal",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaTRFcmxKTVZFZUJ2WV9oUXN0V0NBcDhWU0tDZGFMMkhmb09yWTJmVWI1QnB1T2VnZ1B6NDZ6X2RyLWo4VW42Zjl3djktRi1VbDd6eHNhOElCY0U1M3FtWUotTE1UbEhmZWtMZ0hJemtsTUU4NVE4VjUwZWtZMlRYV2ZleUQwS3VOcS10dkJlS3BsNVFBNnZJWFRMenQwcHZJazJwWXVzVFpTd2kzVDZOU1JzVHlacFh4aGlfcTdiR2jSAcYBQVVfeXFMTzV3VlVzQktCTjdSc0I5NE43blVRR2ptSjFyWHRFQ2RRMW9RLUIyQmRUNmlkVHhzYmRxSlVZUFZjUmlGb09aaTRwSHU2Znl2Y3JOa2dDODdDWGxZYXliQ0JrLW8zdlktS2E0eTRHME1ZNEZSSGNiT0FaSUpKaFpORWJEdnhQcjB2TWNPcEZlc09ianN0RTlOYlVhXzZHR0VCbGtKWjVEZ19rZFIxUkY0X0FwamVCMzViN2FPOHBJYkxIUHUtQ1dB?oc=5",
+      "snippet": "Fact Check: Did Irfan Pathan Criticise IPL And Praise PSL? Heres What He Actually Said Free Press Journal",
+      "publishedAt": "2026-12-21T17:20:36.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "MAGA Fury Over Racy AmericaFest Weekend Party; Viral Erika Kirk Claim Fact-Checked - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTkxLNkJDeUVKLU1EZzcwOGV2WXZqeWZHUGhtNmhqbTFiZlJERGlzSDJSdm9MOUdJSFhOU0oxekJ2RHJBWXdGaFJ5dVRTRXJkbWFUQmpjMUZxalltWFB6dkl3WTNSVTBVTW9YeVNadmh5aF9SRVVETE1GRDZFcWJ3TTRJY01TRmllM3ZHbmVFNXNlai1JekhWTnd0S0d6TjRnd2RPMnB5T0MyTi1rTG4zSk5XaFA2MDd2QlJCT2dFeVF0UWZVdlRpWXJ0TVlxa2xqYzMzcmtjT3FkT0VSUmt3cWtIZWp6WVJLdFJLQ0NEbi1ObzJJ0gH6AUFVX3lxTE1pWUtySkk2MkZmSHhaenU3Wi0xWWlENk9RekxlYTdZd2hsTHRCbndCUjdYVnUwcnp3ZmZ3eHpnYkwyMlpmQi1KRmRrOXRBTEp3eGpKTElXajBwaDBHY2RrdzcwZC1RNVRzRTNtbF9Fb1hqd0pRNkZ0UENIZzVsVkZwNHA2Zm9XR1ktRHlQWHVrT3lxQUVyNzE4ckdOdVZjSjZjeGxfeEdNTUtyR01ZaF9TLUVDODBmZTBsQXVReHBJbXo0eGt3bXdTRzJoaWVQWjZpVDg5RFpMbFVrRnplM0tCZWVfNktEak5ZakFTdnJYVVE0MVdSVTJPTGc?oc=5",
+      "snippet": "MAGA Fury Over Racy AmericaFest Weekend Party; Viral Erika Kirk Claim Fact-Checked The Times of India",
+      "publishedAt": "2026-12-21T14:08:02.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "OpenAI’s Powerful AI Model Solves $40 Trillion U.S. Debt Crisis With Bitcoin: Fact Check - The Crypto Times",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTjZVM0VYcFhqeVZQcHBLd1RzRVZSUDdRa1RuUThXXzZtcmNQbXdXSXFhd0NPUGpVN1pOX01RWFFibkJvdnNVNGFVSFA4NVRpcExUVFZYSTc0TjQxZDU0WXZCRUlza2hXcm9ncng0TWd4LUx6TUV3cmFsazZUSzFFZTVVSGhkekZYcVBVTnZyUzh6d3pZUTNkMmhGME9sc281Mi03NmxsdDhMaC1VTTRWSWZJUllYOXEwQi1Zb0dHc2U?oc=5",
+      "snippet": "OpenAI’s Powerful AI Model Solves $40 Trillion U.S. Debt Crisis With Bitcoin: Fact Check The Crypto Times",
+      "publishedAt": "2026-12-21T13:04:57.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
     },
@@ -237,6 +297,36 @@
       "provenance": "historical-archive",
       "feedTheme": "dangerous-misinformation",
       "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "AAP questions BJP over Ahmedabad gurdwara; party says it’s ‘misinformation’ - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUkl4LXJnOWZ0dFVQeHNEWEZ4aVI2YjlxRHRuVU1VNlFGb2xhbXFBZUdGY2RfQ3pGMUFPaURzRHVmWlpjRWozcVdkY3BZUmZ6TlJIRjJ0VHRWbHUtTjJ0RGtDQmcxN3BqenY0R3Rzc2trOFBRand5ZXFDQUF5bFVSNzV5RUNNOXM2a2tYTjNmdGJlX1V2MjJvRVZxbWp5Nm9ZR3o1OW44LUwwVmJvV1oxSHVBS1pYZTNCdm5USDd0cDk0NkHSAcoBQVVfeXFMUDR0MXBTU2NEb0lzcEF3RWUxVmltSWlaSjBvbHYtYVByTnpZczhwT053d2pIWGdhLTVWVVRiRVpjR3VxbUJiRWtZekgtd1VJaWV2Vlh3WHd1dVZraW9LaW41Q2wyVUdRdVFCQlhlR3VYT0hYWW5NS2k5cVNBbEc5T19Zc3lDdUI0dl9uenBIMlV2Ums5WHhWZy1xYXlOcTRfS0JOdzlPQ0lxUTF6WFNjaWlyWk1FTldQWTVFY3ZEc2x6ZUNBdkNBYklsQQ?oc=5",
+      "snippet": "AAP questions BJP over Ahmedabad gurdwara; party says it’s ‘misinformation’ The Indian Express",
+      "publishedAt": "2026-12-21T12:19:17.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Attorney General Mansoor Usman Awan | AI Risks | Misinformation - Aaj News - Aaj English TV",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQnRhY2hSZEU0OWRqdExDWGh6and6bjBsMDZoaWczaUJRMWpzVXBBYW1GMnpmNC01eFJFRjV6RjdWajNteGhzdXh1bGZjRnpNS2ZsUjI3dUhNOEpvWFVQWWxVcTdNMFNkSkVwOVduNWJtUzRZRkE3aDRWLWozRklNVXoweTdMY29rX2JfdjNuaEZJQzkxeWlRRmFETEkya0w4cE1nVlo5aU94UdIBU0FVX3lxTE1NTkc0MXI3OHZ1aDNaV2NXbFh1bThWOVVib0xNbUluVlNxRTM4amdqUXhDUE44RFF6TThHMzJQNzBkc2F0cGR2bDFvM0VrMFVwYUln?oc=5",
+      "snippet": "Attorney General Mansoor Usman Awan | AI Risks | Misinformation - Aaj News Aaj English TV",
+      "publishedAt": "2026-12-21T11:37:06.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
       "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1

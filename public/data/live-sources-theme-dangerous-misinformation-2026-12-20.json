@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T07:08:11.625Z",
+  "generatedAt": "2026-12-21T17:48:59.188Z",
   "snapshot": true,
   "date": "2026-12-20",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 11
+    "total": 12
   },
   "message": null,
   "sourceStatus": [
@@ -16,7 +16,7 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 67
+      "itemCount": 68
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -65,21 +65,21 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 69
+      "itemCount": 68
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -121,7 +121,7 @@
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 64
+      "itemCount": 63
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 63
+      "itemCount": 69
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "PIB Fact Check",
@@ -341,6 +341,21 @@
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Facebook admits it's awash in COVID-19 misinformation - Mashable",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQa1czaU1OdGJtWUJXMEcyMGZBbzE1NkxMMVdmVk1mVGp2RlVybngtWHJrRnE1OHA0Y0RHaWd4SXhCSWVKVnN4ZFZXNm5QS2dmZ0ZBWjNJNFNFOE0xWGNuNUlLVGxVZ2J5N3ZlTklXYlYyakExcVpZbFk5NDlnZGZnTTRkSGZUVkhzaWtPcE5OTFdWWm8yU3Naa3BzZVFPZ3NtZHd0ODdqNW1RYWZXeUpiMXBvQkVGdlZodkEyXzltMXNKS2doRnRNbFc0Nmx5d0t6YU9RN1Q5eFVJMFJaWG9KdFZRYWt6YzhvYVJqRC1jb0luVXN6Nm9QSWVqY09kbVdB?oc=5",
+      "snippet": "Facebook admits it's awash in COVID-19 misinformation Mashable",
+      "publishedAt": "2026-12-19T20:43:49.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
       "riskScore": 48,
       "confidence": "Low",
       "severity": "Medium",
