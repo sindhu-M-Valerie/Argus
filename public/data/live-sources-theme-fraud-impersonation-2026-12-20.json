@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T01:05:11.229Z",
+  "generatedAt": "2026-12-21T07:08:11.625Z",
   "snapshot": true,
   "date": "2026-12-20",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 21
+    "total": 22
   },
   "message": null,
   "sourceStatus": [
@@ -72,7 +72,7 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -86,7 +86,7 @@
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 76
     },
     {
       "label": "Google News • Illegal Goods (India)",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 61
+      "itemCount": 63
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "PIB Fact Check",
@@ -281,6 +281,21 @@
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Bank of Maharashtra Cyber Fraud: BCCI Breaks Silence, Says Rs 3.92 Crore Reversed; Funds Safe - Dailyhunt",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNekV2ZWo2SE1FN1ZKWWNHVUxteC1vYmVEclUtWEE0Z1RDTXowTjZ6R29IZ0E5VU9YUWJsb2hfcjFQRTVkaGVhb0NPTUdsREZTYlp4Y3hhMXdQSTFqdFJDUHpOREVKMjBxSjEwa2lBdWl2WW9zNXF2ZUhhUmh3MFVnYU9yS1JHMm9kZmprbEtvTV8tQUszRFhqRUJnVUNMa3pfS1Y4bEg1Z3czZ1FkSlhsU3hIdngxNUs1VjZrQms4aWRnMWh5aVpma0xUYWFMS19tTy1GVlpGcWVmaGhzcnpFbHFLNXJic3BpNFR4NE15ZFBiaXdiTjcyN0JXTUhmRV9zckZPbDJvUjltaV9oXzlBWWpWZ1I?oc=5",
+      "snippet": "Bank of Maharashtra Cyber Fraud: BCCI Breaks Silence, Says Rs 3.92 Crore Reversed; Funds Safe Dailyhunt",
+      "publishedAt": "2026-12-20T13:45:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
       "riskScore": 44,
       "confidence": "Low",
       "severity": "Medium",

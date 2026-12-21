@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T01:05:11.229Z",
+  "generatedAt": "2026-12-21T07:08:11.625Z",
   "snapshot": true,
   "date": "2026-12-20",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-20 on harassment-bullying.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -72,7 +72,7 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -86,7 +86,7 @@
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 76
     },
     {
       "label": "Google News • Illegal Goods (India)",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 61
+      "itemCount": 63
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Kampala mural takes the fight against online abuse to the streets - Daily Monitor",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRGxDWFJxUXdpSE5sRXdNM3lWaGN4VUpCa1Q0ZHNvUEd6QUlZcXRTVi0xS3R6MzJVeTQyZlRDOVZLSzRVak5PNjdhaERVWS1ELW5WeTRGaUZjX0NxWURYTWJMOEQ1UFctMVUyemZRajZ5REpJcUZEanRFQ0JmbVBLUS0ta1VZRGFTNmNNa1FBOGltb2o5WFBSdlJFSkQyTVFkdG4xb1F4OTlvQk43bnh4NVpGRDY2RllXYi1JRTdOMVRFZVBkak94c2I5UG42QU0?oc=5",
+      "snippet": "Kampala mural takes the fight against online abuse to the streets Daily Monitor",
+      "publishedAt": "2026-12-20T03:02:00.000Z",
+      "source": "Google News • Harassment and Bullying",
+      "theme": "harassment-bullying",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "harassment-bullying",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
