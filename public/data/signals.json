@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:28:10.235Z",
+  "generatedAt": "2026-12-21T01:06:30.984Z",
   "windowDays": 7,
   "endDate": "2026-12-21",
   "collectedDays": 7,
@@ -113,12 +113,12 @@
     {
       "theme": "dangerous-misinformation",
       "label": "Dangerous Misinformation",
-      "totalArticles": 114,
+      "totalArticles": 117,
       "distinctSources": 4,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -66,
-      "reason": "Last 3 days averaged 7.7/day vs 22.8/day before.",
+      "changePercent": -62,
+      "reason": "Last 3 days averaged 8.7/day vs 22.8/day before.",
       "daily": [
         {
           "date": "2026-12-15",
@@ -142,14 +142,22 @@
         },
         {
           "date": "2026-12-20",
-          "count": 10
+          "count": 11
         },
         {
           "date": "2026-12-21",
-          "count": 0
+          "count": 2
         }
       ],
       "topArticles": [
+        {
+          "title": "Fact-check: The viral video claiming a person died in a thresher machine accident in Nepalgunj is from India - TechPana",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeTBpWmZWLWlaa2FXNTdvVjdRUF9ETWRZcVU2Rmc3Z3VsbWFrZVF1VnIwZTF2cDBnWXZXR0RBbjlScHh3bnAxZDJrakxHbEJjYVJJanBtbzRPM2F5amZYQ3RuZHB0aUhvNy1qUm9FNXVGVUkxNjFadGRGZlM3a0QwMGxpa2xzOGw0QXZORU5nV1cwOTJTNFRMSmNBbkNqZk93aWF3NTZfMm91NVZSaEFSY3N1Z3M?oc=5",
+          "source": "Google News • Fact Check (India)",
+          "publishedAt": "2026-12-20T19:07:43.000Z",
+          "riskScore": 60,
+          "corroboratedBy": 1
+        },
         {
           "title": "Video Of Piyush Goyal Claiming US Rejected F-35 Deal Is A Deepfake | BOOM - BOOM Fact Check",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdDczV1pEMi1ScEMwZVhEOHlZanpWLXlXZzBBNU5Gc09vc05hYmlaU2hYSWJJOUl5cDZMZU01aUdNV1pIT3VnNWpDTWpUWjZrby1ZUEZIN3V2Vnd3NWFtTmowcTFoRkRpclRGUFVnbnlZOTM2YTIySzNBTDNRTy1RLWs3SnlSUXl0TWhoSGphWXdvYThmQ3lWeFlkOGxSbnZsMWVjMWJYV3FDelHSAbABQVVfeXFMTVV4REI3WW9tbjRBUEtuVUg3QWFQV2xLdkdydkR3NXRHWVVVSF9Ca1BNMGtXTUhsTEE1bGZMNjhPMzFMTFFHYWkyMk5KRUpPTFBzMm03WjhkTElJeExqMXMwSEMzckxaTVF4NzVRb1ZNQjlSTkpDWC1POUQ0aGh5OHhpM1RFS1AzZElLNTJIXzZ4TzVDS1F4enNUYlFOdTZVZ2JCNHo1STRBQm1INlVEX0o?oc=5",
@@ -164,6 +172,14 @@
           "source": "Google News • Misinformation (India)",
           "publishedAt": "2026-12-18T10:01:40.000Z",
           "riskScore": 56,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Fact Check: Did Gautam Gambhir lose his cool after fans started chanting Virat Kohli's name near the dressing room? - Dailyhunt",
+          "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNYlBpR18tSUpDQnQ0RzYzSWQzdFhLdXloUlZCWFhzaDFBaFpWZ29mUW9GZE1PT01rcVFSQm5HR3hVdmFHeU5nc0NDLVh5SXNFTUhvUGZ6bVZxNjR1TG5kdnNGajYzMXZtUy15a01DOXFKbThEenpGQ2liRElCcno5ODUyZjdGdllBX3pscWM0cEJpbi1ONkY3ZkNLYjdFMURqNFJpTVJ6d2tBTnhYdjJDcUI4V0c5d1IyMkcybV9ZTUFiZ2hHSzBmT3pzVVJfbE11a2huUXd3S1FBSm9WVXgzZ2Rxb29hRjBiVWd6QVRRd0N1N3BuWTVmUGhDb3ZybERKcmNQRFkxUW13Ul9ZaUVtWl9mbWx2OHhCMDNIM1cwNTZQaUl2bHc?oc=5",
+          "source": "Google News • Fact Check (India)",
+          "publishedAt": "2026-12-20T22:04:32.000Z",
+          "riskScore": 52,
           "corroboratedBy": 1
         },
         {
@@ -197,34 +213,18 @@
           "publishedAt": "2026-12-20T13:49:49.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
-        },
-        {
-          "title": "Claims of low employment, pending wages under VB-G RAM G misleading: PIB Fact Check - The Hawk",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS0dPdmZsUGw0WG53Uk9FRDJzLWpEWWVJbWtDdXQzMWZPVmg1M3h6YU9SWmhYRHhrbXBUZ0FCdE02UUZpX0ptRWFMMG90SUFrWXFTeFVrTXgwcWx2dXA0S2FwZGdfV2FuVmRlQ0FSV01kekxzVTBzNW5BczBVLU95cnBZTGxyUHBVald3elRISWRCMWNlVWNnTy04OVh5ZWVCQVU5Z3lNT0x2Y3NxM1VOT25oR0hUZw?oc=5",
-          "source": "Google News • Fact Check (India)",
-          "publishedAt": "2026-12-20T11:25:51.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "VB-G RAM G: PIB Fact Check calls 25-day work claim misleading - Howl.link",
-          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9TNnhCMklJYk9tejd3OU9STXlTMHBsR3BHQjM2MGx0T2JvZUluVkc0RHBqeUtNYXlMMEJv?oc=5",
-          "source": "Google News • Fact Check (India)",
-          "publishedAt": "2026-12-20T11:23:06.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "fraud-impersonation",
       "label": "Fraud & Impersonation",
-      "totalArticles": 112,
+      "totalArticles": 113,
       "distinctSources": 5,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -42,
-      "reason": "Last 3 days averaged 11.3/day vs 19.5/day before.",
+      "changePercent": -40,
+      "reason": "Last 3 days averaged 11.7/day vs 19.5/day before.",
       "daily": [
         {
           "date": "2026-12-15",
@@ -252,7 +252,7 @@
         },
         {
           "date": "2026-12-21",
-          "count": 0
+          "count": 1
         }
       ],
       "topArticles": [
@@ -262,6 +262,14 @@
           "source": "Google News • Fraud and Impersonation",
           "publishedAt": "2026-12-20T09:50:04.000Z",
           "riskScore": 60,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Fraud & Digital Identity News – KYC, Scams & Verification - FF News",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OSHZHdFRlTDRqTnJJU2VmdzB6ajAyWDRIWHJXcW1VSnNHZTV5ZkppOHEtQnpxMnNOdERlYl94cHdVM3FjT3J3b0U2UHMwTkotZHpj?oc=5",
+          "source": "Google News • Fraud and Impersonation",
+          "publishedAt": "2026-12-20T22:57:08.000Z",
+          "riskScore": 52,
           "corroboratedBy": 1
         },
         {
@@ -309,14 +317,6 @@
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BeW0taDYtV2EtNVlGQzZfNUY1U3lRWGVyX2dtd21NNHlWTmgtNTEzb3poQXhqeTJ4Vl9KcTZhSzZpaFhObDczUDY5NkNCSGhETXMtT0tZQnpUNktuRHBPaXJwUHFQOUZTNmhtREQxNkotUFU?oc=5",
           "source": "Google News • Fraud and Impersonation",
           "publishedAt": "2026-12-19T00:31:16.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Chennai Police Warn Businesses About â‚¹17.57 Crore â€˜Boss Scamâ€™: How Cyber Fraudsters Target Companies - LiveChennai",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WS2E2Q0F1bG8xZm9YV2VNMElpYzRFU2tKQjlIc29oU1VDR3BqNGlxSkg4cC1yYjBuN191ajk5REtoLVVmbkxuc3hZWmlMeUVYZFBkbmZXSy1rM0xlQTc5bnJXVUJQTGczUXAzY2p4bE4tQmJMY0tqQ1RUcw?oc=5",
-          "source": "Google News • Fraud and Impersonation",
-          "publishedAt": "2026-12-18T23:58:21.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
         }
@@ -537,12 +537,12 @@
     {
       "theme": "sexual-exploitation",
       "label": "Sexual Exploitation",
-      "totalArticles": 42,
+      "totalArticles": 44,
       "distinctSources": 4,
       "highRiskArticles": 0,
       "trend": "Stable",
-      "changePercent": -18,
-      "reason": "Last 3 days averaged 5.3/day vs 6.5/day before.",
+      "changePercent": -8,
+      "reason": "Last 3 days averaged 6.0/day vs 6.5/day before.",
       "daily": [
         {
           "date": "2026-12-15",
@@ -566,7 +566,7 @@
         },
         {
           "date": "2026-12-20",
-          "count": 9
+          "count": 11
         },
         {
           "date": "2026-12-21",
@@ -589,6 +589,22 @@
           "publishedAt": "2026-12-16T06:38:33.000Z",
           "riskScore": 60,
           "corroboratedBy": 1
+        },
+        {
+          "title": "From Telegram channels to dark web forums: How Ukraine's war is exposing children to online predators - r - The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNQ3pXUVBoTzJOcjd5bzRkSUI1MmRPVVJCYjRSZms4Z2dGZm9VRDV5eFlESEFQTjl5S0w0eUFZTW10YkxoNHdNblFSSW83YVhfbUY4bGNDdVhDa18zLXR3TDA0NU1xX2lMZFJaTTB4VThzdC1vZF9idzd4Ny1YZ28wM1BIX056aUk5WGZ6Mm5BNkI1Y0dvNHNQVEdLN0RNcmp5cWVMdHFLbi1VQTFkLWxaaUYzYnNXSTRrTS1KdE5TcXJPRC0tSl9mZHMtYkJ4U1lqakNzSVVIVzJVQjlWQ0k0WmpaRndPV3p6QVJFYjJ0bDN4bVEtR0VaV3JWeXktYVp6ZXc2azRfTGhFakZXcUHSAZMCQVVfeXFMTkdKcmUtekRfS1d5RkZMenFNMU1ldjZZTmEyTkNUVjZidm5neDBwelhoSFNkMW1CTTMtTTVXQkVKTTJhN0JpVkVOU21VNWVaN3VxMUI3V0dwUEo1MFpyYXZPOXlOQmZZTUJvQVprMmVuRjhWS3JNVzloNGNLZUd2Ti1uSDhjTzN1ZlMtdW1ZUnF5bm9jYUVGUllzVFlvcFBnVlZpWVM1SXh2MFJORGRWNWZNMEs0bzNJUWtOQmdjOVlYVWdLZmtaSVpTY2JuT0pOWTk1Y3ZDSW5tZW95UHMxc2FDdjItQU5JVFRSUkd0M2Rmc19HY2t5eVJDZ000Y3ZEaDBFUWFEZlUzcURJMkszMjhKUFU?oc=5",
+          "source": "Google News • Child Abuse and Nudity Safety",
+          "publishedAt": "2026-12-20T09:25:00.000Z",
+          "riskScore": 59,
+          "corroboratedBy": 2
+        },
+        {
+          "title": "From Telegram channels to dark web forums: How Ukraine's war is exposing children to online predators - r - The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOR0pyZS16RF9LV3lGRkx6cU0xTWV2NllOYTJOQ1RWNmJ2bmd4MHB6WGhIU2QxbUJNMy1NNVdCRUpNMmE3QmlWRU5TbVU1ZVo3dXExQjdXR3BQSjUwWnJhdk85eU5CZllNQm9BWmsyZW5GOFZLck1XOWg0Y0tlR3ZOLW5IOGNPM3VmUy11bVlScXlub2NhRUZSWXNUWW9wUGdWVmlZUzVJeHYwUk5EZFY1Zk0wSzRvM0lRa05CZ2M5WVhVZ0tma1pJWlNjYm5PSk5ZOTVjdkNJbm1lb3lQczFzYUN2Mi1BTklUVFJSR3QzZGZzX0dja3l5UkNnTTRjdkRoMEVRYURmVTNxREkySzMyOEpQVdIBkwJBVV95cUxOR0pyZS16RF9LV3lGRkx6cU0xTWV2NllOYTJOQ1RWNmJ2bmd4MHB6WGhIU2QxbUJNMy1NNVdCRUpNMmE3QmlWRU5TbVU1ZVo3dXExQjdXR3BQSjUwWnJhdk85eU5CZllNQm9BWmsyZW5GOFZLck1XOWg0Y0tlR3ZOLW5IOGNPM3VmUy11bVlScXlub2NhRUZSWXNUWW9wUGdWVmlZUzVJeHYwUk5EZFY1Zk0wSzRvM0lRa05CZ2M5WVhVZ0tma1pJWlNjYm5PSk5ZOTVjdkNJbm1lb3lQczFzYUN2Mi1BTklUVFJSR3QzZGZzX0dja3l5UkNnTTRjdkRoMEVRYURmVTNxREkySzMyOEpQVQ?oc=5",
+          "source": "Google News • Sexual Exploitation Online",
+          "publishedAt": "2026-12-20T09:25:00.000Z",
+          "riskScore": 59,
+          "corroboratedBy": 2
         },
         {
           "title": "Inside Utah's online predator pipeline: How children are targeted and what parents can do - KMYU",
@@ -615,26 +631,10 @@
           "corroboratedBy": 1
         },
         {
-          "title": "From Telegram channels to dark web forums: How Ukraine's war is exposing children to online predators - r - The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNQ3pXUVBoTzJOcjd5bzRkSUI1MmRPVVJCYjRSZms4Z2dGZm9VRDV5eFlESEFQTjl5S0w0eUFZTW10YkxoNHdNblFSSW83YVhfbUY4bGNDdVhDa18zLXR3TDA0NU1xX2lMZFJaTTB4VThzdC1vZF9idzd4Ny1YZ28wM1BIX056aUk5WGZ6Mm5BNkI1Y0dvNHNQVEdLN0RNcmp5cWVMdHFLbi1VQTFkLWxaaUYzYnNXSTRrTS1KdE5TcXJPRC0tSl9mZHMtYkJ4U1lqakNzSVVIVzJVQjlWQ0k0WmpaRndPV3p6QVJFYjJ0bDN4bVEtR0VaV3JWeXktYVp6ZXc2azRfTGhFakZXcUHSAZMCQVVfeXFMTkdKcmUtekRfS1d5RkZMenFNMU1ldjZZTmEyTkNUVjZidm5neDBwelhoSFNkMW1CTTMtTTVXQkVKTTJhN0JpVkVOU21VNWVaN3VxMUI3V0dwUEo1MFpyYXZPOXlOQmZZTUJvQVprMmVuRjhWS3JNVzloNGNLZUd2Ti1uSDhjTzN1ZlMtdW1ZUnF5bm9jYUVGUllzVFlvcFBnVlZpWVM1SXh2MFJORGRWNWZNMEs0bzNJUWtOQmdjOVlYVWdLZmtaSVpTY2JuT0pOWTk1Y3ZDSW5tZW95UHMxc2FDdjItQU5JVFRSUkd0M2Rmc19HY2t5eVJDZ000Y3ZEaDBFUWFEZlUzcURJMkszMjhKUFU?oc=5",
-          "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-12-20T09:25:00.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "ONLINE PROTECTION Five Eyes police chiefs call for stronger protection of children from online predators - UKNIP",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdkJBT0NzM1p5TTB3QjI5WWRlYlE0NGY1T3kxQ1hLRzUzclBQeGRUYWFKQ21VdUZwOHFPZ2RNejluWVFSSXBFVlFZcWhuT0JleGpzTDhnNVJqaE9XZkZVN0dpYThsYnNad2NubnlmVnZob2E3THFOYmJEOG9nNS1kNlc2VlZZUVRGeHI3VDRsUmhLLXMtdlE?oc=5",
-          "source": "Google News • Sexual Exploitation Online",
-          "publishedAt": "2026-12-20T09:24:00.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Made to dig own graves at gun-point: Horrifying details in UK grooming gang probe - India Today",
-          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPTGhwRjQ2VS1SdUNZdXZWN1JsMlZ0MlJ6YnZqamVkdFFyNGpIRGZWRElxOE1ad3plcElIdGc1bjJXTjJ5VGZVNzBVa3hRNWYweFIwVWFlZm44eE0wQlRhRW5RM1ZkcUZ4YjFORWJWSWpwTnR0UWdYcmJ4b2VlZkNLdGJjVWdyRDBpOGxKZThxclpPQnE4cjJtZWxncm83SnF1Unk3SnQyZktkbUF4cmhXd0x3NWgyWl9MRmw2MnZZTlR0TUlJcjdJa1dTbVBRNmEzWjNySUVqWWROSUFQM1U0U2R3QVFqaUtSV3RZTW1vVEliUS1xNEY5SVFJLVRtZmZXMG1RVGxZenlmZmZKand2R0tQSWlCUdIBmwJBVV95cUxNLWdaNkRhcEdOVFZDc3lDLWFESF9yWGU5SjgtcEFDQmJwTnhHcGFaMlhob2hvdjY2YVlsQWpOdHlfY1lBQXNaZ3RCMXJhSndacW1IS09NRXBTcWxnby1tS2xWaUJZSG9LZUwxdVhza0U4V2gxVjg4U1hYVldEdEdycUhvSE5xSzJERG1OUDF3dHdWWWp4RnhtOHhFb1VZZDlaaVlBQlJjMTRqRWI5Nkd5RjdpbWpWQ1hPLUUyS2N1TDBrZm52N05uT1dkMzJoWmo1NVZNd3JVN3ZDdDhQV05fQnNnX1RreHVKclZDX1lncXpnRTBkMmFoMFNxSG1kTnFZbW5EZERFYUh6YUdwMWxmRUVycmZQR25jMTNv?oc=5",
+          "title": "'Children made to dig own graves': Pak grooming gangs under scanner; 10 things we know - inkl",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM3RibzN0VG9WM1VWTVNyNGR0N09MdkdZNFFoRUUzdUs1azNrVWdCNjRrc1lLYkl0RTMyeWFVNFVCMVZoM2lEOEFXOWlmZzdmWHhUaHBGN0VUMFFUZTZWb1hwc1p2akZlN3FJT0ZpQjc3Z3VsNGtaNXZacnR3VHNLVGpzNFJOSFlIeXA1bUxFeldEemZaWDRpM0hBM0ljMVFOMmotaXE0R0dDQUt3?oc=5",
           "source": "Google News • Online Exploitation (India)",
-          "publishedAt": "2026-12-20T07:34:38.000Z",
+          "publishedAt": "2026-12-20T12:09:00.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
         }
@@ -1017,6 +1017,88 @@
       ]
     },
     {
+      "theme": "suicide-self-harm",
+      "label": "Suicide / Self-Harm",
+      "totalArticles": 5,
+      "distinctSources": 2,
+      "highRiskArticles": 0,
+      "trend": "Stable",
+      "changePercent": -11,
+      "reason": "Last 3 days averaged 0.7/day vs 0.8/day before.",
+      "daily": [
+        {
+          "date": "2026-12-15",
+          "count": 0
+        },
+        {
+          "date": "2026-12-16",
+          "count": 0
+        },
+        {
+          "date": "2026-12-17",
+          "count": 1
+        },
+        {
+          "date": "2026-12-18",
+          "count": 2
+        },
+        {
+          "date": "2026-12-19",
+          "count": 0
+        },
+        {
+          "date": "2026-12-20",
+          "count": 1
+        },
+        {
+          "date": "2026-12-21",
+          "count": 1
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "Schoolteachers to double as counsellors in tribal schools after five suspected suicides - Dailyhunt",
+          "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxQQkgzWHVBeGlFYy1iUVV3aDhpVEhXdlcwZkRrUjFET3V3Zi1NYnA3d3FqTS12V2VaYU9fN1NZTUNCWkNNeG4tZHozY1VtWGdBX0VfN1dIYzFzTW9XVXdyUjBEZUFUc0Y4a05fZmU3T2pvcVJOTjJtN3FiUjBQWDNiejFicWFxc2RHRkRydFpuQWM0WHVDRkJ6QlhKTlNDa2ZVMzNMQmxSN3J0OFJQWVJZUVlqSUM2OTZvQXdsVl9FbXhzRFNUbTM3UUNOYWREbExBLUZDeW5SQTI5OWJXZW90VzQ0aVp0X2VpVmdoOFJBdFB4a2sxeEtWVVAtb29nT0NrQ2Q1a1RubHFDLXF2elJkdktwb0NjY0lTMk5VMTNkWk5NN05lY0tVaVpzek0taDJ2MEJiS3hlbXRwdUtiQklpZTNVa3c0Y3psWTlwVjhPMUJOcXp5bUJhb1pQTnBUdm9mSUV6clRRTkY0YjBxTWhFa1BR?oc=5",
+          "source": "Google News • Suicide and Self-Harm (India)",
+          "publishedAt": "2026-12-20T23:39:39.000Z",
+          "riskScore": 48,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "India’s Mental Health Crisis Cannot Be Treated in the Clinic Alone - Countercurrents",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdm1iUEZ3a25mWDZJZDUzUnY0dnhIZjlXR1hfZnF5Mmx2RzlTVC1oQ2d1VWJhT3FFMUxYUE5lQlZYOWNrUUIzOXU2T2pLOVdoM2RTbVhKNzMzczJyYTh4WklNOGUwd0hIS05MQUJpNy04MjZqQW5MaEhFX0xSMUVjX3piaDhPMkpDZEM0YWtmWU5LMWNWb1VHVW5aTXg4TVJ6UjZpVw?oc=5",
+          "source": "Google News • Misinformation (India)",
+          "publishedAt": "2026-12-20T09:46:25.000Z",
+          "riskScore": 48,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWFVlODBReGlLbzVETkJQWnNTUUdrOW5Ddi14b1VTVEg1TUlrRnVCVDlDUmwtWmpWQnJrNGpLTFdhcHBNOExuZUJxdTZUSWxGbGJ2eFFsaU92U0dCYzAyZmNDcTA1RzgwZ01jMmZ0ajhDdzBGR0kyb21vdFhnUGF1UC0wVGJrVlhpSUpiVktFUUdBY0hKbmJ3MDJkMTJ0TDBPR3BqT2ZDR01fLWdBOWNfRlAwR2hoRk92MXFSNDQxUExyMmtiQ2V0Rlc3SEZmY2ROTUQ2RVI1VzRtRWlHamZlM0JNX0xtazdnRVFBTmozckdSYkpDcTdHek5qbDJVd9IB_gFBVV95cUxNWFVlODBReGlLbzVETkJQWnNTUUdrOW5Ddi14b1VTVEg1TUlrRnVCVDlDUmwtWmpWQnJrNGpLTFdhcHBNOExuZUJxdTZUSWxGbGJ2eFFsaU92U0dCYzAyZmNDcTA1RzgwZ01jMmZ0ajhDdzBGR0kyb21vdFhnUGF1UC0wVGJrVlhpSUpiVktFUUdBY0hKbmJ3MDJkMTJ0TDBPR3BqT2ZDR01fLWdBOWNfRlAwR2hoRk92MXFSNDQxUExyMmtiQ2V0Rlc3SEZmY2ROTUQ2RVI1VzRtRWlHamZlM0JNX0xtazdnRVFBTmozckdSYkpDcTdHek5qbDJVdw?oc=5",
+          "source": "Google News • Suicide and Self-Harm (India)",
+          "publishedAt": "2026-12-18T03:16:00.000Z",
+          "riskScore": 48,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "'Insurmountable' debt, then suicide: Family sues Elon Musk, SpaceX over Grok’s 'advice' to father of two - The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSVpWNTVISzZOYzBXS0h4OFJEQlVfRFRwMG9jSGRrVC1jZG5jWlpLcVN6SWtwbmZncy1CaWNRTWpJclAtWlJTcHdVSWxXa0tzUjhmMzR5dHAtdzl2eEZFXzVlMlozVzNVX1pzaTFhRDNxM3h6Q283cjBWM0MwcnFnT2ZlNHBqMjJHSGFTdUVNWjlGbk5ReHFKb0RIUUdNaTB1NU12cUp1bEFXUF9oQmZXU3dod1ViR05HTkJKV2JMVEdGMmFaa2h6Y0FVTWZUQmRid2ItR1ZoN3NKdlBtRlpmQmVvSzB0Nk5Kek5INWRLZnk5WkNBM1g1bW1OZ9IBgAJBVV95cUxPRFdJQnp6NkpOYWlMWWg2N3pXenFLcUJ3aFZIdGk1NWVXWnFpMHFFMFN5MmR3ME9uRXQyT3JCWU03cDNIanpBYkxzbUVBU0dfbjkwMXM0dkxmaG5BYk45Y0pqQ3drdzNDbmtBNVNlSXQzOTc1RnVGUnpBNFBsc0hKSlByQk50Z01HUEZ1T1RJQnFnSkpJYktGUFllRVhHQ3pCQmtqcEFpRTZxYmNJT2d0Q2U4TjVPeTV3amo0ekJJVTludEl5UlJONC00ZjFmcjBvUFNNSU9kLXRCeWNpZ3BibmNDaWNfOWFGTC1HVXpNS3htVnRTQXlOMXR4cTZvb1dC?oc=5",
+          "source": "Google News • Suicide and Self-Harm (India)",
+          "publishedAt": "2026-12-18T01:42:00.000Z",
+          "riskScore": 48,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "After two student suicide cases, IIT Roorkee plans mandatory wellness course for freshers - Education Times",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTDFHWm9EYVIyYjdvWmpLVU1hbmZORXprQWt3TUI5bVFldW9tSVo0WHhZc2hqM1pRVkl1SXZCZ2VnajVfaVZQZ3pNYmtOcnJPSi1SRzYwNDZ5S3lnVEtybHVlRlZFRU8xZDQzeGtENGVJNEtlZG9KRHVfQU9BVFlGNkdjd2NNZF9fUWxQaHltSHZTV3pFT2ZvQjVOWHRoQzhRLTVZQVpUV2lpVFZyNi1GWlhMMEV6YnZscjJpb1lJYXllVnRHdHJpekhTbGxPTE9oOG03bjdVWk92UFQyRk83MWpqdXLSAeoBQVVfeXFMUEpnN1F3U0lxWkJjeXhQWjZIQWpob3RGd0lkOExSS2hMaHpkR3dqczR3Q25jRUpXMkZWU1hKXy15a1dkTU9rXzdUN2tsVWZDSmpLb0N4YXRhRlV4VlNXbWtpOWRtdjVOekdiaUQyaFM4WHE0UmJ4RkQyeXRjQmNxVms2Z1dUWGtvXzZFbzkycFNlRWhWSjk0TXB2RDlRa18wV3Q5OG1mOUlQV0xRWEc5NU9USzRsN3NHUTZVQllmWG96N0Nwc0trdzVCczQ1YzI4dWVCcHJjbkJaRkdRemhnV19NTVVsM3dkcktR?oc=5",
+          "source": "Google News • Suicide and Self-Harm (India)",
+          "publishedAt": "2026-12-17T07:07:00.000Z",
+          "riskScore": 48,
+          "corroboratedBy": 1
+        }
+      ]
+    },
+    {
       "theme": "violence",
       "label": "Violence",
       "totalArticles": 5,
@@ -1094,80 +1176,6 @@
           "source": "Google News • Sexual Exploitation Online",
           "publishedAt": "2026-12-15T19:03:54.000Z",
           "riskScore": 44,
-          "corroboratedBy": 1
-        }
-      ]
-    },
-    {
-      "theme": "suicide-self-harm",
-      "label": "Suicide / Self-Harm",
-      "totalArticles": 4,
-      "distinctSources": 2,
-      "highRiskArticles": 0,
-      "trend": "Low volume",
-      "changePercent": null,
-      "reason": "4 articles in 7 collected days.",
-      "daily": [
-        {
-          "date": "2026-12-15",
-          "count": 0
-        },
-        {
-          "date": "2026-12-16",
-          "count": 0
-        },
-        {
-          "date": "2026-12-17",
-          "count": 1
-        },
-        {
-          "date": "2026-12-18",
-          "count": 2
-        },
-        {
-          "date": "2026-12-19",
-          "count": 0
-        },
-        {
-          "date": "2026-12-20",
-          "count": 1
-        },
-        {
-          "date": "2026-12-21",
-          "count": 0
-        }
-      ],
-      "topArticles": [
-        {
-          "title": "India’s Mental Health Crisis Cannot Be Treated in the Clinic Alone - Countercurrents",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdm1iUEZ3a25mWDZJZDUzUnY0dnhIZjlXR1hfZnF5Mmx2RzlTVC1oQ2d1VWJhT3FFMUxYUE5lQlZYOWNrUUIzOXU2T2pLOVdoM2RTbVhKNzMzczJyYTh4WklNOGUwd0hIS05MQUJpNy04MjZqQW5MaEhFX0xSMUVjX3piaDhPMkpDZEM0YWtmWU5LMWNWb1VHVW5aTXg4TVJ6UjZpVw?oc=5",
-          "source": "Google News • Misinformation (India)",
-          "publishedAt": "2026-12-20T09:46:25.000Z",
-          "riskScore": 48,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide - The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWFVlODBReGlLbzVETkJQWnNTUUdrOW5Ddi14b1VTVEg1TUlrRnVCVDlDUmwtWmpWQnJrNGpLTFdhcHBNOExuZUJxdTZUSWxGbGJ2eFFsaU92U0dCYzAyZmNDcTA1RzgwZ01jMmZ0ajhDdzBGR0kyb21vdFhnUGF1UC0wVGJrVlhpSUpiVktFUUdBY0hKbmJ3MDJkMTJ0TDBPR3BqT2ZDR01fLWdBOWNfRlAwR2hoRk92MXFSNDQxUExyMmtiQ2V0Rlc3SEZmY2ROTUQ2RVI1VzRtRWlHamZlM0JNX0xtazdnRVFBTmozckdSYkpDcTdHek5qbDJVd9IB_gFBVV95cUxNWFVlODBReGlLbzVETkJQWnNTUUdrOW5Ddi14b1VTVEg1TUlrRnVCVDlDUmwtWmpWQnJrNGpLTFdhcHBNOExuZUJxdTZUSWxGbGJ2eFFsaU92U0dCYzAyZmNDcTA1RzgwZ01jMmZ0ajhDdzBGR0kyb21vdFhnUGF1UC0wVGJrVlhpSUpiVktFUUdBY0hKbmJ3MDJkMTJ0TDBPR3BqT2ZDR01fLWdBOWNfRlAwR2hoRk92MXFSNDQxUExyMmtiQ2V0Rlc3SEZmY2ROTUQ2RVI1VzRtRWlHamZlM0JNX0xtazdnRVFBTmozckdSYkpDcTdHek5qbDJVdw?oc=5",
-          "source": "Google News • Suicide and Self-Harm (India)",
-          "publishedAt": "2026-12-18T03:16:00.000Z",
-          "riskScore": 48,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "'Insurmountable' debt, then suicide: Family sues Elon Musk, SpaceX over Grok’s 'advice' to father of two - The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSVpWNTVISzZOYzBXS0h4OFJEQlVfRFRwMG9jSGRrVC1jZG5jWlpLcVN6SWtwbmZncy1CaWNRTWpJclAtWlJTcHdVSWxXa0tzUjhmMzR5dHAtdzl2eEZFXzVlMlozVzNVX1pzaTFhRDNxM3h6Q283cjBWM0MwcnFnT2ZlNHBqMjJHSGFTdUVNWjlGbk5ReHFKb0RIUUdNaTB1NU12cUp1bEFXUF9oQmZXU3dod1ViR05HTkJKV2JMVEdGMmFaa2h6Y0FVTWZUQmRid2ItR1ZoN3NKdlBtRlpmQmVvSzB0Nk5Kek5INWRLZnk5WkNBM1g1bW1OZ9IBgAJBVV95cUxPRFdJQnp6NkpOYWlMWWg2N3pXenFLcUJ3aFZIdGk1NWVXWnFpMHFFMFN5MmR3ME9uRXQyT3JCWU03cDNIanpBYkxzbUVBU0dfbjkwMXM0dkxmaG5BYk45Y0pqQ3drdzNDbmtBNVNlSXQzOTc1RnVGUnpBNFBsc0hKSlByQk50Z01HUEZ1T1RJQnFnSkpJYktGUFllRVhHQ3pCQmtqcEFpRTZxYmNJT2d0Q2U4TjVPeTV3amo0ekJJVTludEl5UlJONC00ZjFmcjBvUFNNSU9kLXRCeWNpZ3BibmNDaWNfOWFGTC1HVXpNS3htVnRTQXlOMXR4cTZvb1dC?oc=5",
-          "source": "Google News • Suicide and Self-Harm (India)",
-          "publishedAt": "2026-12-18T01:42:00.000Z",
-          "riskScore": 48,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "After two student suicide cases, IIT Roorkee plans mandatory wellness course for freshers - Education Times",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTDFHWm9EYVIyYjdvWmpLVU1hbmZORXprQWt3TUI5bVFldW9tSVo0WHhZc2hqM1pRVkl1SXZCZ2VnajVfaVZQZ3pNYmtOcnJPSi1SRzYwNDZ5S3lnVEtybHVlRlZFRU8xZDQzeGtENGVJNEtlZG9KRHVfQU9BVFlGNkdjd2NNZF9fUWxQaHltSHZTV3pFT2ZvQjVOWHRoQzhRLTVZQVpUV2lpVFZyNi1GWlhMMEV6YnZscjJpb1lJYXllVnRHdHJpekhTbGxPTE9oOG03bjdVWk92UFQyRk83MWpqdXLSAeoBQVVfeXFMUEpnN1F3U0lxWkJjeXhQWjZIQWpob3RGd0lkOExSS2hMaHpkR3dqczR3Q25jRUpXMkZWU1hKXy15a1dkTU9rXzdUN2tsVWZDSmpLb0N4YXRhRlV4VlNXbWtpOWRtdjVOekdiaUQyaFM4WHE0UmJ4RkQyeXRjQmNxVms2Z1dUWGtvXzZFbzkycFNlRWhWSjk0TXB2RDlRa18wV3Q5OG1mOUlQV0xRWEc5NU9USzRsN3NHUTZVQllmWG96N0Nwc0trdzVCczQ1YzI4dWVCcHJjbkJaRkdRemhnV19NTVVsM3dkcktR?oc=5",
-          "source": "Google News • Suicide and Self-Harm (India)",
-          "publishedAt": "2026-12-17T07:07:00.000Z",
-          "riskScore": 48,
           "corroboratedBy": 1
         }
       ]

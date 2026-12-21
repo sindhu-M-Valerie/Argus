@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:26:51.392Z",
+  "generatedAt": "2026-12-21T01:05:11.229Z",
   "snapshot": true,
   "date": "2026-12-20",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 10
+    "total": 11
   },
   "message": null,
   "sourceStatus": [
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,7 +114,7 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Harassment and Bullying",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 64
+      "itemCount": 61
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "PIB Fact Check",
@@ -325,6 +325,21 @@
       "theme": "dangerous-misinformation",
       "type": "News",
       "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Dimagi-naxals-still-a-threat-pm-modi-warns-against-rumours-misinformation-on-s - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeDNpQ0VVQXJBMFQzLW1ld2dKU2UtdE9SdVd2TFZQdmthUHFMSzJpYTZaVDg4X1FBVGhaUjVZWDE3SWpNbW9WMzBST2d6S050YXRfYmY5eUtla0lVOFFqdG50LXhXY2JZRFVGdDZaSXdnWlBrWkZGMURmeTZQU3lxTkFUZmhMdFBRWmNSOHRQZGhIMER6cmNaSzlvQTV4Y3ItYlVraF9MNnc?oc=5",
+      "snippet": "Dimagi-naxals-still-a-threat-pm-modi-warns-against-rumours-misinformation-on-s NDTV",
+      "publishedAt": "2026-12-19T21:58:53.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
       "feedTheme": "dangerous-misinformation",
       "riskScore": 48,
       "confidence": "Low",
