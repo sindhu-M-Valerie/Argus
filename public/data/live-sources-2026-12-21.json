@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T17:48:59.188Z",
+  "generatedAt": "2026-12-22T00:22:54.185Z",
   "snapshot": true,
   "date": "2026-12-21",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 54
+    "total": 61
   },
   "message": null,
   "sourceStatus": [
@@ -65,14 +65,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 69
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -93,7 +93,7 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 77
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -128,14 +128,14 @@
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 79
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 69
+      "itemCount": 75
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "PIB Fact Check",
@@ -191,6 +191,21 @@
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "dangerous-misinformation",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Man avoids immediate prison time in Monticello child sexual abuse material case - hometownsource.com",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOMTZVOXVRR2loNm5VVkFHT25kOHRSMUd6RG5YTXZ5SmNIak9NdnpBaVY3X0laVTVYM1hnMnZDUFdvaDFjTFczUFpLaG1nbHBtOXdBWUI2alkxM0U1LVNqTFRtNjl3NTEtQTg5ZTVNZTRiRXItclc5OE1FQXRvbkFBbkd0R1dIWGxHaWlfYTJXV1hVc0VIS3hyN19ibnhvWkpOX2pXeEs1V0pTWUhwVFlwY05QRnZnOEw4ZjNQeERwVk5vbnB3ejJnVW5MOVowdWVWbjdmX21KdmNSYmpoRVlFMmxleG9jWl9Dc09VeXBoYTNxUW95Wk1lYmpfY0hGbHdsT19zN0NNUQ?oc=5",
+      "snippet": "Man avoids immediate prison time in Monticello child sexual abuse material case hometownsource.com",
+      "publishedAt": "2026-12-21T10:45:00.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
       "riskScore": 60,
       "confidence": "Medium",
       "severity": "Medium",
@@ -388,6 +403,21 @@
       "feedTheme": "dangerous-misinformation",
       "riskScore": 52,
       "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Ivanti Suspends Cloud IT Service Management After Security Incident - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHZDNkYzREOERyamxwb2FfYzNaMDlRamFxbmtBdmFpYUtGdVZmYVJSdlpYYV9ZM3RqdFZZYndJdTlyeUhkMDJFemZPVjk5a3ZCNkJ0aHFINW16YndRM0dZdUhsX2FCdURXT1JCeTBKVm3SAXZBVV95cUxQWDBhMnQxV0ZHRjlNOS1Hdm1DbGVRZmd5a2ktN1V0Z21Yc21nTWdUNzZ2cmJHUkF2bGYzd09Vc2xrb00wMWFWU1Z0dVg2Zmo0ZGxpbGVUTW9PUEVDZndGakMxOVVUb0RhdFdKcTJmZ1BkLXR4UXdR?oc=5",
+      "snippet": "Ivanti Suspends Cloud IT Service Management After Security Incident CyberSecurityNews",
+      "publishedAt": "2026-12-21T17:32:04.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
       "severity": "Medium",
       "corroboratedBy": 1
     },
@@ -602,6 +632,36 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Nigerian Student Linked to AI-Driven Crypto Scam Deceiving Investors Globally - Head Topics",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONGd4Sjc2cWU0aXlqanJJeVltOFBBbVA5b2c0UUpJQ1dJaDVRRk1vdC1Ga19HczlPb3B1d3ZkVV9yN1BCOUNFWFlfSDRLTmlHR1FqN2RzMldDSUVHUWNWM0FJbDBxa1JjT2c0Tk5yMkJsbWJqWUswYnFEMFA2V1pSZXI0YWZscHBKSE9ZaUNTdnBQMXlhMzdSY1NlbmYwbDg?oc=5",
+      "snippet": "Nigerian Student Linked to AI-Driven Crypto Scam Deceiving Investors Globally Head Topics",
+      "publishedAt": "2026-12-21T10:54:00.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "WhiteBIT lays out seven habits to avoid crypto scams this December - Cryptopolitan",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcVZ0WGFuZG1uTlBvNEFjaGhEanV0ZTgzdnBoRmg0eTRwc1lDMGFxei1CaDFsaloxZUs2TTZYbGtFS0N6dG9GdnVkMHlrektXa1RfMWpMM1hpN2dabmRNSHZzQzJyQ0JQdmpIakZRa2FiZUJQa3dlOXhFVGJqbVl5LURIbXIzVnNUdW5qaVAzcFRqSHJsMXQ2cjBITmtJQQ?oc=5",
+      "snippet": "WhiteBIT lays out seven habits to avoid crypto scams this December Cryptopolitan",
+      "publishedAt": "2026-12-21T10:50:50.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "VIDEO: Canadian broadcaster links Nigerian student to AI-powered crypto scam - Punch Newspapers",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOXzMzNS1OSTFheE9SN29adkhua2d0dnZYc1NZMlBTczlqWGZMZ2s2WlNUS2g2M3E0RnVmSUtWQ1hoRVpvd003TGd3VThtaXFyU1RMM1F1d2VKblh2QklwZV9ocEZNWDVFdElHbG9VSi1MeGloSlRORkg4NExCNl9ZOXkydW5hbFVjUFZxM1Q5bXFSSjk5eGx3eFFvcHc?oc=5",
       "snippet": "VIDEO: Canadian broadcaster links Nigerian student to AI-powered crypto scam Punch Newspapers",
@@ -650,7 +710,7 @@
       "title": "Bank of Maharashtra Cyber Fraud Exposes Serious Gaps in OTP and Transaction Approval Systems - Thekanal",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYWxlem5ucEZaSUlVNmZQLTJXaldzcG9GdlgyM1FaclJSaUEwRGNuQ0RUcWxyczN0NHdGd0tBc1VaYVYwYUY5RWVTVFhhZlZCZDVYby1IbW9GTmhfcUVhdFVHUVlQOVZMNFNmcTdtbE5xcHp4SWhqV0F3WUhiVWxxZUQzZllENFNackw2OUlXc1dzMGl5ZG5NLW43T1YybUZfSi1HRlZ1YmZlb0wtWTVxckVqMFhOd2ZHekxudXZQcGZubEpYZXVOUkxzaDY?oc=5",
       "snippet": "Bank of Maharashtra Cyber Fraud Exposes Serious Gaps in OTP and Transaction Approval Systems Thekanal",
-      "publishedAt": "2026-12-21T07:44:02.000Z",
+      "publishedAt": "2026-12-21T07:44:03.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "fraud-impersonation",
       "type": "News",
@@ -722,6 +782,21 @@
       "corroboratedBy": 1
     },
     {
+      "title": "CommBank offers free Truyu identity alerts for 12 months after cyberattacks - Beinsure",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV2N0OTlFSUtZNXEtMVZwV1R0LTVEa3g2bGZKVDlkYnFWa0h2cmdkVUIyZ0tMSkNTWHVobFEzWDVfRzB2S2xIQWJvV2ExZUN4Vno5bTg1M1daQ3NkODVjZS00ZkR1eVhQSlp0VnJIZlJ2a0JFX0lYMGxRQjQ1RGdNdEV3VUk4SW5GR0JsSzJRWDFxdmFrRi1HMVNRajA?oc=5",
+      "snippet": "CommBank offers free Truyu identity alerts for 12 months after cyberattacks Beinsure",
+      "publishedAt": "2026-12-21T18:15:33.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Coinbase Data Breach Exposes Customer Identity Data via Au10tix - The Tech Buzz",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdFdnY09GcW1HMy04cVA4UHMtVThtWjdrVnF0V1dwcDlRZVN5YmFfY0tXaUNOaE9ZcF92aWgyOGtuT3RQLV9Mb0Y3MktJRW5STWtna0huLUNjTUdqRmMxM0tiS1dPdi1FWE5xNHBES2o0Tk84QkxPaG1VT2FjQ0M2Qk9maEhBaVhoREhsY1NVWENWOGo3bzVSQnlUVTA?oc=5",
       "snippet": "Coinbase Data Breach Exposes Customer Identity Data via Au10tix The Tech Buzz",
@@ -752,6 +827,21 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Eurostar cyber attack exposes passenger data ahead of Christmas travel - Beinsure",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVWVKQXg4bTIzckFyUi1CZGlRTWgxZlE2R3NNVGZEaENhc09HOTIxdkM0d1JEN2VVTFhDOHQtSlE3MEhCalBhaHBQX1JiQVBURUZhaXdtVnZER1Vta0g1VjN0MmExUGdtY3Y5RHdrUndqOTVKQmxoWTAtODdXZU1RSDRSaVViTkw5SHJCbERCd3pkTzFnbGVfSFlHdGlaQQ?oc=5",
+      "snippet": "Eurostar cyber attack exposes passenger data ahead of Christmas travel Beinsure",
+      "publishedAt": "2026-12-21T16:15:33.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Poland’s financial regulator KNF warns AI cyberattacks threaten payment fintechs - Beinsure",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaXNreGxIa1ctS0pWYzByU3EyaHcyVnJLZUtwQS1JTmMwa3pFaERmdHpId0RMaF96dV9YSDJKSGNTRXhUYzBhLThKeU1wblVsNmh6RXlwd3JtLVRPV3gyRzVGaG8xUHB2aW10cDBTUEpqb1hiRnJaZXpMbUdJLUg5TjZlaXY?oc=5",
       "snippet": "Poland’s financial regulator KNF warns AI cyberattacks threaten payment fintechs Beinsure",
@@ -767,10 +857,10 @@
       "corroboratedBy": 1
     },
     {
-      "title": "Eurostar cyber attack exposes passenger data ahead of Christmas travel - Beinsure",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVWVKQXg4bTIzckFyUi1CZGlRTWgxZlE2R3NNVGZEaENhc09HOTIxdkM0d1JEN2VVTFhDOHQtSlE3MEhCalBhaHBQX1JiQVBURUZhaXdtVnZER1Vta0g1VjN0MmExUGdtY3Y5RHdrUndqOTVKQmxoWTAtODdXZU1RSDRSaVViTkw5SHJCbERCd3pkTzFnbGVfSFlHdGlaQQ?oc=5",
-      "snippet": "Eurostar cyber attack exposes passenger data ahead of Christmas travel Beinsure",
-      "publishedAt": "2026-12-21T15:15:49.000Z",
+      "title": "Caixa Geral de Depósitos suspends app after cyberattack - The Paypers",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTktQR01BMW9hckY1QjZsZDJza3RHUHpKRGs3ME4zSEJocC1iWDRQUFlnNWlwVDg1c3dPbnhsRzV4ckp5NzdhQzdySWtlNmF2RjNwcGpicnF0N3Uzb1JRcDNNMGpLZ3c1Y0RhSEdsLUxsWDVuSkRmRVJGUTBEeTlqbTBOcDNWTzlOTFVsZWdPMmtxYUgwNGhBWTZTbGNhRVppR09Seg?oc=5",
+      "snippet": "Caixa Geral de Depósitos suspends app after cyberattack The Paypers",
+      "publishedAt": "2026-12-21T15:21:58.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
@@ -782,10 +872,25 @@
       "corroboratedBy": 1
     },
     {
-      "title": "Caixa Geral de Depósitos suspends app after cyberattack - The Paypers",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTktQR01BMW9hckY1QjZsZDJza3RHUHpKRGs3ME4zSEJocC1iWDRQUFlnNWlwVDg1c3dPbnhsRzV4ckp5NzdhQzdySWtlNmF2RjNwcGpicnF0N3Uzb1JRcDNNMGpLZ3c1Y0RhSEdsLUxsWDVuSkRmRVJGUTBEeTlqbTBOcDNWTzlOTFVsZWdPMmtxYUgwNGhBWTZTbGNhRVppR09Seg?oc=5",
-      "snippet": "Caixa Geral de Depósitos suspends app after cyberattack The Paypers",
-      "publishedAt": "2026-12-21T15:12:16.000Z",
+      "title": "UCHealth Notifies Individuals of Data Security Incident - UCHealth",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUFExclJ4cFJoemRHd092dkFtamVaZjhUb3phcF9jcmtPZC02WW5jUGtnYnBHQmlac1NpSEIzdXJENHdBMGpXRUUteTVrOFJBcFRKZUlfMTFGTDV5ek1pUm93U2hvckRYOXBkRzkwUFlVR2JndmxJSG5QYlRHemwwTVRMSHU2NFgycXRaR0NNS2d2OXM4M05ZdTJCSQ?oc=5",
+      "snippet": "UCHealth Notifies Individuals of Data Security Incident UCHealth",
+      "publishedAt": "2026-12-21T15:06:13.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Eurostar data breach December 17, what data was exposed - Meteora Web",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYmM3YzN6WHVKMktVMmw3VFh2Y2tBdDZpOXlQUWE5V1RmRGc1a3JNeHI5UVhzV3V3ZXhOLXd3LUtseEgycDlhSDBza05vT0VDbWNTZFZyYlhCcUxOU3piX0I5ZzhKaDR0emVXcEt6Mm1iX1ZKNTRHZWdxQ1RNM1pkLXduaDNkd2tCcEE4MjFsb0hnSjg?oc=5",
+      "snippet": "Eurostar data breach December 17, what data was exposed Meteora Web",
+      "publishedAt": "2026-12-21T12:45:23.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
