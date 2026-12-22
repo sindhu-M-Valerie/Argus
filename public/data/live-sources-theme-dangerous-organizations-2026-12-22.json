@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T07:28:03.856Z",
+  "generatedAt": "2026-12-22T15:45:49.198Z",
   "snapshot": true,
   "date": "2026-12-22",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 2
   },
-  "message": "No verified news was found for 2026-12-22 on dangerous-organizations.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,14 +30,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 66
+      "itemCount": 67
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 80
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -79,7 +79,7 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -93,7 +93,7 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 80
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -120,8 +120,8 @@
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 63
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 48
+      "itemCount": 74
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -180,5 +180,36 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Wanted Lawrence Bishnoi Gang Suspect Arrested in Guwahati, Handed Over to Delhi Police - Times Now",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdU1SbjhXNGZPV1YyNzltcFpibktLcWlGdEp4WnctUm1uY1o4eHZ3Y1I1OFNTMVR6ajczU09mTjNwN2l0bHdYOGJUblZVWjZWY0NmeGs3dDJZWkFLMERsampFYVhHeWN2dXJMdTNSZG5ORWFCdHhTUnE2bWhjZ2ZROU0yS3BRY0EyLXVIU3lvRVdmU1EtWkVxYlRhZlBMY1FWcG9WVzdLWUFWRU5tVEloSkpBeWxqWjlaLVZQa19YYVVUdENXNzVhbkZwWEwxMkM1bHJvdtIB2gFBVV95cUxPd0tFNEUyQ3p1MTN5c2U0aDBtT21vU1NvdUY2Z2lGMTZNU1NZcjBoSDRwdXdPWmdTQTl4UFJDeE9nYUtKbHhfbjhfWC1aVFNscXhEOVAyMi1DRGVjLS05QWYtd0RDQ2ZCNElERjJRbUxEOFY3dy12N2hQY0hJZk0wRnJiX3NzSXU3M2lRYlFUbGx6ZE90UGlnNjd2R2ZSdi1lTF9tM1VRSXdSa3pDOUpvUVltRUZ3S3hhUGMyOS1nVVF5MExzNkprT29EODZURHcySzUtYjRRYTBkdw?oc=5",
+      "snippet": "Wanted Lawrence Bishnoi Gang Suspect Arrested in Guwahati, Handed Over to Delhi Police Times Now",
+      "publishedAt": "2026-12-22T14:47:41.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-organizations",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Inside South Africa’s emerging grey market for weight-loss injections - Global Initiative against Transnational Organized Crime (GI-TOC)",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPenl1dlBqRWVOUmRvS0V4MTEwaTVfTVhHOWxUSmwxY2R1aElFV25hQ05KR3pmQWRtV21iMC1mcGx2MW96bHJ3VG52TGtRaS05a3pnYjBvMUF2MkJqaUlGNVNOcWZ5dTlWdm45emh1NjVQT3UzVl9vQzByTEZwM1NQNUF5ZmdEd192a3g5RXd3TQ?oc=5",
+      "snippet": "Inside South Africa’s emerging grey market for weight-loss injections Global Initiative against Transnational Organized Crime (GI-TOC)",
+      "publishedAt": "2026-12-22T04:22:56.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "dangerous-organizations",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
