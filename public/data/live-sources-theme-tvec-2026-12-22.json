@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:22:54.185Z",
+  "generatedAt": "2026-12-22T07:28:03.856Z",
   "snapshot": true,
   "date": "2026-12-22",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 2
+    "total": 3
   },
   "message": null,
   "sourceStatus": [
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 66
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 69
+      "itemCount": 68
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -79,7 +79,7 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -93,7 +93,7 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -120,8 +120,8 @@
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "online",
-      "itemCount": 63
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 48
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -208,6 +208,21 @@
       "feedTheme": "dangerous-organizations",
       "riskScore": 56,
       "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "984 and the Spread of Nihilistic Violent Extremism in Latin America - International Relations Review",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMlowWGFuUExTanBrcEN4MVZsdmQ0bjhzM1VjZ3huZUFiaXNNOVgySVEtUDhXSDZ0VWxodkxYY0xzbUFwQnp6V3NZRjh3WXhWZ2hBLV9JbmRteF9xVVRkNklBVVdERmJQRHByYjZDMzRNUHVKSjF5ZW5wUXVwbDVQUkJVUlI5MkktN09yUmZ0d3d4NkhsVXRQSEU3NW1Tb3dnbllkcy1tdk5veml5LUtKYzRB?oc=5",
+      "snippet": "984 and the Spread of Nihilistic Violent Extremism in Latin America International Relations Review",
+      "publishedAt": "2026-12-22T06:16:31.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 48,
+      "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
     }

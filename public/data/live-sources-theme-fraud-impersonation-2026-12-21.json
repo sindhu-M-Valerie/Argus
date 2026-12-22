@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:22:54.185Z",
+  "generatedAt": "2026-12-22T07:28:03.856Z",
   "snapshot": true,
   "date": "2026-12-21",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 17
+    "total": 19
   },
   "message": null,
   "sourceStatus": [
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 66
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 69
+      "itemCount": 68
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -79,7 +79,7 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -93,7 +93,7 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -120,8 +120,8 @@
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "online",
-      "itemCount": 63
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 48
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -392,6 +392,21 @@
       "corroboratedBy": 1
     },
     {
+      "title": "HKCERT warns of scams ahead of Christmas shopping rush - 香港電台新聞網",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYeUlKQjdTWTVPWUhwZFNzYS01MTZpQUFkcm5Ua0t3OUctX2duaGZxX2Q2SnlEbGh3WGlGZFhXNmxoaFEwQmV2eWpSX0pTV2ptQkNBOEpNYU4yQ0JpRDFoX2pOdVVIVEtaX3hTalQ4Yw?oc=5",
+      "snippet": "HKCERT warns of scams ahead of Christmas shopping rush 香港電台新聞網",
+      "publishedAt": "2026-12-21T06:56:00.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "‘Offered a job, not a war’: Southeast Asians duped into Russia’s fight - Interaksyon",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX0g2eWNaNWpjY3lHdWs3TGhkcWpnUTJEd1oxSlpuY1dzdkRodlZ0TS04bWZVMk5QQjh3OEM0aFdQM1VCYThnZUloTVQtNGI1SVhFaXRURU5NLTF3b3JXdk5XMWN6WXhWMDJYODhYSnl6Z1dqN2dhdl9PNkVTODVpQjlFb0ZLR1dDeWEyaXlTV3phMHEzOGdZelRDaUphYW13UFA3TnpIRkF6QmxBX3Y4V2pwYUNhQ2NrT214VWMzNUI1MFp3czZDekpDWjFjd9IB0wFBVV95cUxQYUd3dTQxbzJQc1A2ZkViQ3gyNXlnVEw3S19zMVMwaUN6M3RaeFBSS2M2SEJ3REpPdk92d3dONVFRYmdybXd1SHItZWtiN2lld0tOS09uV29zWkVyNjVkYXFkdndrb01wcmNndFpzY0E2dVVnbHBBZkphbXV6bTVSb0dXcV9kbGlGWWdGRm80Zm9aRVlFRUJpNWp3UXRTdVZFTUEzUjBwRGdoZEdYMzBzaXkwMjB4Vm8wdEFfaGdDRXpEaUNyRmRGaUdaT2QxNmtMb3Jz?oc=5",
       "snippet": "‘Offered a job, not a war’: Southeast Asians duped into Russia’s fight Interaksyon",
@@ -401,6 +416,21 @@
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "human-trafficking",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Bank of Maharashtra Faces Rs 92.54 Crore Cyber Fraud, Institutional Accounts Targeted - Bold News",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdU4wMTF2a2ZjZlpUTnVBeGczckxnMUxzVmE0elQ1X21RdEJobkpMXzBCT2liTEIxcWRkQlRvcXhRak9wWERFQ3dFd2t0RTNEMFVKZzBsWDc2V0JqNzlLTV9pMHh2cmVNdnVKLWVVLUxOcWpBMXU3YUNuMHdKV1JuMmg4RHBlbXdZbjktQVgwT3o5OEt2dy1wWW5ZZk5LQk5mbzNzNGhVbDlmUmJjTXhtYkRR?oc=5",
+      "snippet": "Bank of Maharashtra Faces Rs 92.54 Crore Cyber Fraud, Institutional Accounts Targeted Bold News",
+      "publishedAt": "2026-12-21T05:15:39.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
       "riskScore": 44,
       "confidence": "Low",
       "severity": "Medium",

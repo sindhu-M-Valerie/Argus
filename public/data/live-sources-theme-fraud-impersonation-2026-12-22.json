@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:22:54.185Z",
+  "generatedAt": "2026-12-22T07:28:03.856Z",
   "snapshot": true,
   "date": "2026-12-22",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 3
+    "total": 4
   },
   "message": null,
   "sourceStatus": [
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 66
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 69
+      "itemCount": 68
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -79,7 +79,7 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -93,7 +93,7 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -120,8 +120,8 @@
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "online",
-      "itemCount": 63
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 48
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -208,6 +208,21 @@
       "feedTheme": "fraud-impersonation",
       "riskScore": 52,
       "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Anti-Scam Rules Delayed to July 2027: How to Protect Your Money Until the Banks Catch Up - The Original PC Doctor",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRElUcl9KYTh2bGZ4TU9XT1FOTVZVZk1hRDR3dlRDNlpGenJMTGFyMnNGNFJGUjdCOXFlRzFkUkhPU3Y5ZGhWdUVEa1FrTUE0djNBRlJJbXp6WU1SOW9iRlc3VWVtc0c2R0JSeGNSQXdkOHdIWG1RbWFiVDRfeHc3TENsaE1xLVpIbWd2dXF0ZGhUdw?oc=5",
+      "snippet": "Anti-Scam Rules Delayed to July 2027: How to Protect Your Money Until the Banks Catch Up The Original PC Doctor",
+      "publishedAt": "2026-12-22T00:09:32.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
     },
