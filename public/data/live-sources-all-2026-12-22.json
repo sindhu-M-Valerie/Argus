@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:45:49.198Z",
+  "generatedAt": "2026-12-22T21:23:16.881Z",
   "snapshot": true,
   "date": "2026-12-22",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 63
+    "total": 92
   },
   "message": null,
   "sourceStatus": [
@@ -16,7 +16,7 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 67
+      "itemCount": 66
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 69
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -79,21 +79,21 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 80
+      "itemCount": 78
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -114,28 +114,28 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 91
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 63
+      "itemCount": 68
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 74
+      "itemCount": 48
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -149,7 +149,7 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Fraud and Impersonation",
@@ -182,6 +182,21 @@
   ],
   "data": [
     {
+      "title": "148 human trafficking victims rescued across Americas - Interpol",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYXNYS2NSRW9MaXV3UlNGdjIteFhreEVUZi0tQU9NcVJfbnItU2NwcjQ1ckFuQ194bnBRZnY0alcxNWZ1UVdhS1Y3WDQwcHVfN2J1a0duZXk4dU9VZy11eHYzZk9OamtJaWNJQkNtNTdxNjRhV2FYV0Vpei1XOWdlVXM0clVlc2xRUGhmLWw3dnJpRVVlZmgwbUVMZUlxMVJpQnV3Z2F5cHFQVklLWnhaTUJ3dVRBeVhwRHRJMENyMA?oc=5",
+      "snippet": "148 human trafficking victims rescued across Americas Interpol",
+      "publishedAt": "2026-12-22T16:23:31.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "human-trafficking",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "#FactCheck:Viral Video of Overcrowded Train From Bangladesh, Not India - CyberPeace Foundation",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU25sMjdCcmhmQkg1TmVwWlFJNUFabnlMY0RRUzlwN1lLRHNlR2tKc2RTMTgxekFkc0VXbkxiSl80bnh1Wm1hRzFaN08tZFNUNGxCS2hlNHFwQWxSRGkwY3paYkYzejlXR3p4bnFQcWdLVUFRdDE2Qk1RaEpxRFJJTEZwekZmMHJpUkRWYkUtOHJXM0hvcVF0dEVaRTVVc0pGd1plWUxkZWhNZDA?oc=5",
       "snippet": "#FactCheck:Viral Video of Overcrowded Train From Bangladesh, Not India CyberPeace Foundation",
@@ -207,6 +222,21 @@
       "provenance": "historical-archive",
       "feedTheme": "fraud-impersonation",
       "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "England Law Firm Data Breach: Three Firms Confirm Cyber Incidents as Hackers Threaten Client Data Leak - inkl",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR25WMXNpV19vcmdmMzlKeHd5VmNUNzAwcHlKNG90QXlFdzd2eHQ0SkhqUEFzM19CaDJwQmVUbmJVR1FnLW96NmZrZElBdXRUTGxzZWVrT1JHNWtqaTE0N1hHWldNV2RYS2E1bnBVbXBqY3YyUkNrU0tsa1E3VWtqa0xQaEE1RFlkUGlMQVlrcjUzYVgxYXBmUVJQUEFMMTB0azNtSkdfQlY2N3pnUjdyaVdhNFRYaElPLXVTbjBWaGNCN0Jjd1E?oc=5",
+      "snippet": "England Law Firm Data Breach: Three Firms Confirm Cyber Incidents as Hackers Threaten Client Data Leak inkl",
+      "publishedAt": "2026-12-22T12:53:28.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 56,
       "confidence": "Medium",
       "severity": "Medium",
       "corroboratedBy": 1
@@ -257,6 +287,51 @@
       "corroboratedBy": 1
     },
     {
+      "title": "A blindspot in Labor’s Digital Duty of Care could lead to child abuse reports going undetected - News24",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPYURmbDdFOE5aOWxGcTI5RXdlOWtWbEs0blFiRGJKbFJHcUMzTmhkRDlvQkpPeFBQOG1tNTlpTlFhMGNTT2J6OVY2WTZEWWxmUFlQYm1LZEFnLUszbS1qYkFEcXB5cFplVFIxVmlwb1lleUhMNEZzZEVuUE5DM2hwVEtDOXN1eXF4X2RDV0hyV0tpYTNGMjVMdEphQ2J0OGJJREFKMTVzZ3hZYmlXQUpZMjZjRUdtVW5PRjhLSWVSMnJkVTNDLUJQUThKLWFKOWpSTFlSSGNnZTJKRV9hcGhYYWQ4cXpDREtZUWJjcUw3dFNnbnMzUE9rQmdyMU80NXdYTmpSZXY1aEFzM1g3eXFNYjNqSVdDYXQ2ZlJCUdIBogJBVV95cUxPT2hLZFBKUEVoTjhVNzRlRWE4cU1aLUY1ZUZoZXhaZXZibnB5TVFQc1JmZGZrZzN4ZC1CSlRYWDNka2YtekVVd2xPbTVCNVpXVC1fX096OTBsMVloYllleFZHNGEtOUh0RHJEeVZublo3VU1oY3V1TXM0SmFZRTRwd2xhT1VhUUxlSTZkRXFqUFc4WUcwTVVjU3h1TzRFRTJYWTNHYXlnc29Rcm5LbEFZQU1ONDdHZFIya0FOaVNfRG54UTEzSGNVU2x1Y2RUZWJzLVM0ZmF4VlVLekZtYVl5dkpta1V5ZDNRTG9kMkRCRHU5Tmp0d2hsdjc1STlwTF9VQmJCT0JTVmRMSTRPSXg5TzZ5aXlONDRjU2pCaTcxUEYxUQ?oc=5",
+      "snippet": "A blindspot in Labor’s Digital Duty of Care could lead to child abuse reports going undetected News24",
+      "publishedAt": "2026-12-22T18:00:35.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: Are the Russo Brothers quitting Avengers: Secret Wars? Viral Instagram story sparks James Gunn replacement rumours amid Doomsday backlash - Dailyhunt",
+      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOaTVCa2NsQmVWQ2Q0Z1dKZnJMMEU5SWVyaURGRnZXenQ4NFFQRUd1bld2VUtBRmRhdVBFc0FpVndBT1VQaTgyek0xSzlDZDhnTlQ2YXhVZm1tMWs3OWRzY2g3SmduUFp3ajItTEQtNzVfRkplVy1kQmFXLWJYRktzYm5Fd1Fvb0dYcVRFUTEwUk8xMkRYV1c3UFJjWlFscDVtemJDMGp1UDM1WVJkRjAxMW5WWmdoNUVnUG5xVkpPdkhOWWxFczNBeTFMU3dUTUdIYlNWZGdZRlgzRXFLaWtWYW8tRmQtVl9IUzlhLW14NnVjTy1lX09Zel8xbVl4RVBkcVhpV3d0TnY2RGVzUWpCVnFndkJadGxjMU1FQnFST2RjSUtuODBtRG9HZXYyRmxzbmpWcVdFdWFPeENTQnh4RzNSREFqSjBlcUl0VmlRMWZaWTA?oc=5",
+      "snippet": "Fact Check: Are the Russo Brothers quitting Avengers: Secret Wars? Viral Instagram story sparks James Gunn replacement rumours amid Doomsday backlash Dailyhunt",
+      "publishedAt": "2026-12-22T16:25:45.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "AI, Deepfakes & Connor Storrie! Lilly Krug Gets Candid on April X | Exclusive - India Today - India Today",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeDVTcFJiVHY0aTRXTWR3OFFOdnNMc2xPZ0VQUldzQVNESWFFcFFKamlxZnBaa3ZuQjdRSjA2VHpueC1DalpocWJ2UjJWWmh1YW1Xc2VoUHZwUGZzblRkSTdmZEVBRkw3Qjd3blJ2Z1V3aXpjR3kxbkxVNmx0V1N0RHJNZFYtbGVfQ3oyY1RHcHVfZEw0WnpEOVFMNU51d0Y4RHRDbkhETGJ0N19EeE9HLWQwRGlfNy05c3FtWV84ZzM2Rk5VaU1TN0dHY0FyaFZ4dGFBWHJOVdIB3AFBVV95cUxNWjZrTmZMOVZIM05pVUlmTW5VUXM1UlVjNm9JVklWaEZhSGkyNWoteHVkTThYUm1ndm1rRXpNOHJYWTFjT2dhbVZfTlJVNzFiWWxTbFRqUHg5dURPT0VJaDVKMWFPZmZZUWdmNEp1eDlzNmpEanZ5dVBmWndDeTdoSy1LR1Y2Z2cxTUpEWl95aEM0a0xIb2pOX2JUX2MxSjRqU05FMWFOZzZzNm1fRHJvWmNiQkZ3ZnVnN2JUSjgyYnVoRXVHSTZPUXRMTkNBNWVWRzI3ZHZTUnV6aDJh?oc=5",
+      "snippet": "AI, Deepfakes & Connor Storrie! Lilly Krug Gets Candid on April X | Exclusive - India Today India Today",
+      "publishedAt": "2026-12-22T16:04:55.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Fact Check: Sheikh Hasina’s convoy leaves Kolkata for Bangladesh border? No, video shows PM Modi’s convoy - NewsMeter",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMDU5eS1qUExTdE4zcG1GMkV0MTVFQmgtWUFhSkJFUktkaDJUal9nWTBHMm9Sa1M4bFRyM0dxclk3SU9BemtIQ2ZLZGh2dGxfSjhHaHN1NWlnT3FseUtsT1hWVGdMeDJycGNjMDhTNUdlbFhuSUNLRm9LR3RVWXBjS2N5Z1hsYkhHTnhkTFdJc0dvbU0tcWNuMnFDYzVqSzVtcldZNkhOVTJaRUFYMjE3aEx0TldtODB0S3JWV2p1OThGN3d0eG9j?oc=5",
       "snippet": "Fact Check: Sheikh Hasina’s convoy leaves Kolkata for Bangladesh border? No, video shows PM Modi’s convoy NewsMeter",
@@ -287,10 +362,40 @@
       "corroboratedBy": 1
     },
     {
+      "title": "No, Irfan Pathan did not compare IPL & PSL; AI-manipulated audio superimposed in video to share with false claim - Press Trust of India",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPT0dWd1dkTUUyX19FbnhDNjRTREROdXQtNHJ4b3NVS20tQ0Uxb2M4UGx3X2NqeUh6LTBWcXh3cU5DZ3BDT3pHOVBoZWIwc24wVEw2QnZReXhhTl9rdTdzWGFVYl9YajVKZy1GUkZiTjdtSk9iTWtmR2ZTOEZpcWl1TmdPdXpZZThseU10YkRkZXg2ZW1wLUxaWktxa252Nl9sWFRCcHp0TE5jN0JWdmV6S1FHc09kcmJhQzdmamlXSzJlMFdYSXhFc1FYZGpLYkZacHlnVzFSQ0dQUUJ3LXdsWlhiNDhtWEk?oc=5",
+      "snippet": "No, Irfan Pathan did not compare IPL & PSL; AI-manipulated audio superimposed in video to share with false claim Press Trust of India",
+      "publishedAt": "2026-12-22T14:45:16.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Malmesbury teen in 764 child abuse case released into parents' care - Cape Argus",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vM3h4OHp5R1FVTXMwLXFIV1FrbEdfRTZ1Z21SMmVsdlpESm1TVlBXMzlidUM4WlpDRGx2R0V3RXRwb1FrcHF2b0lYa3MxRWRRU05RRnpRblFiOFptaU5EX25NcGFmWG8?oc=5",
       "snippet": "Malmesbury teen in 764 child abuse case released into parents' care Cape Argus",
       "publishedAt": "2026-12-22T14:33:38.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Malmesbury teen in 764 child abuse case released into parents' care - IOL",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVmsxUXVQUWZ0RGltdFVjdlN1R3E2OUxVLTVUQ29ZalhibVdPX25GejVwX3NqbTh6N3JuVHdOaUw1ajlqOU9udnBSRmZpY0hoU090M21rRHo2Q2VqMWFBMnhhSWFTVk90X21ZNVlISVpRVjRwRXE3QXRwRWVBOGJ5dkcxWTR1LWViY1R4aFZxUFJsb0U4bTVzUFlocUhFSVItVHlYOFVqenN2cllyMGgzeA?oc=5",
+      "snippet": "Malmesbury teen in 764 child abuse case released into parents' care IOL",
+      "publishedAt": "2026-12-22T14:30:00.000Z",
       "source": "Google News • Sexual Exploitation Online",
       "theme": "child-abuse-nudity",
       "type": "News",
@@ -336,6 +441,21 @@
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd0FTNTR1N21aMWF6VGc2Y3EwZzM5ZFlPYXM2eHd4d2ZLY2ZvVGozWFI4dFMydHpHeFhZSWJvOGRfU2JpMU8zZ2ZSLXpNdVJ1TnhOVWsxamxRRWQ3aUtFcEhQZUJ5WV9lY1FjTGFfZmMwbkVGdlNwRGtEbzZmWVh3Q2dvVXcwOGlnR3lKeG8xREVab1JfbkQtVHplcTNZam5IUEhNeWhkTjdqUXNQd3padnlzZk1SZmdKTWZ1Yi1XWHREQUtHc1RZMVltRGFXbTBZTHR1Uw?oc=5",
       "snippet": "Fact Check: Bangladeshi diplomat’s apartment attacked in Delhi? No, video shows unrelated fire incident NewsMeter",
       "publishedAt": "2026-12-22T10:49:47.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: Local cab drivers vandalise Green SM and assault the driver? No, here’s the truth - NewsMeter",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX2tSRlE2UXVTOHdmUDluZmhwdWpJTVl2bllfd1NtanpZUmgtWkNGZGViQUVZME5lYWl1clV6RldiRDR3NlhxZFVrWEhZMHU3dEFOWkJSOVg0a3pfQXNCTXZmTFZ6RGNfRGlwOXRra2lNTW85aWpFcFF1ZS02MkRlMVZKOHdtQy1fTjlzNGtuRGVjVWlKTkRXR3VKYmRSa2ZiUm1tM0Fpc0lWSkFqOEQ0d0J4Szl4enRoSVd6NDlhdlBwZXB4S1V3?oc=5",
+      "snippet": "Fact Check: Local cab drivers vandalise Green SM and assault the driver? No, here’s the truth NewsMeter",
+      "publishedAt": "2026-12-22T10:38:20.000Z",
       "source": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
@@ -602,12 +722,42 @@
       "corroboratedBy": 1
     },
     {
+      "title": "AT&T to Pay $59 Million After Two Data Breaches Exposed Millions of Customers' Information - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKdDBlUUlxaHR4b0xMT2pJQy0xMGpxY3BVcmtTU25NOEFyaUt2VmotMFJVRlZOekVXQndtVTZVeVFCYWJDWF92Q3p2OFF1aDBHaEhnREFsZ3Y1aTBPMEpVMXd5MU9Mb1XSAWxBVV95cUxPMXgtLUwtbnE4S2JyUFJNbWh2ejJxNlBPVXA2U25hbmVCTjdqR2EzNjB0bHlKY3otTEoxN0EzMVB0eENXb29XdUlUbUNxVGc4QmZtQmJrZU5NTGlUX2ZxUUlCZ0xsWGViaFQ5ako?oc=5",
+      "snippet": "AT&T to Pay $59 Million After Two Data Breaches Exposed Millions of Customers' Information CyberSecurityNews",
+      "publishedAt": "2026-12-22T16:49:25.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Wanted Lawrence Bishnoi Gang Suspect Arrested in Guwahati, Handed Over to Delhi Police - Times Now",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdU1SbjhXNGZPV1YyNzltcFpibktLcWlGdEp4WnctUm1uY1o4eHZ3Y1I1OFNTMVR6ajczU09mTjNwN2l0bHdYOGJUblZVWjZWY0NmeGs3dDJZWkFLMERsampFYVhHeWN2dXJMdTNSZG5ORWFCdHhTUnE2bWhjZ2ZROU0yS3BRY0EyLXVIU3lvRVdmU1EtWkVxYlRhZlBMY1FWcG9WVzdLWUFWRU5tVEloSkpBeWxqWjlaLVZQa19YYVVUdENXNzVhbkZwWEwxMkM1bHJvdtIB2gFBVV95cUxPd0tFNEUyQ3p1MTN5c2U0aDBtT21vU1NvdUY2Z2lGMTZNU1NZcjBoSDRwdXdPWmdTQTl4UFJDeE9nYUtKbHhfbjhfWC1aVFNscXhEOVAyMi1DRGVjLS05QWYtd0RDQ2ZCNElERjJRbUxEOFY3dy12N2hQY0hJZk0wRnJiX3NzSXU3M2lRYlFUbGx6ZE90UGlnNjd2R2ZSdi1lTF9tM1VRSXdSa3pDOUpvUVltRUZ3S3hhUGMyOS1nVVF5MExzNkprT29EODZURHcySzUtYjRRYTBkdw?oc=5",
       "snippet": "Wanted Lawrence Bishnoi Gang Suspect Arrested in Guwahati, Handed Over to Delhi Police Times Now",
       "publishedAt": "2026-12-22T14:47:41.000Z",
       "source": "Google News • Misinformation (India)",
       "theme": "dangerous-organizations",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "How Gurumurthy’s 50-25-20-5 breakdown leaves room for extremists - DNP India",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRGxucFRhV09rbW15Y0VCWTZLT0M0bEl1XzVXbmwwa2pFR3FETGZ0YmQ1aEZzN1JxWUZMdncwNE5aX1gydGZ2RUpqY0l6LS16dHlYaHVMUF9SZDhEeXFhcGVfb3dMcGFVcmhDX2t2Q05mODVVSmtvQW5aemx6VTNRaU930gGCAUFVX3lxTE9EbG5wVGFXT2ttbXljRUJZNktPQzRsSXVfNVdubDBrakVHcURMZnRiZDVoRnM3UnFZRkx2dzA0TlpfWDJ0ZnZFSmpjSXotLXp0eVhodUxQX1JkOER5cWFwZV9vd0xwYVVyaENfa3ZDTmY4NVVKa29Bblp6bHpVM1FpT3c?oc=5",
+      "snippet": "How Gurumurthy’s 50-25-20-5 breakdown leaves room for extremists DNP India",
+      "publishedAt": "2026-12-22T13:51:58.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "tvec",
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "dangerous-misinformation",
@@ -662,12 +812,42 @@
       "corroboratedBy": 1
     },
     {
+      "title": "UK law firms hit by cyberattacks as hackers threaten to publish stolen data - Non-Billable",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxcThNbE1jQl8tWmZLS2dWOXkzSnNRTTBRNU9CajJkZHFJZERQLUJBRVdkUjBjV01DMHpiamZ2NnRYX3BxSEFtVzY4RlQ2SHBBNWZzUjNuNmx1aFV3WDhyUVE3cXoya24tZ21peQ?oc=5",
+      "snippet": "UK law firms hit by cyberattacks as hackers threaten to publish stolen data Non-Billable",
+      "publishedAt": "2026-12-22T10:00:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Cong, SP did nothing for women when in power, now busy spreading misinformation, says PM Modi - The Hawk",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdmhoVHBVa09XNU5kQ2RGanhBb01UdEtGWWRJQ2dKSm9QSWpRWHRobkJDTnM5eUx5clIzYnYwdWl4M0Y1OE9kWEFkbkMzOFZ1S0FBMlJva254NTFFQ3dHYWJ4bFdwVmpnTF9iX1VMRzVGVzFqY29qbWRZaG0tcllFampOZjFhSTNtdTdlbW5oRExmZmRiLTRUZ0IzQVRrYWZZTU1rOXRpVjZFWUhJcEltMFJmMWVXMEZFU0d3VU5Eb3RUZw?oc=5",
       "snippet": "Cong, SP did nothing for women when in power, now busy spreading misinformation, says PM Modi The Hawk",
       "publishedAt": "2026-12-22T09:54:18.000Z",
       "source": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "UPI Fraud Losses Cross ₹1,701 Crore in Just Eight Months, Government Reveals - The 420.in",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSVHd5TjhDNTYzcFY2TVhEeHJueFpXcUU4ODFueDZjUXQ1OTAxTngtcWtlM2NvSEl6aW5jUE53V1k1TXZ6WmZUMEJ2MjlPRUdWWDN5RmkzbVYzdw?oc=5",
+      "snippet": "UPI Fraud Losses Cross ₹1,701 Crore in Just Eight Months, Government Reveals The 420.in",
+      "publishedAt": "2026-12-22T07:04:46.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "fraud-impersonation",
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "dangerous-misinformation",
@@ -707,15 +887,90 @@
       "corroboratedBy": 1
     },
     {
-      "title": "Over half of Israelis targeted by scams in one year, Israeli cyber company survey reveals - poll - The Jerusalem Post",
+      "title": "Epistemic Violence and Digital Dehumanization: Media and Tech Companies’ Complicity in Genocide - Arab Center Washington DC",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFlnUXNGU3pWQ3NVaFc1QWZFNTlMSDJCQkJsbmdYU1VxTEJzdzlVWGcxSjU2U2pyT0dPVGtYTTZlYkFzSXNoYTRIMmJLTHdtLVVlYWRsVzZoWTAxRUVyV2ZHUUJ0amhmSHBfSkh3blc4Z0pRNnU5a3JqWUxWT0ZLNkdOeGRjc3BqdGZxb2F1Y05tN2F2YzdtWG1ZYWVGT0wxVkZmT1p0QWRsX3Q5NVF1RUpLNENmdUNiZUFFZ3hNNk80b1doZ3RV?oc=5",
+      "snippet": "Epistemic Violence and Digital Dehumanization: Media and Tech Companies’ Complicity in Genocide Arab Center Washington DC",
+      "publishedAt": "2026-12-22T18:17:42.000Z",
+      "source": "Google News • Violence and Violent Crime",
+      "theme": "violence",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violence",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Canada funds police training on hate crimes - The Hans India",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWmZnTVhzTGROX0JGTFhUOWN4aXhBLXlIbzJRS0lyREtFZUtFMmJuS3ZpVFhFeExOVUI2RTZXOTJHY052WHkwODNzNVpLbDJoTWhSTmJPTExMY0F6NVhnX3FaN3BnTk9Eb0w4SGNHcUVrcFg2VXYzSWVxVmE3V2F4UTVfMXVpQUtjc3phOHlNUGpHT3NiQ3R2NzAzTUNOR0lz0gGmAUFVX3lxTE9ZSy1rZU9ybV9QV1RfV213SWJIem5xSzVGT0ZMTXBXS05hdzVtWjR3djhJRWx0NmFUS0sxYi0yVzFacjNyTThMUEp5OHU5UUVkblI1aTY5U2Y4Y1Yyc2FBb1JKSEg1ZDdQRzdhTm9iZFhaWkZvZGJxc1hibXY3NGVfZC1EYTkySHVJbjlaUWdGbUZSR1d2MzBIdUxtVGFQcFBXSWJGUlE?oc=5",
+      "snippet": "Canada funds police training on hate crimes The Hans India",
+      "publishedAt": "2026-12-22T17:55:03.000Z",
+      "source": "Google News • Online Hate (India)",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violent-speech",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Canada funds police training on hate crimes - Social News XYZ",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWlIwYjJ5WTYzR1VJb295b2pqenNjT3l4SGw2MGh4aG00ZFRzbDFBMlpTWFF2blVhWUptWkgwYWljbnJDOTNjU1lGNW9EeEFXVGg0V2VsbXpQcEM5MzBXaFdWOFhuX251RWZVUGM2cUpXd1NDYXltQ0Jad0ZRdWVmakRXOE05cFAyM2d1RFp2cFNrYzNkdGtrUEQ1UUpuSHhhelpzM3VqVTNHbVNMNkh3VHZ5VGhTbGlxSTZiSUNUWVlDOWpzSzBXZVNXSldMVXczSUYxcFBPRUdWdi1XOHVNRW0xdnJIQmNRZGNaSHJFd21LMTlVOE50ZGFpZXVjUdIB_gFBVV95cUxQWlIwYjJ5WTYzR1VJb295b2pqenNjT3l4SGw2MGh4aG00ZFRzbDFBMlpTWFF2blVhWUptWkgwYWljbnJDOTNjU1lGNW9EeEFXVGg0V2VsbXpQcEM5MzBXaFdWOFhuX251RWZVUGM2cUpXd1NDYXltQ0Jad0ZRdWVmakRXOE05cFAyM2d1RFp2cFNrYzNkdGtrUEQ1UUpuSHhhelpzM3VqVTNHbVNMNkh3VHZ5VGhTbGlxSTZiSUNUWVlDOWpzSzBXZVNXSldMVXczSUYxcFBPRUdWdi1XOHVNRW0xdnJIQmNRZGNaSHJFd21LMTlVOE50ZGFpZXVjUQ?oc=5",
+      "snippet": "Canada funds police training on hate crimes Social News XYZ",
+      "publishedAt": "2026-12-22T17:46:48.000Z",
+      "source": "Google News • Online Hate (India)",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violent-speech",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "BrandShield survey reveals over half of Israelis targeted by scams this year - The Jerusalem Post",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qUXE2TXVJWm5PY2I3OXNENnVmU0I1cE5Ha2R6ZjRxNVQ4V3VEa0did1Q0UUxWRmRuQXFBV1o2UnYxVkFjU1pMOEd3SmoyZ1NTQlFYVVJ1SE9hZXAxU3FCV1U4Z3JHVmVtLWthb0JNbVExdw?oc=5",
-      "snippet": "Over half of Israelis targeted by scams in one year, Israeli cyber company survey reveals - poll The Jerusalem Post",
-      "publishedAt": "2026-12-22T14:45:54.000Z",
+      "snippet": "BrandShield survey reveals over half of Israelis targeted by scams this year The Jerusalem Post",
+      "publishedAt": "2026-12-22T16:20:26.000Z",
       "source": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Regulators join effort to disrupt online investment scams - Carolina Journal",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUU40NVprUFZHWXF2OWZGNTFlVk9EdEtjbWR2WUtRVnF1SjNJY1JpMllVM1pwLUNEWkdUTFBzUWdlZG9EVlJTcVQ3WWxZZWVpSzJlbHBpbUlpLURJZmlNLVRkMFd1NS1YdnVnSEZEbWZ0OU4zUDF6RHEyUUkwZUp5czJNM183UXJ6NkhINlhFcFJKdFEy?oc=5",
+      "snippet": "Regulators join effort to disrupt online investment scams Carolina Journal",
+      "publishedAt": "2026-12-22T16:01:35.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Phishing Campaign Used AWS Platform to Send Authenticated Emails - Security Boulevard",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSUVrU2Jwd1hHY1dfeDJVMTFHWThzd09aLXZtRkJqZWtPZ2ZpcU54c2dxV21YZldGQlR0Y21Nbkd4ZG50LTZsZWEzSUhBZGZtTnBJS2RERmplWGREQXlXYjZubXByaU9fdG9wTlFYQUFQeERYQVVlMEFxUnp2TWplWHJQSWY1cjhkSHhKNXlVcWhkQzV4WTVJaGQ4YkJRVWdIeUFFMGdB?oc=5",
+      "snippet": "Phishing Campaign Used AWS Platform to Send Authenticated Emails Security Boulevard",
+      "publishedAt": "2026-12-22T15:42:17.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
       "riskScore": 44,
       "confidence": "Low",
       "severity": "Medium",
@@ -737,10 +992,25 @@
       "corroboratedBy": 1
     },
     {
-      "title": "Goa Police warns citizens against emerging cyber fraud tricks - Goemkarponn",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdEZlNS1aMzlVbkI0NUJsMEhubDZDamN6UFdWaVBTVkZmQmI3Z2h2NW5YVUh2VHNROHlsY1liemlFTHN3bGZEeFVTYkpzUFNFZ08zSjdyazlKZTRmVGxSQy0xOW92QzJJSFlCREpqLXBNRF81WHhoeHpVZ3pFRl9yakhNSm8tYmJyWUZRVXNibw?oc=5",
-      "snippet": "Goa Police warns citizens against emerging cyber fraud tricks Goemkarponn",
-      "publishedAt": "2026-12-22T11:08:34.000Z",
+      "title": "Calcutta HC rejects bail plea of accused in Rs 350 crore online gaming fraud case - The Hawk",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbzIwTjBrYW9YZS12Tk9qS0FWZ0NubEF2M0ljYkdPNjV3NzJTLW42VmVsY2VfTkRyVzdIaHB1SXBEMUhRSVliWlRQQnBqTHlKUFdNaEhvak1VTVR0SDBvZUpZOTRLcDRGS2tRYjBqWHRnd3NLaHpOSk5FTUJqTnpQX09xUXQ4cnlyYXRGQWM3LTl5TU50SWVucHllTEZFNGsxdDlSQl9BNkpTY1RtYzZOUjFXVUVqaDZTd1BtVUhod2s4ay0yM0pOMW9La1pCb2VmTmc?oc=5",
+      "snippet": "Calcutta HC rejects bail plea of accused in Rs 350 crore online gaming fraud case The Hawk",
+      "publishedAt": "2026-12-22T12:04:17.000Z",
+      "source": "Google News • Online Hate (India)",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violent-speech",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "The AI scams everyone should know about in 2027 – and how to protect yourself - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVEt5eEtpaTdkZmkzNEpaZ2JiYTJ3dzU5UnRXYktqQkVpb2pDV0VkSkMtY2ltTk1JTV9xUHd6Q2lVMzNUaDB0R3M5TE9UeXNmeURHeW94eTJKbkRQaDhnU3c2dHZPOG1vbUllbjdISFBVVnAxTV9RS0ktNnF0OFA5UzVpRVpXdnUwTmo0TlBlMXo5a0huZUh2bzdVTXBxUXNTV2lHVDdsNHVUeXBjQi1tc1FOWHRPY3ltSWRETWZnWnNpUHN2UWYxNDhfTkxhUzdrSEFjRw?oc=5",
+      "snippet": "The AI scams everyone should know about in 2027 – and how to protect yourself NewsBreak: Local News & Alerts",
+      "publishedAt": "2026-12-22T11:11:08.000Z",
       "source": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
@@ -752,10 +1022,10 @@
       "corroboratedBy": 1
     },
     {
-      "title": "The AI scams everyone should know about in 2027 – and how to protect yourself - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVEt5eEtpaTdkZmkzNEpaZ2JiYTJ3dzU5UnRXYktqQkVpb2pDV0VkSkMtY2ltTk1JTV9xUHd6Q2lVMzNUaDB0R3M5TE9UeXNmeURHeW94eTJKbkRQaDhnU3c2dHZPOG1vbUllbjdISFBVVnAxTV9RS0ktNnF0OFA5UzVpRVpXdnUwTmo0TlBlMXo5a0huZUh2bzdVTXBxUXNTV2lHVDdsNHVUeXBjQi1tc1FOWHRPY3ltSWRETWZnWnNpUHN2UWYxNDhfTkxhUzdrSEFjRw?oc=5",
-      "snippet": "The AI scams everyone should know about in 2027 – and how to protect yourself NewsBreak: Local News & Alerts",
-      "publishedAt": "2026-12-22T11:05:39.000Z",
+      "title": "Goa Police warns citizens against emerging cyber fraud tricks - Goemkarponn",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdEZlNS1aMzlVbkI0NUJsMEhubDZDamN6UFdWaVBTVkZmQmI3Z2h2NW5YVUh2VHNROHlsY1liemlFTHN3bGZEeFVTYkpzUFNFZ08zSjdyazlKZTRmVGxSQy0xOW92QzJJSFlCREpqLXBNRF81WHhoeHpVZ3pFRl9yakhNSm8tYmJyWUZRVXNibw?oc=5",
+      "snippet": "Goa Police warns citizens against emerging cyber fraud tricks Goemkarponn",
+      "publishedAt": "2026-12-22T11:08:34.000Z",
       "source": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
@@ -827,6 +1097,51 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Antisemitic conspiracy theories surge on Bondi Beach attack anniversary - The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXMzJKM0hGWXRDNE1HbU9hZmFsN09iSWlrWEVqZHpleHlieFI3cWNCNF82enI2QXpjMFo4dFZiYnFYbWMxamJLZm1zOHMxbk1nZTIwclAtVzlnUkROVFF3ZWY0Rjl5QjBmTEE?oc=5",
+      "snippet": "Antisemitic conspiracy theories surge on Bondi Beach attack anniversary The Jerusalem Post",
+      "publishedAt": "2026-12-22T08:03:19.000Z",
+      "source": "Google News • Violence and Violent Crime",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violence",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "CBK Tightens AI Rules For Payment Providers Over Identity Fraud - CIO Africa",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRGpQTVpteVhEOGNWUHhkeXh6cVZISHZ1ZDc1dE9XVGNSdGFydWVUeGdPZkFmWngwRUlvTFphWVdENXJ4LXN6YzVUOUhlaEpfdHZ6QkQySDBuMEFJclhqb1AzcHM1RWRfZ3ViSnB2dGZPVndWUkhCSWRjT0dXcnJtSFBJSE80dE1RTXJsaHVB?oc=5",
+      "snippet": "CBK Tightens AI Rules For Payment Providers Over Identity Fraud CIO Africa",
+      "publishedAt": "2026-12-22T05:35:09.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Sri Lankan police arrest 120 foreigners in suspected cyber scam raid - The Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcmNFVFJlYVVCSng0ZUs0V2JiZEZNWkR3SG5YTUhrTTg4VmJfbHBneVBEcklUZTI4WmlicWtKR0wzbWp1V0s5NlBsemswQ2xCZEZYZWFZaloxZEpZX1JWNElwZEtzeUgtSldaN1laU2IwdzNDeGRhTFlWcWJFN0FQM2txbXFfWDdrZXNmZFM4Ul9ydUdaUHVyQ1I1N2dVdmR5R2VocGJpWDdKeS11bXBHMVZsVTU?oc=5",
+      "snippet": "Sri Lankan police arrest 120 foreigners in suspected cyber scam raid The Business Standard",
+      "publishedAt": "2026-12-22T03:51:38.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Anti-Scam Rules Delayed to July 2027: How to Protect Your Money Until the Banks Catch Up - The Original PC Doctor",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRElUcl9KYTh2bGZ4TU9XT1FOTVZVZk1hRDR3dlRDNlpGenJMTGFyMnNGNFJGUjdCOXFlRzFkUkhPU3Y5ZGhWdUVEa1FrTUE0djNBRlJJbXp6WU1SOW9iRlc3VWVtc0c2R0JSeGNSQXdkOHdIWG1RbWFiVDRfeHc3TENsaE1xLVpIbWd2dXF0ZGhUdw?oc=5",
       "snippet": "Anti-Scam Rules Delayed to July 2027: How to Protect Your Money Until the Banks Catch Up The Original PC Doctor",
@@ -887,15 +1202,105 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Dark Web Drug Marketplace Founder Sentenced to Nine Years in Prison - The 420.in",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSUpmcVpaR0pnQi0wNzNURUc0VkJfMVJEV0c1VFBTMXk4Qmduc1VsVjdiX0hsdDd2dzhKXzhnZGhvemp2ck9uMFg1ODlWcmpkX0JYR0pGdVBNU1ZiMl9KR3Y0SHFSdGZqeW1OR1pJU2hHZURUNDFQcVFscVZZUUotQVlWSXdDWjZTMHc?oc=5",
+      "snippet": "Dark Web Drug Marketplace Founder Sentenced to Nine Years in Prison The 420.in",
+      "publishedAt": "2026-12-22T18:29:37.000Z",
+      "source": "Google News • Illegal Goods (India)",
+      "theme": "illegal-goods",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "illegal-goods",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "The world's largest academic exchange organization has been hit by a cyberattack. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQlliSmRMWGtESzU0TUNSLUNZYTlkdW50dnhZTHZaQ0Ruc0M3dEZnZDVrQnl2dE11a1ZUMXpaYkFDRHV2cUtLdWp0RWdoeG9UeXVTWG4wVHh2aElTWjdwaWdtekJETzFQTTU3OTRQbkltZkt2b1JvMHV6X1BrWmR3bGh6dVdkN2V2NjFMa3hYdzg?oc=5",
+      "snippet": "The world's largest academic exchange organization has been hit by a cyberattack. Vietnam.vn",
+      "publishedAt": "2026-12-22T16:45:02.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Booking.com Data Breach Raises Identity Theft and Phishing Risks - tovima.com",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUjF1anZXdW9DZU1SdFVsZTYwSWM4d1FoSTF1dXVYWVNEV0NGN0hkSXc1bWl6bUpsaHIxWk05Q3o5MkFKUFJqSnFSTTVpVlNEU2Z2TFAwb2I5dlJTaFF5TmdlUElPMmVOd2UzNWtHX2hvUG16bktJZTZKMjZtNERaZHFlcWkxOWppNllzRExmS3VtU2FTQ1VXQ2FqT0k?oc=5",
+      "snippet": "Booking.com Data Breach Raises Identity Theft and Phishing Risks tovima.com",
+      "publishedAt": "2026-12-22T16:33:56.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Global finance industry grapples with surge in cyberattacks - ETHRWorld",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY3BjMEdsaDIyZWdZVnlPS09vVzQ5OTcxWnRSR0JnUFpiNm9icVNiZ1g4RjVRQWhXVGZYWmtnMUFrVW1odEotUmhZbjRUVkJzdkFYTWtkMVhpYVhwa2lpeEZqY1lzNnhQMno2MDVDN0FRY1htc0VQZHUwWGNyQmtRcVk1cWNfNUV3WWxrQndMaWw0bkN4ZTJPUHBLYzF3R2hwVGlqWnVGbDh1elR1UHlpZndjS3lYMEVWYWJUSzVHamjSAcYBQVVfeXFMTjlmaVE2Y0RraF9WNjg4cXhfbEZSd09hbUNvZDN6ZndOZEhrMDdDVlJ4d0QzanhBT1lyczBTc1VxU2lmQmFnLVJha25hcEtKTlZVSEc3eEd5RDFhSGxXcGYxdTdObG1DbVc0X0lDV1I2bkY4WTdwRzFqVUVVemNqeDdoOVZMRTZRdXRacGpzQlVhanZsbURrUW5uM3BJTVpTQlhoN3d3NmhZTEtuWjVZcVY1bmZVcjRCWWxHQ05FRVdFaDB2aHJR?oc=5",
+      "snippet": "Global finance industry grapples with surge in cyberattacks ETHRWorld",
+      "publishedAt": "2026-12-22T16:03:54.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "WeChat Users targeted by Spyware firm from Israel: Growing concerns over Digital Privacy and Cybersecurity - Cybersecurity Insiders",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObFpkNmtJbHRSZWxsVXBCSHg5X2dGRUlfdlNlRDNRdHc3WC1TMUIwNjlhLXc5a3ZNaGhUZUE0ei1qWGVaTXdyWXFRSzhsZGxNeFMzOUxGUExZRVRwSEdkR2RDc2RlVkthbFNldUoyODdKblRyNGtzRWZYYzZYYk1BR3JXbG5IMkFldS1MclMxTzZVRG10dFJTcnA3dEdmckFpZjV1NVh0ZU1SaW9iLTFsZG5hVEZQZG1LbTNGZ3IzYXh0X0F0dkZrTm5yYTVrZFZmdGhVdWdZNnVFNGhvbHc?oc=5",
+      "snippet": "WeChat Users targeted by Spyware firm from Israel: Growing concerns over Digital Privacy and Cybersecurity Cybersecurity Insiders",
+      "publishedAt": "2026-12-22T15:26:52.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Malmesbury teen in 764 online abuse case granted bail under strict digital restrictions - Cape Times",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSFhEVFRQS29Xc1FCMUpwVnB0ckExSWxmUWtTNzg0QkhhTGRnUE9GTXczdlNoTEdtUm80ZWY0SzJWTFJNZTk5WFZ6dmlrOWFXSm9MbjNiNjY3NEhvV0JTaF9JS1laUmtxVDJJRUFLM28wZEl3S3FzTkhsMGJCekd4NG9OVzl6MEFid0ZDLTNxdmNMMF9JUUtNeEJHZVZQTWlpY2N5THZPa2F5MngzbXVPNGR6bHRieVVQOC1CODk4a2hJblJjdWx3?oc=5",
       "snippet": "Malmesbury teen in 764 online abuse case granted bail under strict digital restrictions Cape Times",
-      "publishedAt": "2026-12-22T13:42:47.000Z",
+      "publishedAt": "2026-12-22T14:33:20.000Z",
       "source": "Google News • Sexual Exploitation Online",
       "theme": "harassment-bullying",
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "sexual-exploitation",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners - SecurityWeek",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUWYzVlktUnRzWTdkbDBPM1JIcjNQd1lKUG5oOHBMb3BPTjlWUmZZMjNMVTdtYWIzQlJMLWQ1QWFWY0Zvc3lfS3lGVnFsN0NIZlhxRHNCWjU4ZHZBODYtVjgzbmlJNmJZbGNXNHM4SjFwVUdweW1QMTJCQkVPQkFIUFBrZ3FBYm5RSnI4TlFpVm5yYXV5VlZtOUxQT0YtUE5fVVNB0gGoAUFVX3lxTE11SE4wVk9zYVFVeU9DUEZuSlRmbVB5eGlMMldvd3BBNndkMGFwcHFlRE9ITk80UVJZV25MSWQ0WGphRURPSENuOUtTQlN3QTRPUWlaRWhSYW1Db0lOVm9GUk5XRjRFS3FwMldtbDA4NjhJUHVqWjBNdDVWa3k5emxJRmQ3aTByQjhDZUgxa1oyWVIxNjV5TnNrQVJfQXdDeW5lNURJSjl4Wg?oc=5",
+      "snippet": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners SecurityWeek",
+      "publishedAt": "2026-12-22T12:18:55.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
       "riskScore": 40,
       "confidence": "Low",
       "severity": "Medium",
@@ -935,7 +1340,7 @@
       "title": "HMRC reprimanded by ICO over data breach - Accountancy Age",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdHo0TEVqLWtCMm55WUFidElpbkU4RXVEX2pnUVFsVlB0VVVxdEtRam0yLVJ2OGJsVElFYzlIcTRadVlxT1ktb2xocVZvUHBwd1V4bzQ0YUR5Qld0eWdmM3VxVTExMWo0eU9XZkQ1aUVpd3h4dEwyZmJvMnNVTnUyVWpsbHl4Zw?oc=5",
       "snippet": "HMRC reprimanded by ICO over data breach Accountancy Age",
-      "publishedAt": "2026-12-22T10:48:14.000Z",
+      "publishedAt": "2026-12-22T11:07:45.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
@@ -1037,6 +1442,21 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks - Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY2VmUlNxUFRZaWpneGwzb3lnU3lCNFhIakFOdDVuczNzWi1ZcktCaWp2Y3NaaUtEdzF3b08xVnVpYUFwYmdNOFItT291WkRtb2hzY29abERKVU4tQ08weWZ5NFB4cUtlRExoalNBakhWekJrM0IzT2RwUGVxYW9OSEY3T18?oc=5",
+      "snippet": "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks Financial Times",
+      "publishedAt": "2026-12-22T05:00:14.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Latest wave of cyberattacks take aim at Christmas - The West Australian",
       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPU3ptMlUtUnF3UmxsOGFwbTBLSnpFYS04elhjZlJmRmN2T2tYMURadjdxdWFfMjRlQ3lNdGk3RzJaOWQ0RWdRMWJ4THpQeDdDWWlOaU1hQTBqTUZHeW5tdGdKemhJSnhWWmZkYll3MUhPY2NYRHFpQjQwb1VvYzdQd1czUVdUWHNTZXE4alBXeldjdHI5b2h5cVdpNzdjemlQRWhlWHc0TndEaU05UW1nY3ZXUmRlTlBab2lJUy0zcUplUFBNZUpEUHpWT19hbkVCay1oZFY3TUFoN0ZUbWlkZEwyM3V4bEtxelZEZ0VsUUptTHhEVUpXNw?oc=5",
       "snippet": "Latest wave of cyberattacks take aim at Christmas The West Australian",
@@ -1101,6 +1521,21 @@
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HeUEwcEgtSEtLVko0bUJfZU9JWG8tNFVfU2hDVzdzTnctRXFrMVJiQlVHRGJNRG5iazZtamNOMlBCak9rM21aUEdYV0o4aUdFYVB0VW83UVBRRDZU?oc=5",
       "snippet": "LinkAxia Urges Malaysian Businesses to Strengthen Cybersecurity Hygiene as Workforce Security Risks Grow ACROFAN USA",
       "publishedAt": "2026-12-21T19:26:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365 - The Hacker News",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUUs4WnVscTd1ZFA4YmdHRk81bnc0WV9yMnRNYUZXX0k0OUlRcDRYeHpGejNmT1pKbk9rUzFRSVVpaHhTenVWZ3FMY3FZeUtlRlEzQjRyaGpPYUFnLTR5eFBSMFR1Y1AwRkVqb01rWlkzcmNybF9hd1dQM1NMa1JXQXhR?oc=5",
+      "snippet": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365 The Hacker News",
+      "publishedAt": "2026-12-21T18:53:00.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
