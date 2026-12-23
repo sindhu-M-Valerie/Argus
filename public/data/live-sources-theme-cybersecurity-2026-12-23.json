@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:41:23.858Z",
+  "generatedAt": "2026-12-23T16:28:29.036Z",
   "snapshot": true,
   "date": "2026-12-23",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 12
+    "total": 23
   },
   "message": null,
   "sourceStatus": [
@@ -15,8 +15,8 @@
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 77
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 67
+      "itemCount": 65
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -43,8 +43,8 @@
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Fact Check (India)",
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 69
+      "itemCount": 70
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 78
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,21 +114,21 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 89
+      "itemCount": 90
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 66
+      "itemCount": 65
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
@@ -149,7 +149,7 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Fraud and Impersonation",
@@ -181,6 +181,21 @@
     }
   ],
   "data": [
+    {
+      "title": "Sompo Japan Insurance data breach potentially exposes 27.57 mn records in cyberattack - Beinsure",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiZjZZdnN6OFc0OUhyMlVVaU5RSUpQRGJ2XzB3Zk4xNGlSY0NCQ0FaTkNmQjF6ZTEyU2k0b3JDOGZ3TkpCOFNUbnRKRUtSbXQzcEtnc003aV9ESmJQVXhidElaOEdnY0kwendpbzR6ZkE3RmxLUXdSZkhER0c?oc=5",
+      "snippet": "Sompo Japan Insurance data breach potentially exposes 27.57 mn records in cyberattack Beinsure",
+      "publishedAt": "2026-12-23T14:07:09.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
     {
       "title": "More than 80 companies warn of customer data breach following cyberattack on online reviews provider - Escudo Digital",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOGl3MV9ITVNFbUFjZHVNenJIeEtHT2cyQ1NtTVVobzdib0pBY0YxNTEtWjRSeGczX3cxVENBYzNscFV2Mzg2WXZlbFlERk1YeWdmYjNvZHhLakdDNXVpRmh5bGRTMVpFMnluT01oUHM0WHJrVGF4Y2dNeTNiVzJRSDdrb2lVYkxBM1JmOXBfZmttVzR1cC1MaVozb1ZMY19IRDZlNEpTWnZ0TWpvQ3BBOE5DYWFZeTN4OGRqOE44RDNtMkNHWFJYMFNTNUEyS3RBZG5GdUMtTnIxRDh2U3QwWUhrbHVQX1U?oc=5",
@@ -227,10 +242,10 @@
       "corroboratedBy": 1
     },
     {
-      "title": "Parliamentarian Calls For Robust Cyber Security Measures Amid Rising Frauds - Rediff.com",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ01YUTlyRW54VkRTNXpMUGQxb3NkanZIVnBTUkFBUjBjT0hHOHVfSnNjd0F3QkZDNFd5clJoc0dKM2FhVERxNW5PbkNRaDAxMTUtMThCZG9kQjVmQllHb0oyREdkNUwxaTFWSk05SWF0WDdwVlBNc09NNnhCaTREcWhIbzZILUFBMHEzTW1yR3lwdHZQOGJQVkw3eW56QU5MUk5jeEZuVWZwbUXSAa4BQVVfeXFMTjBtck9FMV9rNWRaUTZfSUYzNEpFUHBKRkpUdEpDemczbnYtT180SW5lV1lQdktBMzNQM1RPeXBwUlVWalJWR1BWRVgyVnhBOWJleG8yTm5zRDRmOGpKSTQ1RGxTVlhBb25GT0J5SG5aZWxINnJsbTI0S19XYlJhS2ZYek9kWG94QXBfdWYzaUoxR2JxS3hfdlRka0lVMWptOUx3MzVKZC0yNnRWTjdB?oc=5",
-      "snippet": "Parliamentarian Calls For Robust Cyber Security Measures Amid Rising Frauds Rediff.com",
-      "publishedAt": "2026-12-23T07:44:06.000Z",
+      "title": "Fidelity Joins Two UK Investment Firms Hit by Cyberattacks - BeritaJejaring.co.id",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vZ3FsVE9KMUdnWFF1OGdUMmhMUFpCSkNkM3RISERRbXNMd01TQjJlYVlXbDVxOUJ6cVkyT0V5cWpWYkJpOEYtM25DMjZ1RExUQUFvTGtIUEtVWjBKeWk0MHc0VDMyZlJsTEFPSkxXdW43VDZ5WWc?oc=5",
+      "snippet": "Fidelity Joins Two UK Investment Firms Hit by Cyberattacks BeritaJejaring.co.id",
+      "publishedAt": "2026-12-23T15:39:08.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
@@ -242,10 +257,145 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Fidelity Confirms Customer Data Breach Affecting UK Investors - cwibc.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xZkE2NkxMU3lJVWZLcEZEaVVkRXNYQlZFWi1kQWVYVFp2VEp3dW5aQkhqUUIzRVJ5dERYcTBKaVRxdE5Na0Utd3FIR1RqeG5qZU9PVlhjQ1J3QmVuQkY4MGpR?oc=5",
+      "snippet": "Fidelity Confirms Customer Data Breach Affecting UK Investors cwibc.co.id",
+      "publishedAt": "2026-12-23T15:00:14.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fidelity Confirms Data Breach Affecting 1.2 Million UK Customers - BeritaJejaring.co.id",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wR1BmYTNyQ3JGVEZDWFlpdll3djltSkExcVltNzFaaU5iV2xEaXhtVkwyeVQzMk9ySklCNVVpdjNsVzJGSkJQOUlLRURhVm05Nk1IR3ZyZmtJalBkM2psVk9pMjJIcS1rdzJCaDBrN3NIQQ?oc=5",
+      "snippet": "Fidelity Confirms Data Breach Affecting 1.2 Million UK Customers BeritaJejaring.co.id",
+      "publishedAt": "2026-12-23T14:57:48.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Indian Bank restores internet banking services after bot-based cyberattacks - Social News XYZ",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPX282U0xTakVpbmFPbTQ0MHpSV05faG5UQXJBcHZBVFloZmdjQzZHWlY0aUxYS3lzWV9UVkt2OE16bDhETTNNSjJpNjZRMlZSUG1IUUFqUjJZbDMwX1d1bHNKa2c2aDFpeVQ3aVQ1SU5TeTBZbnU1SEMyR1hiNUZHOFFHUmlTcUVZT1UzMW8zaWZMU1BCalU5bDB0WUJGbDIyM0s5RVpfeEdRUFE3WlpVTTlocmjSAbQBQVVfeXFMT19vNlNMU2pFaW5hT200NDB6UldOX2huVEFyQXB2QVRZaGZnY0M2R1pWNGlMWEt5c1lfVFZLdjhNemw4RE0zTUoyaTY2UTJWUlBtSFFBalIyWWwzMF9XdWxzSmtnNmgxaXlUN2lUNUlOU3kwWW51NUhDMkdYYjVGRzhRR1JpU3FFWU9VMzFvM2lmTFNQQmpVOWwwdFlCRmwyMjNLOUVaX3hHUVBRN1paVU05aHJo?oc=5",
+      "snippet": "Indian Bank restores internet banking services after bot-based cyberattacks Social News XYZ",
+      "publishedAt": "2026-12-23T14:12:51.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Intersport: CLUB member data copied in cyberattack - KarloBag.eu",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZTNOYTdqcjFWSXJrcmJUd043UE9USXJZTHhRekkwUHlEY25TckpSY0p1T3p5YXdoM2ozdEpZUUtPUWNyTld6NFM4cnBPb1Z6MDN5UzJjTHEwNm5SOGotZEpNY0ZkaTJsajRSdmhwYU92cnJwWGZyZ1dYMG9rOFBzWW8xd2RfRm1pSk9KRTNsRmFhNzJrbExvNzBGRnY4MzU5N2dWWUtUeG9SWmhmZGl5cmg3Q25nY19QMngyd1pn?oc=5",
+      "snippet": "Intersport: CLUB member data copied in cyberattack KarloBag.eu",
+      "publishedAt": "2026-12-23T12:16:17.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "When the Breach Is at Your Provider: What Hotels Should Ask About Hospitality Cybersecurity - Hospitality Net",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYk1aMUVBZVpCV1A2bDN5T3RSS3k3OFVfUzBYUi1CQnVsUXp2WTNYdmw4eDMzSklIQW42YUtUQ1hqWTd1YmdqaXVXRmMtbHJtU3E1LUdoRGlyUnp2TUhFMldlNy13MzJhSmYyV2dJcVFWa2JEUjljaWhVZTFyQS0xOWcxT0FFRDVXcnVQclpSRExqZVBiQndFd1NkdlduZGJfY21pRGxQN09oTk9KaWprS3h4Zjh5OFk1WjFheTdKaS0xS3N5bkNJOUc4b3RDTUMwbnlr?oc=5",
+      "snippet": "When the Breach Is at Your Provider: What Hotels Should Ask About Hospitality Cybersecurity Hospitality Net",
+      "publishedAt": "2026-12-23T10:05:53.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "OnlyFans data breach reported, Spanish users' data accessed - Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYTQtSzdtRHZPYmt1M1luMVI2YXVjLXJLN2N5eEVTU0RMN19tTXpnVWJoTVcta3BaUm9CTEI4bVBwWUVGNFpKV0JyNkR6d3FwUHpSc3l2LUI1ZlJNUW9wd2lSZk9tZWdZdzktbGZRcW95ZWx2R2l1aW5ocEpJc3EwVUZjY0Q?oc=5",
+      "snippet": "OnlyFans data breach reported, Spanish users' data accessed Pasquale Pillitteri",
+      "publishedAt": "2026-12-23T09:55:13.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Rajasthan Police Warns Banks, NBFCs Of AI Cyberattacks Targeting Payment APIs, Urges Stronger Security Against - Free Press Journal",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTzZyVDRYWGlScl9wMDktZkRVSU5zdVc5dEdHUTVVNVVNQ0p0U0I0eUNuUXA5T1JFLThtWTBUYXMzVWRrb1R4amRXMDNvSlVSZUFmVDlZdlM3MWlIU1dhdGNxOGN2RmJRUnZWa3FLNVpubzhXZGZuV29RS29Zak44azljTzQ5enNfWlYxb2NERnNvbXBfanJWbGF2QktTcVFOWlJmVE1RT2ZxS3J4TGxvM0FpOGN5WlltSlBKS2t6X3lmRDBjRXZYMjdRZjJ1QVZDOWhaN3dfRzVlR1lXdk50NjBTeGIwQjVNTmxUVURBcDRPS01UalhZ0gH8AUFVX3lxTFBRZ1NGaWlmVERoZFZabXJBdy1FMjlzcVFmaFV3WkFURlVkQnBBRzByMDI1LUx1UHpfVmEzN21YWUFsdWg5c1loYUFJWWxUSG1Na2NENmFMNmlFMUlCTVhjczMxQXY4QUo1aGdubWtLeDdjOTEyLXVSVmxTMkU4MVVBeld2UHlMSERYOEtTUmhzTnRYMnV1WVhMMzdfM1JCY1hTZ0VqTzEzTXNqOXpUOU4yc0c2LUttOGlwQ3dZY3pGNHU0VkdhU0pyVXBfN3BqTFZOcWczTjRGekJ1THFVTGdGVTZXR2RVTlBHdmltYzF4ZjdWMDRDa3hwb3JfZA?oc=5",
+      "snippet": "Rajasthan Police Warns Banks, NBFCs Of AI Cyberattacks Targeting Payment APIs, Urges Stronger Security Against Free Press Journal",
+      "publishedAt": "2026-12-23T09:46:09.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "When Your Small Business Goes Viral: Cybersecurity Risks to Watch Out For - Bitdefender",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeV9qSWxuRkNub2hSQm1vY3lXVl9pRG5WbGU5US1QWE1oYmJRaDJSZ042b0ZvelltZklMTEt5MXBwTEZtQTZ6S3UxYXVKalNjSFpjZTM5bTg2a21FU29OSEREQThRVDk2bGZ0VE5OQm9oSXNjdlluVGdBSGl2bTAyUG1PS3FoTEY0djhkRzAtVEd0cFF1WXllcFNpa05ELThR?oc=5",
+      "snippet": "When Your Small Business Goes Viral: Cybersecurity Risks to Watch Out For Bitdefender",
+      "publishedAt": "2026-12-23T09:10:32.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Microsoft 365 Users Targeted by Demon Cookies Phishing Kit That Bypass MFA - CyberSecurityNews",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96a2h1VmZBQXJYSW81S0VtX25GLXQ4MkU5dTRDMU5OVGhqRWk1RnM4eGN2ZlZpUkhYQVFIVlNDWjVNYWVEMWYwamtvdGlKaDFuTV81eFdSTdIBXEFVX3lxTE92Q2ZhaTR1THMyTlByc1VDSFgxRmJrMFFmYUNCcXpEdFNJdDNzY0lwOTF4WFlLS3BKYk9FTlUwQzhYOHNoNkU5QlQ2eWNrR0N0bkRnNGcybVdhUjhn?oc=5",
       "snippet": "Microsoft 365 Users Targeted by Demon Cookies Phishing Kit That Bypass MFA CyberSecurityNews",
-      "publishedAt": "2026-12-23T07:28:50.000Z",
+      "publishedAt": "2026-12-23T08:23:50.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Parliamentarian Calls For Robust Cyber Security Measures Amid Rising Frauds - Rediff.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ01YUTlyRW54VkRTNXpMUGQxb3NkanZIVnBTUkFBUjBjT0hHOHVfSnNjd0F3QkZDNFd5clJoc0dKM2FhVERxNW5PbkNRaDAxMTUtMThCZG9kQjVmQllHb0oyREdkNUwxaTFWSk05SWF0WDdwVlBNc09NNnhCaTREcWhIbzZILUFBMHEzTW1yR3lwdHZQOGJQVkw3eW56QU5MUk5jeEZuVWZwbUXSAa4BQVVfeXFMTjBtck9FMV9rNWRaUTZfSUYzNEpFUHBKRkpUdEpDemczbnYtT180SW5lV1lQdktBMzNQM1RPeXBwUlVWalJWR1BWRVgyVnhBOWJleG8yTm5zRDRmOGpKSTQ1RGxTVlhBb25GT0J5SG5aZWxINnJsbTI0S19XYlJhS2ZYek9kWG94QXBfdWYzaUoxR2JxS3hfdlRka0lVMWptOUx3MzVKZC0yNnRWTjdB?oc=5",
+      "snippet": "Parliamentarian Calls For Robust Cyber Security Measures Amid Rising Frauds Rediff.com",
+      "publishedAt": "2026-12-23T07:44:06.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
@@ -276,6 +426,21 @@
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5aUJlb1NwV1RGV0hLMDdGRG9uWkFuZ252REduNUpQS3lsMEduN3o3MFM5VEozRzRYYlJwZTRoUDh4emxzMDEzT2FpOGJJZHZ5ZmNQSElsVHFmeXBvNTEtVU5kYlU4OWVo?oc=5",
       "snippet": "What's Yotpo, the company at the centre of a wide-reaching global data breach? CBC",
       "publishedAt": "2026-12-23T03:51:32.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "UCHealth Notifies Individuals of Data Security Incident - UCHealth",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUFExclJ4cFJoemRHd092dkFtamVaZjhUb3phcF9jcmtPZC02WW5jUGtnYnBHQmlac1NpSEIzdXJENHdBMGpXRUUteTVrOFJBcFRKZUlfMTFGTDV5ek1pUm93U2hvckRYOXBkRzkwUFlVR2JndmxJSG5QYlRHemwwTVRMSHU2NFgycXRaR0NNS2d2OXM4M05ZdTJCSQ?oc=5",
+      "snippet": "UCHealth Notifies Individuals of Data Security Incident UCHealth",
+      "publishedAt": "2026-12-22T23:22:12.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
@@ -350,7 +515,7 @@
       "title": "Portugal’s Largest Bank Caixa Geral de Depositos Hit by Cyberattack - TechStory",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSWJRNWJZZHZ0T0ZKT2JGSFBodlNpRGtySGdNeUIxRmxzejFYRnpDZVhGSXEyTmZsbmNuQXkyWllVdllCR1Nua1plY0lrQUdSNVNLLXIxSW10aWs2dlA0MHpRYkRXNGZ6REQ2dnlZLXNfV1hZREQxQkdiOHA1WldaZE5sVUFSdWxhSXl2REJwbmhfZw?oc=5",
       "snippet": "Portugal’s Largest Bank Caixa Geral de Depositos Hit by Cyberattack TechStory",
-      "publishedAt": "2026-12-22T18:49:46.000Z",
+      "publishedAt": "2026-12-22T18:50:12.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:41:23.858Z",
+  "generatedAt": "2026-12-23T16:28:29.036Z",
   "snapshot": true,
   "date": "2026-12-23",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 9
+    "total": 26
   },
   "message": null,
   "sourceStatus": [
@@ -15,8 +15,8 @@
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 77
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 67
+      "itemCount": 65
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -43,8 +43,8 @@
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Fact Check (India)",
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 69
+      "itemCount": 70
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 78
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,21 +114,21 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 89
+      "itemCount": 90
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 66
+      "itemCount": 65
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
@@ -149,7 +149,7 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Fraud and Impersonation",
@@ -182,6 +182,156 @@
   ],
   "data": [
     {
+      "title": "'Verify...Claims Via Official Sources': Indian Army Fact Check Debunks Claims of 63 Army Personnel Killed Fighting for Russia - Republic World",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQcXVSSnRUWmhQRlphRkd2bHdGYkhGeVZDSFg0cDh3bk1rSnV2a2FlRFNHNVN0SXVZTFBfZmJaTjlfcmx3dFBwTGo5RDJ6dEZBcFU2Sk0yOUhlS0VNLWpvNUVxR1pWTUFWZWhLenZlVzlFZ2lBRVNNRHV4VjI3Y21BS2lqQ2FycHdSQ0xfNE1fUkFISU5TTm1CcU44U3JXTXdCaFV5RlpiV19fSHU0ZnQ1VzBMdzBMcExJMFY1aDlHa0dZWUo3aTh5bzQ2RzBZUXpNX0ZtU3dtdkZzT0ZsZXpCMVRqZnYxWUYzRzVoT2ZSQndFU0NwcS1VbHNhNy1xUXFDcDJB0gGIAkFVX3lxTE9CVWFyODcxUWJpU2k3ai1EcFBMaEN2TkRlRlNPVHZ3b19iZk5hc3hvaWRvS3hxU0p4bHpTLV9VYzgtLTlZbVZBb2VNZWNPRDB1bGpjQ1Bpb1RiRTlycm8ydVMza0JiSllaV1M3UEZmLUZFaXFLVzlRYW5lU1E0eTkwekxJeU9Rd1VDdW9wVktPSFZWX2dtZ1dvMHd0bHBQZVRuazdLMzQxeXVOcUcxMlhhcnA0eEZkUmEwZnFaUmtsRDh5aWhCZGhMaVFqMzhEQVhZODhKaTFEZ1RWNkNLQ2FrVy1FZURTdUJmSnQ4QTIwTDVLd0NJRmVaNGp6VTBnb0hBNFRjdXY4NA?oc=5",
+      "snippet": "'Verify...Claims Via Official Sources': Indian Army Fact Check Debunks Claims of 63 Army Personnel Killed Fighting for Russia Republic World",
+      "publishedAt": "2026-12-23T11:14:09.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fake News, Deepfakes And Unlawful Content: How Govt Plans To Regulate Meta, Google And Other Digital Platforms - Times Now",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNUjVvQ2pzR1FyUXZjU05FcjlycU4tUTRQbXJFU001NlZ4QmQ3YUJfc0JQSGJLekRnVy1TOVQ2a3J2NEVvUEo0TVI5NkdER2puc3hTdTJJb1NEQ2JydlpUc1FHQVJXTW9lZnZ6Wk1fZmNxNVVfeGZ6M3J3MDhYeXZVQk9nNTBwWWpKd3NkeEF5U2tQcnYya3BYRE8tMV9WaG95ZFlNMHlHOWFlVjcwU2JMZFZITjc5U05DMVpidTAwRUhRTW8zWTlqX0Q4M1FqRGw1X09nNjlzdHR5TER3Z3B2SVptZTJFLWhaTG5ycnBSZWZyaHN0OUtzdGlBc21ISzR4b0800gGIAkFVX3lxTE9LWm1kR3ltM1RvME1INWY1LXJyY0dIcmxOM2hxRHZ0N1E4TjVUazJZdTZyb25va0xZVk9NWER2U2Q0NEZZWkp5YTNoaFpEYnlNZE1wSTVrVmp1emw4Tzg4NjloRjlXckw0UDA1VnVTbXZaRnd5bHlQRElIbU1IckdpMkNWQW12eVY3WVpxOENTRWJ2eE9UQkFOQXZzdUZfeEdSRVVuTUxjb3ZYMnptVWZwWGxiU0ZwWW9CZ0kxZEZYWVJ4ZElYSTNrVGFXeENEcGo2c0c0NVYweFU4NjFqdmdUQmtodkpldEIzZmN0OHlPQmpYZ2JOZmtkbDlGVWt5MGNOOTY2ZjktUA?oc=5",
+      "snippet": "Fake News, Deepfakes And Unlawful Content: How Govt Plans To Regulate Meta, Google And Other Digital Platforms Times Now",
+      "publishedAt": "2026-12-23T13:43:58.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 56,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Govt Outlines Regulatory Safeguards To Curb Fake News, Misinformation, Unlawful Content on Digital Platforms - Republic World",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUXdXLXF4NmN5c2dzLTVyQlZ6cWZXLWg2V3Vac19mdmRfNUZjSy1EbVhUTzg5UUVVNHJVeWY4b21hZ1RQYmw0cEJwaHdPT0dxQmZIRV9IeXBYVjJMQktCQndfVXMxclZCVnMxOGpCaTlOSmg1bFgwVm9KOHloaDhmRXdaVUt5TG5jWWV3MTB5OVRXTUFXY1N3V0lCNHdrRE9EQmFfSXBtbkRSaGl4blBKZHZhd2ZVU1hxRkZ5bGp1N3hvZ0JtTFR6Wk12ZGxybG9uV3RwMllUNjZGbzZTamZyRXlPMGx6ck43UjY2RjQ2VldWUdIB9wFBVV95cUxOMmFuNEhZb1E0Mks3NTNRcndicElsZC15Y3RnMG82cW1fSjd5bE5IczUzZ1V6Ml9WLWp4ZTQ1dVJ4SWFveGNBdnpLd2VGTjNkdjlxWHlkVHZISXZLQy1FVDBKMkxoajM5dkEwOExMNWJPSDBZdzhNU2J0SHJvM2JTUTRvcWFMZ3RTa2dYTFIxeEY4dVhLa2poM0syZ09oWmFQX0pmT2cyNWc5ZkJtcGxhcV92OW9CMEpSc2pNcEVKTTFpQjMyNlc0M0pjaTJQa0I5bVIzeS1pQzRWZ2EyWGhlUXFuWE1MOWNPOVhJN01xMjlXR3gtVm84?oc=5",
+      "snippet": "Govt Outlines Regulatory Safeguards To Curb Fake News, Misinformation, Unlawful Content on Digital Platforms Republic World",
+      "publishedAt": "2026-12-23T13:04:49.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 56,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Centre Details Digital Guardrails to Curb Fake News, Deepfakes, and Unlawful Content in Lok Sabha - Pragativadi",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSkRLRk5Ha21sbG5IOTVmTFBQMC1pNTg4dzVjam9mQk44SU52VnpIbmlIbEJDNmRfSDgyeHltdVp6X3dQRTMxTzhsTXI2OTFwbDRlVVZmM3FhY1NkZ3daQmhIQ0ZOVGVTbldFd25XZlhhalgtSjJyd0p0WDVpZ1FPcEwzY2luZUJnSExzbVZwSHMzaHZnQlNTU19XdWFaakVSQ1E?oc=5",
+      "snippet": "Centre Details Digital Guardrails to Curb Fake News, Deepfakes, and Unlawful Content in Lok Sabha Pragativadi",
+      "publishedAt": "2026-12-23T11:14:38.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 56,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Does Anthropic Own Zcash? Fact-Checking the ZEC Claim - The Crypto Times",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMFJFY2p5bk1jMlNqWURTVFpvTXNrdmV4SURyLXowRlJ3NS00MXdsNWdkZG1IRXVtWklDd1p5Nzc0ei1SQkU4MmN5elB6eE9PNU5PZTVEVUxDMG9weUNzZ0c1Q3dQOF9iT3JMb21BZUxRbV9yY0pWVTU4Q25yclpqeVV2ODFHMTFFSmZDbHJVRnpOMlpuSEE?oc=5",
+      "snippet": "Does Anthropic Own Zcash? Fact-Checking the ZEC Claim The Crypto Times",
+      "publishedAt": "2026-12-23T15:16:20.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: Sheikh Hasina spotted in Kolkata before entering Bangladesh? No, videos are from 2023 - NewsMeter",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeTNuc2U2ZU1iaFRtLWJDd0xFcjhKUXdrb3QtbXFTR1hZci1Ga3Zvb3VsM21MYXpCUzhteTdKZUdKeVZuTmgtZzdnRl83UHJsSm9VRDVIQV9wS2ZyN3hRMnVibHFzclotNHZCMmJaWmh4ejc3X05Ta2hxZVoyNV9jcmxvS0RuUzRPYXN4VWRyT3V3YjRIOEs0ZmUzN2NUR2h1RGVxTXR5TGNOZWdBRjQ0TDREQ25wUE1na0VBQm41cGNDVzM0RkpWanhIRGtMQQ?oc=5",
+      "snippet": "Fact Check: Sheikh Hasina spotted in Kolkata before entering Bangladesh? No, videos are from 2023 NewsMeter",
+      "publishedAt": "2026-12-23T15:07:17.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: Did the NFL suspend Christian Gonzalez and fine him $355,764 for his controversial hit on Pat - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNSUxEUUlEMk5EaGNUNlk5TjI2b2xzTURyRXFwcGZNNnVFLVB5YUZEcHpwemVaa2lMejh5TWtYRFRXSVdxNnI2QzdRZkc4N01DZDBKRkE2YzFkVUJjaVJFcHVQWjlHdXplTmRqbFcwRmNSMDU2TnlBYkVvZEwzR1oyQlgxaVdXLXhDZU4xM1RIVlRoazFlZjhPX09uamRmTmJUSmEyN3ZTZlplQ1o1SDY1c0dQU0QyQmZQQzFXVjdoamxKV2xOYlBqZ0FKUEhUR1ZFUGdrTmVJWjRHZzgtNjN5RkFETFQzS3RzeEhZa1JXeGkwVzZ1c1p6YUw3RWZVeFlRYUwyUDRKSDJSR3dwdTVDLVprY2txR0o1cFVtdtIBogJBVV95cUxPVW9DazNFa0NOZnFmMkRQNW1zZUxEREZFczdmMWJxbE5tUlJ4LXEteXZ3c1lCb2otbU5iSEZONnRHQk9fRXQwYXBsT1FkWXdCOEt0N0NHS0pTMm5zQzRjMGtWai1IazRiVGhFR3lGUVJPLUN2ZFdPQS1BSWxYRTdPLTJMdVItQy1JX05qbFBYOXZpUWhJZHVYQWhRSjVjZXpTSkZmVFZqdWJvb1V6WVFFbFNFQ2dQcTVMT3JmNmVkU0s5T0E0bktaSlMwanEzMmIwRWV2QUt0M2pPVWhYaHZOci11akIwNFA2MXNOT0lMYzBqZk9FVm1oMWFVWDBfSjZDbGFXMGNUVHdjeDQtdlNMbDlyNkh5b0QtUUtnSF9tYmoyUQ?oc=5",
+      "snippet": "Fact Check: Did the NFL suspend Christian Gonzalez and fine him $355,764 for his controversial hit on Pat The Times of India",
+      "publishedAt": "2026-12-23T14:22:00.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact-check: Did NSA Ajit Doval meet the Bangladesh army chief in Singapore? - Firstpost",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONWs3T1NjQTc1MjRUMDR3c1pwUjMtVHFXMnhYWVJnRFJES2l4UXN5Tlpqb0piRFhHcWE1RGx3WmpXb0RNVEdSNndhUWFLNHJpNnd4bFM1cDhfc0ZUU2xrX01OV2lwbnNIRWNmMUltdjdXalBIVWhyOXRXQWtOM2d4c0IyR05qb0tqR3VsaGJFT0RQNFl0OEVZUWdnOW83YmJfcmprR1NDSW5SSmt5cTEwSEl3SkhzVDBQZ2JvOXdUQk1TQdIBxwFBVV95cUxQa2YzRDRvRVFWWGNSWlJSazg5VlVXeUZTQ3lYYmUxV00wYXJiY3U4YlRvY0tFUkxHZXRlSzJ2SktLRnRLbm5QckxEQzI0WDJNS2pqOG04OXhrOG8tUU1ObEJMbi01dUgtXzQtdzZLVVR6MFF2S3FEQy1yZzljcTVzcHZ4X2R3YXY5VG1VQlBJMTRqWDhTV3RsSWFhbHpLbXhJSFR0VXo3RFhSVG03My1iRkFYaWIxaTZ4QVgwOG9PNmZJTVlydFl3?oc=5",
+      "snippet": "Fact-check: Did NSA Ajit Doval meet the Bangladesh army chief in Singapore? Firstpost",
+      "publishedAt": "2026-12-23T12:46:02.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "#FactCheck: Edited Video Falsely Shows CDS General N.S. Raja Subramani Making Remarks on 2025 India-Pakistan Conflict - CyberPeace Foundation",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZVRGc2pZbWtJY19meVV2dEZlX3c2VzkzeExfanV6YVdCWDNRNHp3RGY2X1dRYnBFZjUxc2ZBTGp5VEtSMWNqYTFaR3pkd3NqZHdTRHNkS3dDeHFEVURwWlVVbTIzT0lsZXhYQ3JiVGVZMm5DQ0JzUklUSEp4cUlwMTNRcWc3VFhGV2ZUdzFMRkc3UzRnbVloMVlJQ0ZHWEp4aFBHYUkxY29CM2FEQTRvVVJKb2JaOUtMSGdaSkY1Zzh2VmRHMEtUZlRXS05JaHM2R1BQUVYxTThMOVRxcTRXWnlZV3g4TWhX?oc=5",
+      "snippet": "#FactCheck: Edited Video Falsely Shows CDS General N.S. Raja Subramani Making Remarks on 2025 India-Pakistan Conflict CyberPeace Foundation",
+      "publishedAt": "2026-12-23T11:49:56.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Did NSA Doval meet Bangladesh Army Chief in Singapore? MEA factchecks - India Today",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbFF6R1VJV19vVzBTTERzdFBuMExGbkh2V3BtZG5CSE5GX25PTW1nMUN4UHFiVTI5Zldxa3lmLURvQk5IdWVPRHlocEFtYU1CYzE3c2Z1R2hoZExUd3B3N3pnaDBVRlgzNFRZT3k2cWlscURBLUkyXzFuOTBpN2RyU050aW50R3R6aWRTUHFrT3lNeVRTUnc4dkduejA1VzBhUDkteGhXdU0yRThWNXZyTTdOUXlZNnpPdzFxSDROSTk0VjVXMHNPZFhFQkhhUWRESE9XN093dl91ZFpBcTRYcDZKYU14S3VxTDZSX1BNSlNSVG5qT3lKTUN2bmtQVzQ?oc=5",
+      "snippet": "Did NSA Doval meet Bangladesh Army Chief in Singapore? MEA factchecks India Today",
+      "publishedAt": "2026-12-23T09:22:16.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "MEA fact-checks fake claims of Ajit Doval-Bangladesh Army Chief meeting, flags AI-generated video of spokesperson - The Statesman",
       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVXJENDItMjVBQWduVEZlb2R5eVJSZGdUU0t0UEJROXo0ZE4ydHBDWXVkNnluQ1R6UTd1UTFKdm9vX2d1UEcxbVpkQnRFSXVxcWpBZmwxQ2F3VlJRTWZZbFc3ZldmbFNnN1JZUW00b3YtRjJnal9CN1FFVkZETFA2bnFYVXlwS2JmTEVPUkRQWG1Pc0tNWlJlWGhqLTB1dnZ1ZWtFSGpxTE5BMTZQQm1qWnpEcXRGeUIyNnZKWU1RNWVfQ3YwVTN6Y0xGS2M0b0o3QUlSVUUtVDBQcDRQVl9CWExBTXp3dnJYdm42OWdzS1RrUEVsWmfSAfsBQVVfeXFMTmk3OTU5QUh2Y3BpNEpPRzVpcmVZd0pMR0ljVUpZUXBlNzY3WUlmOW9EMXIwSVFlanZpbzVSM3ozWWVfS3RvNmxlYnI5RS02cXVCRUJKODF3c2Fid01iMGQ4b3d4V1hnYjcwMWtkemp4dnN6dkVISl84b2d4SDVfSHNzN1NwTGU2VDFORGtFc3dROFVGblhlb0g2SllfOUhUTVFCZlJvc2JHRkl3aG9wckZDOGZlUXJIVDg5dGVDdWdYQ2VRanduRjlacU1ubkMxREdETnpGXzJkMmVaMS1mWFZwdzUwZlJtaVhXazdvQXhqZlprR2JTNHZjd0E?oc=5",
       "snippet": "MEA fact-checks fake claims of Ajit Doval-Bangladesh Army Chief meeting, flags AI-generated video of spokesperson The Statesman",
@@ -201,6 +351,21 @@
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdUQ1RnpxbVh5VlVlWWt6VDJPTERUdDB3d1R6ZW9wMnlPUVQ0b2ZEZlEteEIxVUZVRUg2UUwtX2JuQ3ktdDY5OHJCRHpXYWRVMmx5NEFuenozRXRzZEVVLTM4NTE1enVUd3dIcTY5Y2RScXN6THJuelZpZjBMZnh5NV9lS094RG15Zm1yYWgzbzhqTHZaanppcS1rd3JYN0dRUG9BWGtYRG0wQUpxcXRXQUlrTlVrTHAyZVdwLWN1YWY1NXFBdVVweFJiUlMtckl4N25ubNIB2gFBVV95cUxObWNPbGN0cDhZNllBNVpXNzdTQWFibFNYdGsxcTF5ejBNRFBNMllkT3RMODZVVk16RUZtdzAtNnV6THhjN0NZcVZFUzlkQjlNT0NRNGNUcFg2bHBrWHpRV0dFdU9hdFlYUUpfb0FuZHU5cmJKTnFCb1dSRFZYVjJic2ZRazBmd3hMR0xZOV9HY1lha3lPUHEyaHp3ZkttYWdYajRpMUtPQU9fZGs0bHpSRzJmd29lbmZqOTlUVjRMYzZLRmFRd0JaanJSSFI2eER3SVF3d01JdXA3QQ?oc=5",
       "snippet": "MEA Fact-Checks Claims Of Ajit Doval-Bangladesh Army Chief Meet Amid Sheikh Hasina’s Impending ‘Return’ Free Press Journal",
       "publishedAt": "2026-12-23T06:55:21.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: Are the Russo Brothers quitting Avengers: Secret Wars? Viral Instagram story sparks James Gunn replacement rumours amid Doomsday backlash - Dailyhunt",
+      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOaTVCa2NsQmVWQ2Q0Z1dKZnJMMEU5SWVyaURGRnZXenQ4NFFQRUd1bld2VUtBRmRhdVBFc0FpVndBT1VQaTgyek0xSzlDZDhnTlQ2YXhVZm1tMWs3OWRzY2g3SmduUFp3ajItTEQtNzVfRkplVy1kQmFXLWJYRktzYm5Fd1Fvb0dYcVRFUTEwUk8xMkRYV1c3UFJjWlFscDVtemJDMGp1UDM1WVJkRjAxMW5WWmdoNUVnUG5xVkpPdkhOWWxFczNBeTFMU3dUTUdIYlNWZGdZRlgzRXFLaWtWYW8tRmQtVl9IUzlhLW14NnVjTy1lX09Zel8xbVl4RVBkcVhpV3d0TnY2RGVzUWpCVnFndkJadGxjMU1FQnFST2RjSUtuODBtRG9HZXYyRmxzbmpWcVdFdWFPeENTQnh4RzNSREFqSjBlcUl0VmlRMWZaWTA?oc=5",
+      "snippet": "Fact Check: Are the Russo Brothers quitting Avengers: Secret Wars? Viral Instagram story sparks James Gunn replacement rumours amid Doomsday backlash Dailyhunt",
+      "publishedAt": "2026-12-23T05:49:15.000Z",
       "source": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
@@ -242,16 +407,61 @@
       "corroboratedBy": 1
     },
     {
-      "title": "Fact Check: Are the Russo Brothers quitting Avengers: Secret Wars? Viral Instagram story sparks James Gunn replacement rumours amid Doomsday backlash - Dailyhunt",
-      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOaTVCa2NsQmVWQ2Q0Z1dKZnJMMEU5SWVyaURGRnZXenQ4NFFQRUd1bld2VUtBRmRhdVBFc0FpVndBT1VQaTgyek0xSzlDZDhnTlQ2YXhVZm1tMWs3OWRzY2g3SmduUFp3ajItTEQtNzVfRkplVy1kQmFXLWJYRktzYm5Fd1Fvb0dYcVRFUTEwUk8xMkRYV1c3UFJjWlFscDVtemJDMGp1UDM1WVJkRjAxMW5WWmdoNUVnUG5xVkpPdkhOWWxFczNBeTFMU3dUTUdIYlNWZGdZRlgzRXFLaWtWYW8tRmQtVl9IUzlhLW14NnVjTy1lX09Zel8xbVl4RVBkcVhpV3d0TnY2RGVzUWpCVnFndkJadGxjMU1FQnFST2RjSUtuODBtRG9HZXYyRmxzbmpWcVdFdWFPeENTQnh4RzNSREFqSjBlcUl0VmlRMWZaWTA?oc=5",
-      "snippet": "Fact Check: Are the Russo Brothers quitting Avengers: Secret Wars? Viral Instagram story sparks James Gunn replacement rumours amid Doomsday backlash Dailyhunt",
-      "publishedAt": "2026-12-22T23:31:53.000Z",
-      "source": "Google News • Fact Check (India)",
+      "title": "Centre outlines regulatory safeguards to curb fake news, unlawful online content - Dailyhunt",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYkhFckRfVG5hRW5mVXB4b1h5Z0NxaHJMSm9QbTZOVU1EWmhnSjZGNFBTOWhfLUphSW1EZWhxTE52MVdfTFdVbXpUbVJxV0lRV29Id0VkU3VJZHVGYm0zYVhTNEthM1pzanh5R1FLY0hOaEViMFJOQ2JVOWZJcFVCbS1sVmdnZTMwbTg1bHZCVlVaLWp0SkJ3aS1GNG1PT3BySGR5NjdRRFN5ck5BNXBtcjlDb2IyMi0tUVhsdlQ4clZhQzcyZ3VqY3pVQ2pfWlpIZUNTX1FTMGRsX2FmVVI5dl9FV1RjbXhlUzhXN19lSUhnTk5nOTVNSnY0YzlSYjZXdHc?oc=5",
+      "snippet": "Centre outlines regulatory safeguards to curb fake news, unlawful online content Dailyhunt",
+      "publishedAt": "2026-12-23T12:18:07.000Z",
+      "source": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "dangerous-misinformation",
-      "riskScore": 52,
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Centre outlines regulatory safeguards to curb fake news, unlawful online content - Madhyamam",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOXZmZFJpSWlMamE2bExOVWN3TWc1MUkyek9oeGhVcndOeW44dDQ0dFRhYTV2NGJ3RU54VE9DVXlYUlA1Qno5clpWQS12Q1ZRSTk5T1p6QTRtNU5VbFIxM0ZnX1NNeWVac2x2ZFFhamlRR2tzRHlvcVhuUFlSdy04T201OXJ6bElHendtQXREWFRQMVpFcy1pSGpmZE85R2MzT1hwT2x1Undwc2tqdnotVjZobWpsMC1zemwwb3pB0gHDAUFVX3lxTE1uY2hfaWZiRE1iR1Etdll6WFppNlh6Q19KR0lxa1Zmem5yaHVnR2diY25OZHRLeFBGc1JiQVkxbjNUM2FkcGxvVkh3M3VxTHVGYndsNVJia0JrM2dfN0dMam1YdDY5RDUzQTlfeTlMclA4ZjhNV1l0UGxnWHF5X3ZIRHVoeUV5SGtTQ2FKWnJlT0F4ajRrd1V2ZlZZd3pxUUNYak5nbnR4UUZRdURMWjBBbFhZdDVZVjF6S2NrT2M3em0tYw?oc=5",
+      "snippet": "Centre outlines regulatory safeguards to curb fake news, unlawful online content Madhyamam",
+      "publishedAt": "2026-12-23T12:09:30.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Centre informs Parliament about regulatory guardrails to curb fake news, unlawful content - tennews.in",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX3FHbVRBbDdXYkpjeWhBeWFVOC1aSDNoZ2F3dXA0djV2YzV3a1N1Q1hiVXlpRmtZVnB1eDVFemhzdGt1T3haTGlRVndwcjhoaW9UMGdVWGRvSWltdjJ4X2pFNTF4SFZPQ2tVSzZGdnl4Q0xzN0hnck80RFVmSzZMRGlKN1hiZDFLb3hKNDdEZGpVdGtzVEVEZ2RPSWMxSXgyOVphWkF6dV9INFVU?oc=5",
+      "snippet": "Centre informs Parliament about regulatory guardrails to curb fake news, unlawful content tennews.in",
+      "publishedAt": "2026-12-23T10:43:26.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "'Fake news and propaganda': MEA rejects claims of NSA Ajit Doval meeting Bangladesh Army chief... - Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdFRKQnlCQnRRTEhhTExmcndjQVRYVlJyUXZsRlBabFQzSVFOd0MwanZDX0lCT29KQkRuckJaV0JTS0xGTlBaNzlIbUNlMTlvMXlNNzhaZGxWSDdhemhjOHBDeEhVQ0lWZ1BmdnNYZnF5YXZYTU4zTUxRVlRrbTRPS1ZpWDFNQkJLWGo2Zk94S1FVTjA2VnBWOGxlUlFhbXZITzc1UXpVdWN5ZmFYVkZ3eEFqNTM2QUx6NjRzTFdVUnlwb29QNkJsaV81bURxZnpSSGpiaVNzMWRodmhjMnI5MUUydEdTYlN4YmN5WDFSVdIB9AFBVV95cUxORWExaFFwb1NxLWZ6Wk9NZzBtMUpUMFlXRkZCcXhBRmxFX1RrelZpa01mekhjTk5PNkpIVUFFSjB6a1BtdHIzWFpRbGl2cjNzTDdldElhb2NkNk5JdUx1WlVaR3hwazYxb21HVDh1SndTRHNLSW9MNlgxWEE3WDNacGdpQXBIQVowcVZRdlVTbWVZMjBfTXVINzVwTnVpY3RMZlpVbG9tNHRfa05yRUpETmd0djR4ZlZnV2dzNFNzdlRTVFNtTWQtRW9vczZDODlxSEltbVZGSHEtNlo1MHpMUEVTUUhQYmMwM3FOMUhxY2Z5LVRQ?oc=5",
+      "snippet": "'Fake news and propaganda': MEA rejects claims of NSA Ajit Doval meeting Bangladesh Army chief... Moneycontrol.com",
+      "publishedAt": "2026-12-23T10:19:06.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
       "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
@@ -260,7 +470,37 @@
       "title": "Samay Raina Defends Alia Bhatt, Calls Restrictions Claims ‘Fake News’ - Bollywood Mascot",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU2xDZ0c2MHMxN29YenJKYnZuMkhLc0JOUlJNT3dMYmRSN3ZvRE9SZXpvbzVfdjViSDNRdFBWMU5uRVdyZ01xNm5lLVdzSlQ5cHhLQVpPbmpGZXNvWHZ3QTZqVUNfNnFuNmt5TkgxUDFKcUFMd1NTT0xITDhDTVVYYW1GNGZCSmVpVTBQcS1wOGItYUE2eWt6WmRCSE1jd0RuTURSN25NN3hVdndHOXc?oc=5",
       "snippet": "Samay Raina Defends Alia Bhatt, Calls Restrictions Claims ‘Fake News’ Bollywood Mascot",
-      "publishedAt": "2026-12-23T08:01:57.000Z",
+      "publishedAt": "2026-12-23T10:06:58.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Samay Raina Reacts To Claims Of Bollywood Actress Offering To Pay His Rent: ‘Fake News’ - News18",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWHFRS3pZWjVJVm1uR3RmelAyYXpzNHVGNURqd1NyTTVoV3JQU01ycjBoMDFmTTVmX0g1YXc5ZW5QNWl1eHBqWFVvR0Q3STl3VVdySndXU2hIaThxX3dKbWttZ1pWb09ZeWVoNDJ4dTgxMDdCck1oWl9fNkdJMGgtVlVDZFpTcWpWdG5iTmdiUFJ6QmprWVlGUEdJQnJieHdNRXEyaG4tMllYS2JkSDZmWVBwakg4RkwtbXp1dFNkVDVydk9sZ25BZm52czJNZ1FPV1pfb9IB2gFBVV95cUxOb1JTVlVaSU5ESGdDd3JRZDhfMmNMNUtzR1lGR1RsRmFpRUptUGN0dm1hcFNWbTdOZkVlcERlQ01UYjVZU0l6VFZfQ1A1NnJUWjV3MzhwZ3VmM1NBV0FpMVNEcWp3STFBN2lJOGxNRklMSl9QeGhYWkRfWHpMamVWX1lQLVVBVzhCTHFRYjhPc2FiWkR4Rkc5VzhWM05JWDlzTGdiN1hOb2tETjJNeFBjZ1N6UDJVOVRHSzdGVjZsUzBianhRRHZ4NjhDQUljT3FEc2ZYWG52YTRwZw?oc=5",
+      "snippet": "Samay Raina Reacts To Claims Of Bollywood Actress Offering To Pay His Rent: ‘Fake News’ News18",
+      "publishedAt": "2026-12-23T08:43:42.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Samay Raina Backs Alia Bhatt, Calls Viral Latent 2 Footage-Cut Claims Fake News - theopenpress.in",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41ZFhISzJPWUZnc21GUVk2ZVo5RHhhUXV0OHpVejZyMW9EdEM2ZGpNalJvb3ZMYVRFTzR4TkdqVnZEeGIxOVZZX2RtT2I0cTVibVp2cE03c3ZKaVhzaFpfYlY5QjZENG1GaVBSRGNZN2ZoeG04ZUU4VGtwY0dYQQ?oc=5",
+      "snippet": "Samay Raina Backs Alia Bhatt, Calls Viral Latent 2 Footage-Cut Claims Fake News theopenpress.in",
+      "publishedAt": "2026-12-23T08:25:00.000Z",
       "source": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
@@ -276,6 +516,21 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNVcxVThDUmpSQ21WZnpKejUxeFR1UjlzWFZGamZrSEx2cWFfTU95TDBvdTg1V3U3TnZYbjVrSEFCMlhnbENyZHNrSUN4ZEE4OUk3MXRwSFV6cEM3c2hseUlBdm5Yb3dqZ3pvMkVOR290NVFLUnBKTllhb1ctX0Yyaml6bzRLT2dMSVlZNDNPQVNuMVh2R0Z1RTRkZk5mRUd3ZnVBVkNrZml0dDhJWUhIUjkwWm3SAbwBQVVfeXFMT2U2cEo5UnhzS3ctejVWQWVwYlJsQ1IxZ0tJN1lUd1MtX2VfSmY1TEhzN1FpTVRJYTdyUlBiWHFEUUpSZmUtb0NGNnduV1FmanhkazlzTFZNLVJFeThWTmF0UmgyOGc2T2JfRFVhX0cxSEdlZnE1Z1FBekZwZERjRC11a0J4aEJfdHdEYTMtWTlETXpyMmFSOXVSQmNNSjlqNkxNd0tUQkQ2dU9fUGR3dEtvbUxEYWJqZkdycHk?oc=5",
       "snippet": "Samay Raina Slams 'Fake News' On Alia Bhatt's India's Got Latent 2 Demands NDTV",
       "publishedAt": "2026-12-23T07:57:21.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Samay Raina Bashes Fake News On Alia Bhatt's Team Controlling Her India's Got Latent Episode - MensXP",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbEoxQ0NYNUNyQXZvWjEzdllQY3RfRnM2Zm1HX3l6VjRpZ1YyWmpqRVRaOGJUc3UtRzBnNExQYjA4VWVuWnNxTTBFOEZOeFBDa3hzQkVFSjBPeW5QcnczUlgwbnZKRnV0R1RELVdBY2k2NWhFa1ZVOURLY0RZQ3RkcEZ5N002MHhGaUREVzh3b21YNi0tSWc4dEd4dVh3cm10VTVLTHNRcEhNSHQyRFBTMWViTk1QanpKUEY0YUpuSmE4X2dYbEYw0gHMAUFVX3lxTE5qNzhnWkZWUUI4N2NpWXZoUjRuVmhoeXg4d3BIRzZvVjc1MXVlSlE1V05UREZocU1QcENhdFlWN0wyZFYxamZoN1pTOXlaY1pLeG9NR1g0UDU5WXlDaGFXM2h2cnR0bVZ2Z29feElfQ1VyMDgweGdPdlhsdi1zWHJpNkpXZVR0OUJxRDAtbEhRUjBxeUNST191dEtSMEstZTAxTVpSUmF0dzd2WWt4TUNrdFhXdW1mQUhDNnBEeFZTSTMxTkR2WkpaMkFLLQ?oc=5",
+      "snippet": "Samay Raina Bashes Fake News On Alia Bhatt's Team Controlling Her India's Got Latent Episode MensXP",
+      "publishedAt": "2026-12-23T07:55:37.000Z",
       "source": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",

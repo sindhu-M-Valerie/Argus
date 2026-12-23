@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:41:23.858Z",
+  "generatedAt": "2026-12-23T16:28:29.036Z",
   "snapshot": true,
   "date": "2026-12-23",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-23 on violence.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 77
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 67
+      "itemCount": 65
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -43,8 +43,8 @@
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Fact Check (India)",
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 69
+      "itemCount": 70
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 78
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,21 +114,21 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 89
+      "itemCount": 90
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 66
+      "itemCount": 65
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
@@ -149,7 +149,7 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Fraud and Impersonation",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "\"'Jinnah-like' mindset has not vanished\": CM Yogi recalls pre-2017 riots in Western UP; calls PM Modi architect of new India - https://www.indiagazette.com/",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQb3RTdkl3WXNUQjc0c3JFcEl4NTZsOUVhenltVDNhOEJNSDl5M1JuYWlHRUJ4bUNIZEFueFRwVGFDckFEWjVxTG9TeEU1UU5mRzlfT3BDNkFnRFl1STVHZ0x6REw4VVZJbzNUS0I4WHJNNERSVnNvRVVZTnAySDVLWmFKV0QybWxsbWhKd2NybEZaV1paRnozQ1I0T2dYcFdMWEV6MWN1MVlQUFZOQldhVGVvbnR4bFNpb1ZobS1VRzQ0MUNIczRDbFFFOGFORVdoQTdXNFBoUzNHR2xpWGNRQ183WDlEelBiaFctVTU0bDZiclVh?oc=5",
+      "snippet": "\"'Jinnah-like' mindset has not vanished\": CM Yogi recalls pre-2017 riots in Western UP; calls PM Modi architect of new India https://www.indiagazette.com/",
+      "publishedAt": "2026-12-23T06:33:00.000Z",
+      "source": "Google News • TVEC Terrorism (India)",
+      "theme": "violence",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "tvec",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
