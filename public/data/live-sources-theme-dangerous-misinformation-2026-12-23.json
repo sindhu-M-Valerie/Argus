@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:05:36.115Z",
+  "generatedAt": "2026-12-23T08:41:23.858Z",
   "snapshot": true,
   "date": "2026-12-23",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 2
+    "total": 9
   },
   "message": null,
   "sourceStatus": [
@@ -15,8 +15,8 @@
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
-      "status": "online",
-      "itemCount": 77
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 67
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -43,8 +43,8 @@
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "online",
-      "itemCount": 100
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Fact Check (India)",
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 70
+      "itemCount": 69
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -79,21 +79,21 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 80
+      "itemCount": 78
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -114,28 +114,28 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 89
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 64
+      "itemCount": 66
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 77
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 48
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "PIB Fact Check",
@@ -182,16 +182,121 @@
   ],
   "data": [
     {
-      "title": "Fact Check: Are the Russo Brothers quitting Avengers: Secret Wars? Viral Instagram story sparks James Gunn replacement rumours amid Doomsday backlash - Dailyhunt",
-      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOaTVCa2NsQmVWQ2Q0Z1dKZnJMMEU5SWVyaURGRnZXenQ4NFFQRUd1bld2VUtBRmRhdVBFc0FpVndBT1VQaTgyek0xSzlDZDhnTlQ2YXhVZm1tMWs3OWRzY2g3SmduUFp3ajItTEQtNzVfRkplVy1kQmFXLWJYRktzYm5Fd1Fvb0dYcVRFUTEwUk8xMkRYV1c3UFJjWlFscDVtemJDMGp1UDM1WVJkRjAxMW5WWmdoNUVnUG5xVkpPdkhOWWxFczNBeTFMU3dUTUdIYlNWZGdZRlgzRXFLaWtWYW8tRmQtVl9IUzlhLW14NnVjTy1lX09Zel8xbVl4RVBkcVhpV3d0TnY2RGVzUWpCVnFndkJadGxjMU1FQnFST2RjSUtuODBtRG9HZXYyRmxzbmpWcVdFdWFPeENTQnh4RzNSREFqSjBlcUl0VmlRMWZaWTA?oc=5",
-      "snippet": "Fact Check: Are the Russo Brothers quitting Avengers: Secret Wars? Viral Instagram story sparks James Gunn replacement rumours amid Doomsday backlash Dailyhunt",
-      "publishedAt": "2026-12-22T22:03:37.000Z",
+      "title": "MEA fact-checks fake claims of Ajit Doval-Bangladesh Army Chief meeting, flags AI-generated video of spokesperson - The Statesman",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVXJENDItMjVBQWduVEZlb2R5eVJSZGdUU0t0UEJROXo0ZE4ydHBDWXVkNnluQ1R6UTd1UTFKdm9vX2d1UEcxbVpkQnRFSXVxcWpBZmwxQ2F3VlJRTWZZbFc3ZldmbFNnN1JZUW00b3YtRjJnal9CN1FFVkZETFA2bnFYVXlwS2JmTEVPUkRQWG1Pc0tNWlJlWGhqLTB1dnZ1ZWtFSGpxTE5BMTZQQm1qWnpEcXRGeUIyNnZKWU1RNWVfQ3YwVTN6Y0xGS2M0b0o3QUlSVUUtVDBQcDRQVl9CWExBTXp3dnJYdm42OWdzS1RrUEVsWmfSAfsBQVVfeXFMTmk3OTU5QUh2Y3BpNEpPRzVpcmVZd0pMR0ljVUpZUXBlNzY3WUlmOW9EMXIwSVFlanZpbzVSM3ozWWVfS3RvNmxlYnI5RS02cXVCRUJKODF3c2Fid01iMGQ4b3d4V1hnYjcwMWtkemp4dnN6dkVISl84b2d4SDVfSHNzN1NwTGU2VDFORGtFc3dROFVGblhlb0g2SllfOUhUTVFCZlJvc2JHRkl3aG9wckZDOGZlUXJIVDg5dGVDdWdYQ2VRanduRjlacU1ubkMxREdETnpGXzJkMmVaMS1mWFZwdzUwZlJtaVhXazdvQXhqZlprR2JTNHZjd0E?oc=5",
+      "snippet": "MEA fact-checks fake claims of Ajit Doval-Bangladesh Army Chief meeting, flags AI-generated video of spokesperson The Statesman",
+      "publishedAt": "2026-12-23T07:02:00.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "MEA Fact-Checks Claims Of Ajit Doval-Bangladesh Army Chief Meet Amid Sheikh Hasina’s Impending ‘Return’ - Free Press Journal",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdUQ1RnpxbVh5VlVlWWt6VDJPTERUdDB3d1R6ZW9wMnlPUVQ0b2ZEZlEteEIxVUZVRUg2UUwtX2JuQ3ktdDY5OHJCRHpXYWRVMmx5NEFuenozRXRzZEVVLTM4NTE1enVUd3dIcTY5Y2RScXN6THJuelZpZjBMZnh5NV9lS094RG15Zm1yYWgzbzhqTHZaanppcS1rd3JYN0dRUG9BWGtYRG0wQUpxcXRXQUlrTlVrTHAyZVdwLWN1YWY1NXFBdVVweFJiUlMtckl4N25ubNIB2gFBVV95cUxObWNPbGN0cDhZNllBNVpXNzdTQWFibFNYdGsxcTF5ejBNRFBNMllkT3RMODZVVk16RUZtdzAtNnV6THhjN0NZcVZFUzlkQjlNT0NRNGNUcFg2bHBrWHpRV0dFdU9hdFlYUUpfb0FuZHU5cmJKTnFCb1dSRFZYVjJic2ZRazBmd3hMR0xZOV9HY1lha3lPUHEyaHp3ZkttYWdYajRpMUtPQU9fZGs0bHpSRzJmd29lbmZqOTlUVjRMYzZLRmFRd0JaanJSSFI2eER3SVF3d01JdXA3QQ?oc=5",
+      "snippet": "MEA Fact-Checks Claims Of Ajit Doval-Bangladesh Army Chief Meet Amid Sheikh Hasina’s Impending ‘Return’ Free Press Journal",
+      "publishedAt": "2026-12-23T06:55:21.000Z",
       "source": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "dangerous-misinformation",
       "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "FACT CHECK: Are New RBI Cheque Book Rules Coming Into Effect From January 1, 2027? Hereâ€™s the Truth - LiveChennai",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LQnRZUjVjRU13VjlGNi1TTTd5YXR4Wk16cTN3clN2X1A3SlBHaW5FVmE1aVl3cUdaa1BlV2ZyNnprM2RHZE1sR184LWZuc0w5MFljeks2RVFrTUpiMnhHTE1ETFA3bG1sSVBVWklKNV9mQQ?oc=5",
+      "snippet": "FACT CHECK: Are New RBI Cheque Book Rules Coming Into Effect From January 1, 2027? Hereâ€™s the Truth LiveChennai",
+      "publishedAt": "2026-12-23T05:36:06.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "UK arrest video falsely linked to Modi's Canada visit - AFP Fact Check",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96bi1fQXJaUjQzYW5pQ1l4dy1JTVpBLVN6cG1ZWTNDV09tVk4zT016S1kxbW05QURPYUY4eFptV2lIYmh0MFh0Mktaa2E2WVdZeEtrUTlsckg?oc=5",
+      "snippet": "UK arrest video falsely linked to Modi's Canada visit AFP Fact Check",
+      "publishedAt": "2026-12-23T04:21:49.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: Are the Russo Brothers quitting Avengers: Secret Wars? Viral Instagram story sparks James Gunn replacement rumours amid Doomsday backlash - Dailyhunt",
+      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOaTVCa2NsQmVWQ2Q0Z1dKZnJMMEU5SWVyaURGRnZXenQ4NFFQRUd1bld2VUtBRmRhdVBFc0FpVndBT1VQaTgyek0xSzlDZDhnTlQ2YXhVZm1tMWs3OWRzY2g3SmduUFp3ajItTEQtNzVfRkplVy1kQmFXLWJYRktzYm5Fd1Fvb0dYcVRFUTEwUk8xMkRYV1c3UFJjWlFscDVtemJDMGp1UDM1WVJkRjAxMW5WWmdoNUVnUG5xVkpPdkhOWWxFczNBeTFMU3dUTUdIYlNWZGdZRlgzRXFLaWtWYW8tRmQtVl9IUzlhLW14NnVjTy1lX09Zel8xbVl4RVBkcVhpV3d0TnY2RGVzUWpCVnFndkJadGxjMU1FQnFST2RjSUtuODBtRG9HZXYyRmxzbmpWcVdFdWFPeENTQnh4RzNSREFqSjBlcUl0VmlRMWZaWTA?oc=5",
+      "snippet": "Fact Check: Are the Russo Brothers quitting Avengers: Secret Wars? Viral Instagram story sparks James Gunn replacement rumours amid Doomsday backlash Dailyhunt",
+      "publishedAt": "2026-12-22T23:31:53.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Samay Raina Defends Alia Bhatt, Calls Restrictions Claims ‘Fake News’ - Bollywood Mascot",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU2xDZ0c2MHMxN29YenJKYnZuMkhLc0JOUlJNT3dMYmRSN3ZvRE9SZXpvbzVfdjViSDNRdFBWMU5uRVdyZ01xNm5lLVdzSlQ5cHhLQVpPbmpGZXNvWHZ3QTZqVUNfNnFuNmt5TkgxUDFKcUFMd1NTT0xITDhDTVVYYW1GNGZCSmVpVTBQcS1wOGItYUE2eWt6WmRCSE1jd0RuTURSN25NN3hVdndHOXc?oc=5",
+      "snippet": "Samay Raina Defends Alia Bhatt, Calls Restrictions Claims ‘Fake News’ Bollywood Mascot",
+      "publishedAt": "2026-12-23T08:01:57.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Samay Raina Slams 'Fake News' On Alia Bhatt's India's Got Latent 2 Demands - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNVcxVThDUmpSQ21WZnpKejUxeFR1UjlzWFZGamZrSEx2cWFfTU95TDBvdTg1V3U3TnZYbjVrSEFCMlhnbENyZHNrSUN4ZEE4OUk3MXRwSFV6cEM3c2hseUlBdm5Yb3dqZ3pvMkVOR290NVFLUnBKTllhb1ctX0Yyaml6bzRLT2dMSVlZNDNPQVNuMVh2R0Z1RTRkZk5mRUd3ZnVBVkNrZml0dDhJWUhIUjkwWm3SAbwBQVVfeXFMT2U2cEo5UnhzS3ctejVWQWVwYlJsQ1IxZ0tJN1lUd1MtX2VfSmY1TEhzN1FpTVRJYTdyUlBiWHFEUUpSZmUtb0NGNnduV1FmanhkazlzTFZNLVJFeThWTmF0UmgyOGc2T2JfRFVhX0cxSEdlZnE1Z1FBekZwZERjRC11a0J4aEJfdHdEYTMtWTlETXpyMmFSOXVSQmNNSjlqNkxNd0tUQkQ2dU9fUGR3dEtvbUxEYWJqZkdycHk?oc=5",
+      "snippet": "Samay Raina Slams 'Fake News' On Alia Bhatt's India's Got Latent 2 Demands NDTV",
+      "publishedAt": "2026-12-23T07:57:21.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "'Alia has been the easiest guest to work with': Samay Raina slams 'fake news' about 'Love & War' star's ' - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQYjQ0d1cxNFlqMThjZHRJNWJEak1lUWpnc0UzSW9ySkliSG5yRkhFclFjLWRUMDlxWTdiazd2Z2dtbzc1akdMcXlGNWRVa3NDWFhRa3NIUU01QnpzZ1lMNFpKNWozSkpQQTQwZXRoU3lBSXVmNUxQcl9jTlpRSmlkMDJNZVkwRjQ4Q3RXRUlpOTFsSy1MVHdldnJ4TmZhdjdQTHJyaC1JT3NrN2JhZmt3aGx2c2NfbXZNSmhIeENhS3BaTjdZdlg5amFoMjZHQ0hjckFRbmZYR3VZX2dQYndwR0tiMDdvc25NSWxRVk5hMlM2LUM0MlIzbUFGT1NpTEVRV1RXYVViak50ZUF2c21DWmlNQWszbDI5M1FwaGpWOGRPUkQwbEJJOGlKZ0c2alp2dGpidXk1SmR3dE83a2NaUHdLcWxjLUtE0gHOAkFVX3lxTFBJeWFfMkp3ZW91ZjRsS3FOVC1GSjFSWnNMeC01UjFreHc0ZkdhbWhGX2oxZmRfTVhvcE43NGFPb21kTXBkeGRYN0lMaUh6dkZhckVMWTd0Z1BrSW9pQ3U0NTE2UGJGMW9acTM5T2IzSHQ4OXcxVU5iNmNSN2lJb2tqZGlTTXA4RXJ5OFZxRDk0ak5wTGtteFROaUNTZFZzaERDS2pzYXllSFZYbFpFNXpKcG5XT0F6NllGVzBZTUlXcXVZcXBrd0hqYU1YNnZ1M0UzcFVEYzRpVmRUaU9yT0hBazlUOGxYUkxHcmRySjJ3WjVkUmR1RWJBVFM5eVZ1MzlWaGxhZVYzTVZFdy10cGZRQUFDbEhlcXZYSXRwT1hOS1MzNk1SdE9XdHJScG9fZUNsQ2tpbkVVbFBqTDFKQkMzbDE2WllZampnbTE1X2c?oc=5",
+      "snippet": "'Alia has been the easiest guest to work with': Samay Raina slams 'fake news' about 'Love & War' star's ' The Times of India",
+      "publishedAt": "2026-12-23T01:44:00.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
       "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
