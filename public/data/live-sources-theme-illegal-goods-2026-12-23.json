@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:28:29.036Z",
+  "generatedAt": "2026-12-23T21:53:10.292Z",
   "snapshot": true,
   "date": "2026-12-23",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-23 on illegal-goods.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 65
+      "itemCount": 67
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -79,7 +79,7 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -93,7 +93,7 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -114,28 +114,28 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 90
+      "itemCount": 76
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 65
+      "itemCount": 63
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 48
+      "itemCount": 76
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Germany takes down AI-coded dark web marketplace - Risky Business Newsletters",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWVM3WkJXLUEyYTN3TWozY05lU2VBSzhxT2x5OE1SNHk1RDB6eUQ4Qmp3cVF0djdiOEFQRlRDZjhBT1NZVUR5Ykhyc0cyTzFRZkdTOW95RC1CZE9mNEpKVWhnalltQXBObVpQWmJiRm10SmlCbHJWandtWGdRQXdVT0VfSGJCSS1mbWcyc01LSGg?oc=5",
+      "snippet": "Germany takes down AI-coded dark web marketplace Risky Business Newsletters",
+      "publishedAt": "2026-12-23T16:52:05.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "illegal-goods",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

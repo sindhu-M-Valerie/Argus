@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:28:29.036Z",
+  "generatedAt": "2026-12-23T21:53:10.292Z",
   "snapshot": true,
   "date": "2026-12-23",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 15
+    "total": 18
   },
   "message": null,
   "sourceStatus": [
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 65
+      "itemCount": 67
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -79,7 +79,7 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -93,7 +93,7 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -114,28 +114,28 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 90
+      "itemCount": 76
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 65
+      "itemCount": 63
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 48
+      "itemCount": 76
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -238,6 +238,21 @@
       "feedTheme": "fraud-impersonation",
       "riskScore": 52,
       "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Illegal Loan App Fraud: India Records 1.84 Lakh Complaints, 674 Apps Blocked - The 420.in",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSV9JaFR2WkRkazNSNFV5ZHJvZVJnSnJGeFdfWUJOU2dJbVlnejlCRFE4X1BKV192aGhFZndYMjhwQ09pWjdOMXBSbG9EQlFHNHE4ZThpd01YUjllM0toV2V0NEtZVlpXdHEwYmNVVEQwd1pUb1VseWhwRmtOZjNFNlNJbnVFWEZUZzJKTw?oc=5",
+      "snippet": "Illegal Loan App Fraud: India Records 1.84 Lakh Complaints, 674 Apps Blocked The 420.in",
+      "publishedAt": "2026-12-23T17:57:05.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
     },
@@ -377,6 +392,21 @@
       "corroboratedBy": 1
     },
     {
+      "title": "U.S., Vietnam Partner in Fight Against Scams and Drugs - VOA - Voice of America English News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR1NzZlB2UnRhYWRYU1Bfa28yQ0tWZ2lhYmptUEhHVGxGUDlMeS1wdXF4WlpsMllFSndUSFJpZnBjWVZnVGl5UDN4RklfZHdpbHktRGhuc0QxLW9Td0Vja2lMcmVqVmY2dGVlNGY4cnRtQ2dyR3doMl9BUTAzZGZJTmxPMmdIdlh5RThDNVlXMFVpTUZKN09GWUZB0gGcAUFVX3lxTE9EVDM1UlhLbnJial9qVW53bTVKb1RFVFVQSWhJZUZrcW9QZ3dLbTMwRzdHajZOU1lBeVZJNzJoZHM5SGI4eXBsZV9YZkl6dXJTNExaUUFERmpjRnFmc1duemtYREVZUjBsRXFFWk1adzJ0bkFfVDZLU2FQVU5UY3JfQnhmdFV6NDZWcGdBWDNTMFY5Z3lVaEJnSVF0Yw?oc=5",
+      "snippet": "U.S., Vietnam Partner in Fight Against Scams and Drugs VOA - Voice of America English News",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "TUANZ warns of holiday scam surge after cyber breaches - SecurityBrief New Zealand",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeVZYM1hNY1lZVVZ2NllKS09Qc3BhZGhFemJtUlptUGhTSmFZQjZyaGdOd2VFeUVmYzlSZUVjV3AzcDkybVU1bTBvT3MwSWRFMVZoZEtYQWdRc3RScGlYT0lrUTI3WURDa005V0hzdmtiMVhVd2FhUDJEeDdDUC1kWkJjNU9OUzRmdExDWV9zTGU4QQ?oc=5",
       "snippet": "TUANZ warns of holiday scam surge after cyber breaches SecurityBrief New Zealand",
@@ -401,6 +431,21 @@
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "human-trafficking",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "LastPass Warns of LimoLane Phishing Campaign - eSecurity Planet",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY0JxYWNvS0ZPVXRXa2thd0RpMmRhQURnUld3UEhtTHBWd1dlZ1Z0bE5mTVRKNDByYjNFbGliM3B3TktITFRSc3BxYkZSSTA0a3gtaFBsd3JWQUpQLUE2MzFnR3A2aVA2VXR2bU9rOHdhTFlxbXlZdXNrUkNNTXdnT3Q2Z2pCa2Ix?oc=5",
+      "snippet": "LastPass Warns of LimoLane Phishing Campaign eSecurity Planet",
+      "publishedAt": "2026-12-22T23:06:53.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
       "riskScore": 44,
       "confidence": "Low",
       "severity": "Medium",
