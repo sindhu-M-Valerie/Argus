@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:05:02.699Z",
+  "generatedAt": "2026-12-24T17:11:58.459Z",
   "snapshot": true,
   "date": "2026-12-24",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-24 on illegal-goods.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -72,14 +72,14 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 86
+      "itemCount": 87
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 64
+      "itemCount": 65
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -149,7 +149,7 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Fraud and Impersonation",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "NIA files supplementary chargesheet against 3 accused in international arms, narcotics trafficking case - ANI News",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcWt2bFdlYWlKMkRTbWtZWXJsNmpnSzQxVHpZNEpGdEpqYkQ5TjMtQVFHVjRjMWNuaXZXRUVqREhXX1FxeXpLT1B5V2IxY0N6STNvRkZmZWpDTkxVN0JiUXJieE56SmFTSjlBRDc5dWJBS1RQR3NsazNzLUVOV1MzMmdybG5iZGdQX3VSTjNlUDVOYjRwdmhfeld3d0t6Y0lYWk1ZOFQ4VzNFYXBRUEN2SGNWbHdpWnVTWm1tb0lkekk2cHRlRXZSS0RoQ2pIdVNWMk1vTUJYR1FYQlhfcGVYbThIS3kwNjNvVTREUlJ1cERya0x2TkZhZ3JR?oc=5",
+      "snippet": "NIA files supplementary chargesheet against 3 accused in international arms, narcotics trafficking case ANI News",
+      "publishedAt": "2026-12-24T15:24:00.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "illegal-goods",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
