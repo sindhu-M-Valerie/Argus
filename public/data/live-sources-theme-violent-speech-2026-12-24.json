@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:22:55.687Z",
+  "generatedAt": "2026-12-24T10:05:02.699Z",
   "snapshot": true,
   "date": "2026-12-24",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 2
   },
-  "message": "No verified news was found for 2026-12-24 on violent-speech.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -72,21 +72,21 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Illegal Goods (India)",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 86
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 62
+      "itemCount": 64
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 49
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -180,5 +180,36 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Did Rahul Gandhi Blame Hindus for Communal Attacks? No, Video Is Clipped! - The Quint",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNHJSTVVYcG5rS0gtbkFkMkhPNHE1MmxIdWY3djFRRUI3LXZmTjFGTFBEQ2liQ3Y0eHA3T2hueDMtdGxUSlVBa1k5UkdQNXVlTHpiT0k2Vjd6Y0NZVFQ2WlJNWi1pXzFTcWRaQTV1VE9NNEZ0dkdTZkZlZTFMM0I1YnY0Z1gwdVpSTWNLQWZxcDZ2X1MzX3V5cFg2WDJZcXVXYmxCNk9kczFFYUl2bVRXbVR4UTRyQ1hV0gHGAUFVX3lxTFBrOEJkU1lKbHhIVFBqZno0VnhKcW5IS2NpN1dSU3lNME9GY3JOZVdIX3dkTXU1cU5hbkxHUi1pRVJ2R1k0N05wWll2UklmeklNZUZLYUNUN3o0LV9BTUdDbUpnaE9tSm1PazVDZ09kbFFBQVFEZ1FTQ1BjQWFQa3J0RWJsZkEyQTJQeXZfT2NTX21aOVd3ZldUUUVfTEJTcFJVOUZJWDVnck45dWpmR3UwMFQ3RGlWLWl0ME9Rd2kzMTNWUmZNUQ?oc=5",
+      "snippet": "Did Rahul Gandhi Blame Hindus for Communal Attacks? No, Video Is Clipped! The Quint",
+      "publishedAt": "2026-12-24T08:18:54.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Krishnamoorthi Presses FBI Over Absence of Hate Crime Charges in Hindu Temple Plot - INDIA New England News",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQzUycmVRTjdCZ3VmemJTN0xDUnAzNVpIazRhRkxMbnF6YXh1S1pydTU2QjFkYkVkQkFKZTZ2a2VELVBrSjlsVkhzc041dTBQenBJdkFLcUpma3VFVTJEMHJ2d2hWOXljSk1mM281ZldSRnNxNng5bm1ZWUxrZ3BfUGdUSjhmUXA0eW9objM2bEkwVFU5TmM3R04tTldMd1czSkxBZ05Ba3BjUkhNc0ttZw?oc=5",
+      "snippet": "Krishnamoorthi Presses FBI Over Absence of Hate Crime Charges in Hindu Temple Plot INDIA New England News",
+      "publishedAt": "2026-12-24T02:34:03.000Z",
+      "source": "Google News • Online Hate (India)",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violent-speech",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
