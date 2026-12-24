@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T21:54:32.130Z",
+  "generatedAt": "2026-12-24T02:24:14.590Z",
   "windowDays": 7,
   "endDate": "2026-12-24",
   "collectedDays": 7,
@@ -7,12 +7,12 @@
     {
       "theme": "cybersecurity",
       "label": "Cybersecurity",
-      "totalArticles": 182,
+      "totalArticles": 188,
       "distinctSources": 5,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -31,
-      "reason": "Last 3 days averaged 20.7/day vs 30.0/day before.",
+      "changePercent": -24,
+      "reason": "Last 3 days averaged 22.7/day vs 30.0/day before.",
       "daily": [
         {
           "date": "2026-12-18",
@@ -36,11 +36,11 @@
         },
         {
           "date": "2026-12-23",
-          "count": 29
+          "count": 30
         },
         {
           "date": "2026-12-24",
-          "count": 6
+          "count": 11
         }
       ],
       "topArticles": [
@@ -58,6 +58,14 @@
           "source": "Google News • Cybersecurity Incidents",
           "publishedAt": "2026-12-21T02:53:50.000Z",
           "riskScore": 56,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Cyber-attack on NamWater under investigation Staff Reporter The Communications Regulatory Authority of Namibia’s (CRAN) Namibia Cyber Security Incident Response Team (NAM-CSIRT) is investigating a cyber-attack that targeted the Namibia Water Corp - Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BSTZpcXdYVW5ZT3JSRmh6TGdQal9seW5BdWlZbV9hRE1GWTJvaU1xekdrRTFyOVVVYnp2SXpYZnd0eUJZZGw3Sy1KYURLRUhOYmc?oc=5",
+          "source": "Google News • Cybersecurity Incidents",
+          "publishedAt": "2026-12-24T02:00:30.000Z",
+          "riskScore": 48,
           "corroboratedBy": 1
         },
         {
@@ -99,26 +107,18 @@
           "publishedAt": "2026-12-21T17:32:04.000Z",
           "riskScore": 48,
           "corroboratedBy": 1
-        },
-        {
-          "title": "Sportsman’s Warehouse data breach highlights cybersecurity risks for retailers - IOL",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcmszZUd5bWVKc1RzZnBlU0J2VnRvMjBUek1SR0ZLaGFKaWlvS1ZYVE5wR3Z4TnZPQW1aRVpKbUdZLWR5azlXclNJaVM5OWk1QTlFTHZ5cUIwTlN3SmxfRS05MEpxQzBERVJoVUhTY01hZUx2N3R2Sy1nSTNPcWhDZVVrbW84anJoclR5MkV2cFBTNlhJMUtlaVlqeUtpS3JLS0IydHhDdVE0ZVBYaVNGb3RiV1Y5VzY1WUJxM2JkemVmLW1xTHE4UVQ5UW1GQQ?oc=5",
-          "source": "Google News • Cybersecurity Incidents",
-          "publishedAt": "2026-12-21T10:16:13.000Z",
-          "riskScore": 48,
-          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "fraud-impersonation",
       "label": "Fraud & Impersonation",
-      "totalArticles": 119,
+      "totalArticles": 122,
       "distinctSources": 5,
       "highRiskArticles": 0,
-      "trend": "Falling",
-      "changePercent": -22,
-      "reason": "Last 3 days averaged 14.7/day vs 18.8/day before.",
+      "trend": "Stable",
+      "changePercent": -16,
+      "reason": "Last 3 days averaged 15.7/day vs 18.8/day before.",
       "daily": [
         {
           "date": "2026-12-18",
@@ -142,14 +142,22 @@
         },
         {
           "date": "2026-12-23",
-          "count": 18
+          "count": 19
         },
         {
           "date": "2026-12-24",
-          "count": 2
+          "count": 4
         }
       ],
       "topArticles": [
+        {
+          "title": "Tennessee officials warn scammers are using AI to impersonate licensed professionals. Here’s what to know - WVLT",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNamNPR3VZWGh1WmRLN3pRaUxIVHA5WDkzOEpGeDJ4RHhHQUN4c1h4djZWMDg3ZE5Hc3JjQlJBNlVmUDhaeTFoamxFZkh5V1FHVnpqVEN1T3MxNHgza2RLcVdfQmd2SkxfZVRfWG9qcWlKb0lIY2Q1TFZBSHNnS2VTeVlsYTltY1E0WElWOGVKWS1GanpPN1JVRS1XNEpMMWdlTjFZMFhjbVpMNS1PXzlsTFo0OFFaV0NLLWpuZF9QdERoc0psTjVyVA?oc=5",
+          "source": "Google News • Fraud and Impersonation",
+          "publishedAt": "2026-12-23T20:48:00.000Z",
+          "riskScore": 60,
+          "corroboratedBy": 1
+        },
         {
           "title": "SCAMSCAPE 2026 | UK: Love, Lies And AI-Driven Fraud: How Scammers Turned Trust Into Money - News Mobile",
           "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeFFHOGpQMlRRdVNTdzhDTFJNOUI4ZndjTTMyRlBRSU0yQTRSaDAwN3EzQkg0NXctNEw1Smg0VlVSNVA4aGxTeFRfQzZCQVV5ZXd6M0dYZDV1NDFna1ItZFhJRUltNFNPTkdLZndNcUE5a1BKcHJXTUcxMHVMRlNjcDJrS2ZnaUVIZHVqM2k3eXNzcE9yTE1oX0dCbTZFbkJ0RGpSNDZxOGNJbk1CcXJhUHJFTGw2N2hwUC1Cbm1jUUE5d3ZoYW5pWDBlN3BMTkk3alE?oc=5",
@@ -164,6 +172,14 @@
           "source": "Google News • Fraud and Impersonation",
           "publishedAt": "2026-12-20T09:50:04.000Z",
           "riskScore": 60,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Tennessee Warns of AI Scams Impersonating Licensed Professionals - Clarksville Online",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQVZ5NUJ6dWJtME5adEVtZzFybFlhMjJZb0t2LUZlUUpiTFNXT19aTDVUVjNnUVV0T1REYldXaVY2bVFreTl6M3NVWUwwNElvdHl4S3hxcmxPNWpfWkdEZXY4ZVNEdEVsbVR0d1A0cDk0QmdUODNheUlzOHoyVGs3NXJDZ3EtYVNKSnlvZ19TN202aTd6M1l3b29Ock5Dd2FVeWhfelp6dHRNUGpTcTNN?oc=5",
+          "source": "Google News • Fraud and Impersonation",
+          "publishedAt": "2026-12-24T00:00:53.000Z",
+          "riskScore": 52,
           "corroboratedBy": 1
         },
         {
@@ -195,22 +211,6 @@
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfeDVWSENxel90eXoxR1V2bDBQaHpyNzM5WWZhZXgxTllMMmJzLWswcU82RjVpdG56cVh2TXpDcDhQNURNQ0plS0RSanBjT295NlpVMVRRVzlVV0YxcjBtejVselZoTnZL?oc=5",
           "source": "Google News • Fraud and Impersonation",
           "publishedAt": "2026-12-23T03:15:20.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "TENNESSEE OFFICIALS WARN OF AI-POWERED IMPERSONATION SCAMS ON FREELANCE PLATFORMS - 3B Media News",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTHZhVFVHbUV2NUFMd1ZqVXhIT0ZteHFEc1JMeGxreTVyejQyc2pVSWJTVGZDSFBfYXNFSFlocjFTb29tdmlKbmljWTZ1bmtJSmxQb29mbHVQREhtMkdESUpmX3hWcWFlaEdUc1RnRkhDUUgzZWJ5ai1mTDg1QTExUTRZQTRKdHA1ZmtkVi1TejNZQlUtdWtMN19fS29WdW4yTmlZWm9EM2lNdw?oc=5",
-          "source": "Google News • Fraud and Impersonation",
-          "publishedAt": "2026-12-22T20:11:32.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "TDCI, AG Warn Consumers About the Rise of Licensed Professional Impersonator Scams - Thunder Radio",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU1ZSZDIyRU9MelpWa0NBTHhyZ0kzTElVRVIwdDl2TmM1cVRoUlcyVHg1TkFLVFliTk8wVlo2NUlTVFpuaHZsd1FUWUJCVzR2WUVaY2c2UFhYbWJpeEkybDRjbG10dEh0M21qbWxqc3BqSnlRMG80ajhBcFdpb3hrY2hqa25qS2hkelJUb3o0Y19Wc0Myc2J5WWVxRzRTOVdxVnkxN3ltaTFfUdIBrwFBVV95cUxPY1ZvMGtCaTVrZ3RMZy1CZWRQdTFnR1NSaGNSR01fbE01TTJIMy1MV3A0QWZFdE1XYjlGMFpSQ3hJY1p4Q3BXUnR2SkZtTHhIcThhRGdNUUpVUlRhd0dYYXZKMnhMODB3N25jUFFDcFFrdzVSMGJPWHZmU1l5RkdsVmVSZTJ6VnpNWG1Hd2J3WDFnVUx0Z3NZOE05dUV2OFQ4bGY0ZUFaWDlBSVcxUFdz?oc=5",
-          "source": "Google News • Fraud and Impersonation",
-          "publishedAt": "2026-12-22T19:58:48.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
         }
@@ -325,12 +325,12 @@
     {
       "theme": "tvec",
       "label": "Terrorist & Violent Extremist Content",
-      "totalArticles": 56,
+      "totalArticles": 57,
       "distinctSources": 7,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -71,
-      "reason": "Last 3 days averaged 3.3/day vs 11.5/day before.",
+      "changePercent": -68,
+      "reason": "Last 3 days averaged 3.7/day vs 11.5/day before.",
       "daily": [
         {
           "date": "2026-12-18",
@@ -358,10 +358,18 @@
         },
         {
           "date": "2026-12-24",
-          "count": 0
+          "count": 1
         }
       ],
       "topArticles": [
+        {
+          "title": "India and France discuss counter-terrorism cooperation at 18th Joint Working Group meeting in New Delhi - DD News",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcEN2U1o5bXJNZzdWNmQzN1BvMHpkVjhqU0gya0RRM3p0eDgxTW01X2d5RWpaaVM1QnA4ZzRuZENxbjVxZHRRVHFieHdBM3A4cW9FQzU3V01VcUVXSERGazQ0QkRoeFB0RGk0Ty10bjF4b3AySVRuM2Z2c0VrR28teHJEaDRJbTd2bTNCbUxOcUVIM2hLT2hVOHBQSzFCT3BtT1JIaTA4OFdqazlQZlRRRGIwNWxpVVM0SG04VGx6RHNIWHJ4TUpzYg?oc=5",
+          "source": "Google News • TVEC Terrorism (India)",
+          "publishedAt": "2026-12-23T19:10:00.000Z",
+          "riskScore": 64,
+          "corroboratedBy": 1
+        },
         {
           "title": "Limited Calm or Hidden Terrorism? ?Assessing the Future of Islamist Extremism in Sri Lanka - LankaeNews",
           "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1OZzRCNzZURVdnSkI1NFFSbjhtVFNCVFNMaW1JWFNMczQwWGhQYWxUNDlqdHAza1M5eVN2dUJLMko3WUxHc0JiNVFB?oc=5",
@@ -417,26 +425,18 @@
           "publishedAt": "2026-12-18T20:58:46.000Z",
           "riskScore": 64,
           "corroboratedBy": 1
-        },
-        {
-          "title": "‘Nihilistic violent extremist’: U.S. labels neo-Nazi group as foreign terrorist organization - CP24",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR19zVS1Qd2VtbjhKRUdvMFVOUUZOUnhJekJIakE1dFhSSHY2WmVERF9rN2FiaU1pQjlfQmNBYzJEOGxxU1pUME92Qy12eW1wb2t2TUhSanp0a3BxbUowNFpuRkRXLUdtZ0IwVjFkTmd0ZDVGa3RaNHZPemdxWVVmZExSY0VtY0ZZMjc1Z0Z2N2l2eUxsbk9Yb1BscXRwaHFKR092RFZtNjA1cmZXcENGOWRndWRHZXdwZ1BzWkFNd21Fdw?oc=5",
-          "source": "Google News • Dangerous Criminal Organizations",
-          "publishedAt": "2026-12-18T20:58:46.000Z",
-          "riskScore": 64,
-          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "sexual-exploitation",
       "label": "Sexual Exploitation",
-      "totalArticles": 37,
+      "totalArticles": 38,
       "distinctSources": 4,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -51,
-      "reason": "Last 3 days averaged 3.3/day vs 6.8/day before.",
+      "changePercent": -46,
+      "reason": "Last 3 days averaged 3.7/day vs 6.8/day before.",
       "daily": [
         {
           "date": "2026-12-18",
@@ -460,7 +460,7 @@
         },
         {
           "date": "2026-12-23",
-          "count": 5
+          "count": 6
         },
         {
           "date": "2026-12-24",
@@ -501,6 +501,14 @@
           "corroboratedBy": 1
         },
         {
+          "title": "York County man faces sexual exploitation charges for messaging undercover detectives he believed were teenage girls - Tioga Publishing",
+          "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQTERFUFhtcXNuMmtWRXpNRlV2bEhRLWpSRUY1dHRGbThDaDBKUUFsMS11Zmtpa0c1d3ZOdklVWUV2XzRDNGZWV0lfY0pMZTMzcDR2c3h4VmJ1UkdwOUlBVXhuZHBDTmdFOGpjSVpUVWdYUzdIa3VDazRJSE53SjJocGRXWERVYmstOHFhZUpwdDV5NlBnVWVyODRjUTJqZldTSDZwdEFFckhUbUZidUxLZHdUeWxKQW41bzMxUWhtZGtfQ3JiYjdFTnFkYnd0ZnowV01FX0dTTzNaazBkUmM2cElFQTZiZE5ialpPZ21TMFN2TWlmUUhpSmlLMGxzejkyUXROSzFvRUZSNElzWkpGNEt1WjBlcVh1cmJHWVVMS3JycjI0VFlRTi0wbw?oc=5",
+          "source": "Google News • Sexual Exploitation Online",
+          "publishedAt": "2026-12-23T17:47:00.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
+        {
           "title": "‘Predatory’: Man accused of grooming 13yo girl - The Weekly Times",
           "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRG8xYWNsV0wtOHNrYW1Kd1RoR1k1amdFVFdEUDFiQkhVaElKRXNzaEY1a3d5SW4wUTRrQ05qa2dubDY4N2ZPbWxQNG5fRE5MQU8xSXo0QVBKQXZSYzZoMnpZaGVveFVSMnoyVUpQOTVtYUY5UkN3UFlaVXZoS1hyTVZtZFE5NkNiRGMzVXlmMDJDOGcybjlDdXFiWW1qREVwM29wNlJCQW1ka0t5VkN2QkVKRjRPMFNYdnZMWnFRMFRsNERqWjZmQXAzaVRzdDhvVTRhNi1iMlpfLWV5cW9keWlkaWdPNVVNek9EVGUzN1VEN3d3NlQ4NENyYTh6Zw?oc=5",
           "source": "Google News • Child Abuse and Nudity Safety",
@@ -521,14 +529,6 @@
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1B0V2dTZ2JfUXE0UGgzMFlaMUZTVzlZR29MeXg1QW5KZkZEdUVzV0o5YmNhV2luS0p0emMzUFVuWXFHTFU1TmpDc1hSMEZyNlk4TzBvNWZpSDBZcjdyc2dSQ2ljQUhEM1ZjTm54YWRRWkdDNndFYjJrZDFuX1ZWeVhVMm83eUhCNndXaDZ5T2J6Mmo5bXlsSUJpOVo?oc=5",
           "source": "Google News • Online Exploitation (India)",
           "publishedAt": "2026-12-22T21:03:31.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Man charged for alleged bestiality material, grooming - Dungog Chronicle",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR0VwRUZTa0daeHJ4Zm42OVFadUt0X1pMVERkdXNjREZYS3NORmUxS2VJcHM4dmM4MmpUZ0RTR1E3WWZZWGFQcENDcmlVbFpkTFFUQi1NWFhxYlR6Rmx0UzI2RGVTNmoxblVPeWVIWmJHMFVheFYyRlZ4Q0NSQXI5SU42V214WHJ2X3RQRktod0o2X3FQckVrVDJUVmVTVVNXampiTA?oc=5",
-          "source": "Google News • Online Exploitation (India)",
-          "publishedAt": "2026-12-22T21:02:12.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
         }
