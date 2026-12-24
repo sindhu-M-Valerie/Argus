@@ -1,23 +1,19 @@
 {
-  "generatedAt": "2026-12-24T17:13:20.434Z",
+  "generatedAt": "2026-12-24T22:44:59.703Z",
   "windowDays": 7,
-  "endDate": "2026-12-24",
+  "endDate": "2026-12-25",
   "collectedDays": 7,
   "data": [
     {
       "theme": "cybersecurity",
       "label": "Cybersecurity",
-      "totalArticles": 201,
-      "distinctSources": 5,
+      "totalArticles": 172,
+      "distinctSources": 4,
       "highRiskArticles": 0,
       "trend": "Stable",
-      "changePercent": -10,
-      "reason": "Last 3 days averaged 27.0/day vs 30.0/day before.",
+      "changePercent": -19,
+      "reason": "Last 3 days averaged 21.7/day vs 26.8/day before.",
       "daily": [
-        {
-          "date": "2026-12-18",
-          "count": 40
-        },
         {
           "date": "2026-12-19",
           "count": 34
@@ -40,7 +36,11 @@
         },
         {
           "date": "2026-12-24",
-          "count": 23
+          "count": 31
+        },
+        {
+          "date": "2026-12-25",
+          "count": 3
         }
       ],
       "topArticles": [
@@ -93,18 +93,18 @@
           "corroboratedBy": 1
         },
         {
-          "title": "Sompo Japan Insurance data breach potentially exposes 27.57 mn records in cyberattack - Beinsure",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiZjZZdnN6OFc0OUhyMlVVaU5RSUpQRGJ2XzB3Zk4xNGlSY0NCQ0FaTkNmQjF6ZTEyU2k0b3JDOGZ3TkpCOFNUbnRKRUtSbXQzcEtnc003aV9ESmJQVXhidElaOEdnY0kwendpbzR6ZkE3RmxLUXdSZkhER0c?oc=5",
+          "title": "Vimo cyberattack causes data breach affecting 104K users in Illinois and Nevada - Beinsure",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNazV2XzlkSENBYW9mbW1zc09RX2U0QVFvUWJNU213MEhSM2FqeWNZN2NwaFY1N084MEU0MzJJelowdG13RnVXUkdYd2p4eVN3di1lMXZfeEVKZkZBVVhKNV9DdlhEeDhHSElpcUIzcE1ybnF3UGVpRDZxS3VJYWdiaFFxUkZGY3diMTh0YVNkYThJdk9qNE51SQ?oc=5",
           "source": "Google News • Cybersecurity Incidents",
-          "publishedAt": "2026-12-23T14:07:09.000Z",
+          "publishedAt": "2026-12-23T22:17:10.000Z",
           "riskScore": 48,
           "corroboratedBy": 1
         },
         {
-          "title": "AI-powered cyberattacks, encryption risks and software flaws put global cybersecurity on alert - ET CISO",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcUEwVzFIaHlxRzlLQkdhUHFfNGo5Ykd6b3FxVHdnSFVlZmlYU0tMVDR4bXpyVFNCeUZWaGlTSUk1RXF3SGo0VGotTmpTdWtULWZKYWhFSk1iTHZxS1JXbHJrbDh1YjRscmVyMUloaXAwZDloc2JNT0tJLWNoZ19xeC1neTlsZk5xNlVEWk1jSUJzam1rc3BIalU4SVA1SXVVM2owSDJLNzR5REt5Nl9aWTd5MmZqNENnc3B5Y0wtNG9ZWkxMS3dnRnMyZHNzOEpJcDlFS3R4S3dNTEJpWXo5M1JTMEh0aGcyb1FyZFJSaFh5b1NQdXZVdkE5b9IBgAJBVV95cUxPUUdQYTJ4MnVuQ29VWVRIemFzc1VJZXlKYm5tWXdfSjVrUlAyNmVsR0JNdjB3dWxhTmlCbENjTThaVkppOTFtaGlQS1pBTnlPTGttNnNlcVRoUERHSVlCR1Q2NXpmYjN6aEUtTjQ0RnQ4MlFNbjIxc29nN2pkSnlCcUpqWklJZ3J0VVJNV2Q3aEZZQ2hPcFMweHhkcWNVZ2lwVEhWUmJ2cDNmZUQya1R0WG1uMm1YQWhaUkVzYWlqSnZsdUhVbkV2b2pmcDVBM1JfWURQNWl6SFdFaHFLeVhEcjU4MUpSRzhVMk5sRklmaG5nRjdoV092RnZlWnNRcXFJ?oc=5",
+          "title": "Sompo Japan Insurance data breach potentially exposes 27.57 mn records in cyberattack - Beinsure",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiZjZZdnN6OFc0OUhyMlVVaU5RSUpQRGJ2XzB3Zk4xNGlSY0NCQ0FaTkNmQjF6ZTEyU2k0b3JDOGZ3TkpCOFNUbnRKRUtSbXQzcEtnc003aV9ESmJQVXhidElaOEdnY0kwendpbzR6ZkE3RmxLUXdSZkhER0c?oc=5",
           "source": "Google News • Cybersecurity Incidents",
-          "publishedAt": "2026-12-23T09:35:48.000Z",
+          "publishedAt": "2026-12-23T14:07:09.000Z",
           "riskScore": 48,
           "corroboratedBy": 1
         }
@@ -113,17 +113,13 @@
     {
       "theme": "dangerous-misinformation",
       "label": "Dangerous Misinformation",
-      "totalArticles": 137,
+      "totalArticles": 120,
       "distinctSources": 6,
       "highRiskArticles": 0,
-      "trend": "Rising",
-      "changePercent": 66,
-      "reason": "Last 3 days averaged 25.3/day vs 15.3/day before.",
+      "trend": "Stable",
+      "changePercent": 21,
+      "reason": "Last 3 days averaged 19.0/day vs 15.8/day before.",
       "daily": [
-        {
-          "date": "2026-12-18",
-          "count": 23
-        },
         {
           "date": "2026-12-19",
           "count": 13
@@ -146,7 +142,11 @@
         },
         {
           "date": "2026-12-24",
-          "count": 22
+          "count": 27
+        },
+        {
+          "date": "2026-12-25",
+          "count": 1
         }
       ],
       "topArticles": [
@@ -219,17 +219,13 @@
     {
       "theme": "fraud-impersonation",
       "label": "Fraud & Impersonation",
-      "totalArticles": 128,
+      "totalArticles": 113,
       "distinctSources": 5,
       "highRiskArticles": 0,
-      "trend": "Stable",
-      "changePercent": -6,
-      "reason": "Last 3 days averaged 17.7/day vs 18.8/day before.",
+      "trend": "Falling",
+      "changePercent": -40,
+      "reason": "Last 3 days averaged 11.7/day vs 19.5/day before.",
       "daily": [
-        {
-          "date": "2026-12-18",
-          "count": 21
-        },
         {
           "date": "2026-12-19",
           "count": 13
@@ -252,7 +248,11 @@
         },
         {
           "date": "2026-12-24",
-          "count": 9
+          "count": 13
+        },
+        {
+          "date": "2026-12-25",
+          "count": 2
         }
       ],
       "topArticles": [
@@ -278,6 +278,14 @@
           "source": "Google News • Fraud and Impersonation",
           "publishedAt": "2026-12-20T09:50:04.000Z",
           "riskScore": 60,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Online Safety In India: Govt Flags Revenge Porn, Deepfakes And Digital Arrest Scams In New Consultations - Outlook India",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYXFsYmVmUDNDSTJTdS1LUDJpVnlUUm5vZzdUSEhjUjBVN3ZHaUlwTUI4ZWtVTVBNNTMyRHRDQVcwNWRKYVFNRDZ1VmVrXzBYZzBYSVdRQkNFZ2Y1TTRtSGFBbVlDSUVZWW9UbG4yTUkwYWNtUUtrZjAzZ004UTl0aHVNUlRSUG5NSnZLYzVBbUFUS1FSWFNfelZmbXVKSk9DTzg3YmlaUktIamx5T3I2U0hVWFluUdIBwwFBVV95cUxOdVhoeVdvTVpFRVVnUUktZXpSRUt3NXVIMFh4NW1VdjY0WUM3SzZDV3JMWHlhVGdOMkIxaGlOUkxwZmJHWEpleUtvNXBHb2dONkZPSEJYdUZueUk5dVJqNnBkcXp5Wm5KOUxaRTc4amNEaDlDbGxHc1NGY3JvOTdkYmxubkxWQ2RzczlZTURuVXJTcG50TlJMZ2c2NTV4eGxaT2dUcXpMSVlkaTdzSXNIeDlYaWdPWWl6M0xfeFNUVXNMejg?oc=5",
+          "source": "Google News • Fraud and Impersonation",
+          "publishedAt": "2026-12-24T13:06:50.000Z",
+          "riskScore": 52,
           "corroboratedBy": 1
         },
         {
@@ -311,31 +319,19 @@
           "publishedAt": "2026-12-23T08:45:18.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
-        },
-        {
-          "title": "Booking.com Scams and Hotel Fraud: How to Avoid Travel Scams in 2027 - Grit Daily News",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfeDVWSENxel90eXoxR1V2bDBQaHpyNzM5WWZhZXgxTllMMmJzLWswcU82RjVpdG56cVh2TXpDcDhQNURNQ0plS0RSanBjT295NlpVMVRRVzlVV0YxcjBtejVselZoTnZL?oc=5",
-          "source": "Google News • Fraud and Impersonation",
-          "publishedAt": "2026-12-23T03:15:20.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "tvec",
       "label": "Terrorist & Violent Extremist Content",
-      "totalArticles": 59,
-      "distinctSources": 8,
+      "totalArticles": 54,
+      "distinctSources": 7,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -62,
-      "reason": "Last 3 days averaged 4.3/day vs 11.5/day before.",
+      "changePercent": -80,
+      "reason": "Last 3 days averaged 2.3/day vs 11.8/day before.",
       "daily": [
-        {
-          "date": "2026-12-18",
-          "count": 5
-        },
         {
           "date": "2026-12-19",
           "count": 29
@@ -359,6 +355,10 @@
         {
           "date": "2026-12-24",
           "count": 2
+        },
+        {
+          "date": "2026-12-25",
+          "count": 0
         }
       ],
       "topArticles": [
@@ -431,17 +431,13 @@
     {
       "theme": "sexual-exploitation",
       "label": "Sexual Exploitation",
-      "totalArticles": 41,
+      "totalArticles": 33,
       "distinctSources": 4,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -31,
-      "reason": "Last 3 days averaged 4.7/day vs 6.8/day before.",
+      "changePercent": -33,
+      "reason": "Last 3 days averaged 3.7/day vs 5.5/day before.",
       "daily": [
-        {
-          "date": "2026-12-18",
-          "count": 8
-        },
         {
           "date": "2026-12-19",
           "count": 7
@@ -465,6 +461,10 @@
         {
           "date": "2026-12-24",
           "count": 4
+        },
+        {
+          "date": "2026-12-25",
+          "count": 0
         }
       ],
       "topArticles": [
@@ -537,17 +537,13 @@
     {
       "theme": "child-abuse-nudity",
       "label": "Child Abuse / Nudity",
-      "totalArticles": 23,
+      "totalArticles": 15,
       "distinctSources": 2,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -42,
-      "reason": "Last 3 days averaged 2.3/day vs 4.0/day before.",
+      "changePercent": -79,
+      "reason": "Last 3 days averaged 0.7/day vs 3.3/day before.",
       "daily": [
-        {
-          "date": "2026-12-18",
-          "count": 8
-        },
         {
           "date": "2026-12-19",
           "count": 5
@@ -571,6 +567,10 @@
         {
           "date": "2026-12-24",
           "count": 0
+        },
+        {
+          "date": "2026-12-25",
+          "count": 0
         }
       ],
       "topArticles": [
@@ -579,38 +579,6 @@
           "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOMTZVOXVRR2loNm5VVkFHT25kOHRSMUd6RG5YTXZ5SmNIak9NdnpBaVY3X0laVTVYM1hnMnZDUFdvaDFjTFczUFpLaG1nbHBtOXdBWUI2alkxM0U1LVNqTFRtNjl3NTEtQTg5ZTVNZTRiRXItclc5OE1FQXRvbkFBbkd0R1dIWGxHaWlfYTJXV1hVc0VIS3hyN19ibnhvWkpOX2pXeEs1V0pTWUhwVFlwY05QRnZnOEw4ZjNQeERwVk5vbnB3ejJnVW5MOVowdWVWbjdmX21KdmNSYmpoRVlFMmxleG9jWl9Dc09VeXBoYTNxUW95Wk1lYmpfY0hGbHdsT19zN0NNUQ?oc=5",
           "source": "Google News • Child Abuse and Nudity Safety",
           "publishedAt": "2026-12-21T10:45:00.000Z",
-          "riskScore": 60,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Moberly man arrested for possessing more than 100 files of child sexual abuse material - KJLU 88.9 FM",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNYmhTdHNHSXBZZHhpUW5KVlFVTXJzX2h4V1hUTVlZTFBiczhOUmZRNjZaS3dIZlFFVWlCQzRId1NIWU5yTUs1SkV3dzlTTW5Rank1OVQ3Nzl2VFFESnNJOURreGxWaUhmd2FsQmt0T0ozQ2I3LXFkemZDNEJPMk5KdkV5RW1TcGc1YWhWUG5pa0pjOHNJd3h2bXg5Wk9fV2prNURETi1KalpwVWpQOEQ4a19DUnJPTGc3OXpHZ0I5Mnk1UTJEbkVTLV9RcWZfWDUzaUpHZ05zZmpTUWpsQXc3UkxRVWFxcHdMcWt4akhCYnlvb0YwVFpicTJLakI3S2NB?oc=5",
-          "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-12-18T14:06:00.000Z",
-          "riskScore": 60,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Monthslong investigation leads to arrest of NH man accused of possessing child sexual abuse material - WMUR",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMW9ZLXhzMTFlYmllenhmX0FlM1RBeXl2VE9jQ094R2hCdWxLZG1sNmkyWEZwckgtcFR5VW9WaEhRWHhKa1k3SzJGYnlMLTc1NkdUVndCOGN3dUxFb2IxdWp3RGVVRDhSODNPT2FLd3lRWkk5b0kzSzhoRERRR1hBbENwd2pWMWhi?oc=5",
-          "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-12-18T13:35:00.000Z",
-          "riskScore": 60,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Kansas Man Gets 30 Years in Arkansas for Trying to Produce Child Sexual Abuse Material - NEA Report",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcjd4MlJtaHRKMXl3U2lsUGRoT0NNcEhMSEhXSE01NUlpdGo0WU8xUS1uWGFWZWhCNHM5SnRZTHpQb3JWbFpoS2VRQlliTUZSN3U2QTFKaWM0dlNQODlIWUh5b1ZVSUJYbnlncWpvaC1FLVFSYVppcmdyLTRlYnZvaU5VeFlCM2dGZ0VRVkJqZ3p5M25D?oc=5",
-          "source": "Google News • Sexual Exploitation Online",
-          "publishedAt": "2026-12-17T23:28:26.000Z",
-          "riskScore": 60,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Suspicious Bitcoin transaction uncovers child sexual abuse material allegations against Kentucky trooper - FOX 56 News",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSm55Z1Y1c3ZiaDFFRmRWSHRJLVJwNGRETnB4cU5pSXZpZ19wazNkTDRycDg2ak9EeXFVTnV0RHZzQjV2RGU0aVNEam1nLU1jbFJHeUktb0h1dks3NllBSkk4Q3BSRGI4Wi0tSDVyLUtkWkp0TzdNODNmOE1oX3l6N011alpzTXdtTTRGRE54UmdWaWJ2NzNNQlFuVkNicFJDNWFrSU9rWXM1d3FsWmk5V3MybkdvaXpjU0s1c1hkVzY3WWdVQ1BXQXFjMXpIYXVycVpqM21jNnPSAd4BQVVfeXFMUE5qd3c4Wmhxd2VlNEZGR3Vfb3dUNHFZaHRJd2RhQXdGSkJWbnpHVWRNd20wcWMtXzZkOFdyVzgwSFlfd0hoQ3lRNU9DV2tvbVFUOVFJX2pjM2R5SG9fbHVLTHpicmk4Si05ZjJMU1owcXg4WDRtdVRNVlUyTzBMZVhoUnhCSTNzU0plU2F3ZG1KQzJCWGhQcmhzMWIybVNtUVdfVnctbGEwVTdZWGJBVGlLUkd5UEhGR3VEd1hUeG1Lejl1aENIMDl2MjEta0RTMmo5S3d6RXFhckFTZDdR?oc=5",
-          "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-12-17T20:45:38.000Z",
           "riskScore": 60,
           "corroboratedBy": 1
         },
@@ -637,110 +605,36 @@
           "publishedAt": "2026-12-22T18:00:35.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
-        }
-      ]
-    },
-    {
-      "theme": "human-trafficking",
-      "label": "Human Trafficking",
-      "totalArticles": 14,
-      "distinctSources": 3,
-      "highRiskArticles": 0,
-      "trend": "Falling",
-      "changePercent": -90,
-      "reason": "Last 3 days averaged 0.3/day vs 3.3/day before.",
-      "daily": [
-        {
-          "date": "2026-12-18",
-          "count": 7
         },
         {
-          "date": "2026-12-19",
-          "count": 3
+          "title": "Malmesbury teen in 764 child abuse case released into parents' care - IOL",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVmsxUXVQUWZ0RGltdFVjdlN1R3E2OUxVLTVUQ29ZalhibVdPX25GejVwX3NqbTh6N3JuVHdOaUw1ajlqOU9udnBSRmZpY0hoU090M21rRHo2Q2VqMWFBMnhhSWFTVk90X21ZNVlISVpRVjRwRXE3QXRwRWVBOGJ5dkcxWTR1LWViY1R4aFZxUFJsb0U4bTVzUFlocUhFSVItVHlYOFVqenN2cllyMGgzeA?oc=5",
+          "source": "Google News • Sexual Exploitation Online",
+          "publishedAt": "2026-12-22T14:57:52.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
         },
         {
-          "date": "2026-12-20",
-          "count": 2
+          "title": "Malmesbury teen in 764 child abuse case released into parents' care - Cape Argus",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vM3h4OHp5R1FVTXMwLXFIV1FrbEdfRTZ1Z21SMmVsdlpESm1TVlBXMzlidUM4WlpDRGx2R0V3RXRwb1FrcHF2b0lYa3MxRWRRU05RRnpRblFiOFptaU5EX25NcGFmWG8?oc=5",
+          "source": "Google News • Sexual Exploitation Online",
+          "publishedAt": "2026-12-22T14:33:38.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
         },
         {
-          "date": "2026-12-21",
-          "count": 1
-        },
-        {
-          "date": "2026-12-22",
-          "count": 1
-        },
-        {
-          "date": "2026-12-23",
-          "count": 0
-        },
-        {
-          "date": "2026-12-24",
-          "count": 0
-        }
-      ],
-      "topArticles": [
-        {
-          "title": "148 human trafficking victims rescued across Americas - Interpol",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYXNYS2NSRW9MaXV3UlNGdjIteFhreEVUZi0tQU9NcVJfbnItU2NwcjQ1ckFuQ194bnBRZnY0alcxNWZ1UVdhS1Y3WDQwcHVfN2J1a0duZXk4dU9VZy11eHYzZk9OamtJaWNJQkNtNTdxNjRhV2FYV0Vpei1XOWdlVXM0clVlc2xRUGhmLWw3dnJpRVVlZmgwbUVMZUlxMVJpQnV3Z2F5cHFQVklLWnhaTUJ3dVRBeVhwRHRJMENyMA?oc=5",
+          "title": "22 men charged, 368 offences laid after online child abuse operation - Nine.com.au",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSVRzRXZzeUY2aFZTb19zNDB0OGV2NHBYbmQxbExRdTlnTmxtSERqbDREcTFoeTFXS3EwZHpjbldjejl5R0oxS3FvM0MtWU1ESWNMZGsyLXVaWm1nZ2FBY0k4VDluVGJaekJmbGRlbm9IYTNOdkdCWlhvZloxdEZiMTl1blpma0NReVpWc2hrNDJWMURUV2tQUy1zSC1HcW94V3YzLUJMYTFyaVB1S096N1JibGlIY2toU2c?oc=5",
           "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-12-22T16:23:31.000Z",
-          "riskScore": 60,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Human Trafficking Victims, Criminal Prosecutions Jump In Indo-Pacific, UN Says - Eurasia Review",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeVVoc1d1emtzT1BIaldlbXYteEc5bk5oUlI0S3FyUmt4RzIyV3FzLUlJbEVJcjZuTEJBNXFUd3R5VThqWUpGSjBVZl8zQmxFd0I1bTJORjRPeW1qQVk2ai1UZll4R2ZNV2RqNHh6SzZtRmhFdmVKU0FWeldPXzhpT0stdURxdDZyRUc1SWlEUWMxQVNWa2h3bDVaQVg2S1RhaXk1ZjlxYXhZOGVmQWFDVHJzamM0Vjg?oc=5",
-          "source": "Google News • Human Trafficking (South Asia)",
-          "publishedAt": "2026-12-19T19:29:25.000Z",
-          "riskScore": 60,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Myanmar’s Scam Factories Are Running on Trafficked Workers - New Lines Magazine",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSVYtMjREbHFsb25YckdfVUxGWlVsSkFiRHBmZTZTVDJiOElzYWtkMXZMYkYzVXZHdk9oRmVuaGtlNy1WTTRQTEF6MlBvNzVBVlAxUmZPNnNtVmQyWWpNeENkSVlURDRWcW13WkV2RG9GakZyR3o4SWVXU1Q2OFlJeFlWVGVwOEF4MlFDWW5uZGxhTzEybnlv?oc=5",
-          "source": "Google News • Human Trafficking (South Asia)",
-          "publishedAt": "2026-12-21T11:22:15.000Z",
+          "publishedAt": "2026-12-22T02:52:48.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
         },
         {
-          "title": "Over 120 migrants from Myanmar, Bangladesh found on Thai island, sparking human trafficking probe - The Straits Times",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTzlpanBVYnJ5ZzlMWGhCYlI5bTUxZUFsNFFqME5oZl9ST0NzNUh5LUpMOExGMVo0ZWszZWJ1VEtPbUoxMkxITXNiVXJodGItT0hXQWFKSGxDb0dBaVhFQ201aG5jOVNRemNTcG5KSU9QejVEakU1M3BFbGl1UkVPbVJTbk1uU0o0V0NyNTJwSDNNUVBSdWktQ1NIN0hIV0xFekJGM2hRTHd3UFdEeXdJYUZ5dkMwMGM5VnRBM3AwVzREOGpuMFJxaC1BM0lWS3F2RldWSEZ3NkF1VnVYa1ByS1EzUWhpZVgybUtYeGRvZw?oc=5",
-          "source": "Google News • Human Trafficking (South Asia)",
-          "publishedAt": "2026-12-20T10:16:00.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Telangana: 25 arrested in illegal oocyte donation, human trafficking racket - ANI News",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaFpYRVFoZzhxeWI5UTZnUGJ0YmFMOEJmX0U1X0s4dUxZZHg1Vk5BZkFaZnhRLVN5bmpLVkNuQU1TVExkUUR4WDRLM2k3TjhlTG5JWlJYOXFxRVFwUTd4VTFyRnFlZFQzSE9OOUFCdGFDSTRDZVZXbU1POV96LURVREhOZnRqN0Nydk4wUXk1dXY0OVRGUUFQLVlQeWl6SE5uOGJuak9vYXl6M3ZGemhmQnc0RWZmcW1BMHk4ZGFRSC01YXBFLUoyVFl6d3FYODhDRjljTA?oc=5",
-          "source": "Google News • Human Trafficking (South Asia)",
-          "publishedAt": "2026-12-19T05:08:00.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Poultry company fined €25,000, ordered to repay €450,000 after human trafficking probe - NL Times",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUXRCZGREY01pcExTSWtfWGJSdnhwMTUydjVxSW9IRUIxR1BKNHpHZDItdDlWUnh0RlBMNXRrbzFOMW5OOWhzZE1jSHNfd2dXTmlFbHRzNG5pNzJKS1o1TXNySzFhaGYwTm9jTXRiX0U5MnFkZzF3dHg3eGtqT2tCS3lRekdMTHFpSWdybEMwcXM1TjB3bVpPdXVNaERqUFFDVUlIWE9yTFlKeEV1?oc=5",
-          "source": "Google News • Human Exploitation Abuse",
-          "publishedAt": "2026-12-18T20:10:00.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Cash App’s owner to pay nearly $1B over rampant money laundering, human trafficking: DOJ - New York Post",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZi1jLVgtUkxUMTlIazlTQnZ1Z21MWU85U0o5SUVxaXc4WnVjbzE5OFhIY1gzdGdxVl9PSTZVb25NdEJfbm1LcGdwQXNnYW1qc0JpTzZqU2tzbkg0ZDZ6akIzWmhLakNaUmNTdWI1SDNyNE9TWWN0WGFIYUFrWGdQcDVPV3FRTmRYNG9RblA4VzA1ejVLZ2pIaWJsZjd2WmEyc3lkVnFHRjRzd29WckRJemhIWGFBNjJlSmt2bkVZbEFQUQ?oc=5",
+          "title": "How Congress killed a bipartisan bill to stop the online proliferation of child sex abuse material - Washington Times",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQkNRLVRSTWZ0OVJ6aGZySEtFMDBGOHpXR3o5WklNeEtlRENPQ2RpMnl3Y3VBSGNzSlJDaU5Ia1ZBQnBsOFVmWjJGWGZ3eVZwbHkzQUlCZG1BdFVlXzNhQ2ZtTEM0c2kyVVFQYjNvSHloSFhmcjhHTlgyWUswdGg2RmJiMlZIQVNKbjdQQkxHUjVObURLbWVWbEo4T2RnazRuYTNhd3kzZjdxUENteWtjTnV4UTR5WWxD?oc=5",
           "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-12-18T18:49:00.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Package theft sting in Baltimore leads to arrest, potential human trafficking discovery - WBFF",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY2hEUlBtMEZvalVxSW42Z003S1REb2FVN3hKcE1Fck1wc3pYRnpmeHlrRlM1bGdmVWhMbE9VWUw4Sm53d0paREpVZllDcG04VXhWamhJUzdyZEVVYWFjeWtDeGkzRVk2aGU3UzRJVXR2dmRMWWx1RTFhUURxUC1yNmFCTWZYTUZsWmZ4eHZ5dURURmpJMWZIYTdMckxJNTh3VHpXcHhtYnh0ZHdxODNvRlJFMGxDV1NvSTB4eTl6OV9pNDQ?oc=5",
-          "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-12-18T16:33:55.000Z",
+          "publishedAt": "2026-12-21T23:34:08.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
         }
@@ -753,13 +647,9 @@
       "distinctSources": 5,
       "highRiskArticles": 0,
       "trend": "Rising",
-      "changePercent": 633,
-      "reason": "Last 3 days averaged 3.7/day vs 0.5/day before.",
+      "changePercent": 200,
+      "reason": "Last 3 days averaged 3.0/day vs 1.0/day before.",
       "daily": [
-        {
-          "date": "2026-12-18",
-          "count": 0
-        },
         {
           "date": "2026-12-19",
           "count": 0
@@ -783,6 +673,10 @@
         {
           "date": "2026-12-24",
           "count": 5
+        },
+        {
+          "date": "2026-12-25",
+          "count": 0
         }
       ],
       "topArticles": [
@@ -858,14 +752,10 @@
       "totalArticles": 10,
       "distinctSources": 6,
       "highRiskArticles": 0,
-      "trend": "Rising",
-      "changePercent": 100,
-      "reason": "Last 3 days averaged 2.0/day vs 1.0/day before.",
+      "trend": "Falling",
+      "changePercent": -67,
+      "reason": "Last 3 days averaged 0.7/day vs 2.0/day before.",
       "daily": [
-        {
-          "date": "2026-12-18",
-          "count": 0
-        },
         {
           "date": "2026-12-19",
           "count": 1
@@ -888,6 +778,10 @@
         },
         {
           "date": "2026-12-24",
+          "count": 0
+        },
+        {
+          "date": "2026-12-25",
           "count": 0
         }
       ],
@@ -961,17 +855,13 @@
     {
       "theme": "violent-speech",
       "label": "Violent Speech",
-      "totalArticles": 10,
-      "distinctSources": 6,
+      "totalArticles": 9,
+      "distinctSources": 5,
       "highRiskArticles": 0,
-      "trend": "Rising",
-      "changePercent": 100,
-      "reason": "Last 3 days averaged 2.0/day vs 1.0/day before.",
+      "trend": "Falling",
+      "changePercent": -62,
+      "reason": "Last 3 days averaged 0.7/day vs 1.8/day before.",
       "daily": [
-        {
-          "date": "2026-12-18",
-          "count": 1
-        },
         {
           "date": "2026-12-19",
           "count": 1
@@ -995,6 +885,10 @@
         {
           "date": "2026-12-24",
           "count": 2
+        },
+        {
+          "date": "2026-12-25",
+          "count": 0
         }
       ],
       "topArticles": [
@@ -1065,6 +959,112 @@
       ]
     },
     {
+      "theme": "human-trafficking",
+      "label": "Human Trafficking",
+      "totalArticles": 8,
+      "distinctSources": 3,
+      "highRiskArticles": 0,
+      "trend": "Falling",
+      "changePercent": -81,
+      "reason": "Last 3 days averaged 0.3/day vs 1.8/day before.",
+      "daily": [
+        {
+          "date": "2026-12-19",
+          "count": 3
+        },
+        {
+          "date": "2026-12-20",
+          "count": 2
+        },
+        {
+          "date": "2026-12-21",
+          "count": 1
+        },
+        {
+          "date": "2026-12-22",
+          "count": 1
+        },
+        {
+          "date": "2026-12-23",
+          "count": 0
+        },
+        {
+          "date": "2026-12-24",
+          "count": 1
+        },
+        {
+          "date": "2026-12-25",
+          "count": 0
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "148 human trafficking victims rescued across Americas - Interpol",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYXNYS2NSRW9MaXV3UlNGdjIteFhreEVUZi0tQU9NcVJfbnItU2NwcjQ1ckFuQ194bnBRZnY0alcxNWZ1UVdhS1Y3WDQwcHVfN2J1a0duZXk4dU9VZy11eHYzZk9OamtJaWNJQkNtNTdxNjRhV2FYV0Vpei1XOWdlVXM0clVlc2xRUGhmLWw3dnJpRVVlZmgwbUVMZUlxMVJpQnV3Z2F5cHFQVklLWnhaTUJ3dVRBeVhwRHRJMENyMA?oc=5",
+          "source": "Google News • Child Abuse and Nudity Safety",
+          "publishedAt": "2026-12-22T16:23:31.000Z",
+          "riskScore": 60,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Human Trafficking Victims, Criminal Prosecutions Jump In Indo-Pacific, UN Says - Eurasia Review",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeVVoc1d1emtzT1BIaldlbXYteEc5bk5oUlI0S3FyUmt4RzIyV3FzLUlJbEVJcjZuTEJBNXFUd3R5VThqWUpGSjBVZl8zQmxFd0I1bTJORjRPeW1qQVk2ai1UZll4R2ZNV2RqNHh6SzZtRmhFdmVKU0FWeldPXzhpT0stdURxdDZyRUc1SWlEUWMxQVNWa2h3bDVaQVg2S1RhaXk1ZjlxYXhZOGVmQWFDVHJzamM0Vjg?oc=5",
+          "source": "Google News • Human Trafficking (South Asia)",
+          "publishedAt": "2026-12-19T19:29:25.000Z",
+          "riskScore": 60,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "\"Trapped Behind the Scam\": IOM Warns Trafficking Victims Are Being Forced into Scam Networks - International Organization for Migration",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb2VTZUVsb2p6Wjk3aXphc2tyMzI0ZVFlR3BLbEp4LTZoN0ZKLWJBMWg0OXNFWG1KcUdtZHhRMktXWGNXT09hanFQYmRsSkpRaWttQXo4b3pUUW9BblpLYXdUdEh2YTNVNFA0SHZNT3BsMkxNNFNBWTJ5UlN3UVVQeTNtZGh0akFXQ2hsMWFUVUZfWlhsa2oxM0ZtZmVET0dGTTVfZFBUNjc?oc=5",
+          "source": "Google News • Human Trafficking (South Asia)",
+          "publishedAt": "2026-12-24T11:38:49.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Myanmar’s Scam Factories Are Running on Trafficked Workers - New Lines Magazine",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSVYtMjREbHFsb25YckdfVUxGWlVsSkFiRHBmZTZTVDJiOElzYWtkMXZMYkYzVXZHdk9oRmVuaGtlNy1WTTRQTEF6MlBvNzVBVlAxUmZPNnNtVmQyWWpNeENkSVlURDRWcW13WkV2RG9GakZyR3o4SWVXU1Q2OFlJeFlWVGVwOEF4MlFDWW5uZGxhTzEybnlv?oc=5",
+          "source": "Google News • Human Trafficking (South Asia)",
+          "publishedAt": "2026-12-21T11:22:15.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Over 120 migrants from Myanmar, Bangladesh found on Thai island, sparking human trafficking probe - The Straits Times",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTzlpanBVYnJ5ZzlMWGhCYlI5bTUxZUFsNFFqME5oZl9ST0NzNUh5LUpMOExGMVo0ZWszZWJ1VEtPbUoxMkxITXNiVXJodGItT0hXQWFKSGxDb0dBaVhFQ201aG5jOVNRemNTcG5KSU9QejVEakU1M3BFbGl1UkVPbVJTbk1uU0o0V0NyNTJwSDNNUVBSdWktQ1NIN0hIV0xFekJGM2hRTHd3UFdEeXdJYUZ5dkMwMGM5VnRBM3AwVzREOGpuMFJxaC1BM0lWS3F2RldWSEZ3NkF1VnVYa1ByS1EzUWhpZVgybUtYeGRvZw?oc=5",
+          "source": "Google News • Human Trafficking (South Asia)",
+          "publishedAt": "2026-12-20T10:16:00.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Telangana: 25 arrested in illegal oocyte donation, human trafficking racket - ANI News",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaFpYRVFoZzhxeWI5UTZnUGJ0YmFMOEJmX0U1X0s4dUxZZHg1Vk5BZkFaZnhRLVN5bmpLVkNuQU1TVExkUUR4WDRLM2k3TjhlTG5JWlJYOXFxRVFwUTd4VTFyRnFlZFQzSE9OOUFCdGFDSTRDZVZXbU1POV96LURVREhOZnRqN0Nydk4wUXk1dXY0OVRGUUFQLVlQeWl6SE5uOGJuak9vYXl6M3ZGemhmQnc0RWZmcW1BMHk4ZGFRSC01YXBFLUoyVFl6d3FYODhDRjljTA?oc=5",
+          "source": "Google News • Human Trafficking (South Asia)",
+          "publishedAt": "2026-12-19T05:08:00.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Poultry company fined €25,000, ordered to repay €450,000 after human trafficking probe - NL Times",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUXRCZGREY01pcExTSWtfWGJSdnhwMTUydjVxSW9IRUIxR1BKNHpHZDItdDlWUnh0RlBMNXRrbzFOMW5OOWhzZE1jSHNfd2dXTmlFbHRzNG5pNzJKS1o1TXNySzFhaGYwTm9jTXRiX0U5MnFkZzF3dHg3eGtqT2tCS3lRekdMTHFpSWdybEMwcXM1TjB3bVpPdXVNaERqUFFDVUlIWE9yTFlKeEV1?oc=5",
+          "source": "Google News • Human Exploitation Abuse",
+          "publishedAt": "2026-12-18T20:10:00.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Cash App’s owner to pay nearly $1B over rampant money laundering, human trafficking: DOJ - New York Post",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZi1jLVgtUkxUMTlIazlTQnZ1Z21MWU85U0o5SUVxaXc4WnVjbzE5OFhIY1gzdGdxVl9PSTZVb25NdEJfbm1LcGdwQXNnYW1qc0JpTzZqU2tzbkg0ZDZ6akIzWmhLakNaUmNTdWI1SDNyNE9TWWN0WGFIYUFrWGdQcDVPV3FRTmRYNG9RblA4VzA1ejVLZ2pIaWJsZjd2WmEyc3lkVnFHRjRzd29WckRJemhIWGFBNjJlSmt2bkVZbEFQUQ?oc=5",
+          "source": "Google News • Child Abuse and Nudity Safety",
+          "publishedAt": "2026-12-18T18:49:00.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        }
+      ]
+    },
+    {
       "theme": "ncii",
       "label": "Non-Consensual Intimate Imagery",
       "totalArticles": 7,
@@ -1074,10 +1074,6 @@
       "changePercent": null,
       "reason": "No articles in the earlier days; 7 recently.",
       "daily": [
-        {
-          "date": "2026-12-18",
-          "count": 0
-        },
         {
           "date": "2026-12-19",
           "count": 0
@@ -1101,6 +1097,10 @@
         {
           "date": "2026-12-24",
           "count": 7
+        },
+        {
+          "date": "2026-12-25",
+          "count": 0
         }
       ],
       "topArticles": [
@@ -1163,19 +1163,89 @@
       ]
     },
     {
-      "theme": "suicide-self-harm",
-      "label": "Suicide / Self-Harm",
-      "totalArticles": 6,
-      "distinctSources": 2,
+      "theme": "illegal-goods",
+      "label": "Illegal Goods",
+      "totalArticles": 4,
+      "distinctSources": 3,
       "highRiskArticles": 0,
-      "trend": "Falling",
-      "changePercent": -100,
-      "reason": "Last 3 days averaged 0.0/day vs 1.5/day before.",
+      "trend": "Low volume",
+      "changePercent": null,
+      "reason": "4 articles in 7 collected days.",
       "daily": [
         {
-          "date": "2026-12-18",
+          "date": "2026-12-19",
+          "count": 0
+        },
+        {
+          "date": "2026-12-20",
+          "count": 0
+        },
+        {
+          "date": "2026-12-21",
+          "count": 0
+        },
+        {
+          "date": "2026-12-22",
+          "count": 1
+        },
+        {
+          "date": "2026-12-23",
+          "count": 1
+        },
+        {
+          "date": "2026-12-24",
           "count": 2
         },
+        {
+          "date": "2026-12-25",
+          "count": 0
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "India-Myanmar Drug Trafficking Issue - ClearIAS",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pR21Lb0NBLXVSX1FScWRvVzA1YmFfQVdFbGpIajhvNS1LNUQ4alFCMHkzSkZfOXBMZlVDamU1Q3NEc2lySlAyU3RBeTBtZEI5RzJzSzRPS19QeVNBc0RZUFZFd1hNc1JVMTJWNzZHWQ?oc=5",
+          "source": "Google News • Illegal Goods (India)",
+          "publishedAt": "2026-12-24T18:01:58.000Z",
+          "riskScore": 40,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "NIA files supplementary chargesheet against 3 accused in international arms, narcotics trafficking case - ANI News",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcWt2bFdlYWlKMkRTbWtZWXJsNmpnSzQxVHpZNEpGdEpqYkQ5TjMtQVFHVjRjMWNuaXZXRUVqREhXX1FxeXpLT1B5V2IxY0N6STNvRkZmZWpDTkxVN0JiUXJieE56SmFTSjlBRDc5dWJBS1RQR3NsazNzLUVOV1MzMmdybG5iZGdQX3VSTjNlUDVOYjRwdmhfeld3d0t6Y0lYWk1ZOFQ4VzNFYXBRUEN2SGNWbHdpWnVTWm1tb0lkekk2cHRlRXZSS0RoQ2pIdVNWMk1vTUJYR1FYQlhfcGVYbThIS3kwNjNvVTREUlJ1cERya0x2TkZhZ3JR?oc=5",
+          "source": "Google News • Human Trafficking (South Asia)",
+          "publishedAt": "2026-12-24T15:24:00.000Z",
+          "riskScore": 40,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Germany takes down AI-coded dark web marketplace - Risky Business Newsletters",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWVM3WkJXLUEyYTN3TWozY05lU2VBSzhxT2x5OE1SNHk1RDB6eUQ4Qmp3cVF0djdiOEFQRlRDZjhBT1NZVUR5Ykhyc0cyTzFRZkdTOW95RC1CZE9mNEpKVWhnalltQXBObVpQWmJiRm10SmlCbHJWandtWGdRQXdVT0VfSGJCSS1mbWcyc01LSGg?oc=5",
+          "source": "Google News • Cybersecurity Incidents",
+          "publishedAt": "2026-12-23T16:52:05.000Z",
+          "riskScore": 40,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Dark Web Drug Marketplace Founder Sentenced to Nine Years in Prison - The 420.in",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSUpmcVpaR0pnQi0wNzNURUc0VkJfMVJEV0c1VFBTMXk4Qmduc1VsVjdiX0hsdDd2dzhKXzhnZGhvemp2ck9uMFg1ODlWcmpkX0JYR0pGdVBNU1ZiMl9KR3Y0SHFSdGZqeW1OR1pJU2hHZURUNDFQcVFscVZZUUotQVlWSXdDWjZTMHc?oc=5",
+          "source": "Google News • Illegal Goods (India)",
+          "publishedAt": "2026-12-22T18:29:37.000Z",
+          "riskScore": 40,
+          "corroboratedBy": 1
+        }
+      ]
+    },
+    {
+      "theme": "suicide-self-harm",
+      "label": "Suicide / Self-Harm",
+      "totalArticles": 4,
+      "distinctSources": 2,
+      "highRiskArticles": 0,
+      "trend": "Low volume",
+      "changePercent": null,
+      "reason": "4 articles in 7 collected days.",
+      "daily": [
         {
           "date": "2026-12-19",
           "count": 0
@@ -1198,6 +1268,10 @@
         },
         {
           "date": "2026-12-24",
+          "count": 0
+        },
+        {
+          "date": "2026-12-25",
           "count": 0
         }
       ],
@@ -1233,104 +1307,6 @@
           "publishedAt": "2026-12-20T09:46:25.000Z",
           "riskScore": 48,
           "corroboratedBy": 1
-        },
-        {
-          "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide - The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWFVlODBReGlLbzVETkJQWnNTUUdrOW5Ddi14b1VTVEg1TUlrRnVCVDlDUmwtWmpWQnJrNGpLTFdhcHBNOExuZUJxdTZUSWxGbGJ2eFFsaU92U0dCYzAyZmNDcTA1RzgwZ01jMmZ0ajhDdzBGR0kyb21vdFhnUGF1UC0wVGJrVlhpSUpiVktFUUdBY0hKbmJ3MDJkMTJ0TDBPR3BqT2ZDR01fLWdBOWNfRlAwR2hoRk92MXFSNDQxUExyMmtiQ2V0Rlc3SEZmY2ROTUQ2RVI1VzRtRWlHamZlM0JNX0xtazdnRVFBTmozckdSYkpDcTdHek5qbDJVd9IB_gFBVV95cUxNWFVlODBReGlLbzVETkJQWnNTUUdrOW5Ddi14b1VTVEg1TUlrRnVCVDlDUmwtWmpWQnJrNGpLTFdhcHBNOExuZUJxdTZUSWxGbGJ2eFFsaU92U0dCYzAyZmNDcTA1RzgwZ01jMmZ0ajhDdzBGR0kyb21vdFhnUGF1UC0wVGJrVlhpSUpiVktFUUdBY0hKbmJ3MDJkMTJ0TDBPR3BqT2ZDR01fLWdBOWNfRlAwR2hoRk92MXFSNDQxUExyMmtiQ2V0Rlc3SEZmY2ROTUQ2RVI1VzRtRWlHamZlM0JNX0xtazdnRVFBTmozckdSYkpDcTdHek5qbDJVdw?oc=5",
-          "source": "Google News • Suicide and Self-Harm (India)",
-          "publishedAt": "2026-12-18T03:16:00.000Z",
-          "riskScore": 48,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "'Insurmountable' debt, then suicide: Family sues Elon Musk, SpaceX over Grok’s 'advice' to father of two - The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSVpWNTVISzZOYzBXS0h4OFJEQlVfRFRwMG9jSGRrVC1jZG5jWlpLcVN6SWtwbmZncy1CaWNRTWpJclAtWlJTcHdVSWxXa0tzUjhmMzR5dHAtdzl2eEZFXzVlMlozVzNVX1pzaTFhRDNxM3h6Q283cjBWM0MwcnFnT2ZlNHBqMjJHSGFTdUVNWjlGbk5ReHFKb0RIUUdNaTB1NU12cUp1bEFXUF9oQmZXU3dod1ViR05HTkJKV2JMVEdGMmFaa2h6Y0FVTWZUQmRid2ItR1ZoN3NKdlBtRlpmQmVvSzB0Nk5Kek5INWRLZnk5WkNBM1g1bW1OZ9IBgAJBVV95cUxPRFdJQnp6NkpOYWlMWWg2N3pXenFLcUJ3aFZIdGk1NWVXWnFpMHFFMFN5MmR3ME9uRXQyT3JCWU03cDNIanpBYkxzbUVBU0dfbjkwMXM0dkxmaG5BYk45Y0pqQ3drdzNDbmtBNVNlSXQzOTc1RnVGUnpBNFBsc0hKSlByQk50Z01HUEZ1T1RJQnFnSkpJYktGUFllRVhHQ3pCQmtqcEFpRTZxYmNJT2d0Q2U4TjVPeTV3amo0ekJJVTludEl5UlJONC00ZjFmcjBvUFNNSU9kLXRCeWNpZ3BibmNDaWNfOWFGTC1HVXpNS3htVnRTQXlOMXR4cTZvb1dC?oc=5",
-          "source": "Google News • Suicide and Self-Harm (India)",
-          "publishedAt": "2026-12-18T01:42:00.000Z",
-          "riskScore": 48,
-          "corroboratedBy": 1
-        }
-      ]
-    },
-    {
-      "theme": "illegal-goods",
-      "label": "Illegal Goods",
-      "totalArticles": 5,
-      "distinctSources": 3,
-      "highRiskArticles": 0,
-      "trend": "Rising",
-      "changePercent": 100,
-      "reason": "Last 3 days averaged 1.0/day vs 0.5/day before.",
-      "daily": [
-        {
-          "date": "2026-12-18",
-          "count": 2
-        },
-        {
-          "date": "2026-12-19",
-          "count": 0
-        },
-        {
-          "date": "2026-12-20",
-          "count": 0
-        },
-        {
-          "date": "2026-12-21",
-          "count": 0
-        },
-        {
-          "date": "2026-12-22",
-          "count": 1
-        },
-        {
-          "date": "2026-12-23",
-          "count": 1
-        },
-        {
-          "date": "2026-12-24",
-          "count": 1
-        }
-      ],
-      "topArticles": [
-        {
-          "title": "NIA files supplementary chargesheet against 3 accused in international arms, narcotics trafficking case - ANI News",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcWt2bFdlYWlKMkRTbWtZWXJsNmpnSzQxVHpZNEpGdEpqYkQ5TjMtQVFHVjRjMWNuaXZXRUVqREhXX1FxeXpLT1B5V2IxY0N6STNvRkZmZWpDTkxVN0JiUXJieE56SmFTSjlBRDc5dWJBS1RQR3NsazNzLUVOV1MzMmdybG5iZGdQX3VSTjNlUDVOYjRwdmhfeld3d0t6Y0lYWk1ZOFQ4VzNFYXBRUEN2SGNWbHdpWnVTWm1tb0lkekk2cHRlRXZSS0RoQ2pIdVNWMk1vTUJYR1FYQlhfcGVYbThIS3kwNjNvVTREUlJ1cERya0x2TkZhZ3JR?oc=5",
-          "source": "Google News • Human Trafficking (South Asia)",
-          "publishedAt": "2026-12-24T15:24:00.000Z",
-          "riskScore": 40,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Germany takes down AI-coded dark web marketplace - Risky Business Newsletters",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWVM3WkJXLUEyYTN3TWozY05lU2VBSzhxT2x5OE1SNHk1RDB6eUQ4Qmp3cVF0djdiOEFQRlRDZjhBT1NZVUR5Ykhyc0cyTzFRZkdTOW95RC1CZE9mNEpKVWhnalltQXBObVpQWmJiRm10SmlCbHJWandtWGdRQXdVT0VfSGJCSS1mbWcyc01LSGg?oc=5",
-          "source": "Google News • Cybersecurity Incidents",
-          "publishedAt": "2026-12-23T16:52:05.000Z",
-          "riskScore": 40,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Dark Web Drug Marketplace Founder Sentenced to Nine Years in Prison - The 420.in",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSUpmcVpaR0pnQi0wNzNURUc0VkJfMVJEV0c1VFBTMXk4Qmduc1VsVjdiX0hsdDd2dzhKXzhnZGhvemp2ck9uMFg1ODlWcmpkX0JYR0pGdVBNU1ZiMl9KR3Y0SHFSdGZqeW1OR1pJU2hHZURUNDFQcVFscVZZUUotQVlWSXdDWjZTMHc?oc=5",
-          "source": "Google News • Illegal Goods (India)",
-          "publishedAt": "2026-12-22T18:29:37.000Z",
-          "riskScore": 40,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Wildlife trafficking won’t stop until its networks are broken in Nepal - Nepalnews.com",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYVNURUZrR1hmUl85THpsaXNLOXc2a2FsWVdvX0VNMU9LTmd3cWRPelNQT2pzdUIwdEs0SDdIb0R4VTBLMUFFdHBsNy03TUt3Z0RHeFZSamtOODhUSWVSRWFLRzh2bkFDQkhaUEg0aG52a0NDMFVrRXhZblN2OTBKQkJVVWJhNkRaUy1uNVdmekZjWmo1cWZZbnBnS3ZHSWhPZzF6d1lJUlI4cGlRX1Zz?oc=5",
-          "source": "Google News • Illegal Goods (India)",
-          "publishedAt": "2026-12-18T17:22:17.000Z",
-          "riskScore": 40,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Properties worth Rs 1.02 crore linked to drug trafficking frozen in Himachal's Bilaspur - ANI News",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcEpWVVQ0aUg3akdkeThnelNkR3h4Z3UydFlUNHNfRmdTRUFsblFtMUtxVi1VN3Z3SUQ0Wi1BMGJpeUlyRW1laG1NV2dlZ204eU11cDBIdDl2QkxLTWxxUVhySHlXaGc1bVFOSUI3VDJydGd3OV9udXpKaDVJV0pCb2h5VGlwMU5MSjIyazZlallUZXpwQ3hDN1l6WllUdHpTeGF2WkFWOVMxZ3hKbFliaThlM2xqSFpDYnppTHp2bkF5aDlIaWRiT2o4bHVPcnk4aHI4Q2VZcGtLbmd2TFhZaElEb0Q?oc=5",
-          "source": "Google News • Human Trafficking (South Asia)",
-          "publishedAt": "2026-12-18T00:22:00.000Z",
-          "riskScore": 40,
-          "corroboratedBy": 1
         }
       ]
     },
@@ -1345,10 +1321,6 @@
       "reason": "2 articles in 7 collected days.",
       "daily": [
         {
-          "date": "2026-12-18",
-          "count": 0
-        },
-        {
           "date": "2026-12-19",
           "count": 0
         },
@@ -1370,6 +1342,10 @@
         },
         {
           "date": "2026-12-24",
+          "count": 0
+        },
+        {
+          "date": "2026-12-25",
           "count": 0
         }
       ],
@@ -1403,10 +1379,6 @@
       "reason": "2 articles in 7 collected days.",
       "daily": [
         {
-          "date": "2026-12-18",
-          "count": 0
-        },
-        {
           "date": "2026-12-19",
           "count": 1
         },
@@ -1428,6 +1400,10 @@
         },
         {
           "date": "2026-12-24",
+          "count": 0
+        },
+        {
+          "date": "2026-12-25",
           "count": 0
         }
       ],
@@ -1451,56 +1427,6 @@
       ]
     },
     {
-      "theme": "human-exploitation",
-      "label": "Human Exploitation",
-      "totalArticles": 1,
-      "distinctSources": 1,
-      "highRiskArticles": 0,
-      "trend": "Low volume",
-      "changePercent": null,
-      "reason": "1 article in 7 collected days.",
-      "daily": [
-        {
-          "date": "2026-12-18",
-          "count": 1
-        },
-        {
-          "date": "2026-12-19",
-          "count": 0
-        },
-        {
-          "date": "2026-12-20",
-          "count": 0
-        },
-        {
-          "date": "2026-12-21",
-          "count": 0
-        },
-        {
-          "date": "2026-12-22",
-          "count": 0
-        },
-        {
-          "date": "2026-12-23",
-          "count": 0
-        },
-        {
-          "date": "2026-12-24",
-          "count": 0
-        }
-      ],
-      "topArticles": [
-        {
-          "title": "ILO calls for stronger protection of Myanmar migrant workers’ rights on International Migrants Day - The Online Citizen",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSHZtNnRPaVlaLWUyeHBMQVFCUE5wRm1XS2x0VlhGVjNKYlN6UGhHeFp3UXRMQndZajhUNF9WdGJvZ0dsYXNFNEFzbEE4N0dQNktXcjRpWXV3X0gzaUhlUTY1UHotQjFmdjBsTVVNbVJrMnczc1pQY2RvYVFPMDBCUlFkdTVxNDhPUUJ6UGNUdlg0UkhaUGlFMGNGbFVSMTRNWGVHZy05QVA0UW9qOGk4YS1PSlM3QXlPMEZVVWY1RUk5NG92MmhHSjVodmdsa3B6TU1BQjVBS0JPdw?oc=5",
-          "source": "Google News • Human Trafficking (South Asia)",
-          "publishedAt": "2026-12-18T11:23:14.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
-        }
-      ]
-    },
-    {
       "theme": "spam-inauthentic",
       "label": "Spam & Inauthentic Behavior",
       "totalArticles": 1,
@@ -1511,10 +1437,6 @@
       "reason": "1 article in 7 collected days.",
       "daily": [
         {
-          "date": "2026-12-18",
-          "count": 0
-        },
-        {
           "date": "2026-12-19",
           "count": 1
         },
@@ -1536,6 +1458,10 @@
         },
         {
           "date": "2026-12-24",
+          "count": 0
+        },
+        {
+          "date": "2026-12-25",
           "count": 0
         }
       ],
@@ -1549,6 +1475,47 @@
           "corroboratedBy": 1
         }
       ]
+    },
+    {
+      "theme": "human-exploitation",
+      "label": "Human Exploitation",
+      "totalArticles": 0,
+      "distinctSources": 0,
+      "highRiskArticles": 0,
+      "trend": "Low volume",
+      "changePercent": null,
+      "reason": "0 articles in 7 collected days.",
+      "daily": [
+        {
+          "date": "2026-12-19",
+          "count": 0
+        },
+        {
+          "date": "2026-12-20",
+          "count": 0
+        },
+        {
+          "date": "2026-12-21",
+          "count": 0
+        },
+        {
+          "date": "2026-12-22",
+          "count": 0
+        },
+        {
+          "date": "2026-12-23",
+          "count": 0
+        },
+        {
+          "date": "2026-12-24",
+          "count": 0
+        },
+        {
+          "date": "2026-12-25",
+          "count": 0
+        }
+      ],
+      "topArticles": []
     }
   ]
 }
