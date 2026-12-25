@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T02:58:30.174Z",
+  "generatedAt": "2026-12-25T10:12:09.486Z",
   "snapshot": true,
   "date": "2026-12-24",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 100
+    "total": 104
   },
   "message": null,
   "sourceStatus": [
@@ -16,7 +16,7 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -37,7 +37,7 @@
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 80
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -93,14 +93,14 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,28 +114,28 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 87
+      "itemCount": 80
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 66
+      "itemCount": 65
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 49
+      "itemCount": 48
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "PIB Fact Check",
@@ -281,6 +281,21 @@
       "type": "News",
       "provenance": "live-feed",
       "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Opinion - AI is already fueling human trafficking — Congress must act - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdG1KQUJLREM2aHJBM2JhMk1SSkUzMXdTMWtTbGh3MEtOamxqRlFHWVRKOGpMbmd4SGtFQnY1RHlScF9VMzhDZTlzQ0hSUjFoSktVTGRXNnhqMFJsQ0lsWFotT1VPZUFiUEY2S3lnYkJVenZwa2FiWjJ1SVkyTEkyUE92dHE2T08tZVNvVzdma29VeGZvb0F3?oc=5",
+      "snippet": "Opinion - AI is already fueling human trafficking — Congress must act Yahoo",
+      "publishedAt": "2026-12-24T15:00:00.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "human-trafficking",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
       "riskScore": 52,
       "confidence": "Low",
       "severity": "Medium",
@@ -932,6 +947,21 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Bank hacks, data leaks and Rs 92-crore fraud: How cyberattacks hit India’s lenders in 2026 - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNY2dvZ2F4ZGRHTXVvNXYxWmFpdGQ0a3ZLUHFUVFM2WXRERWgyTnNGZXZoUVhrWjc4SndESm8wb2F3UEZ0OTRMNUtLbDJ6Ql9yVFVxTzVBc3ZETnN0YmtUMXBBa1B1N18tdko2YzNiUlM5LVlqb3l5WUtZMHJ4cDZJR00tQ0c1N05pRHA0cnBmdF9valZOVkJKdDM2R3Z2SEtsWnNIOE9oUDNreGZZLVZtWThkbmFmTDdEV2FoSndWZUV2aVZwVDI2UjFWb3Nwb3pFYXJ5UTFBRE15bWF4dlhwUG5kMUNVdw?oc=5",
+      "snippet": "Bank hacks, data leaks and Rs 92-crore fraud: How cyberattacks hit India’s lenders in 2026 TradingView",
+      "publishedAt": "2026-12-24T06:48:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Social Media Platforms Have Duty To Curb Fake News, Govt Tells Parliament - Times Now",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZjlfcFRuc2VqdkdKdmx0R3I5MWZBSG5keHBCZ01jeDB6cmpNWnNNV3BEWm5nZjlxeW1kQ21RUjdGYnA0RlJOVVBCcTZuOEVSc0pfTjF0dmpocXFNTzEtbThiRi1LOFNwSm1ielJRdjhIZ0hmRTBXS2FGM3ozWklDdzROY1FtbTduTnFNQms2QUJyZG13aC1QV2ExUS1sdnAzR0NVQTh2YXI3a3JkWlRmNklJOHVMOHJONjhZRGYwR2syYXPSAcgBQVVfeXFMUDd2WjdPNUtDZF9uU3N0WnY5cjUwNGhydWh0NFlFVHZPZ3pIVFJxYWhIeVBmQmZqWGFWVGRrN2xCYlhUdTZZY1lqaExfUFJsUXhZdFNBNGhNdUFZeEhIbFNLcmlTSU1EVG1RSEhtSF8yU3FHOTEtUzZvTVlucFBkeThiTURvRUhyVlpmV0t6XzIxTjg0dHBlQXRkSGcxbG9ZbGRZZ2cwZ0k2d0hFVk4yQTkxc3dsbzY1VUY4blZsUTJiNm55Xy04SnY?oc=5",
       "snippet": "Social Media Platforms Have Duty To Curb Fake News, Govt Tells Parliament Times Now",
@@ -1101,6 +1131,21 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRDFCTXY5YmtJaXNEa1huLWkzY3pTZUR0UUVWc0FyaWZQSWVaNEVUTWJlMGpvU3JqeHh0SDhQR3J4TjNvSV9KVmNUT091Z2J5R2l2YkVVZlg0VkZQaEl1emcteFpjWE5BZlJ2eVphMlE1MVVkM3huYXN0NzI5RGNyaUlibEV4YzdqLWxFZmkzYVRkZ0FqUVo5OFhZaUpBNHJnV0Z1cHFqWnlDcEFaRWVN?oc=5",
       "snippet": "How AI-cloned voices, fake police calls are fueling online fraud NewsBytes",
       "publishedAt": "2026-12-24T10:55:58.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "NCCIA Recovers Rs1.4M in Rs21M WhatsApp Investment Scam - TechJuice",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPazJzYS1DeGdpdkN1SWZzNUctX3V4QUdBLU9MMXJHUFAyc3BoLTA5c3RVUHRBWGs0ZUc1OEVMQWtuLVdCT1JGWjA1UU8tR3h2N29IVllXeDY5cE5wQUFReG44dksyVnZuWUhraG00OEl4a2NDNmNiR2JDa1dqU096MEhPM1I?oc=5",
+      "snippet": "NCCIA Recovers Rs1.4M in Rs21M WhatsApp Investment Scam TechJuice",
+      "publishedAt": "2026-12-24T10:17:32.000Z",
       "source": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
@@ -1436,6 +1481,21 @@
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "child-abuse-nudity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "South Korea Power Firm Data Breach Exposes Classified Military Documents - Analytics Insight",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWUphLXJTTkFkRkoyVjlWalI3NnNLYjc1cWh3UmRWRUxTZGt6clVGbDhZbXNMX29rdVlPZlZTQWJvbVU5aS12R0ZndW5zblhsOUN4eU9fVXV6TVVULXZhVU5Gd05xbkozaGJDSEdjNmdiVlNJbzhuR0N0QWVTR2RhMVdnN1E1WXVxYXl1QzY2QXZJZmw2N0hYVld3Q2FkakRjcVZ0T2lCYURIQ0cxQi040gG8AUFVX3lxTE1SNGF6VzFMcHVwUk1hdHNyTC1iYTdMbjZHa0w1RldRMk44cGZEX2l2OFpIdVRCSHlCNjlLdFg0SXdZWWFyYW9IZ25NUlpWSHJMUncxUGNDZmdxQ0dLc1ZqWmpXYmJVV2RMLVpzanpoNVFDS0dXbWhFTzZIZkVIYVlNVDVrZ0xnQ0thcDJHVWUzNVZIdVFaYVY2dnljU2ZpZm9ER1Q3eUtaVV9wRUM5LWF1cmJNSDU2Z05LMWl1?oc=5",
+      "snippet": "South Korea Power Firm Data Breach Exposes Classified Military Documents Analytics Insight",
+      "publishedAt": "2026-12-24T11:40:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
       "riskScore": 40,
       "confidence": "Low",
       "severity": "Medium",
