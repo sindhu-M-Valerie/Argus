@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:12:09.486Z",
+  "generatedAt": "2026-12-25T17:37:36.146Z",
   "snapshot": true,
   "date": "2026-12-25",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 2
   },
-  "message": "No verified news was found for 2026-12-25 on illegal-goods.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 69
+      "itemCount": 68
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -79,7 +79,7 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -93,14 +93,14 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,36 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "NCB arrests Punjab Police personnel after two-month chase in 15-kg drone drug smuggling case - ANI News",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWTJybHVQdXhmS29ldjFrSlNsbnQ2dnctRFNKTVJaQkgwUGRJQW1XWWd0Q1p1dXpRTksxLV8tak9LbWxtbHpDSFl6QVB2S2JsNTdiQm9YbEZnY09ONEROeXl0RHc3MmtKZzM2Y3NMRlBTWE1GWkZTM3BfajE4RVlnTDByMTJUN1VuYWRiaEdNbVFQRTZMM3ByWUwxbTQxd19mZndLdlBLZWNIWk5lOG5ZT3FGREp4OVp1RXR2T0dRUnk1c0VJdC15RGM4LXMycFVUMTQ3UkxXcXlCYXktc1JBU3dQMThVNEZ3TC14bGFB?oc=5",
+      "snippet": "NCB arrests Punjab Police personnel after two-month chase in 15-kg drone drug smuggling case ANI News",
+      "publishedAt": "2026-12-25T12:41:00.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "illegal-goods",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "NCB arrests nine in drug trafficking module; 15 kg heroin recovered, two Punjab Police personnel among accused - ANI News",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdHlzSExmMG1semowazF2cmdKb3BiemQwdkh0X2ZPYllCbXo5MWJkNVMxNW40VDhOZU1UN1pLYy1EUzNYZjJLWi10dXRFTHhJYk9HY2tLTDVQUUQwNUlaSGRGd2xObklmeG5sYm1ZU2FvckllbG51U001dElmWjdjQmh6WnQ0dUdyN3FQN0ROdU9qUWpMSldCVWdDMGl6cTV0WlhiV091OExWMVcwNVY3NWxDUk9jN2VpWm5QQ1kwRDhaT0xneFR3S3VhNWx1aU92Q2ZheHZMRVpUVjRnOVU0dFhiV1lqd3hjUzgyYzFEV04zT05ZVHRSUTNjbnloakppQzU4?oc=5",
+      "snippet": "NCB arrests nine in drug trafficking module; 15 kg heroin recovered, two Punjab Police personnel among accused ANI News",
+      "publishedAt": "2026-12-25T12:37:00.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "illegal-goods",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

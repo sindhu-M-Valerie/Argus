@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:12:09.486Z",
+  "generatedAt": "2026-12-25T17:37:36.146Z",
   "snapshot": true,
   "date": "2026-12-24",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 5
+    "total": 6
   },
   "message": null,
   "sourceStatus": [
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 69
+      "itemCount": 68
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -79,7 +79,7 @@
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -93,14 +93,14 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "PIB Fact Check",
@@ -191,6 +191,21 @@
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "child-abuse-nudity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "2 Crore Children Faced Online Abuse: Centre Eyes Tighter Rules, Faster Takedowns Of Harmful Content - The Daily Jagran",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUzdxN2M1ZmZTazRlNWdNbVVYLWdMcXk0bi1GQXZ4eTJ0bkVLWVdwRFZ6ZV9uWUVDVHB5OGVGVDFiTEVDNFd3LVE3cS1WYldpdm5DWjBocXB5VWNYdDE0ZFFZbExuMHhIWllYVHV5NXBmVHcwaExFMkJTaGZjMWNLZmoxOFozZXd1YmdOTGt0Q2ltMmp5REVTQXRXdnVsblJhUTltTmVLWXIxZEhNdFdtRVE1MjUyMHhocTJlUy1XeVYyWVB2UHVxMlFGZ2VOYUEtRGRoS2RvR3Bod2c0VGx3b2JB?oc=5",
+      "snippet": "2 Crore Children Faced Online Abuse: Centre Eyes Tighter Rules, Faster Takedowns Of Harmful Content The Daily Jagran",
+      "publishedAt": "2026-12-24T13:37:03.000Z",
+      "source": "Google News • Online Exploitation (India)",
+      "theme": "harassment-bullying",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "sexual-exploitation",
       "riskScore": 40,
       "confidence": "Low",
       "severity": "Medium",
