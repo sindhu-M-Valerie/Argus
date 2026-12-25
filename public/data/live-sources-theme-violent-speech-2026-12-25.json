@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:43:49.690Z",
+  "generatedAt": "2026-12-25T02:58:30.174Z",
   "snapshot": true,
   "date": "2026-12-25",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-25 on violent-speech.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -30,14 +30,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 67
+      "itemCount": 66
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 80
+      "itemCount": 77
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 88
+      "itemCount": 87
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 67
+      "itemCount": 66
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "‘Hate speech’: Delhi court junks FIR plea against Assam CM - The Tribune",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVklfZGp4Q3lQWGFubnA2a3l0RmRQbzE4eVJYckZNRWdaMlFMZTczUFFhMm50NHlhMnMyUm8tUFFzOUZqUHk3SXR0MTdBbU1teU1rYXJ3aldMTUxvazRadVZtUk9KWXRXUWJNNDRKcXpKam02UTBTX2FhTUVvclYyaVZnam5rX19XUWMtNXloRGM2T3RJVUgybzZqZWPSAaABQVVfeXFMTUpzRWs5ejVUUENub1RncU1nWGVDRVFfMm5IejZwVlMxYjRxd1pFWGJ4cUdMY19JMVEwWkJSaDd1MTIyWWljMDNpTERMM191aVlGMEk5X3E2d1dQTVJjQ053MV96SEJpSEVYVUVxN2RkVTlSN3VtZ2hHZnZPY1M2ZWxIZHMtMGZMWXJ2cnFUTFdSTFh4YlVDbWJ5ZjhfZUtRaw?oc=5",
+      "snippet": "‘Hate speech’: Delhi court junks FIR plea against Assam CM The Tribune",
+      "publishedAt": "2026-12-25T00:05:49.000Z",
+      "source": "Google News • Online Hate (India)",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violent-speech",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
