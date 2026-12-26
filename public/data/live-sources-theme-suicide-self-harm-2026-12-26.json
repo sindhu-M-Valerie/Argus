@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T09:42:30.088Z",
+  "generatedAt": "2026-12-26T16:13:30.109Z",
   "snapshot": true,
   "date": "2026-12-26",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-26 on suicide-self-harm.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -30,14 +30,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 65
+      "itemCount": 63
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 80
+      "itemCount": 79
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -72,14 +72,14 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -93,14 +93,14 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 80
+      "itemCount": 81
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 63
+      "itemCount": 62
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Mexico City lawmakers advance proposals on children's online safety and suicide prevention, but neither is law yet - Latin Times",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX3B5NGNTbVhseW85cjhlSFRSOU4yemZRXzVLY0NvVUI2MFc1cVZLTEc1OEo2NGs3MzlBS0h3b0Q0Tnd5X1RtUEZnVXV4ckVDc2NtbWI2eDZyQ1Y0UURhNVY2WEs4bi1UQmxYdy1oVl9kNHc3OHFaNXNIY25Kbk1aWmtKdnRYZHlLczA4N3RzSWIwUk1lQXNqa0hlZ0dEVTlUMnQ5WGJiWnRGSEVGVlRwcks5d2JOT1p0SUlXcHhn?oc=5",
+      "snippet": "Mexico City lawmakers advance proposals on children's online safety and suicide prevention, but neither is law yet Latin Times",
+      "publishedAt": "2026-12-26T14:39:32.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "suicide-self-harm",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

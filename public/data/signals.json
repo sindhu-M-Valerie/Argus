@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T09:43:44.401Z",
+  "generatedAt": "2026-12-26T16:14:49.042Z",
   "windowDays": 7,
   "endDate": "2026-12-26",
   "collectedDays": 7,
@@ -7,12 +7,12 @@
     {
       "theme": "cybersecurity",
       "label": "Cybersecurity",
-      "totalArticles": 173,
+      "totalArticles": 178,
       "distinctSources": 4,
       "highRiskArticles": 0,
       "trend": "Stable",
-      "changePercent": -12,
-      "reason": "Last 3 days averaged 23.0/day vs 26.0/day before.",
+      "changePercent": -5,
+      "reason": "Last 3 days averaged 24.7/day vs 26.0/day before.",
       "daily": [
         {
           "date": "2026-12-20",
@@ -40,7 +40,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 11
+          "count": 16
         }
       ],
       "topArticles": [
@@ -113,12 +113,12 @@
     {
       "theme": "dangerous-misinformation",
       "label": "Dangerous Misinformation",
-      "totalArticles": 125,
+      "totalArticles": 130,
       "distinctSources": 7,
       "highRiskArticles": 0,
-      "trend": "Falling",
-      "changePercent": -22,
-      "reason": "Last 3 days averaged 15.3/day vs 19.8/day before.",
+      "trend": "Stable",
+      "changePercent": -14,
+      "reason": "Last 3 days averaged 17.0/day vs 19.8/day before.",
       "daily": [
         {
           "date": "2026-12-20",
@@ -142,11 +142,11 @@
         },
         {
           "date": "2026-12-25",
-          "count": 16
+          "count": 17
         },
         {
           "date": "2026-12-26",
-          "count": 1
+          "count": 5
         }
       ],
       "topArticles": [
@@ -219,12 +219,12 @@
     {
       "theme": "fraud-impersonation",
       "label": "Fraud & Impersonation",
-      "totalArticles": 120,
+      "totalArticles": 121,
       "distinctSources": 7,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -45,
-      "reason": "Last 3 days averaged 11.7/day vs 21.3/day before.",
+      "changePercent": -44,
+      "reason": "Last 3 days averaged 12.0/day vs 21.3/day before.",
       "daily": [
         {
           "date": "2026-12-20",
@@ -252,7 +252,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 4
+          "count": 5
         }
       ],
       "topArticles": [
@@ -292,7 +292,7 @@
           "title": "Fraud & Digital Identity News – KYC, Scams & Verification - FF News",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OSHZHdFRlTDRqTnJJU2VmdzB6ajAyWDRIWHJXcW1VSnNHZTV5ZkppOHEtQnpxMnNOdERlYl94cHdVM3FjT3J3b0U2UHMwTkotZHpj?oc=5",
           "source": "Google News • Fraud and Impersonation",
-          "publishedAt": "2026-12-26T08:06:13.000Z",
+          "publishedAt": "2026-12-26T13:55:14.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
         },
@@ -1263,12 +1263,12 @@
     {
       "theme": "suicide-self-harm",
       "label": "Suicide / Self-Harm",
-      "totalArticles": 4,
-      "distinctSources": 2,
+      "totalArticles": 5,
+      "distinctSources": 3,
       "highRiskArticles": 0,
-      "trend": "Low volume",
-      "changePercent": null,
-      "reason": "4 articles in 7 collected days.",
+      "trend": "Falling",
+      "changePercent": -67,
+      "reason": "Last 3 days averaged 0.3/day vs 1.0/day before.",
       "daily": [
         {
           "date": "2026-12-20",
@@ -1296,10 +1296,18 @@
         },
         {
           "date": "2026-12-26",
-          "count": 0
+          "count": 1
         }
       ],
       "topArticles": [
+        {
+          "title": "Mexico City lawmakers advance proposals on children's online safety and suicide prevention, but neither is law yet - Latin Times",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX3B5NGNTbVhseW85cjhlSFRSOU4yemZRXzVLY0NvVUI2MFc1cVZLTEc1OEo2NGs3MzlBS0h3b0Q0Tnd5X1RtUEZnVXV4ckVDc2NtbWI2eDZyQ1Y0UURhNVY2WEs4bi1UQmxYdy1oVl9kNHc3OHFaNXNIY25Kbk1aWmtKdnRYZHlLczA4N3RzSWIwUk1lQXNqa0hlZ0dEVTlUMnQ5WGJiWnRGSEVGVlRwcks5d2JOT1p0SUlXcHhn?oc=5",
+          "source": "Google News • Sexual Exploitation Online",
+          "publishedAt": "2026-12-26T14:39:32.000Z",
+          "riskScore": 48,
+          "corroboratedBy": 1
+        },
         {
           "title": "Schoolteachers to double as counsellors in tribal schools after five suspected suicides - Dailyhunt",
           "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRVBJZGZNM0VmdFFDTG1yMkpHR0poZjFxSUhBOFh6dnJ0cWNFczlreE93QUtnZnFqY0NEZV82cDAzY0Y2djJiQXVhdll2c045RmhMX2l1Z2JBWVBvMnV1X1BOcUtMSm4wMTlHMG1NdldqeUpzVXBWYXlFNEhtNHNWYUtqX2haNGJzczhVU0Q4NmJVeHN6QjIxYjdMUTMwOTlMbkZWczE5a2UtU0pPakprbkpydzMtLU1NSFpXMmRDaUpqNGNfdHdkOVJsRWo0dXA1endISUNiVC03cERkT1RaSVA3cDctLWwzMnE4WFQ3NW50enlOeVZPQlpnTlcwck5ucGNnWFJxUnI?oc=5",
