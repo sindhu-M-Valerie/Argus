@@ -1,23 +1,19 @@
 {
-  "generatedAt": "2026-12-26T16:14:49.042Z",
+  "generatedAt": "2026-12-26T20:46:36.254Z",
   "windowDays": 7,
-  "endDate": "2026-12-26",
+  "endDate": "2026-12-27",
   "collectedDays": 7,
   "data": [
     {
       "theme": "cybersecurity",
       "label": "Cybersecurity",
-      "totalArticles": 178,
+      "totalArticles": 177,
       "distinctSources": 4,
       "highRiskArticles": 0,
-      "trend": "Stable",
-      "changePercent": -5,
-      "reason": "Last 3 days averaged 24.7/day vs 26.0/day before.",
+      "trend": "Falling",
+      "changePercent": -40,
+      "reason": "Last 3 days averaged 18.3/day vs 30.5/day before.",
       "daily": [
-        {
-          "date": "2026-12-20",
-          "count": 18
-        },
         {
           "date": "2026-12-21",
           "count": 28
@@ -40,7 +36,11 @@
         },
         {
           "date": "2026-12-26",
-          "count": 16
+          "count": 32
+        },
+        {
+          "date": "2026-12-27",
+          "count": 1
         }
       ],
       "topArticles": [
@@ -58,6 +58,22 @@
           "source": "Google News • Cybersecurity Incidents",
           "publishedAt": "2026-12-21T02:53:50.000Z",
           "riskScore": 56,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Rogers reports cyber security incident involving customer data - Yahoo News Canada",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONHBfZE51cS1uWWNJLS1HQk8taUFfdzBSb2VLMmFQbGtRZ2Z6X2U5ODhyM09TVC01M2R2VWxiMmJTQ01aUUYyNy1ueDJ4T3lzcGJ3X0M4aVJpUU9uNzhRbm9KYmJ4c2ZHUTRmRnNPYmZWQ0hiRFdLZkhxYUFkakRmTHRhdnpjUQ?oc=5",
+          "source": "Google News • Cybersecurity Incidents",
+          "publishedAt": "2026-12-26T16:48:08.000Z",
+          "riskScore": 48,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "When Product Reviews Become a Cyber Risk: Kathmandu and Rip Curl Data Breach - HackerNoon",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb19wdHRfbHZybnVRQzZ0UjNRdXF6WnJYR3JrdXphYXZrQ2JMN3I2QUJ6U2VydjZyYmMxSzROakZRVHVjdzJIT3BrQmYxU0gtVjhIaUpoT2ItUVZWMkxGbzM5SFllbjM4dnlhTkdvZ3NDNTdyRUNBeWN6TVczc1ZDd0ZHQ1Z0MzdhQ21nSTFGeTd1TXdHZ2lscGZHYk5lczQ?oc=5",
+          "source": "Google News • Cybersecurity Incidents",
+          "publishedAt": "2026-12-26T11:58:58.000Z",
+          "riskScore": 48,
           "corroboratedBy": 1
         },
         {
@@ -91,39 +107,19 @@
           "publishedAt": "2026-12-24T09:55:46.000Z",
           "riskScore": 48,
           "corroboratedBy": 1
-        },
-        {
-          "title": "Bank hacks, data leaks and Rs 92-crore fraud: How cyberattacks hit India’s lenders in 2026 - Moneycontrol.com",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQenZINjhoTk9mSFRLUkl0MlNSZmJlT0dPWS12SzhuRjJ1SnJRdEc5MHBjNlB6eXZMU2lWUUNsTmNRWVRLbUJkX0VicUJjaDlTZmUzRXVyQVJZV1pnRFpXQ09jMGNKa2VqbGdfVWJKV0Zqc3hYUlZDWlA4R1VBTHF2Q28weHRxdWRnMWJBMmF1MUJLUXNhdUx1c2laSUV2YUN1WVBPS28tc2RRLWdENHNwZmoxbmtWSnJHcTNIcWVPMG4wQ1NsTXY3a01ZbW1YVVZOS19xMGRsWkktWDlzbm1MRjM4ak1jd9IB6wFBVV95cUxNREtSX3UxWlMzZE9IXzFRZmpLOVFuWUdETWpjWGZieGFrM1pCcmxBMVZod3RBTlBLbzlsbUwyR0txX3Z6S3FnaVRpTFBzT3RxbXlUb0JFU0lnVDlRNHdqam9MY0pDbFdUekUyMkZtYUEyZnFzdE5fTENpNFVJUkw5cEt4RFNRS0M0dk92X3dycXhuakk2aVlyMDQ1Zkc4ZjhSSFZnM3h1cHlVQUp2RUxXTVFEWTRrQjdzNGhIak40VDhkaDh6clVJQXh5bTBNRkZMVUg1SkNZeHNFYTZKWFpoRW9ITDBTaFJicEE0?oc=5",
-          "source": "Google News • Cybersecurity Incidents",
-          "publishedAt": "2026-12-24T06:48:46.000Z",
-          "riskScore": 48,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Bank hacks, data leaks and Rs 92-crore fraud: How cyberattacks hit India’s lenders in 2026 - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNY2dvZ2F4ZGRHTXVvNXYxWmFpdGQ0a3ZLUHFUVFM2WXRERWgyTnNGZXZoUVhrWjc4SndESm8wb2F3UEZ0OTRMNUtLbDJ6Ql9yVFVxTzVBc3ZETnN0YmtUMXBBa1B1N18tdko2YzNiUlM5LVlqb3l5WUtZMHJ4cDZJR00tQ0c1N05pRHA0cnBmdF9valZOVkJKdDM2R3Z2SEtsWnNIOE9oUDNreGZZLVZtWThkbmFmTDdEV2FoSndWZUV2aVZwVDI2UjFWb3Nwb3pFYXJ5UTFBRE15bWF4dlhwUG5kMUNVdw?oc=5",
-          "source": "Google News • Cybersecurity Incidents",
-          "publishedAt": "2026-12-24T06:48:00.000Z",
-          "riskScore": 48,
-          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "dangerous-misinformation",
       "label": "Dangerous Misinformation",
-      "totalArticles": 130,
+      "totalArticles": 120,
       "distinctSources": 7,
       "highRiskArticles": 0,
-      "trend": "Stable",
-      "changePercent": -14,
-      "reason": "Last 3 days averaged 17.0/day vs 19.8/day before.",
+      "trend": "Falling",
+      "changePercent": -67,
+      "reason": "Last 3 days averaged 8.0/day vs 24.0/day before.",
       "daily": [
-        {
-          "date": "2026-12-20",
-          "count": 12
-        },
         {
           "date": "2026-12-21",
           "count": 13
@@ -146,7 +142,11 @@
         },
         {
           "date": "2026-12-26",
-          "count": 5
+          "count": 7
+        },
+        {
+          "date": "2026-12-27",
+          "count": 0
         }
       ],
       "topArticles": [
@@ -219,17 +219,13 @@
     {
       "theme": "fraud-impersonation",
       "label": "Fraud & Impersonation",
-      "totalArticles": 121,
+      "totalArticles": 100,
       "distinctSources": 7,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -44,
-      "reason": "Last 3 days averaged 12.0/day vs 21.3/day before.",
+      "changePercent": -67,
+      "reason": "Last 3 days averaged 6.7/day vs 20.0/day before.",
       "daily": [
-        {
-          "date": "2026-12-20",
-          "count": 22
-        },
         {
           "date": "2026-12-21",
           "count": 19
@@ -253,6 +249,10 @@
         {
           "date": "2026-12-26",
           "count": 5
+        },
+        {
+          "date": "2026-12-27",
+          "count": 1
         }
       ],
       "topArticles": [
@@ -281,18 +281,18 @@
           "corroboratedBy": 1
         },
         {
-          "title": "Ilocos Norte guv warns public vs holiday scams By Leilanie Adriano LAOAG CITY, Ilocos Norte – Governor Cecilia Araneta-Marcos reminded residents to be vigilant against scammers who may exploit increased online transactions and financial activities during the holiday season. The governor issued the reminder on Sunday through an advisory urging the public to watch out for impersonation, phishing, fake government-aid offers, online lending schemes and other fraudulent activities that tend to proliferate during the Yuletide season. “The Office of the Governor will never solicit money, donations, or favors from private individuals,” she said in a statement, following reports of individuals falsely using official identities to solicit money, donations, gifts or special favors in connection with year-end activities. She urged the public to verify the identities of individuals or organizations requesting money or personal information and avoid clicking suspicious links or sharing sensitiv - Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcGQ0TDJPNGdFQ0tDZExESDNNSGxpS2FTZVlyMDJQQndMV3poZXZWWFVYLWpfZnI4SW5LSlZvMnpMSDZzVERDeWV6MG91STF5N2JtMDVkYnR5S0Y2dnNyVjcyQThRVDBiVTA3eTd4QzdqX01NSHdwa3EyT0NEV2ZxR203WDJjcnZDVjVQNVZPdjlXZTI4NXdSWWQxVE1EOVdNWlNuNmlSaktJbEFuYzBIS2pMMUdtckNxS1ZxTHV3X1EwZnlKeEtPS3VLWjg1dERlcWpkSw?oc=5",
-          "source": "Google News • Fraud and Impersonation",
-          "publishedAt": "2026-12-20T09:50:04.000Z",
-          "riskScore": 60,
-          "corroboratedBy": 1
-        },
-        {
           "title": "Fraud & Digital Identity News – KYC, Scams & Verification - FF News",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OSHZHdFRlTDRqTnJJU2VmdzB6ajAyWDRIWHJXcW1VSnNHZTV5ZkppOHEtQnpxMnNOdERlYl94cHdVM3FjT3J3b0U2UHMwTkotZHpj?oc=5",
           "source": "Google News • Fraud and Impersonation",
-          "publishedAt": "2026-12-26T13:55:14.000Z",
+          "publishedAt": "2026-12-26T20:42:24.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Uttar Pradesh Records 4.18 Lakh Cyber Fraud Complaints In 11 Months Of 2026, Financial Scams Account For 94.8% - Free Press Journal",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPelpISUx0M3JDblVhX005UEt4T1U1TDdyNjl0Q0dGTmtnT1liZkVMOFR4X1BJdllfQTRUNHRia1NwdEVJeUlXUDdmYjdCUGFFTzlkdERDMlJadE53Zm1CVkUyYVozUEo1S0IwanRBN3U5alphcHNtRnJYcFBMM0ZDTEVEQnNWcUFLUTgxUVJLWksyRXVJRUwtU2V1YzVqU0tXSW14UDY0ZUNrSlpPUnZXeWJ5Q1JXTUhhMjc0LTBsMlFaa2NnYjFMM0ZXS0xHaVZnU0MzYmViTEN5MkQwMUxFM2VhektCMl9LQVFralN1SnY2dWfSAfgBQVVfeXFMT0dBWHF2RXJrM25nSHBvakg2QUF3dTJZbEgtSUdiUXNhVFJUd2d5azJreE1WeVUzeDZZeVJRd05FeVprdnRDZkYyYTM3NGloZWctMnRCVjJUZlMwbDExaDdOMGV1Sl9NejdZNG1PbE5ZRURwcmRFM1R3NGNsN2tGVWNCRHdhV3lYclZ0X1NvWkF4ZDhHZFZheExMOXJweXlaRTFmZGtfOTI4aXNHaFRxVWlrRkl4UGlhc0JfTmpDOW93dkh4RXNXOEt5LXF1c2tmbUg2cENfbUROc2NHelo3QlhDNUtGVVkta1pkcGdHazA1T3MwcklDQ0o?oc=5",
+          "source": "Google News • Fraud and Impersonation",
+          "publishedAt": "2026-12-26T18:12:13.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
         },
@@ -325,17 +325,13 @@
     {
       "theme": "sexual-exploitation",
       "label": "Sexual Exploitation",
-      "totalArticles": 26,
-      "distinctSources": 4,
+      "totalArticles": 15,
+      "distinctSources": 3,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -76,
-      "reason": "Last 3 days averaged 1.3/day vs 5.5/day before.",
+      "changePercent": -90,
+      "reason": "Last 3 days averaged 0.3/day vs 3.5/day before.",
       "daily": [
-        {
-          "date": "2026-12-20",
-          "count": 12
-        },
         {
           "date": "2026-12-21",
           "count": 0
@@ -358,25 +354,21 @@
         },
         {
           "date": "2026-12-26",
+          "count": 1
+        },
+        {
+          "date": "2026-12-27",
           "count": 0
         }
       ],
       "topArticles": [
         {
-          "title": "From Telegram channels to dark web forums: How Ukraine's war is exposing children to online predators - r - The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNQ3pXUVBoTzJOcjd5bzRkSUI1MmRPVVJCYjRSZms4Z2dGZm9VRDV5eFlESEFQTjl5S0w0eUFZTW10YkxoNHdNblFSSW83YVhfbUY4bGNDdVhDa18zLXR3TDA0NU1xX2lMZFJaTTB4VThzdC1vZF9idzd4Ny1YZ28wM1BIX056aUk5WGZ6Mm5BNkI1Y0dvNHNQVEdLN0RNcmp5cWVMdHFLbi1VQTFkLWxaaUYzYnNXSTRrTS1KdE5TcXJPRC0tSl9mZHMtYkJ4U1lqakNzSVVIVzJVQjlWQ0k0WmpaRndPV3p6QVJFYjJ0bDN4bVEtR0VaV3JWeXktYVp6ZXc2azRfTGhFakZXcUHSAZMCQVVfeXFMTkdKcmUtekRfS1d5RkZMenFNMU1ldjZZTmEyTkNUVjZidm5neDBwelhoSFNkMW1CTTMtTTVXQkVKTTJhN0JpVkVOU21VNWVaN3VxMUI3V0dwUEo1MFpyYXZPOXlOQmZZTUJvQVprMmVuRjhWS3JNVzloNGNLZUd2Ti1uSDhjTzN1ZlMtdW1ZUnF5bm9jYUVGUllzVFlvcFBnVlZpWVM1SXh2MFJORGRWNWZNMEs0bzNJUWtOQmdjOVlYVWdLZmtaSVpTY2JuT0pOWTk1Y3ZDSW5tZW95UHMxc2FDdjItQU5JVFRSUkd0M2Rmc19HY2t5eVJDZ000Y3ZEaDBFUWFEZlUzcURJMkszMjhKUFU?oc=5",
-          "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-12-20T09:25:00.000Z",
-          "riskScore": 59,
-          "corroboratedBy": 2
-        },
-        {
-          "title": "From Telegram channels to dark web forums: How Ukraine's war is exposing children to online predators - r - The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOR0pyZS16RF9LV3lGRkx6cU0xTWV2NllOYTJOQ1RWNmJ2bmd4MHB6WGhIU2QxbUJNMy1NNVdCRUpNMmE3QmlWRU5TbVU1ZVo3dXExQjdXR3BQSjUwWnJhdk85eU5CZllNQm9BWmsyZW5GOFZLck1XOWg0Y0tlR3ZOLW5IOGNPM3VmUy11bVlScXlub2NhRUZSWXNUWW9wUGdWVmlZUzVJeHYwUk5EZFY1Zk0wSzRvM0lRa05CZ2M5WVhVZ0tma1pJWlNjYm5PSk5ZOTVjdkNJbm1lb3lQczFzYUN2Mi1BTklUVFJSR3QzZGZzX0dja3l5UkNnTTRjdkRoMEVRYURmVTNxREkySzMyOEpQVdIBkwJBVV95cUxOR0pyZS16RF9LV3lGRkx6cU0xTWV2NllOYTJOQ1RWNmJ2bmd4MHB6WGhIU2QxbUJNMy1NNVdCRUpNMmE3QmlWRU5TbVU1ZVo3dXExQjdXR3BQSjUwWnJhdk85eU5CZllNQm9BWmsyZW5GOFZLck1XOWg0Y0tlR3ZOLW5IOGNPM3VmUy11bVlScXlub2NhRUZSWXNUWW9wUGdWVmlZUzVJeHYwUk5EZFY1Zk0wSzRvM0lRa05CZ2M5WVhVZ0tma1pJWlNjYm5PSk5ZOTVjdkNJbm1lb3lQczFzYUN2Mi1BTklUVFJSR3QzZGZzX0dja3l5UkNnTTRjdkRoMEVRYURmVTNxREkySzMyOEpQVQ?oc=5",
+          "title": "Danger to children on Roblox – company to pay $75 million over sexual exploitation scandal - Українські Національні Новини (УНН)",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUDc0U3JSR2V4S2IyUW5Qd0ctWDVQS0xNaHhibnZ1SjlneGFQSjFRMXVlTV9ndnVDeFBfSk5JekxhdU9hN09YTUhoUWJmMWhRUTlNbE9kNjVGMjZjTkVJNk9mMjlVTGVkdk9SQ3dVZzMtd1MzSFNlWEpwSWtUbTB0WEtVcmpDdGtGa2FyTkN2Ni1UT0hwbjFfVjV3bkxrbmI4azFDMUlvVnp4UnF1VUJGcnYwcnNoTUHSAbYBQVVfeXFMUGRGcThBVThQZzlQVlR0cHZlQk5aSmVFaUVZSHdTWWRMTGxKdzl2WWQ4RlBlR3JITEYzcGZkTVdzTnBZSnQ3c3JZYnE5ZmVzcDZJMHR6VU1FdXM4c0JhWG0tMnNDQ3dsa3dha1RvbWZ3R05Bb0EtanZRb280SFFQXzBwNGRoSnRBOWxOcnJoRVlZbGtXNlZyWFprUXZwRGZvSDdtVERzSm8yOGVfdC1kOHlEVEZFQVE?oc=5",
           "source": "Google News • Sexual Exploitation Online",
-          "publishedAt": "2026-12-20T09:25:00.000Z",
-          "riskScore": 59,
-          "corroboratedBy": 2
+          "publishedAt": "2026-12-25T23:05:04.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
         },
         {
           "title": "Online Platforms Must Curb Deepfakes, Sexual Abuse Content, Revenge Porn, Financial Frauds; Cyber Safety Talks On: I&B Minister - Republic World",
@@ -425,111 +417,13 @@
           "publishedAt": "2026-12-23T02:41:30.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
-        }
-      ]
-    },
-    {
-      "theme": "tvec",
-      "label": "Terrorist & Violent Extremist Content",
-      "totalArticles": 26,
-      "distinctSources": 5,
-      "highRiskArticles": 0,
-      "trend": "Falling",
-      "changePercent": -83,
-      "reason": "Last 3 days averaged 1.0/day vs 5.8/day before.",
-      "daily": [
-        {
-          "date": "2026-12-20",
-          "count": 12
         },
         {
-          "date": "2026-12-21",
-          "count": 0
-        },
-        {
-          "date": "2026-12-22",
-          "count": 6
-        },
-        {
-          "date": "2026-12-23",
-          "count": 5
-        },
-        {
-          "date": "2026-12-24",
-          "count": 2
-        },
-        {
-          "date": "2026-12-25",
-          "count": 1
-        },
-        {
-          "date": "2026-12-26",
-          "count": 0
-        }
-      ],
-      "topArticles": [
-        {
-          "title": "India and France discuss counter-terrorism cooperation at 18th Joint Working Group meeting in New Delhi - DD News",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcEN2U1o5bXJNZzdWNmQzN1BvMHpkVjhqU0gya0RRM3p0eDgxTW01X2d5RWpaaVM1QnA4ZzRuZENxbjVxZHRRVHFieHdBM3A4cW9FQzU3V01VcUVXSERGazQ0QkRoeFB0RGk0Ty10bjF4b3AySVRuM2Z2c0VrR28teHJEaDRJbTd2bTNCbUxOcUVIM2hLT2hVOHBQSzFCT3BtT1JIaTA4OFdqazlQZlRRRGIwNWxpVVM0SG04VGx6RHNIWHJ4TUpzYg?oc=5",
-          "source": "Google News • TVEC Terrorism (India)",
-          "publishedAt": "2026-12-23T19:10:00.000Z",
-          "riskScore": 64,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Limited Calm or Hidden Terrorism? ?Assessing the Future of Islamist Extremism in Sri Lanka - LankaeNews",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2NWNhN3YxZjhSRTYzRG1YMUF4V1ZhMlV5cWdJMVZIZElFY2otNWVuRTVMb2lpbUIxMzFXMkV1S1JKMmNTclRJTUZYY1FoRzBn?oc=5",
-          "source": "Google News • TVEC Terrorism (India)",
-          "publishedAt": "2026-12-23T14:37:24.000Z",
-          "riskScore": 64,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Limited Calm or Hidden Terrorism? ?Assessing the Future of Islamist Extremism in Sri Lanka - LankaeNews",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1OZzRCNzZURVdnSkI1NFFSbjhtVFNCVFNMaW1JWFNMczQwWGhQYWxUNDlqdHAza1M5eVN2dUJLMko3WUxHc0JiNVFB?oc=5",
-          "source": "Google News • TVEC Terrorism (India)",
-          "publishedAt": "2026-12-23T14:13:28.000Z",
-          "riskScore": 64,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Awareness, education, shared values key to combating extremism, terrorism: Muslim World League chief Al-Issa - The Tribune",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPY1dHYWRVN2Q3MlJ5dEZCb0IwMnQwZkVKTEFkeEVlM1Rrb0lfdHhLS3hXaFRFQ2dLb0pIdVFfX0cxNjJOYVZVaWhqUllBUldyVDJkYWNXeXE3MEQ0TFZGZ0Y1cnZndVU1MkVlN3o4NjhfZ1FKeDNmdThlc1RRZXRrak9QOTFzXy1oQ1FtVUJCcW9XczhMVnBCYTNzbUFMQnlCZEk5ZWpiMmlBczFMQlZxSTNFZFI5ODRoZ2FzMHpoSkpKd1owUVZPMWlFYVI2X0stbUlWTnBHRTQwUWR0elNJQzd6UnI3QmNDNWN6TmFYRWlOWGozU240Q0hJMEwtUdIB_gFBVV95cUxPY1dHYWRVN2Q3MlJ5dEZCb0IwMnQwZkVKTEFkeEVlM1Rrb0lfdHhLS3hXaFRFQ2dLb0pIdVFfX0cxNjJOYVZVaWhqUllBUldyVDJkYWNXeXE3MEQ0TFZGZ0Y1cnZndVU1MkVlN3o4NjhfZ1FKeDNmdThlc1RRZXRrak9QOTFzXy1oQ1FtVUJCcW9XczhMVnBCYTNzbUFMQnlCZEk5ZWpiMmlBczFMQlZxSTNFZFI5ODRoZ2FzMHpoSkpKd1owUVZPMWlFYVI2X0stbUlWTnBHRTQwUWR0elNJQzd6UnI3QmNDNWN6TmFYRWlOWGozU240Q0hJMEwtUQ?oc=5",
-          "source": "Google News • TVEC Terrorism (India)",
-          "publishedAt": "2026-12-23T11:42:14.000Z",
-          "riskScore": 64,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Extremist group with ties to Antioch High School shooting designated as terrorist organization - WSMV",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd21QYmVRTXNFTFdjU1puY3J2RUd0S00tNm1EX05RSTh5OGdOM3hKUkhOR2M4eENRZ0lGWVY3cV92Z1A3TGFMWVRid2xvVEUtSXgza2dBcVhoaXhjaGt2NUdBeTYzM0w1aTBZSVViOGlFX0xUREs1TFJPaXA4VjNWRkZFSjJDNmtHdjhKSDRKbGE3X2Z1eFgwMkRpUXhtWXhVR2pWWFJvczM3VDJ0SjNSWlV2c3pNZ180clVPM1hlUFpKQ1g3VHc?oc=5",
-          "source": "Google News • Dangerous Criminal Organizations",
-          "publishedAt": "2026-12-22T00:26:00.000Z",
-          "riskScore": 64,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Pak's 'Sindoor' Playbook on Kabul Backfires, Video Proof Of Striking Terrorists Meets UN Fact-Check - The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOdGtoendNM0VpaUVvU1Z4eE41bVVtY1pVSmF0QXI1ZjkxWVJWVU5nQ2tsRHNUdTlBWVpZMW5YSmhXLWVBblktLWZpMFNOaWRNamdxZzR1WFJvc1QxX1UwT3BrbGdDaldySzFJZmlDT05sTlpRQkF6SmJtOXJBUTJPN0RBaHFrSGZpalFXMXg1ekNRWUZWa1V0MFY4eTFWcUVoVTNFWkU3Z1BmSTI1bDhLblJ5NlZBY0FrZDlkZFg1S0FtTExZYkxod0VyekJUeDdfN1RvSzFzVmFFSWp0eU5GN3gtUHh3M3ZuMFJiY1VvanVReEhTd210NHFONU5iRnA3dVlj0gGIAkFVX3lxTE5TVWpubFNKTjI0M084VEFHZk14OUFkUkx3YW52LWhKUUtRTF9lZFVld044Q2QwMGVWTVhEM1Z2VnoyLWhmd0xaN2pvM09RVEdqQVY1bFNKSVVmTUlSWUptclltYTA2eFBLcTB5eDQ2RUk5RnVmQktvMVBkUnM4X1kyV3ZpRWEwOHN0XzNhOTVubzVuNWphNmJzOG5NNXNXUWx3bDYzR1RsWG95VG9heGY4UjlJQl8wQmZkVmEwbkV4blBFX3FHdXJiMVBpTlNLU0NnTl9EYUlNdHZsdzQtdXNaT05PRkpkZXVjczgxcTZaa3plczNFNDNsTXVVTFN1SF80Z2tiaVB0OA?oc=5",
-          "source": "Google News • Fact Check (India)",
-          "publishedAt": "2026-12-24T14:47:01.000Z",
-          "riskScore": 60,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Lone-actor terrorism in Canada driven by isolation likely to persist, historian says - CityNews Toronto",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObkJsaV9PT05VVTVCLWo0eEJKQWt0UFFVcGRKbVB3TEg2RWNfQWlmMi1ndlhoeVpTNFMteF9HTkl0akpoRk5pRjgxSFF4cDAtMVFvYUM4RURBUFZjS3hPMGZmZ1lTTC1DRDNmYzNkSjgzLXp5UTROWUNwc0dlckR6OENpaEU2V18wemMyWWZvN25vQzFQVm83ejNyWEYybGVuckNCM0RZczBkRXZWc2tqSmhqV2h2UkVoT1M3bDNfbEw?oc=5",
-          "source": "Google News • Misinformation (India)",
-          "publishedAt": "2026-12-22T09:00:00.000Z",
-          "riskScore": 56,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "US follows UK and designates neo-nazi Maniac Murder Cult a terrorist organisation - Searchlight Magazine",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbTlnQk1FQVNuRVppVzEwcDRWVGcxQlpWN1VUTkhKOEpXXy0xcnhtS1p5OUhPd2VOLXhDQWlCYXEtTmxQS2YtSUxYQV9ja1dQWWYtQldJdFA3cFM5eW84MWc3d3BlRzlGREFZdzBuSmdZVXBRZUJ5QklQRXJ4Mk9KSnhZWjAwbTkxRDZrd3lrUHNsdE52bjM2SzBtOXc3S1psTnBJcU9oRkNuSlJTUXdDeTIxMWhsdEVIMEw5WUotUQ?oc=5",
-          "source": "Google News • Dangerous Criminal Organizations",
-          "publishedAt": "2026-12-21T22:13:19.000Z",
-          "riskScore": 56,
+          "title": "'Predatory': man charged with grooming after cop sting - Yahoo News Australia",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUjJ0amJWS0k3dTlraWRBMFBTWE91R2w4OE1EZEhNb041MDFEd3Q5RTVFa0FoVkhtOUpnRk8zeVljNzloS0d3VXk5VjctMk1aSVNGNHhpVzVJWTFZekxfdEtzNkdIeDNoWGRUbEc0cE5xbXpxa2ZhX09EVnF5d0laOFM5b3Qydmc?oc=5",
+          "source": "Google News • Child Abuse and Nudity Safety",
+          "publishedAt": "2026-12-23T01:14:00.000Z",
+          "riskScore": 52,
           "corroboratedBy": 1
         }
       ]
@@ -537,17 +431,13 @@
     {
       "theme": "harassment-bullying",
       "label": "Harassment & Bullying",
-      "totalArticles": 16,
+      "totalArticles": 14,
       "distinctSources": 6,
       "highRiskArticles": 0,
-      "trend": "Rising",
-      "changePercent": 33,
-      "reason": "Last 3 days averaged 2.7/day vs 2.0/day before.",
+      "trend": "Falling",
+      "changePercent": -78,
+      "reason": "Last 3 days averaged 0.7/day vs 3.0/day before.",
       "daily": [
-        {
-          "date": "2026-12-20",
-          "count": 2
-        },
         {
           "date": "2026-12-21",
           "count": 0
@@ -570,6 +460,10 @@
         },
         {
           "date": "2026-12-26",
+          "count": 0
+        },
+        {
+          "date": "2026-12-27",
           "count": 0
         }
       ],
@@ -641,19 +535,121 @@
       ]
     },
     {
+      "theme": "tvec",
+      "label": "Terrorist & Violent Extremist Content",
+      "totalArticles": 14,
+      "distinctSources": 5,
+      "highRiskArticles": 0,
+      "trend": "Falling",
+      "changePercent": -90,
+      "reason": "Last 3 days averaged 0.3/day vs 3.3/day before.",
+      "daily": [
+        {
+          "date": "2026-12-21",
+          "count": 0
+        },
+        {
+          "date": "2026-12-22",
+          "count": 6
+        },
+        {
+          "date": "2026-12-23",
+          "count": 5
+        },
+        {
+          "date": "2026-12-24",
+          "count": 2
+        },
+        {
+          "date": "2026-12-25",
+          "count": 1
+        },
+        {
+          "date": "2026-12-26",
+          "count": 0
+        },
+        {
+          "date": "2026-12-27",
+          "count": 0
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "India and France discuss counter-terrorism cooperation at 18th Joint Working Group meeting in New Delhi - DD News",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcEN2U1o5bXJNZzdWNmQzN1BvMHpkVjhqU0gya0RRM3p0eDgxTW01X2d5RWpaaVM1QnA4ZzRuZENxbjVxZHRRVHFieHdBM3A4cW9FQzU3V01VcUVXSERGazQ0QkRoeFB0RGk0Ty10bjF4b3AySVRuM2Z2c0VrR28teHJEaDRJbTd2bTNCbUxOcUVIM2hLT2hVOHBQSzFCT3BtT1JIaTA4OFdqazlQZlRRRGIwNWxpVVM0SG04VGx6RHNIWHJ4TUpzYg?oc=5",
+          "source": "Google News • TVEC Terrorism (India)",
+          "publishedAt": "2026-12-23T19:10:00.000Z",
+          "riskScore": 64,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Limited Calm or Hidden Terrorism? ?Assessing the Future of Islamist Extremism in Sri Lanka - LankaeNews",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2NWNhN3YxZjhSRTYzRG1YMUF4V1ZhMlV5cWdJMVZIZElFY2otNWVuRTVMb2lpbUIxMzFXMkV1S1JKMmNTclRJTUZYY1FoRzBn?oc=5",
+          "source": "Google News • TVEC Terrorism (India)",
+          "publishedAt": "2026-12-23T14:37:24.000Z",
+          "riskScore": 64,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Limited Calm or Hidden Terrorism? ?Assessing the Future of Islamist Extremism in Sri Lanka - LankaeNews",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1OZzRCNzZURVdnSkI1NFFSbjhtVFNCVFNMaW1JWFNMczQwWGhQYWxUNDlqdHAza1M5eVN2dUJLMko3WUxHc0JiNVFB?oc=5",
+          "source": "Google News • TVEC Terrorism (India)",
+          "publishedAt": "2026-12-23T14:13:28.000Z",
+          "riskScore": 64,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Awareness, education, shared values key to combating extremism, terrorism: Muslim World League chief Al-Issa - The Tribune",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPY1dHYWRVN2Q3MlJ5dEZCb0IwMnQwZkVKTEFkeEVlM1Rrb0lfdHhLS3hXaFRFQ2dLb0pIdVFfX0cxNjJOYVZVaWhqUllBUldyVDJkYWNXeXE3MEQ0TFZGZ0Y1cnZndVU1MkVlN3o4NjhfZ1FKeDNmdThlc1RRZXRrak9QOTFzXy1oQ1FtVUJCcW9XczhMVnBCYTNzbUFMQnlCZEk5ZWpiMmlBczFMQlZxSTNFZFI5ODRoZ2FzMHpoSkpKd1owUVZPMWlFYVI2X0stbUlWTnBHRTQwUWR0elNJQzd6UnI3QmNDNWN6TmFYRWlOWGozU240Q0hJMEwtUdIB_gFBVV95cUxPY1dHYWRVN2Q3MlJ5dEZCb0IwMnQwZkVKTEFkeEVlM1Rrb0lfdHhLS3hXaFRFQ2dLb0pIdVFfX0cxNjJOYVZVaWhqUllBUldyVDJkYWNXeXE3MEQ0TFZGZ0Y1cnZndVU1MkVlN3o4NjhfZ1FKeDNmdThlc1RRZXRrak9QOTFzXy1oQ1FtVUJCcW9XczhMVnBCYTNzbUFMQnlCZEk5ZWpiMmlBczFMQlZxSTNFZFI5ODRoZ2FzMHpoSkpKd1owUVZPMWlFYVI2X0stbUlWTnBHRTQwUWR0elNJQzd6UnI3QmNDNWN6TmFYRWlOWGozU240Q0hJMEwtUQ?oc=5",
+          "source": "Google News • TVEC Terrorism (India)",
+          "publishedAt": "2026-12-23T11:42:14.000Z",
+          "riskScore": 64,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Extremist group with ties to Antioch High School shooting designated as terrorist organization - WSMV",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd21QYmVRTXNFTFdjU1puY3J2RUd0S00tNm1EX05RSTh5OGdOM3hKUkhOR2M4eENRZ0lGWVY3cV92Z1A3TGFMWVRid2xvVEUtSXgza2dBcVhoaXhjaGt2NUdBeTYzM0w1aTBZSVViOGlFX0xUREs1TFJPaXA4VjNWRkZFSjJDNmtHdjhKSDRKbGE3X2Z1eFgwMkRpUXhtWXhVR2pWWFJvczM3VDJ0SjNSWlV2c3pNZ180clVPM1hlUFpKQ1g3VHc?oc=5",
+          "source": "Google News • Dangerous Criminal Organizations",
+          "publishedAt": "2026-12-22T00:26:00.000Z",
+          "riskScore": 64,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Pak's 'Sindoor' Playbook on Kabul Backfires, Video Proof Of Striking Terrorists Meets UN Fact-Check - The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOdGtoendNM0VpaUVvU1Z4eE41bVVtY1pVSmF0QXI1ZjkxWVJWVU5nQ2tsRHNUdTlBWVpZMW5YSmhXLWVBblktLWZpMFNOaWRNamdxZzR1WFJvc1QxX1UwT3BrbGdDaldySzFJZmlDT05sTlpRQkF6SmJtOXJBUTJPN0RBaHFrSGZpalFXMXg1ekNRWUZWa1V0MFY4eTFWcUVoVTNFWkU3Z1BmSTI1bDhLblJ5NlZBY0FrZDlkZFg1S0FtTExZYkxod0VyekJUeDdfN1RvSzFzVmFFSWp0eU5GN3gtUHh3M3ZuMFJiY1VvanVReEhTd210NHFONU5iRnA3dVlj0gGIAkFVX3lxTE5TVWpubFNKTjI0M084VEFHZk14OUFkUkx3YW52LWhKUUtRTF9lZFVld044Q2QwMGVWTVhEM1Z2VnoyLWhmd0xaN2pvM09RVEdqQVY1bFNKSVVmTUlSWUptclltYTA2eFBLcTB5eDQ2RUk5RnVmQktvMVBkUnM4X1kyV3ZpRWEwOHN0XzNhOTVubzVuNWphNmJzOG5NNXNXUWx3bDYzR1RsWG95VG9heGY4UjlJQl8wQmZkVmEwbkV4blBFX3FHdXJiMVBpTlNLU0NnTl9EYUlNdHZsdzQtdXNaT05PRkpkZXVjczgxcTZaa3plczNFNDNsTXVVTFN1SF80Z2tiaVB0OA?oc=5",
+          "source": "Google News • Fact Check (India)",
+          "publishedAt": "2026-12-24T14:47:01.000Z",
+          "riskScore": 60,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Lone-actor terrorism in Canada driven by isolation likely to persist, historian says - CityNews Toronto",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObkJsaV9PT05VVTVCLWo0eEJKQWt0UFFVcGRKbVB3TEg2RWNfQWlmMi1ndlhoeVpTNFMteF9HTkl0akpoRk5pRjgxSFF4cDAtMVFvYUM4RURBUFZjS3hPMGZmZ1lTTC1DRDNmYzNkSjgzLXp5UTROWUNwc0dlckR6OENpaEU2V18wemMyWWZvN25vQzFQVm83ejNyWEYybGVuckNCM0RZczBkRXZWc2tqSmhqV2h2UkVoT1M3bDNfbEw?oc=5",
+          "source": "Google News • Misinformation (India)",
+          "publishedAt": "2026-12-22T09:00:00.000Z",
+          "riskScore": 56,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "US follows UK and designates neo-nazi Maniac Murder Cult a terrorist organisation - Searchlight Magazine",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbTlnQk1FQVNuRVppVzEwcDRWVGcxQlpWN1VUTkhKOEpXXy0xcnhtS1p5OUhPd2VOLXhDQWlCYXEtTmxQS2YtSUxYQV9ja1dQWWYtQldJdFA3cFM5eW84MWc3d3BlRzlGREFZdzBuSmdZVXBRZUJ5QklQRXJ4Mk9KSnhZWjAwbTkxRDZrd3lrUHNsdE52bjM2SzBtOXc3S1psTnBJcU9oRkNuSlJTUXdDeTIxMWhsdEVIMEw5WUotUQ?oc=5",
+          "source": "Google News • Dangerous Criminal Organizations",
+          "publishedAt": "2026-12-21T22:13:19.000Z",
+          "riskScore": 56,
+          "corroboratedBy": 1
+        }
+      ]
+    },
+    {
       "theme": "child-abuse-nudity",
       "label": "Child Abuse / Nudity",
-      "totalArticles": 13,
+      "totalArticles": 12,
       "distinctSources": 2,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -60,
-      "reason": "Last 3 days averaged 1.0/day vs 2.5/day before.",
+      "changePercent": -56,
+      "reason": "Last 3 days averaged 1.0/day vs 2.3/day before.",
       "daily": [
-        {
-          "date": "2026-12-20",
-          "count": 1
-        },
         {
           "date": "2026-12-21",
           "count": 2
@@ -677,6 +673,10 @@
         {
           "date": "2026-12-26",
           "count": 1
+        },
+        {
+          "date": "2026-12-27",
+          "count": 0
         }
       ],
       "topArticles": [
@@ -749,17 +749,13 @@
     {
       "theme": "violence",
       "label": "Violence",
-      "totalArticles": 13,
+      "totalArticles": 11,
       "distinctSources": 7,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -41,
-      "reason": "Last 3 days averaged 1.3/day vs 2.3/day before.",
+      "changePercent": -24,
+      "reason": "Last 3 days averaged 1.3/day vs 1.8/day before.",
       "daily": [
-        {
-          "date": "2026-12-20",
-          "count": 2
-        },
         {
           "date": "2026-12-21",
           "count": 1
@@ -783,6 +779,10 @@
         {
           "date": "2026-12-26",
           "count": 1
+        },
+        {
+          "date": "2026-12-27",
+          "count": 0
         }
       ],
       "topArticles": [
@@ -799,14 +799,6 @@
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUmlUdy1CTnhJQWVZaFBPOVFXVENrSEt1WVpJQ1EwVGIwQkszck1SX3ZrU2h2MXozQ2ozRkgtNjJfXy13Y2UzNHNCMFpoRDZKakxPOXBkQXIxMWdiYUFoOElPMmZ2dUNuN0d1YVlmNE5TdGNkLUpNTlMtLUhtVkNBMDBIYnd1SWItc3VXRC1CMW0zWWx4WkJ0SThyaw?oc=5",
           "source": "Google News • Violence and Violent Crime",
           "publishedAt": "2026-12-23T16:26:00.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Watchdog calls on AG, prosecutors to open criminal probe into Netanyahu for incitement to violence, sedition - The Times of Israel",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPT0I1NV9rUlZBbDd6WDZUM0V1MEtJWm1BNUpvR1A1NXhjRGRGRVZRQmpUeVJ1UjlPVjYtZDlzU044NENmbEx6dDgtZU9lQzE2c1habkRTZEUxSFZZaWNxeFIxRFdhaTdmNFVhODZ4SnRZd1FKek8zTDlmaWIzSHZQazZhQ0EzemFEUk94aW5zdGlDc2pIeW5kb1RpM1g1SGtxeWFvMWprM2twcndlcF9yc1E1MTVQRVBaWElrckJDdktyZmNBUEg3U0NSSTh1bHRjekxaVDNQazc0SDljZW8wbk5kVWZqNEU?oc=5",
-          "source": "Google News • Violence and Violent Crime",
-          "publishedAt": "2026-12-20T13:36:40.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
         },
@@ -849,23 +841,27 @@
           "publishedAt": "2026-12-23T06:33:00.000Z",
           "riskScore": 44,
           "corroboratedBy": 1
+        },
+        {
+          "title": "Epistemic Violence and Digital Dehumanization: Media and Tech Companies’ Complicity in Genocide - Arab Center Washington DC",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFlnUXNGU3pWQ3NVaFc1QWZFNTlMSDJCQkJsbmdYU1VxTEJzdzlVWGcxSjU2U2pyT0dPVGtYTTZlYkFzSXNoYTRIMmJLTHdtLVVlYWRsVzZoWTAxRUVyV2ZHUUJ0amhmSHBfSkh3blc4Z0pRNnU5a3JqWUxWT0ZLNkdOeGRjc3BqdGZxb2F1Y05tN2F2YzdtWG1ZYWVGT0wxVkZmT1p0QWRsX3Q5NVF1RUpLNENmdUNiZUFFZ3hNNk80b1doZ3RV?oc=5",
+          "source": "Google News • Violence and Violent Crime",
+          "publishedAt": "2026-12-22T18:17:42.000Z",
+          "riskScore": 44,
+          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "violent-speech",
       "label": "Violent Speech",
-      "totalArticles": 10,
-      "distinctSources": 4,
+      "totalArticles": 9,
+      "distinctSources": 3,
       "highRiskArticles": 0,
-      "trend": "Stable",
-      "changePercent": -11,
-      "reason": "Last 3 days averaged 1.3/day vs 1.5/day before.",
+      "trend": "Falling",
+      "changePercent": -62,
+      "reason": "Last 3 days averaged 0.7/day vs 1.8/day before.",
       "daily": [
-        {
-          "date": "2026-12-20",
-          "count": 2
-        },
         {
           "date": "2026-12-21",
           "count": 0
@@ -888,6 +884,10 @@
         },
         {
           "date": "2026-12-26",
+          "count": 1
+        },
+        {
+          "date": "2026-12-27",
           "count": 0
         }
       ],
@@ -898,6 +898,14 @@
           "source": "Google News • Fact Check (India)",
           "publishedAt": "2026-12-24T08:18:54.000Z",
           "riskScore": 48,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Karnataka High Court quashes hate speech FIR against former Union minister Anantkumar Hegde - Goa Chronicle",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZnhMODdxMWNLV21jTDZ5TGloby1EcENPREc5SUhMWE9PS2JCT0xtZ2U5blZxc3h0NG4zc0lMa0sxcnQ4Q3g4VXJXbjBYZXJ5Z3FldW42M04zRzhQbGZ3ZGRLOWE3elE5MlRraEhRWWNBMWdPWWFzNDhxUGE0VGJ2bmprdEgtVWZFX3lnZjFkM3BGUjU5T2ppQXVac0ZraEtSX05weG9hTXR1NktqRk5iV0pzRzVUeC1P?oc=5",
+          "source": "Google News • Online Hate (India)",
+          "publishedAt": "2026-12-26T04:49:36.000Z",
+          "riskScore": 44,
           "corroboratedBy": 1
         },
         {
@@ -947,14 +955,6 @@
           "publishedAt": "2026-12-22T08:03:19.000Z",
           "riskScore": 44,
           "corroboratedBy": 1
-        },
-        {
-          "title": "US White Supremacist Who Killed 10 Black People Convicted Of Hate Crimes - NDTV",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQS0gycVJfTm56NXZyZW9DOEYxUWRlb1h3R0pFSVY2clM5WTRVMjl6cGp5eF9kaVNfOFZ6LTZIa0tjQWZlbWJsa29obWxlbEVSd1ZYS3RuWERHSDRtaE5ZWnAtaHg3UHBMc2x1a2h1REVETTFJU2s0aGV6dDJjVUdyUklNQ1RqWFdkR2stM093VTZoR0x3Z3FsdGV1OE5Oa3J1YW5QTzlyRUFxWHRrVGlxQWNrc2k2SUY3UUE1amRiTDNFcEQ3OFBYekZndXNUX0dZZlJvVkl0Y9IB3wFBVV95cUxOSUJUbTd3VjNpX29iN1o0eC1mMEhtYzk3dHRETXlhdHlwTG9IblIxRUxDbG9Nd1NtS1dDSWYtV01SVU5uMUREUjY2azRWX3M2YTU5M0NJM1VoeHpsM3FhWHR3TUk0R0dKSE1VQ0trRUNnbHhKakRiMHl0cTRrci01S1QyOUNSRXF0T2h1OW9XdzhfUTVaSFluY1dpcXZPb0VoUVBTZHFGbFVzZ1NtOUo5UF9ZWkFiSDBIUEdSU0lXdU9NS1lyZ2FobGVVSzExRlNqUW01dmYtTkNXZVBfb1pv?oc=5",
-          "source": "Google News • Online Hate (India)",
-          "publishedAt": "2026-12-21T20:44:41.000Z",
-          "riskScore": 44,
-          "corroboratedBy": 1
         }
       ]
     },
@@ -965,13 +965,9 @@
       "distinctSources": 3,
       "highRiskArticles": 0,
       "trend": "Rising",
-      "changePercent": 300,
-      "reason": "Last 3 days averaged 2.0/day vs 0.5/day before.",
+      "changePercent": 33,
+      "reason": "Last 3 days averaged 1.3/day vs 1.0/day before.",
       "daily": [
-        {
-          "date": "2026-12-20",
-          "count": 0
-        },
         {
           "date": "2026-12-21",
           "count": 0
@@ -994,6 +990,10 @@
         },
         {
           "date": "2026-12-26",
+          "count": 0
+        },
+        {
+          "date": "2026-12-27",
           "count": 0
         }
       ],
@@ -1070,14 +1070,10 @@
       "totalArticles": 8,
       "distinctSources": 3,
       "highRiskArticles": 0,
-      "trend": "New activity",
-      "changePercent": null,
-      "reason": "No articles in the earlier days; 8 recently.",
+      "trend": "Falling",
+      "changePercent": -81,
+      "reason": "Last 3 days averaged 0.3/day vs 1.8/day before.",
       "daily": [
-        {
-          "date": "2026-12-20",
-          "count": 0
-        },
         {
           "date": "2026-12-21",
           "count": 0
@@ -1100,6 +1096,10 @@
         },
         {
           "date": "2026-12-26",
+          "count": 0
+        },
+        {
+          "date": "2026-12-27",
           "count": 0
         }
       ],
@@ -1173,17 +1173,13 @@
     {
       "theme": "human-trafficking",
       "label": "Human Trafficking",
-      "totalArticles": 6,
+      "totalArticles": 4,
       "distinctSources": 2,
       "highRiskArticles": 0,
-      "trend": "Falling",
-      "changePercent": -33,
-      "reason": "Last 3 days averaged 0.7/day vs 1.0/day before.",
+      "trend": "Low volume",
+      "changePercent": null,
+      "reason": "4 articles in 7 collected days.",
       "daily": [
-        {
-          "date": "2026-12-20",
-          "count": 2
-        },
         {
           "date": "2026-12-21",
           "count": 1
@@ -1207,6 +1203,10 @@
         {
           "date": "2026-12-26",
           "count": 0
+        },
+        {
+          "date": "2026-12-27",
+          "count": 0
         }
       ],
       "topArticles": [
@@ -1215,14 +1215,6 @@
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYXNYS2NSRW9MaXV3UlNGdjIteFhreEVUZi0tQU9NcVJfbnItU2NwcjQ1ckFuQ194bnBRZnY0alcxNWZ1UVdhS1Y3WDQwcHVfN2J1a0duZXk4dU9VZy11eHYzZk9OamtJaWNJQkNtNTdxNjRhV2FYV0Vpei1XOWdlVXM0clVlc2xRUGhmLWw3dnJpRVVlZmgwbUVMZUlxMVJpQnV3Z2F5cHFQVklLWnhaTUJ3dVRBeVhwRHRJMENyMA?oc=5",
           "source": "Google News • Child Abuse and Nudity Safety",
           "publishedAt": "2026-12-22T16:23:31.000Z",
-          "riskScore": 60,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Human Trafficking Victims, Criminal Prosecutions Jump In Indo-Pacific, UN Says - Eurasia Review",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeVVoc1d1emtzT1BIaldlbXYteEc5bk5oUlI0S3FyUmt4RzIyV3FzLUlJbEVJcjZuTEJBNXFUd3R5VThqWUpGSjBVZl8zQmxFd0I1bTJORjRPeW1qQVk2ai1UZll4R2ZNV2RqNHh6SzZtRmhFdmVKU0FWeldPXzhpT0stdURxdDZyRUc1SWlEUWMxQVNWa2h3bDVaQVg2S1RhaXk1ZjlxYXhZOGVmQWFDVHJzamM0Vjg?oc=5",
-          "source": "Google News • Human Trafficking (South Asia)",
-          "publishedAt": "2026-12-19T19:29:25.000Z",
           "riskScore": 60,
           "corroboratedBy": 1
         },
@@ -1249,31 +1241,19 @@
           "publishedAt": "2026-12-21T11:22:15.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
-        },
-        {
-          "title": "Over 120 migrants from Myanmar, Bangladesh found on Thai island, sparking human trafficking probe - The Straits Times",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTzlpanBVYnJ5ZzlMWGhCYlI5bTUxZUFsNFFqME5oZl9ST0NzNUh5LUpMOExGMVo0ZWszZWJ1VEtPbUoxMkxITXNiVXJodGItT0hXQWFKSGxDb0dBaVhFQ201aG5jOVNRemNTcG5KSU9QejVEakU1M3BFbGl1UkVPbVJTbk1uU0o0V0NyNTJwSDNNUVBSdWktQ1NIN0hIV0xFekJGM2hRTHd3UFdEeXdJYUZ5dkMwMGM5VnRBM3AwVzREOGpuMFJxaC1BM0lWS3F2RldWSEZ3NkF1VnVYa1ByS1EzUWhpZVgybUtYeGRvZw?oc=5",
-          "source": "Google News • Human Trafficking (South Asia)",
-          "publishedAt": "2026-12-20T10:16:00.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "suicide-self-harm",
       "label": "Suicide / Self-Harm",
-      "totalArticles": 5,
-      "distinctSources": 3,
+      "totalArticles": 4,
+      "distinctSources": 2,
       "highRiskArticles": 0,
-      "trend": "Falling",
-      "changePercent": -67,
-      "reason": "Last 3 days averaged 0.3/day vs 1.0/day before.",
+      "trend": "Low volume",
+      "changePercent": null,
+      "reason": "4 articles in 7 collected days.",
       "daily": [
-        {
-          "date": "2026-12-20",
-          "count": 1
-        },
         {
           "date": "2026-12-21",
           "count": 3
@@ -1297,6 +1277,10 @@
         {
           "date": "2026-12-26",
           "count": 1
+        },
+        {
+          "date": "2026-12-27",
+          "count": 0
         }
       ],
       "topArticles": [
@@ -1331,13 +1315,71 @@
           "publishedAt": "2026-12-20T23:39:39.000Z",
           "riskScore": 48,
           "corroboratedBy": 1
+        }
+      ]
+    },
+    {
+      "theme": "malware",
+      "label": "Malware",
+      "totalArticles": 3,
+      "distinctSources": 1,
+      "highRiskArticles": 0,
+      "trend": "Low volume",
+      "changePercent": null,
+      "reason": "3 articles in 7 collected days.",
+      "daily": [
+        {
+          "date": "2026-12-21",
+          "count": 0
         },
         {
-          "title": "India’s Mental Health Crisis Cannot Be Treated in the Clinic Alone - Countercurrents",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdm1iUEZ3a25mWDZJZDUzUnY0dnhIZjlXR1hfZnF5Mmx2RzlTVC1oQ2d1VWJhT3FFMUxYUE5lQlZYOWNrUUIzOXU2T2pLOVdoM2RTbVhKNzMzczJyYTh4WklNOGUwd0hIS05MQUJpNy04MjZqQW5MaEhFX0xSMUVjX3piaDhPMkpDZEM0YWtmWU5LMWNWb1VHVW5aTXg4TVJ6UjZpVw?oc=5",
-          "source": "Google News • Misinformation (India)",
-          "publishedAt": "2026-12-20T09:46:25.000Z",
-          "riskScore": 48,
+          "date": "2026-12-22",
+          "count": 0
+        },
+        {
+          "date": "2026-12-23",
+          "count": 0
+        },
+        {
+          "date": "2026-12-24",
+          "count": 0
+        },
+        {
+          "date": "2026-12-25",
+          "count": 0
+        },
+        {
+          "date": "2026-12-26",
+          "count": 3
+        },
+        {
+          "date": "2026-12-27",
+          "count": 0
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "Rajasthan takes over 100 government websites offline amid ransomware fears - TechGig",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORnlRVHdYenZ1Ry0xM0xlVzRSVGFVUHFfS2NsclRFSHNnbld4bEpOSU5iVlE4SHNJMl9LZEwxQk43enBWaTdQNGhiUUR4UFFkeTFxamFaZDdpTEFvUUw2XzlKaXNvWmtuRDh3UFlHOEo5THBSUHprdjdFeG9QakJYdTJUTTRDNzU4YmpsemdLR1RlYS0wMEUwNjhNX0RqTThvdjNnUzlCWUhsMFduQ0dCb2Q5V0RnRDJMTnRFbnR0QTTSAcYBQVVfeXFMTTZqWmJnMFBqbGlDS25ldU9jUjBuN2FrWTZoMG80dUFVdERKaEFjLWRzNzZkMkhCNkRGRXVHS2VwVExkVzVlb1hINGUxR0hzNTZhQkdEQV90RVQ3a0VVdXhkYmhXRDlKM2JaZ0ItSEM0NmlISUFEcEtqeHVhR1FIbjdIV25iYnJSTzRETUFOOVhMQjlVdHZOVjdhZFNzV1A4VlAxN2g0b0Vra05Ca2M2N0RUTmJ3d2d1NmFyQnVUY2Joamc1TGxn?oc=5",
+          "source": "Google News • Cybersecurity Incidents",
+          "publishedAt": "2026-12-26T12:56:15.000Z",
+          "riskScore": 40,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Ransomware threat knocks 121 state government websites offline - ET CISO",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTTJsUXBqaWZpR011a3dTakFjVXlOb04yUm9yMXZPTmNzbWxUN195dHkxeHdDRU10dElmcjE4ZlUzMnBaT0d3cExTbFpVUDRyZTRoUzczZUY4dW1jNWM5Qm9uT2loa2VvYURLdVJxY1lpRWc0dy1LRUp2TnFfSDdiRGMyV0RONE5ncl9GYTJ5dlRnNG1hYWhVZFZGUnVWSkJ3b3ROcG51ckJwbjk0WnoyQmx5ckdqZ2JnUXRlS3hjSWRZY05KYTFZR2oyb3UwalctRWfSAdcBQVVfeXFMT3FuWHhLRDd0VU1obGxOa1p6MGFZdGozYzV1M2JWUDBPSVhSd1pUSzBsTjgwTUVlY0w0SmZNM3V0eUpkY3N0Mi1HRlJ0XzRNZkdzV1dHMEhPWW5qYk1QQllhaUg3NDU0bkdlOGtRQm00Q3lTd0JybzlWUGhHcEJRV05BdUNydlMwbTVONXdidEpJTTJpSExYMFRVNGVNanVxVjgxYWdkMm9YdjRxaTR3TzJrdmg4cnJ2R2c1Z21ka1NtNW1uUEhXS09YVHcxUTJDU01PQUoxZDA?oc=5",
+          "source": "Google News • Cybersecurity Incidents",
+          "publishedAt": "2026-12-26T09:33:45.000Z",
+          "riskScore": 40,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Rajasthan takes over 100 government websites offline amid ransomware fears - TechGig",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPOGpUZDlZWFVRLTNpX0d5b1lOUUN1YVJoWnZ5Z243czlwZ0FBc3hvNjBuZEZJdGM3amgyUmV6TTdYcnM5c2VXNFB6Sk5kVjdWakxSWGJTMHczSnZFLVY5RnJkelQ3QUpKeEJRSGVNUHpWQ1daeGNsSWtRc0gydzJSUzZHQXEzV1YyX01nRnBidlRSXzk4SHZpbkE5UWIxb2RYdVAtaHoxMkt2WjNmY2VyZGthS29taE02VXVQTFRnMjloTUpXc29rTFpfcURtMURqbG5nYUY2TlJHMGlSckpKQjViSzdlUDJ1TFNDZGlfbUladWswUHpoOEcyaGXSAcYBQVVfeXFMTTZqWmJnMFBqbGlDS25ldU9jUjBuN2FrWTZoMG80dUFVdERKaEFjLWRzNzZkMkhCNkRGRXVHS2VwVExkVzVlb1hINGUxR0hzNTZhQkdEQV90RVQ3a0VVdXhkYmhXRDlKM2JaZ0ItSEM0NmlISUFEcEtqeHVhR1FIbjdIV25iYnJSTzRETUFOOVhMQjlVdHZOVjdhZFNzV1A4VlAxN2g0b0Vra05Ca2M2N0RUTmJ3d2d1NmFyQnVUY2Joamc1TGxn?oc=5",
+          "source": "Google News • Cybersecurity Incidents",
+          "publishedAt": "2026-12-26T06:02:19.000Z",
+          "riskScore": 40,
           "corroboratedBy": 1
         }
       ]
@@ -1352,10 +1394,6 @@
       "changePercent": null,
       "reason": "2 articles in 7 collected days.",
       "daily": [
-        {
-          "date": "2026-12-20",
-          "count": 0
-        },
         {
           "date": "2026-12-21",
           "count": 0
@@ -1379,6 +1417,10 @@
         {
           "date": "2026-12-26",
           "count": 0
+        },
+        {
+          "date": "2026-12-27",
+          "count": 0
         }
       ],
       "topArticles": [
@@ -1401,8 +1443,8 @@
       ]
     },
     {
-      "theme": "malware",
-      "label": "Malware",
+      "theme": "human-exploitation",
+      "label": "Human Exploitation",
       "totalArticles": 2,
       "distinctSources": 1,
       "highRiskArticles": 0,
@@ -1411,68 +1453,6 @@
       "reason": "2 articles in 7 collected days.",
       "daily": [
         {
-          "date": "2026-12-20",
-          "count": 1
-        },
-        {
-          "date": "2026-12-21",
-          "count": 0
-        },
-        {
-          "date": "2026-12-22",
-          "count": 0
-        },
-        {
-          "date": "2026-12-23",
-          "count": 0
-        },
-        {
-          "date": "2026-12-24",
-          "count": 0
-        },
-        {
-          "date": "2026-12-25",
-          "count": 0
-        },
-        {
-          "date": "2026-12-26",
-          "count": 1
-        }
-      ],
-      "topArticles": [
-        {
-          "title": "Rajasthan takes over 100 government websites offline amid ransomware fears - TechGig",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPOGpUZDlZWFVRLTNpX0d5b1lOUUN1YVJoWnZ5Z243czlwZ0FBc3hvNjBuZEZJdGM3amgyUmV6TTdYcnM5c2VXNFB6Sk5kVjdWakxSWGJTMHczSnZFLVY5RnJkelQ3QUpKeEJRSGVNUHpWQ1daeGNsSWtRc0gydzJSUzZHQXEzV1YyX01nRnBidlRSXzk4SHZpbkE5UWIxb2RYdVAtaHoxMkt2WjNmY2VyZGthS29taE02VXVQTFRnMjloTUpXc29rTFpfcURtMURqbG5nYUY2TlJHMGlSckpKQjViSzdlUDJ1TFNDZGlfbUladWswUHpoOEcyaGXSAcYBQVVfeXFMTTZqWmJnMFBqbGlDS25ldU9jUjBuN2FrWTZoMG80dUFVdERKaEFjLWRzNzZkMkhCNkRGRXVHS2VwVExkVzVlb1hINGUxR0hzNTZhQkdEQV90RVQ3a0VVdXhkYmhXRDlKM2JaZ0ItSEM0NmlISUFEcEtqeHVhR1FIbjdIV25iYnJSTzRETUFOOVhMQjlVdHZOVjdhZFNzV1A4VlAxN2g0b0Vra05Ca2M2N0RUTmJ3d2d1NmFyQnVUY2Joamc1TGxn?oc=5",
-          "source": "Google News • Cybersecurity Incidents",
-          "publishedAt": "2026-12-26T06:02:19.000Z",
-          "riskScore": 40,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware - Help Net Security",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbGR4Z3pMREJOM0VoNk1HdWtyRFhMSks2anZGbFRrR1JEQ0o1cEZubFg2LXBjZ1RWZzNHR2pFNEJua0Z2amZadmhhaG9GQzFyVGRTNFF1UG94SFFYSFZvNktiQjFoNHplLTljTE5xakdHYk9HSHh4VU56YmlrS01LSmFWUHR2ZlJ2Znk1VTdmMGhiVzlFc0I3VDVRTGRNbC1mX3k3YWJRMGdEbzBKSW5FeGk4RmxCVHVEVkNXb2VqbFV1N3NLYk1rRlp4TDJJQQ?oc=5",
-          "source": "Google News • Cybersecurity Incidents",
-          "publishedAt": "2026-12-20T09:00:32.000Z",
-          "riskScore": 40,
-          "corroboratedBy": 1
-        }
-      ]
-    },
-    {
-      "theme": "human-exploitation",
-      "label": "Human Exploitation",
-      "totalArticles": 1,
-      "distinctSources": 1,
-      "highRiskArticles": 0,
-      "trend": "Low volume",
-      "changePercent": null,
-      "reason": "1 article in 7 collected days.",
-      "daily": [
-        {
-          "date": "2026-12-20",
-          "count": 0
-        },
-        {
           "date": "2026-12-21",
           "count": 0
         },
@@ -1495,9 +1475,21 @@
         {
           "date": "2026-12-26",
           "count": 0
+        },
+        {
+          "date": "2026-12-27",
+          "count": 1
         }
       ],
       "topArticles": [
+        {
+          "title": "Modern Slavery: The Invisible Chains of a Global Economy - The New Nation",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCY2xhY2dwZnpaaXJZZzZYaGV2aUdjWUtCbjYtczVkNEtkLW5Qa0hNOG9sb3ZfSTROVzZZQmZJdGh0VC1QZDczU2w2dTFUNGM?oc=5",
+          "source": "Google News • Human Exploitation Abuse",
+          "publishedAt": "2026-12-26T19:51:30.000Z",
+          "riskScore": 60,
+          "corroboratedBy": 1
+        },
         {
           "title": "Free Uyghurs from forced labor in China - FreedomUnited",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyQU5FcVp5UWJwOWg4V0wzeWpvNU1SMkVBOWZhNmxvTlhuWU5yYzk3d0w2WmtiMnFkSDVJRzQwd2ZTbzBBdmhLeE1oM2d3bHh4TXFCcjJUbE41amFHZDV3b3BGR1U0Vl9JUkE?oc=5",
@@ -1519,10 +1511,6 @@
       "reason": "0 articles in 7 collected days.",
       "daily": [
         {
-          "date": "2026-12-20",
-          "count": 0
-        },
-        {
           "date": "2026-12-21",
           "count": 0
         },
@@ -1544,6 +1532,10 @@
         },
         {
           "date": "2026-12-26",
+          "count": 0
+        },
+        {
+          "date": "2026-12-27",
           "count": 0
         }
       ],
