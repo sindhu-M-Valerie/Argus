@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T00:33:05.040Z",
+  "generatedAt": "2026-12-27T07:00:01.975Z",
   "snapshot": true,
   "date": "2026-12-27",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 2
+    "total": 3
   },
   "message": null,
   "sourceStatus": [
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 66
+      "itemCount": 65
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -93,14 +93,14 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -192,6 +192,21 @@
       "provenance": "historical-archive",
       "feedTheme": "dangerous-misinformation",
       "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "'Newsrooms source misinformation': BOOM report highlights 54 instances of media misreporting - Counterview",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdjV1V2tYUVNSTXIwQlhLOGhsczhQVHJIaDNDTGctVmVXemVNYzVwWjRnUVdZbkFRcEhBSS03TUFSUnpiUG5SbFBEWG9zTzN4MWR3TlVJUm1PQmVlTng1WlI3d0Npd2tfLTREY2J5cHNGYV84eUJLckl2TnZtRWVpbEdYcw?oc=5",
+      "snippet": "'Newsrooms source misinformation': BOOM report highlights 54 instances of media misreporting Counterview",
+      "publishedAt": "2026-12-26T23:30:00.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
       "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1

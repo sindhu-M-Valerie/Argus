@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T00:33:05.040Z",
+  "generatedAt": "2026-12-27T07:00:01.975Z",
   "snapshot": true,
   "date": "2026-12-26",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-26 on ncii.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 66
+      "itemCount": 65
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -93,14 +93,14 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Ashwini Vaishnaw calls for criminal action over sharing non-consensual intimate images - ET Now",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNG01eENsaGZIMFJBVGJrMUMwSnZkb2NrWkhYQU9PR2hDTFQtUjd0X0xpdlphZEZaQUFDRkV0RDNSTGdfbHBrblFYQjI5b0pQYTZpWEFiYkl1SlNTV3pxUENCd24wam10eTRXY2ZpcHMwSlJ6YW8wd2YxU3NNZGk4MHcxSGtLZ291OTdUbzhwTU10bGVQTU5RbmNrUmpsS2U5WlV5S1l0UExEd083d2VWOVc4MEZIT2k0RDByME5yY2JfN1p4eWVmY3VBZ0FmRkc20gHWAUFVX3lxTE9Qd0dQMERiMXVlbWVhNF9YZ3U4UHBDbUhjcGxtaDhTYXVQZ1JlZHIxYnIzY3B6LWw4R1VjYVZLZDhWRmlmcHdQMjU5OEFaTGVlMHctRnJVZjdXbmtia2t3THZCWDRNaXJJQnVTeVFqeUhCSWFkeFhmRHRWaURFNHgzT05OVmthNVFJdHYxWGVSVHpNWHdNeWtNTDRYWTJkM0NrTnMxalNGVlFwQzhMSXFZZFlsc01aaWJEdU10R0tOQnFINUh1TTktcTI5a3VEblJzN1pYY1E?oc=5",
+      "snippet": "Ashwini Vaishnaw calls for criminal action over sharing non-consensual intimate images ET Now",
+      "publishedAt": "2026-12-26T11:37:13.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "ncii",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
