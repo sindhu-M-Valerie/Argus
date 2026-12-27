@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T14:23:42.075Z",
+  "generatedAt": "2026-12-27T19:36:27.478Z",
   "snapshot": true,
   "date": "2026-12-27",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 3
+    "total": 4
   },
   "message": null,
   "sourceStatus": [
@@ -30,14 +30,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 65
+      "itemCount": 63
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 80
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 70
+      "itemCount": 69
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 80
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 63
+      "itemCount": 62
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -206,6 +206,21 @@
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "violence",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Israeli PM denies claims of media censorship, abandoning Syrian Druze, warns against incitement amid protests - The Tribune",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZmlTQzNQdnlyUWJFcTF6Y3dDX0pWNGNiMjVjTm5KeHB2enloVXZERDQtVHB1T0x3emhJMkdSQjVjeDE2LWdNdlNzQTc3Q3Q1TWVGTnVZT242SVREanltUmRTaUNfb2JRTmw0NzFkWkRLUUxYOWNwR2pYZVhkUFN3MktGdWVaU25nZU4tSXJ2RHFNaGg2UWxtdkRiRFB3cXdPOFB3cGkxOU9rS1FkNndmY1pzZTIyaXdpZUkwMXlQYV9hd21MeVMxRDJiMFdYWkZaVTRBb09SQjRMX3MwdjFtSVRn0gHmAUFVX3lxTE8tU0dfSWs4RFJJWUhRNHRsVjAza1BnZVZRUU1nNGtBNklicHRoYklKUzdRbTdyWXlBVE5VN0dpczVMWmNHRTRzRXhyZENvSDRwRUtHck1oWTJyRU52Q2hsZ0ZvRW1DUnpEX3BiaVkxdGF3OWx4OFRvazliT0x0M2VBRlNkeDJyb1ZGaVNwZ0NRQjZWUVZHUjlvTm9tS193cUM4TWJFZ2k2NVlZZUE0SFpuYTdOSXU1QjhKbVdrM0E3OFVXRy0wWm1LR095UEVVMlcxQjVZMmk5YmgxQkNlSHk4S013NDFR?oc=5",
+      "snippet": "Israeli PM denies claims of media censorship, abandoning Syrian Druze, warns against incitement amid protests The Tribune",
+      "publishedAt": "2026-12-26T22:22:13.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
       "riskScore": 44,
       "confidence": "Low",
       "severity": "Medium",
