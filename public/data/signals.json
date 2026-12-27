@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:37:50.367Z",
+  "generatedAt": "2026-12-27T23:41:58.096Z",
   "windowDays": 7,
   "endDate": "2026-12-28",
   "collectedDays": 7,
@@ -7,12 +7,12 @@
     {
       "theme": "cybersecurity",
       "label": "Cybersecurity",
-      "totalArticles": 176,
+      "totalArticles": 178,
       "distinctSources": 4,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -31,
-      "reason": "Last 3 days averaged 20.0/day vs 29.0/day before.",
+      "changePercent": -29,
+      "reason": "Last 3 days averaged 20.7/day vs 29.0/day before.",
       "daily": [
         {
           "date": "2026-12-22",
@@ -36,11 +36,11 @@
         },
         {
           "date": "2026-12-27",
-          "count": 22
+          "count": 23
         },
         {
           "date": "2026-12-28",
-          "count": 0
+          "count": 1
         }
       ],
       "topArticles": [
@@ -113,12 +113,12 @@
     {
       "theme": "dangerous-misinformation",
       "label": "Dangerous Misinformation",
-      "totalArticles": 118,
+      "totalArticles": 119,
       "distinctSources": 7,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -76,
-      "reason": "Last 3 days averaged 6.0/day vs 25.0/day before.",
+      "changePercent": -75,
+      "reason": "Last 3 days averaged 6.3/day vs 25.0/day before.",
       "daily": [
         {
           "date": "2026-12-22",
@@ -142,7 +142,7 @@
         },
         {
           "date": "2026-12-27",
-          "count": 10
+          "count": 11
         },
         {
           "date": "2026-12-28",
@@ -219,12 +219,12 @@
     {
       "theme": "fraud-impersonation",
       "label": "Fraud & Impersonation",
-      "totalArticles": 93,
+      "totalArticles": 95,
       "distinctSources": 8,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -68,
-      "reason": "Last 3 days averaged 6.0/day vs 18.8/day before.",
+      "changePercent": -64,
+      "reason": "Last 3 days averaged 6.7/day vs 18.8/day before.",
       "daily": [
         {
           "date": "2026-12-22",
@@ -252,7 +252,7 @@
         },
         {
           "date": "2026-12-28",
-          "count": 1
+          "count": 3
         }
       ],
       "topArticles": [
@@ -300,7 +300,15 @@
           "title": "Fraud & Digital Identity News – KYC, Scams & Verification - FF News",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OSHZHdFRlTDRqTnJJU2VmdzB6ajAyWDRIWHJXcW1VSnNHZTV5ZkppOHEtQnpxMnNOdERlYl94cHdVM3FjT3J3b0U2UHMwTkotZHpj?oc=5",
           "source": "Google News • Fraud and Impersonation",
-          "publishedAt": "2026-12-27T19:02:47.000Z",
+          "publishedAt": "2026-12-27T21:59:19.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Trading scams, digital arrests dominate cybercrime cases in Mandi - The Tribune",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMHJ1dGpxNHVkMlkwemhXbFRxSmxRb3FUeV9CNFhQY1ZQLXRlelotQ0Z5Y2hkcE9MaEtCUlVhdnp2VnVQVHlnWmF5am1DajBLN3psbWlfa0t2bHpWVTA4QVZUZHY0QWZncGhHVk92REFLdXR2NTM5VXNTbDBHakpjN1lhRzFvS1JqaGhwZGZ0SHNLZUU4alpqV01PazFZTHdsT3pJUm9WWURvSktG0gGwAUFVX3lxTE5EcmRJb0Z6VEJiVFg1Q1l4TmpPN1ppdFA5VEd3ZjZHOE84RllacFdIXzZSMS1DQWNteTNqNVg1QmlFY1VjZUNwMjlXVVRhYzVZRnFsTVRyUnVySGlveDFIZzRqQ3QwcUdJOWs1WnVOVkNmTHJfYVlLME96eWJZc2EtMm8zU1NuTWFndnMwZXVqMEs3Z1hTN25FaHEtelVPTmYzZHdrMlJPSkRlLTJDWml1?oc=5",
+          "source": "Google News • Fraud and Impersonation",
+          "publishedAt": "2026-12-27T20:06:41.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
         },
@@ -311,13 +319,111 @@
           "publishedAt": "2026-12-27T10:11:51.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
+        }
+      ]
+    },
+    {
+      "theme": "tvec",
+      "label": "Terrorist & Violent Extremist Content",
+      "totalArticles": 18,
+      "distinctSources": 6,
+      "highRiskArticles": 0,
+      "trend": "Falling",
+      "changePercent": -62,
+      "reason": "Last 3 days averaged 1.3/day vs 3.5/day before.",
+      "daily": [
+        {
+          "date": "2026-12-22",
+          "count": 6
         },
         {
-          "title": "Uttar Pradesh Records 4.18 Lakh Cyber Fraud Complaints In 11 Months Of 2026, Financial Scams Account For 94.8% - Free Press Journal",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPelpISUx0M3JDblVhX005UEt4T1U1TDdyNjl0Q0dGTmtnT1liZkVMOFR4X1BJdllfQTRUNHRia1NwdEVJeUlXUDdmYjdCUGFFTzlkdERDMlJadE53Zm1CVkUyYVozUEo1S0IwanRBN3U5alphcHNtRnJYcFBMM0ZDTEVEQnNWcUFLUTgxUVJLWksyRXVJRUwtU2V1YzVqU0tXSW14UDY0ZUNrSlpPUnZXeWJ5Q1JXTUhhMjc0LTBsMlFaa2NnYjFMM0ZXS0xHaVZnU0MzYmViTEN5MkQwMUxFM2VhektCMl9LQVFralN1SnY2dWfSAfgBQVVfeXFMT0dBWHF2RXJrM25nSHBvakg2QUF3dTJZbEgtSUdiUXNhVFJUd2d5azJreE1WeVUzeDZZeVJRd05FeVprdnRDZkYyYTM3NGloZWctMnRCVjJUZlMwbDExaDdOMGV1Sl9NejdZNG1PbE5ZRURwcmRFM1R3NGNsN2tGVWNCRHdhV3lYclZ0X1NvWkF4ZDhHZFZheExMOXJweXlaRTFmZGtfOTI4aXNHaFRxVWlrRkl4UGlhc0JfTmpDOW93dkh4RXNXOEt5LXF1c2tmbUg2cENfbUROc2NHelo3QlhDNUtGVVkta1pkcGdHazA1T3MwcklDQ0o?oc=5",
-          "source": "Google News • Fraud and Impersonation",
-          "publishedAt": "2026-12-26T18:12:13.000Z",
-          "riskScore": 52,
+          "date": "2026-12-23",
+          "count": 5
+        },
+        {
+          "date": "2026-12-24",
+          "count": 2
+        },
+        {
+          "date": "2026-12-25",
+          "count": 1
+        },
+        {
+          "date": "2026-12-26",
+          "count": 1
+        },
+        {
+          "date": "2026-12-27",
+          "count": 2
+        },
+        {
+          "date": "2026-12-28",
+          "count": 1
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "India and France discuss counter-terrorism cooperation at 18th Joint Working Group meeting in New Delhi - DD News",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcEN2U1o5bXJNZzdWNmQzN1BvMHpkVjhqU0gya0RRM3p0eDgxTW01X2d5RWpaaVM1QnA4ZzRuZENxbjVxZHRRVHFieHdBM3A4cW9FQzU3V01VcUVXSERGazQ0QkRoeFB0RGk0Ty10bjF4b3AySVRuM2Z2c0VrR28teHJEaDRJbTd2bTNCbUxOcUVIM2hLT2hVOHBQSzFCT3BtT1JIaTA4OFdqazlQZlRRRGIwNWxpVVM0SG04VGx6RHNIWHJ4TUpzYg?oc=5",
+          "source": "Google News • TVEC Terrorism (India)",
+          "publishedAt": "2026-12-26T18:50:03.000Z",
+          "riskScore": 64,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "India and France discuss counter-terrorism cooperation at 18th Joint Working Group meeting in New Delhi - DD News",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcEN2U1o5bXJNZzdWNmQzN1BvMHpkVjhqU0gya0RRM3p0eDgxTW01X2d5RWpaaVM1QnA4ZzRuZENxbjVxZHRRVHFieHdBM3A4cW9FQzU3V01VcUVXSERGazQ0QkRoeFB0RGk0Ty10bjF4b3AySVRuM2Z2c0VrR28teHJEaDRJbTd2bTNCbUxOcUVIM2hLT2hVOHBQSzFCT3BtT1JIaTA4OFdqazlQZlRRRGIwNWxpVVM0SG04VGx6RHNIWHJ4TUpzYg?oc=5",
+          "source": "Google News • TVEC Terrorism (India)",
+          "publishedAt": "2026-12-23T19:10:00.000Z",
+          "riskScore": 64,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Limited Calm or Hidden Terrorism? ?Assessing the Future of Islamist Extremism in Sri Lanka - LankaeNews",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2NWNhN3YxZjhSRTYzRG1YMUF4V1ZhMlV5cWdJMVZIZElFY2otNWVuRTVMb2lpbUIxMzFXMkV1S1JKMmNTclRJTUZYY1FoRzBn?oc=5",
+          "source": "Google News • TVEC Terrorism (India)",
+          "publishedAt": "2026-12-23T14:37:24.000Z",
+          "riskScore": 64,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Limited Calm or Hidden Terrorism? ?Assessing the Future of Islamist Extremism in Sri Lanka - LankaeNews",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1OZzRCNzZURVdnSkI1NFFSbjhtVFNCVFNMaW1JWFNMczQwWGhQYWxUNDlqdHAza1M5eVN2dUJLMko3WUxHc0JiNVFB?oc=5",
+          "source": "Google News • TVEC Terrorism (India)",
+          "publishedAt": "2026-12-23T14:13:28.000Z",
+          "riskScore": 64,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Awareness, education, shared values key to combating extremism, terrorism: Muslim World League chief Al-Issa - The Tribune",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPY1dHYWRVN2Q3MlJ5dEZCb0IwMnQwZkVKTEFkeEVlM1Rrb0lfdHhLS3hXaFRFQ2dLb0pIdVFfX0cxNjJOYVZVaWhqUllBUldyVDJkYWNXeXE3MEQ0TFZGZ0Y1cnZndVU1MkVlN3o4NjhfZ1FKeDNmdThlc1RRZXRrak9QOTFzXy1oQ1FtVUJCcW9XczhMVnBCYTNzbUFMQnlCZEk5ZWpiMmlBczFMQlZxSTNFZFI5ODRoZ2FzMHpoSkpKd1owUVZPMWlFYVI2X0stbUlWTnBHRTQwUWR0elNJQzd6UnI3QmNDNWN6TmFYRWlOWGozU240Q0hJMEwtUdIB_gFBVV95cUxPY1dHYWRVN2Q3MlJ5dEZCb0IwMnQwZkVKTEFkeEVlM1Rrb0lfdHhLS3hXaFRFQ2dLb0pIdVFfX0cxNjJOYVZVaWhqUllBUldyVDJkYWNXeXE3MEQ0TFZGZ0Y1cnZndVU1MkVlN3o4NjhfZ1FKeDNmdThlc1RRZXRrak9QOTFzXy1oQ1FtVUJCcW9XczhMVnBCYTNzbUFMQnlCZEk5ZWpiMmlBczFMQlZxSTNFZFI5ODRoZ2FzMHpoSkpKd1owUVZPMWlFYVI2X0stbUlWTnBHRTQwUWR0elNJQzd6UnI3QmNDNWN6TmFYRWlOWGozU240Q0hJMEwtUQ?oc=5",
+          "source": "Google News • TVEC Terrorism (India)",
+          "publishedAt": "2026-12-23T11:42:14.000Z",
+          "riskScore": 64,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Extremist group with ties to Antioch High School shooting designated as terrorist organization - WSMV",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd21QYmVRTXNFTFdjU1puY3J2RUd0S00tNm1EX05RSTh5OGdOM3hKUkhOR2M4eENRZ0lGWVY3cV92Z1A3TGFMWVRid2xvVEUtSXgza2dBcVhoaXhjaGt2NUdBeTYzM0w1aTBZSVViOGlFX0xUREs1TFJPaXA4VjNWRkZFSjJDNmtHdjhKSDRKbGE3X2Z1eFgwMkRpUXhtWXhVR2pWWFJvczM3VDJ0SjNSWlV2c3pNZ180clVPM1hlUFpKQ1g3VHc?oc=5",
+          "source": "Google News • Dangerous Criminal Organizations",
+          "publishedAt": "2026-12-22T00:26:00.000Z",
+          "riskScore": 64,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Pak's 'Sindoor' Playbook on Kabul Backfires, Video Proof Of Striking Terrorists Meets UN Fact-Check - The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOdGtoendNM0VpaUVvU1Z4eE41bVVtY1pVSmF0QXI1ZjkxWVJWVU5nQ2tsRHNUdTlBWVpZMW5YSmhXLWVBblktLWZpMFNOaWRNamdxZzR1WFJvc1QxX1UwT3BrbGdDaldySzFJZmlDT05sTlpRQkF6SmJtOXJBUTJPN0RBaHFrSGZpalFXMXg1ekNRWUZWa1V0MFY4eTFWcUVoVTNFWkU3Z1BmSTI1bDhLblJ5NlZBY0FrZDlkZFg1S0FtTExZYkxod0VyekJUeDdfN1RvSzFzVmFFSWp0eU5GN3gtUHh3M3ZuMFJiY1VvanVReEhTd210NHFONU5iRnA3dVlj0gGIAkFVX3lxTE5TVWpubFNKTjI0M084VEFHZk14OUFkUkx3YW52LWhKUUtRTF9lZFVld044Q2QwMGVWTVhEM1Z2VnoyLWhmd0xaN2pvM09RVEdqQVY1bFNKSVVmTUlSWUptclltYTA2eFBLcTB5eDQ2RUk5RnVmQktvMVBkUnM4X1kyV3ZpRWEwOHN0XzNhOTVubzVuNWphNmJzOG5NNXNXUWx3bDYzR1RsWG95VG9heGY4UjlJQl8wQmZkVmEwbkV4blBFX3FHdXJiMVBpTlNLU0NnTl9EYUlNdHZsdzQtdXNaT05PRkpkZXVjczgxcTZaa3plczNFNDNsTXVVTFN1SF80Z2tiaVB0OA?oc=5",
+          "source": "Google News • Fact Check (India)",
+          "publishedAt": "2026-12-24T14:47:01.000Z",
+          "riskScore": 60,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Ministers said to believe Jewish ‘terrorists’ from West Bank driving rioting in Israel - The Times of Israel",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY0lSY21oVkdwV2FnVHA2OXRYby1uWUFOSkJVVWxxZ1ZrMHpWQm0yWldBREwzU2xVTW1nLU9lc1U4S3VtT0dHM2E0d1h4UGZzWGhXSEJTRENfU2kwblVFN1BiVGJuaXV0MWNOZ00xWG56Z3QzQVIydi1zdEtGeHhnbWRtSVI4NTNWczJySWRGeFlXcnl3NW5fZ1RaOHVURlc3cTUzM2RhNF8wbjFMVWdfNTN0MndhQdIBuwFBVV95cUxNMGJGd21DTF9XUy1WSFVXcnhUTzdGTWJUOWNZczhsTTdGb2NkMDg3Y2VSbVFLdzd4TXlPUGhNaUNyTXZfbVVMakR6Uy1GMlJKY0JiTkV1LWJQamtaS0dJXy12elp0dG5GenVmUHRoMjdUZkpMSTFpV05CWlNaSFNqc0luZ0hOS2t3b2dFZGpZUzJkZ0Y2dExLRG5GdDJ5N0dtQmozbG8zdDl4Q2ZBS0ttX1pnRjhYUzM5Vmw4?oc=5",
+          "source": "Google News • Violence and Violent Crime",
+          "publishedAt": "2026-12-27T21:40:04.000Z",
+          "riskScore": 56,
           "corroboratedBy": 1
         }
       ]
@@ -429,120 +535,14 @@
       ]
     },
     {
-      "theme": "tvec",
-      "label": "Terrorist & Violent Extremist Content",
-      "totalArticles": 17,
-      "distinctSources": 5,
-      "highRiskArticles": 0,
-      "trend": "Falling",
-      "changePercent": -71,
-      "reason": "Last 3 days averaged 1.0/day vs 3.5/day before.",
-      "daily": [
-        {
-          "date": "2026-12-22",
-          "count": 6
-        },
-        {
-          "date": "2026-12-23",
-          "count": 5
-        },
-        {
-          "date": "2026-12-24",
-          "count": 2
-        },
-        {
-          "date": "2026-12-25",
-          "count": 1
-        },
-        {
-          "date": "2026-12-26",
-          "count": 1
-        },
-        {
-          "date": "2026-12-27",
-          "count": 2
-        },
-        {
-          "date": "2026-12-28",
-          "count": 0
-        }
-      ],
-      "topArticles": [
-        {
-          "title": "India and France discuss counter-terrorism cooperation at 18th Joint Working Group meeting in New Delhi - DD News",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcEN2U1o5bXJNZzdWNmQzN1BvMHpkVjhqU0gya0RRM3p0eDgxTW01X2d5RWpaaVM1QnA4ZzRuZENxbjVxZHRRVHFieHdBM3A4cW9FQzU3V01VcUVXSERGazQ0QkRoeFB0RGk0Ty10bjF4b3AySVRuM2Z2c0VrR28teHJEaDRJbTd2bTNCbUxOcUVIM2hLT2hVOHBQSzFCT3BtT1JIaTA4OFdqazlQZlRRRGIwNWxpVVM0SG04VGx6RHNIWHJ4TUpzYg?oc=5",
-          "source": "Google News • TVEC Terrorism (India)",
-          "publishedAt": "2026-12-26T18:50:03.000Z",
-          "riskScore": 64,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "India and France discuss counter-terrorism cooperation at 18th Joint Working Group meeting in New Delhi - DD News",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcEN2U1o5bXJNZzdWNmQzN1BvMHpkVjhqU0gya0RRM3p0eDgxTW01X2d5RWpaaVM1QnA4ZzRuZENxbjVxZHRRVHFieHdBM3A4cW9FQzU3V01VcUVXSERGazQ0QkRoeFB0RGk0Ty10bjF4b3AySVRuM2Z2c0VrR28teHJEaDRJbTd2bTNCbUxOcUVIM2hLT2hVOHBQSzFCT3BtT1JIaTA4OFdqazlQZlRRRGIwNWxpVVM0SG04VGx6RHNIWHJ4TUpzYg?oc=5",
-          "source": "Google News • TVEC Terrorism (India)",
-          "publishedAt": "2026-12-23T19:10:00.000Z",
-          "riskScore": 64,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Limited Calm or Hidden Terrorism? ?Assessing the Future of Islamist Extremism in Sri Lanka - LankaeNews",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2NWNhN3YxZjhSRTYzRG1YMUF4V1ZhMlV5cWdJMVZIZElFY2otNWVuRTVMb2lpbUIxMzFXMkV1S1JKMmNTclRJTUZYY1FoRzBn?oc=5",
-          "source": "Google News • TVEC Terrorism (India)",
-          "publishedAt": "2026-12-23T14:37:24.000Z",
-          "riskScore": 64,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Limited Calm or Hidden Terrorism? ?Assessing the Future of Islamist Extremism in Sri Lanka - LankaeNews",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1OZzRCNzZURVdnSkI1NFFSbjhtVFNCVFNMaW1JWFNMczQwWGhQYWxUNDlqdHAza1M5eVN2dUJLMko3WUxHc0JiNVFB?oc=5",
-          "source": "Google News • TVEC Terrorism (India)",
-          "publishedAt": "2026-12-23T14:13:28.000Z",
-          "riskScore": 64,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Awareness, education, shared values key to combating extremism, terrorism: Muslim World League chief Al-Issa - The Tribune",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPY1dHYWRVN2Q3MlJ5dEZCb0IwMnQwZkVKTEFkeEVlM1Rrb0lfdHhLS3hXaFRFQ2dLb0pIdVFfX0cxNjJOYVZVaWhqUllBUldyVDJkYWNXeXE3MEQ0TFZGZ0Y1cnZndVU1MkVlN3o4NjhfZ1FKeDNmdThlc1RRZXRrak9QOTFzXy1oQ1FtVUJCcW9XczhMVnBCYTNzbUFMQnlCZEk5ZWpiMmlBczFMQlZxSTNFZFI5ODRoZ2FzMHpoSkpKd1owUVZPMWlFYVI2X0stbUlWTnBHRTQwUWR0elNJQzd6UnI3QmNDNWN6TmFYRWlOWGozU240Q0hJMEwtUdIB_gFBVV95cUxPY1dHYWRVN2Q3MlJ5dEZCb0IwMnQwZkVKTEFkeEVlM1Rrb0lfdHhLS3hXaFRFQ2dLb0pIdVFfX0cxNjJOYVZVaWhqUllBUldyVDJkYWNXeXE3MEQ0TFZGZ0Y1cnZndVU1MkVlN3o4NjhfZ1FKeDNmdThlc1RRZXRrak9QOTFzXy1oQ1FtVUJCcW9XczhMVnBCYTNzbUFMQnlCZEk5ZWpiMmlBczFMQlZxSTNFZFI5ODRoZ2FzMHpoSkpKd1owUVZPMWlFYVI2X0stbUlWTnBHRTQwUWR0elNJQzd6UnI3QmNDNWN6TmFYRWlOWGozU240Q0hJMEwtUQ?oc=5",
-          "source": "Google News • TVEC Terrorism (India)",
-          "publishedAt": "2026-12-23T11:42:14.000Z",
-          "riskScore": 64,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Extremist group with ties to Antioch High School shooting designated as terrorist organization - WSMV",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd21QYmVRTXNFTFdjU1puY3J2RUd0S00tNm1EX05RSTh5OGdOM3hKUkhOR2M4eENRZ0lGWVY3cV92Z1A3TGFMWVRid2xvVEUtSXgza2dBcVhoaXhjaGt2NUdBeTYzM0w1aTBZSVViOGlFX0xUREs1TFJPaXA4VjNWRkZFSjJDNmtHdjhKSDRKbGE3X2Z1eFgwMkRpUXhtWXhVR2pWWFJvczM3VDJ0SjNSWlV2c3pNZ180clVPM1hlUFpKQ1g3VHc?oc=5",
-          "source": "Google News • Dangerous Criminal Organizations",
-          "publishedAt": "2026-12-22T00:26:00.000Z",
-          "riskScore": 64,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Pak's 'Sindoor' Playbook on Kabul Backfires, Video Proof Of Striking Terrorists Meets UN Fact-Check - The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOdGtoendNM0VpaUVvU1Z4eE41bVVtY1pVSmF0QXI1ZjkxWVJWVU5nQ2tsRHNUdTlBWVpZMW5YSmhXLWVBblktLWZpMFNOaWRNamdxZzR1WFJvc1QxX1UwT3BrbGdDaldySzFJZmlDT05sTlpRQkF6SmJtOXJBUTJPN0RBaHFrSGZpalFXMXg1ekNRWUZWa1V0MFY4eTFWcUVoVTNFWkU3Z1BmSTI1bDhLblJ5NlZBY0FrZDlkZFg1S0FtTExZYkxod0VyekJUeDdfN1RvSzFzVmFFSWp0eU5GN3gtUHh3M3ZuMFJiY1VvanVReEhTd210NHFONU5iRnA3dVlj0gGIAkFVX3lxTE5TVWpubFNKTjI0M084VEFHZk14OUFkUkx3YW52LWhKUUtRTF9lZFVld044Q2QwMGVWTVhEM1Z2VnoyLWhmd0xaN2pvM09RVEdqQVY1bFNKSVVmTUlSWUptclltYTA2eFBLcTB5eDQ2RUk5RnVmQktvMVBkUnM4X1kyV3ZpRWEwOHN0XzNhOTVubzVuNWphNmJzOG5NNXNXUWx3bDYzR1RsWG95VG9heGY4UjlJQl8wQmZkVmEwbkV4blBFX3FHdXJiMVBpTlNLU0NnTl9EYUlNdHZsdzQtdXNaT05PRkpkZXVjczgxcTZaa3plczNFNDNsTXVVTFN1SF80Z2tiaVB0OA?oc=5",
-          "source": "Google News • Fact Check (India)",
-          "publishedAt": "2026-12-24T14:47:01.000Z",
-          "riskScore": 60,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Youth in the Crosshairs: How Terrorism Is Targeting a New Generation Online - 巴士的報",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZjRELVRFUFpqTWNhYXlFRzVsWTdhTjIxeGtPQkFfX09zM0daTjV5UUQ4S1BSdTVremY3cWhaUnlsX3BELXJrcXo1SndIWWJfZGZWYlVRRlN4dXdDYmRGMFlCUHN2NFB0djFnSWVvc1UtdjZfN1BZOVg3T24xMkN2SlQtRHlIXzM3R2NhbFZvSzVKTzJDRktJZnVlY3cyZjNuVERteWlOV2NjX1JGMzBGa2NnNU9JeE5Jc3V3SVRDLXVuV2o3?oc=5",
-          "source": "Google News • TVEC Terrorism (India)",
-          "publishedAt": "2026-12-27T02:00:26.000Z",
-          "riskScore": 56,
-          "corroboratedBy": 1
-        }
-      ]
-    },
-    {
       "theme": "harassment-bullying",
       "label": "Harassment & Bullying",
-      "totalArticles": 14,
+      "totalArticles": 15,
       "distinctSources": 6,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -100,
-      "reason": "Last 3 days averaged 0.0/day vs 3.5/day before.",
+      "changePercent": -90,
+      "reason": "Last 3 days averaged 0.3/day vs 3.5/day before.",
       "daily": [
         {
           "date": "2026-12-22",
@@ -570,10 +570,18 @@
         },
         {
           "date": "2026-12-28",
-          "count": 0
+          "count": 1
         }
       ],
       "topArticles": [
+        {
+          "title": "Government must checkmate online abuse - The Hans India",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSGhXaUlRN0xkc3pUZXl5c285LXM3RGtXZWpBV094TExsNFAyLXZCTkFabU1EZmF2R292UUFfaFY3RGVXQXNnVDRZUmJIYks1b3hLWFdTcnhRWkkwU2xxSThzQVI1SmZhbkdaTFpLU0hDMm1YYk9EVUpqd19pbFBPcEFfaDBNLW1lM0ZyWTcxQnphZ9IBlwFBVV95cUxQOGM1NVh0eDRuY3lTbHJyazZ2NDdpclYycGw1UFYtbjkxNHNSSkVCQi1vd29jSEM1QW9QYXVMRVl2V0Rzc0dsc25xQmNkWlM0ZHktaGxmbUM3MTFqUUx3WFZYcGJLMVRiNnZDcEE3c3lucllvamZIR2JNUnVqXzFPcTdFTVRUd2U4Ny1jVjNJZG9UQnVEamd3?oc=5",
+          "source": "Google News • Sexual Exploitation Online",
+          "publishedAt": "2026-12-27T20:18:10.000Z",
+          "riskScore": 40,
+          "corroboratedBy": 1
+        },
         {
           "title": "Centre Seeks Stricter Accountability of Digital Platforms to Curb Online Abuse - The Northlines",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM3pNV0pSYTRvUVpTc180cVB3Um15R2hmenE0OUlnLUZmN2JvYklIaXRKNE9zNFVzUWtoT0FLZW5lSmc5TlBUOHdyNnRIdlY0NlVRNEJkZWxscm5JU3c0RmF1U3o1Y0pPUlEzazVEeU5TNE9YT0otQUowVXY3RHFsbVhCcVkxQVlvODFyeTU3LURmNTVMbFgxZ0RfdHJoU2VLYlREaTFIYTA?oc=5",
@@ -627,14 +635,6 @@
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVXhsYVMyZldrRXlWMHByYk1oMTVnaWllQ21kVXhkOVhXQWpaSU9ZemhuQVFUZHE0cl94dEw5Z1FWQ0hIYXg1Z2EtOEIwUWtBQWdNNXFhVjNBckF3X25YeXBfSU94TVFZVjZncjFyMFFzdVpPMGxZMWpGT2NieHdBYms2YnhUdTAwcWhFWm9UNVZPd1ZqU1Nfbk1n?oc=5",
           "source": "Google News • Child Abuse and Nudity Safety",
           "publishedAt": "2026-12-24T12:18:33.000Z",
-          "riskScore": 40,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "India proposes new rules to curb online abuse and deepfakes - NewsBytes",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObFZ0VG5sTDctQlFTRTJDNnlLREp1MjBlUWl1UXROY1NMV3dpVTBKS1F3WUdrdmR2ZEdZRnQ5cG53Y2Y5NVRFMzhsLXIwcXRnNkh6cllaWF9qUGRmSTBQbEZyV1lfWWRpaUt5bUt4eGlEaHZTYkRfNEpQRExuVHA3ZHZHTnhoc2NzUlgtTUhadmoxMjNqc0REcDFHUUIzSGtEOWxtR1hRRQ?oc=5",
-          "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-12-24T11:48:59.000Z",
           "riskScore": 40,
           "corroboratedBy": 1
         }
@@ -749,12 +749,12 @@
     {
       "theme": "child-abuse-nudity",
       "label": "Child Abuse / Nudity",
-      "totalArticles": 10,
+      "totalArticles": 11,
       "distinctSources": 2,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -85,
-      "reason": "Last 3 days averaged 0.3/day vs 2.3/day before.",
+      "changePercent": -70,
+      "reason": "Last 3 days averaged 0.7/day vs 2.3/day before.",
       "daily": [
         {
           "date": "2026-12-22",
@@ -782,7 +782,7 @@
         },
         {
           "date": "2026-12-28",
-          "count": 0
+          "count": 1
         }
       ],
       "topArticles": [
@@ -800,6 +800,14 @@
           "source": "Google News • Child Abuse and Nudity Safety",
           "publishedAt": "2026-12-25T09:17:24.000Z",
           "riskScore": 60,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "3 ways to fight back against CSAM - Mashable",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QMWJSczFpZUN4VzBHRVdBUEdIdVFYUWhqS1dWOTFHeDVKb3BRMUVfUlpwanN4WHU1THg1UHROWUM3TzR3cXNuaDZZd3k4OXVhYjVoNlFueWVLakZYTzhPaUxiUGprNXlTb1FqTVJSN2Z0Zw?oc=5",
+          "source": "Google News • Sexual Exploitation Online",
+          "publishedAt": "2026-12-27T18:35:31.000Z",
+          "riskScore": 52,
           "corroboratedBy": 1
         },
         {
@@ -839,14 +847,6 @@
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVmsxUXVQUWZ0RGltdFVjdlN1R3E2OUxVLTVUQ29ZalhibVdPX25GejVwX3NqbTh6N3JuVHdOaUw1ajlqOU9udnBSRmZpY0hoU090M21rRHo2Q2VqMWFBMnhhSWFTVk90X21ZNVlISVpRVjRwRXE3QXRwRWVBOGJ5dkcxWTR1LWViY1R4aFZxUFJsb0U4bTVzUFlocUhFSVItVHlYOFVqenN2cllyMGgzeA?oc=5",
           "source": "Google News • Sexual Exploitation Online",
           "publishedAt": "2026-12-22T14:57:52.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Malmesbury teen in 764 child abuse case released into parents' care - Cape Argus",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vM3h4OHp5R1FVTXMwLXFIV1FrbEdfRTZ1Z21SMmVsdlpESm1TVlBXMzlidUM4WlpDRGx2R0V3RXRwb1FrcHF2b0lYa3MxRWRRU05RRnpRblFiOFptaU5EX25NcGFmWG8?oc=5",
-          "source": "Google News • Sexual Exploitation Online",
-          "publishedAt": "2026-12-22T14:33:38.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
         }

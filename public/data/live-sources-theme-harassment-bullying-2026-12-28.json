@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:36:27.478Z",
+  "generatedAt": "2026-12-27T23:40:38.416Z",
   "snapshot": true,
   "date": "2026-12-28",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-28 on harassment-bullying.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -72,7 +72,7 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -114,21 +114,21 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 80
+      "itemCount": 81
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 62
+      "itemCount": 61
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Government must checkmate online abuse - The Hans India",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSGhXaUlRN0xkc3pUZXl5c285LXM3RGtXZWpBV094TExsNFAyLXZCTkFabU1EZmF2R292UUFfaFY3RGVXQXNnVDRZUmJIYks1b3hLWFdTcnhRWkkwU2xxSThzQVI1SmZhbkdaTFpLU0hDMm1YYk9EVUpqd19pbFBPcEFfaDBNLW1lM0ZyWTcxQnphZ9IBlwFBVV95cUxQOGM1NVh0eDRuY3lTbHJyazZ2NDdpclYycGw1UFYtbjkxNHNSSkVCQi1vd29jSEM1QW9QYXVMRVl2V0Rzc0dsc25xQmNkWlM0ZHktaGxmbUM3MTFqUUx3WFZYcGJLMVRiNnZDcEE3c3lucllvamZIR2JNUnVqXzFPcTdFTVRUd2U4Ny1jVjNJZG9UQnVEamd3?oc=5",
+      "snippet": "Government must checkmate online abuse The Hans India",
+      "publishedAt": "2026-12-27T20:18:10.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "harassment-bullying",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
