@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T07:00:01.975Z",
+  "generatedAt": "2026-12-27T14:23:42.075Z",
   "snapshot": true,
   "date": "2026-12-26",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-26 on tvec.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -93,14 +93,14 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 80
+      "itemCount": 79
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 62
+      "itemCount": 63
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Confronting Khalistani extremism Canada's responsibility, not concession to India: Report - The Hawk",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM3pvQm44VEJBdGt1NThwY0tCaGxPa1lkblBmOVR4dlpDc2Y3RmRBN0l1d2pPb25jZ1VUTFhXNmZDUng4SnJvbWxHd1BmN1I1dzFDck42YnRtOUdad0x5ZWpiSkZLdGtieXBMbVVLZWhwR3R5SjRXc0tmOE1mWTJUcjR5bWNqMjFuSHlwMkhjY3IxMU51cFRfdTNCMndmYUhucm1YZEhCaDdQZlp4aUxIR1BBd1BEVllzbF9OV1BjdXptUVkwRGhlSF8tUHYwTTRfbkV6eg?oc=5",
+      "snippet": "Confronting Khalistani extremism Canada's responsibility, not concession to India: Report The Hawk",
+      "publishedAt": "2026-12-26T15:36:30.000Z",
+      "source": "Google News • TVEC Terrorism (India)",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "tvec",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

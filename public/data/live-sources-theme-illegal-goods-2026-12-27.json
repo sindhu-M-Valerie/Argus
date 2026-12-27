@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T07:00:01.975Z",
+  "generatedAt": "2026-12-27T14:23:42.075Z",
   "snapshot": true,
   "date": "2026-12-27",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-27 on illegal-goods.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -93,14 +93,14 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 80
+      "itemCount": 79
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 62
+      "itemCount": 63
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Narcotics sniffer dog Romeo detects 110 grams of ganja hidden inside house in Tamil Nadu - ANI News",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRXJfeUxzblA3bkZFN0EyNklrazktemk2dzR5eVJDMDFCaUtoQWs4cWV1V25CZkM5Q1VQcC1kMDhsSldzeUZKRS1zR0Z2U0JlQ1M2MWNyVmNkUjBsVmhWeWlLd041LXk4LTBDWGZ1Nmp5Sy1mdVBFRmlObmgtdXgzY1phazVQVmJPNWJhRUdsZ2NabzU1aWpiMWZPNEVDNURibUx5cDRNc2hiWFh6bFA4VnBhaDFVaHpQdTNYTmJVNFFzMnJzbm1UM0lNMWVrOFRmSk9zTk1meXIwS0hFMjZmaFgzVTVSdWJK?oc=5",
+      "snippet": "Narcotics sniffer dog Romeo detects 110 grams of ganja hidden inside house in Tamil Nadu ANI News",
+      "publishedAt": "2026-12-27T08:46:00.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "illegal-goods",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
