@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T20:46:36.254Z",
+  "generatedAt": "2026-12-27T00:34:25.786Z",
   "windowDays": 7,
   "endDate": "2026-12-27",
   "collectedDays": 7,
@@ -7,12 +7,12 @@
     {
       "theme": "cybersecurity",
       "label": "Cybersecurity",
-      "totalArticles": 177,
+      "totalArticles": 183,
       "distinctSources": 4,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -40,
-      "reason": "Last 3 days averaged 18.3/day vs 30.5/day before.",
+      "changePercent": -33,
+      "reason": "Last 3 days averaged 20.3/day vs 30.5/day before.",
       "daily": [
         {
           "date": "2026-12-21",
@@ -36,11 +36,11 @@
         },
         {
           "date": "2026-12-26",
-          "count": 32
+          "count": 36
         },
         {
           "date": "2026-12-27",
-          "count": 1
+          "count": 3
         }
       ],
       "topArticles": [
@@ -77,10 +77,26 @@
           "corroboratedBy": 1
         },
         {
+          "title": "AI Is Speeding Up Cyberattacks, but Hackers Still Win With Old Tricks - Arageek",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdTcxaFFubEFXeG90NHBWVVVqMGdBdllLY2djUmt1STJtelBUYW9QZk5JT1J3bUw0QzQ4Z1V0b2dMSC14VFN6V2IwMHVZaV8yYVpxOFRtNmloOGxpVVVvQ2xlVE1lb0xnZ0JGQVJGMWkyX1otenEyYmRlaEZHN01hUVlvay11Z3Bac3BXUlFDYWxFOVVURHJxZzNB?oc=5",
+          "source": "Google News • Cybersecurity Incidents",
+          "publishedAt": "2026-12-26T10:00:43.000Z",
+          "riskScore": 48,
+          "corroboratedBy": 1
+        },
+        {
           "title": "Cybersecurity Highlights: Fake Holiday Parties, Coinbase Data Breach, and More - ForkLog",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTjVvc2pNSXptbk9OX0ZlZ3RjSnhHbXJXZUFISlVZM01vcUxIMm4weE1fSFNoaV9QQXdXTjE3T1dWaGdQWUR5ZVNCdzBubFo4NHNFU28xZ2JwRUR5d3dWU3c1bjltdmxsVGwySGxNQVpYbGw4QTdGcDlyNmQzUjY3QTdzYmdaelNDUHdSeFhFekZ6V2JrN2VEWjFOQTRXY29S?oc=5",
           "source": "Google News • Cybersecurity Incidents",
           "publishedAt": "2026-12-26T04:00:00.000Z",
+          "riskScore": 48,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Cyberattack hits Nexi: Hackers steal payment data, card details from European giant’s app - ET Now",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQV0N3cm9JdDcxOElyWGpPNVpMT2VKaHVlQl9BdXM5RzhfQlQ3VnhRTG1TQjFfRGV1Mmt3MFlyNW5jUm1nLVdJck5kbWI3cy1seDRkZHRvSFRFWmVPbkx1c3dXUDNPTnNuUFVQbDlTM2FTVi1lZXNTUk9UNFhYeWhHc0lrVERpS1dwT0RNWU1faHdObF9pbXVrNG51QUFSSlQtYzVScEJUY1NRTE51R0Z1Y19uejVvVkRmSlozWEhQWkk0MzVDNzZRTDcxVjdtQmRwbUhjTHJ3WFLSAd4BQVVfeXFMTnJNXzZrd1ZiYjdsY3RrR0VsTUVQN19iT05BakpHZUdPN1d4Vlo2WVY0QjluRmpVb2k2MEJmc3BOTmhIQTNJaXA1OGZlemx4Ui1tRW1UU3JXbVpHNFhxOFk1bVJqQ2JfZGlIQjZIZTJSNzBXeG9XU1ZLc3ViN3A0Mzg0b0xzRW82NW5QMEphMmpreUpXNmt3alJUY2oxRFYzUEM1TEJ2MmVsTVhKZXBNc3BlY2NydmR2YXNsVlFCYlVMUUFiMWloVWJsX2R3WG12TzNhV2RjODQ0dVZiX2RR?oc=5",
+          "source": "Google News • Cybersecurity Incidents",
+          "publishedAt": "2026-12-26T02:44:08.000Z",
           "riskScore": 48,
           "corroboratedBy": 1
         },
@@ -91,34 +107,18 @@
           "publishedAt": "2026-12-25T22:43:16.000Z",
           "riskScore": 48,
           "corroboratedBy": 1
-        },
-        {
-          "title": "Adecco investigates Falcon cyberattack following data breaches in France and Belgium - Escudo Digital",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMHhPVExhZkRJMnNKVUl6RHNidktKYTVjYmVkaVdhWGxpV0RVWkt5a2xlVnBDVXlZV0hYOGhQUjJrVktfMnM2WkRLanA4RzJIZ0lGVDczWWJiSGllLWJNUmo4cGYzUEVna3l4andIa2IxanRqUlJyc3lvY2U2dWtqVW9ETFZnQ252T2pva1cyMlkwWkpkWGVuVktxNlhqaHRfMDFRckE4UTY4cVRtVjI4ZnhJbTJqd2tkMmM4N2Y2TjNRLUloeXY3SkpJblRETm52VVE?oc=5",
-          "source": "Google News • Cybersecurity Incidents",
-          "publishedAt": "2026-12-24T12:06:48.000Z",
-          "riskScore": 48,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Experts Warn of Rising Cyberattack Risks in 2027, Could Cybersecurity Stocks Like CrowdStrike See Growth Opportunities? - TradingKey",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ3hNTU9aSEY1RDZkNzJPb0dMclRlOF9BcWxhMl9pZGpfQjRZb3U4WTVjeE0wQnB5bG9CQzFTUDROekRPcElFYk9rT3ZEMGxsV2ZIOENoMkIyUTRoVXVuakRmeDlBOHliMFNBNUVFTldMeWdFRjRMdEtfQTlGVmdrdGtUQ3lEcmh1WG5rZUtKUGlPRXN4b3hMSjE1VHlUWENDMHJwZWNpUzBCS0U3a1kwR2dwT2w0ZV9tV19sal9Pd2NPSTMwZVQ1TE1jbTZmUjRUMEVhNWRvNURtcXAzcVhPRjl5ZnZKVzRnYVE?oc=5",
-          "source": "Google News • Cybersecurity Incidents",
-          "publishedAt": "2026-12-24T09:55:46.000Z",
-          "riskScore": 48,
-          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "dangerous-misinformation",
       "label": "Dangerous Misinformation",
-      "totalArticles": 120,
+      "totalArticles": 122,
       "distinctSources": 7,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -67,
-      "reason": "Last 3 days averaged 8.0/day vs 24.0/day before.",
+      "changePercent": -64,
+      "reason": "Last 3 days averaged 8.7/day vs 24.0/day before.",
       "daily": [
         {
           "date": "2026-12-21",
@@ -146,7 +146,7 @@
         },
         {
           "date": "2026-12-27",
-          "count": 0
+          "count": 2
         }
       ],
       "topArticles": [
@@ -284,7 +284,7 @@
           "title": "Fraud & Digital Identity News – KYC, Scams & Verification - FF News",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OSHZHdFRlTDRqTnJJU2VmdzB6ajAyWDRIWHJXcW1VSnNHZTV5ZkppOHEtQnpxMnNOdERlYl94cHdVM3FjT3J3b0U2UHMwTkotZHpj?oc=5",
           "source": "Google News • Fraud and Impersonation",
-          "publishedAt": "2026-12-26T20:42:24.000Z",
+          "publishedAt": "2026-12-26T23:36:49.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
         },
@@ -855,12 +855,12 @@
     {
       "theme": "violent-speech",
       "label": "Violent Speech",
-      "totalArticles": 9,
+      "totalArticles": 11,
       "distinctSources": 3,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -62,
-      "reason": "Last 3 days averaged 0.7/day vs 1.8/day before.",
+      "changePercent": -24,
+      "reason": "Last 3 days averaged 1.3/day vs 1.8/day before.",
       "daily": [
         {
           "date": "2026-12-21",
@@ -888,7 +888,7 @@
         },
         {
           "date": "2026-12-27",
-          "count": 0
+          "count": 2
         }
       ],
       "topArticles": [
@@ -898,6 +898,22 @@
           "source": "Google News • Fact Check (India)",
           "publishedAt": "2026-12-24T08:18:54.000Z",
           "riskScore": 48,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement - chronicleonline.com",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOSUd3LTctUWliU2ZJd3ZMaW1abmN5YUJqN1lxa2FKSTYtU2FhRFA3VFZKZ0Q0RS00c1JWLU45NXYyRkkzdTJNejJDNUxvZ1FKa3dWRER5VVo1YVdncUgtTzBTLV9ibU1mdDNsNUtvVVB3dkFiRTM1Q0hUdDZLaVB3cDB4YjZkRjlSZGt5WUlscEM3aVFpWEE1R1dBRTIyTFE0b3hJaDFaZ2FydlRIZ0pQQ3phNzRhNnh2TjlIaGtlTkZCa2ZPb2ZLc1lVREhLVEVORjd0U29RN2JEYlpaZDduYmUwbG41cTJNbGlqa1M2NW5Pc1dxY0lDZWFQOGVOQzNScG15NU9jWmlfVHhpT2VV?oc=5",
+          "source": "Google News • Violence and Violent Crime",
+          "publishedAt": "2026-12-27T00:00:27.000Z",
+          "riskScore": 44,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Israel's new leader warns against incitement as latest anti-government protest turns violent - chronicleonline.com",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQU3VPaWtzYUpOZjJRVDZwWmRWb19LaENzQ0ZsUEFpVjZFOTRkdnkwTXRWSGxMZklUU1NHNTd1R3BENGJxYlJ4UDVuaHhCbS04cDF6cHhVWjZWTVBjTzJaLVM0ckw5dGhkMjBvNmVJU0xpVWdKRVZ3ZUVxZFpoaENneW1XbmVHMmFWaC1vZlo1bzR1VXRQWVRndkY5R2F6aC0xNmNJbzl0TFpIXzdtMEFMWDE1U21DMGR5ZlVlSnNhTmZ0V0tYaGFwT05ZZk1ZRFlIYlI2V3BMNlIwLWlqenV1V083UEtrVFRGYWdvb0t3VzhZM1BCVHd0NkpIaFFCOUlJMTBRQS1WWjdESHhhQ0ZmVmFn?oc=5",
+          "source": "Google News • Violence and Violent Crime",
+          "publishedAt": "2026-12-26T20:58:53.000Z",
+          "riskScore": 44,
           "corroboratedBy": 1
         },
         {
@@ -937,22 +953,6 @@
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWmZnTVhzTGROX0JGTFhUOWN4aXhBLXlIbzJRS0lyREtFZUtFMmJuS3ZpVFhFeExOVUI2RTZXOTJHY052WHkwODNzNVpLbDJoTWhSTmJPTExMY0F6NVhnX3FaN3BnTk9Eb0w4SGNHcUVrcFg2VXYzSWVxVmE3V2F4UTVfMXVpQUtjc3phOHlNUGpHT3NiQ3R2NzAzTUNOR0lz0gGmAUFVX3lxTE9ZSy1rZU9ybV9QV1RfV213SWJIem5xSzVGT0ZMTXBXS05hdzVtWjR3djhJRWx0NmFUS0sxYi0yVzFacjNyTThMUEp5OHU5UUVkblI1aTY5U2Y4Y1Yyc2FBb1JKSEg1ZDdQRzdhTm9iZFhaWkZvZGJxc1hibXY3NGVfZC1EYTkySHVJbjlaUWdGbUZSR1d2MzBIdUxtVGFQcFBXSWJGUlE?oc=5",
           "source": "Google News • Online Hate (India)",
           "publishedAt": "2026-12-22T17:55:03.000Z",
-          "riskScore": 44,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Canada funds police training on hate crimes - Social News XYZ",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWlIwYjJ5WTYzR1VJb295b2pqenNjT3l4SGw2MGh4aG00ZFRzbDFBMlpTWFF2blVhWUptWkgwYWljbnJDOTNjU1lGNW9EeEFXVGg0V2VsbXpQcEM5MzBXaFdWOFhuX251RWZVUGM2cUpXd1NDYXltQ0Jad0ZRdWVmakRXOE05cFAyM2d1RFp2cFNrYzNkdGtrUEQ1UUpuSHhhelpzM3VqVTNHbVNMNkh3VHZ5VGhTbGlxSTZiSUNUWVlDOWpzSzBXZVNXSldMVXczSUYxcFBPRUdWdi1XOHVNRW0xdnJIQmNRZGNaSHJFd21LMTlVOE50ZGFpZXVjUdIB_gFBVV95cUxQWlIwYjJ5WTYzR1VJb295b2pqenNjT3l4SGw2MGh4aG00ZFRzbDFBMlpTWFF2blVhWUptWkgwYWljbnJDOTNjU1lGNW9EeEFXVGg0V2VsbXpQcEM5MzBXaFdWOFhuX251RWZVUGM2cUpXd1NDYXltQ0Jad0ZRdWVmakRXOE05cFAyM2d1RFp2cFNrYzNkdGtrUEQ1UUpuSHhhelpzM3VqVTNHbVNMNkh3VHZ5VGhTbGlxSTZiSUNUWVlDOWpzSzBXZVNXSldMVXczSUYxcFBPRUdWdi1XOHVNRW0xdnJIQmNRZGNaSHJFd21LMTlVOE50ZGFpZXVjUQ?oc=5",
-          "source": "Google News • Online Hate (India)",
-          "publishedAt": "2026-12-22T17:46:48.000Z",
-          "riskScore": 44,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Antisemitic conspiracy theories surge on Bondi Beach attack anniversary - The Jerusalem Post",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXMzJKM0hGWXRDNE1HbU9hZmFsN09iSWlrWEVqZHpleHlieFI3cWNCNF82enI2QXpjMFo4dFZiYnFYbWMxamJLZm1zOHMxbk1nZTIwclAtVzlnUkROVFF3ZWY0Rjl5QjBmTEE?oc=5",
-          "source": "Google News • Violence and Violent Crime",
-          "publishedAt": "2026-12-22T08:03:19.000Z",
           "riskScore": 44,
           "corroboratedBy": 1
         }
@@ -1486,7 +1486,7 @@
           "title": "Modern Slavery: The Invisible Chains of a Global Economy - The New Nation",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCY2xhY2dwZnpaaXJZZzZYaGV2aUdjWUtCbjYtczVkNEtkLW5Qa0hNOG9sb3ZfSTROVzZZQmZJdGh0VC1QZDczU2w2dTFUNGM?oc=5",
           "source": "Google News • Human Exploitation Abuse",
-          "publishedAt": "2026-12-26T19:51:30.000Z",
+          "publishedAt": "2026-12-26T21:40:44.000Z",
           "riskScore": 60,
           "corroboratedBy": 1
         },
