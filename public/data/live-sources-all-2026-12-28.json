@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:40:38.416Z",
+  "generatedAt": "2026-12-28T05:57:02.627Z",
   "snapshot": true,
   "date": "2026-12-28",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 7
+    "total": 19
   },
   "message": null,
   "sourceStatus": [
@@ -29,8 +29,8 @@
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "online",
-      "itemCount": 63
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -43,8 +43,8 @@
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "online",
-      "itemCount": 100
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Fact Check (India)",
@@ -85,8 +85,8 @@
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
-      "status": "online",
-      "itemCount": 77
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Illegal Goods (India)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 81
+      "itemCount": 80
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "online",
-      "itemCount": 61
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -148,8 +148,8 @@
       "label": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
-      "status": "online",
-      "itemCount": 77
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Fraud and Impersonation",
@@ -192,6 +192,36 @@
       "provenance": "historical-archive",
       "feedTheme": "violence",
       "riskScore": 56,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Digital arrest and cyber frauds cause Rs 55,000 crore losses in five years; government urges citizens to stay alert - DD India",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRVZXeHBkbHdPUUI2cVF2cTNRZGZDTEQ1dmtxV3l5Q0hiQ2k5azdjRW02bnJHWmJ5RE9VME5pTHJSUk1QNUNPLVlwSTJ6TWIySWtGd2ZlblVMTS1GQ0YxNkZBcUZGZzNCdW1KcXdTWXVoVFpKRUhPQkpqTTR5WXdGcjZsbEk5VnVVRmJ5N3dlRTIwZEN6S29xQ3Y2YTgxQk9SVXJuYndUVFBhQmJlQXViYUs1YkxPQ01HTFkwVm04UXYyTHV1S0diN18tUVRQT01tNjJ5TW5FODNnSHhQ?oc=5",
+      "snippet": "Digital arrest and cyber frauds cause Rs 55,000 crore losses in five years; government urges citizens to stay alert DD India",
+      "publishedAt": "2026-12-28T04:59:00.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 52,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Anti-Muslim hate speech surges in India - New Age BD",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ3hkekNyX0Y1U2thRzlsZkkweTJSVmhINjhFRHpLbjBDb1hrLU9vT0o0Nkl2Rmk4RG50Sm1naktoamJVVXVDNVN5ajJZZE1xOFpRclJmZXotMzUyai1yekZIMC0wNlJYT0NNMDJLNDVQdm9TYVFtcDlOcmw5dWZISQ?oc=5",
+      "snippet": "Anti-Muslim hate speech surges in India New Age BD",
+      "publishedAt": "2026-12-27T22:36:22.000Z",
+      "source": "Google News • Online Hate (India)",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violent-speech",
+      "riskScore": 52,
       "confidence": "Medium",
       "severity": "Medium",
       "corroboratedBy": 1
@@ -242,10 +272,55 @@
       "corroboratedBy": 1
     },
     {
-      "title": "Booking.com Faces More Questions Over Scams as Summer Travel Season Ramps Up - TechStory",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV3dldjdIbE4tejMzcF9SUTRSNHdHUzFVSG1vdktObThDcS1KUFYtVUhUT0lhQUdLNF9EZWhsZ2lwdnpEMHRPU2xrZEowUHBPRHVFaWlLbE9EQzV5dlFaRGhuY3QzQ2w4a1NuR1NNY28tSFBZRHhQb29HY25CTDRhVGpwdlVSSnNNdnhHTVVtYUYzVjRaSGtHeGtSM2pkanM?oc=5",
-      "snippet": "Booking.com Faces More Questions Over Scams as Summer Travel Season Ramps Up TechStory",
-      "publishedAt": "2026-12-27T19:39:56.000Z",
+      "title": "Axis Bank Reports Cyber Security Incident: Is Your Money Safe? What Customers and Investors Should Know - Dalal Street Investment Journal",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRmw4Sl9TcFc5VzdDNE9rcXdtNWRMTnN0LUhfWkIxZTdyWGY3TXNfWWY1RFM3Vl9yWURpNE5OLVlRQnhiNXNhcWlwSl9HOWJhbTJ1TFpmYk9vSWV2WTVORmpqZ3Q4Yzdtb1NiNlQ2cXlBOGp2YXpXR2N0U21SUXVSdy1MVkVKSk9aSUthTTRIb1hSWUNkVS0tOU41bGZOOUdXYTh4eXZHN2VHY3dJam15cTdoTG1tUXY5LWp5RWU3SGIxMkdiNzZsQUR1TVZUUzdmTGhzdDFPazkySTJNQXRrYmRld0w?oc=5",
+      "snippet": "Axis Bank Reports Cyber Security Incident: Is Your Money Safe? What Customers and Investors Should Know Dalal Street Investment Journal",
+      "publishedAt": "2026-12-28T04:54:40.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "138 Maybank Singapore customers lose S$227,000 in cyber security incident - 联合早报",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUGREdVFOaFhMdHpzRlhHRksxeGY4X3ZOSlh6Rm9KNmw0QnZRYXgxWWVTWTByei02M1dqVUdvNk9kTmNXVm5kS1lhY3hFc0JkMTNPejA1a2o2anFCS05jSFZleEIwSm9ka0dSRHZhVkNlYTJIWnBFQzF1TUlIaHNDUFl3ZUpHbkNDTVh3YmlwbldQdjhZQ0NPdDJkSEpoNmltY29NNERSa0lMR2hKVmozaHp3?oc=5",
+      "snippet": "138 Maybank Singapore customers lose S$227,000 in cyber security incident 联合早报",
+      "publishedAt": "2026-12-27T23:02:12.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "'This is not me': The deepfake at the centre of a demerit points racket - ABC News & Headlines – Australian Broadcasting Corporation",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLXotUXF3NDJJSl9aOENKSFdfcmhUNk5wSXRock52SHl4R0hUbDUwQzNWeFVSMFBvUDdReHRySzZTNlhhMFFfNTVYcDdBS1B6N2xXdHBHQzZWTm93NThnR1drazFwRkRKOHRQVHZ3eVlFakhWRlZ6M1VQSXRMbGdDREtzVkViQldyX1QxVGw0ZE55RkdsVEVwdEZOaWdiQkZzSV9CMHNR?oc=5",
+      "snippet": "'This is not me': The deepfake at the centre of a demerit points racket ABC News & Headlines – Australian Broadcasting Corporation",
+      "publishedAt": "2026-12-27T18:52:41.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Explained: Ukraine's scam call centres, their scale, operations and impact - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUzV1SU53TGRtZWViSVZfV3JaVTZ3RWpVWUltRjVicHA3SXY3WW1DSHh4VFFObWdlQ3VGVllScUU0TDZZU0F0bEtPNmctcjltdmFBQ1RySEQ5WldFSnoxMHY4UkpmbjZzSHR0LUFnZ2FUcmNuRGJ1Y2FqR1BBaEoxaHEyUnhZTGxXUUM0eUNWM0tXQkFqUUIyVnJOUjhhSUhsdGpBeEY4ZERTRDZrQ1F3MlVIc0RSYUh3dFZVQmxxcl8xVkdTeVJ5N2FQQ2lEOFI3OXfSAdcBQVVfeXFMT3dJMkZCUzJrLWVhanNSN1RWNW1Qb1lpQzVIYW53SUgxbG43aXBuaWtjM0RiajZyNlZ4TklmVi1kWHpSRmg0SjZRREt2UmZ4SWY5YkxBWG5MQi0wN1FSN01oSHRiZGlZN2g2RVlURW5sSnVxMklGNFJkVGhldjBlMVpUQ1FZaHRuaHFJaDNBZmJaUVFJNGM4UXZpcnU4ZUJCeDhTaTlQSnRXS0VtTzR2TEhVSnNWVUZ1VzdkMWlOWUdCOEpTSi1uZmluTGpHT2FCYW5ranB1NzQ?oc=5",
+      "snippet": "Explained: Ukraine's scam call centres, their scale, operations and impact Business Standard",
+      "publishedAt": "2026-12-28T05:14:53.000Z",
       "source": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
@@ -257,10 +332,115 @@
       "corroboratedBy": 1
     },
     {
+      "title": "FNB fraud warning - BusinessTech",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoMlgxRU5tdUtKczgxMGl5c05VeVgxcmFObkFwTnc2Q0hMRVhBNXNfN3d2NHJ4Tzdmenoxa201ZHA5Ny1IRnp0ZUFGZXQyWUt1Q3pFLW9mLUFIb0NoTTBGZmZDQkRCYkVrY0QxWE1RRkdKbFhNVlE?oc=5",
+      "snippet": "FNB fraud warning BusinessTech",
+      "publishedAt": "2026-12-28T05:09:43.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Banks raise cyber cover, but sub-limits and exclusions could leave fraud losses uninsured: Experts - bfsi.economictimes.indiatimes.com",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMUk5UHBUWVNLLUgtdXRtZkpEd0otTTg2QUtyeTdqQ3F2ZG9DSUxYMlloRU9zNWRoYVlRVWwxVUs2MHY0cThwbEh0WFd3NFhnWks0cTItZDAtcEhmdUdPT0lXSlJzRk1RRVdJb3JpN3dheEF6aF9iMDc1M0R4WHd4dmpJNHpUSm84cktJWU5NMW5SX0NIMG9VVmU3WUtaZjAzZkVMMWg1Ry1LZ2ZaZ2JiOXcxTFdqWVRWMnRsaVJGSllIb2Q4Q0RJTHhjeDEtWmVqb3F1LVc0QW5lSWpra3lzRGU1OFB0VEVyYUEyNlJ30gHzAUFVX3lxTE1XZWgzMDBIN1Jrckc2N2hKRFZhakk0dWtKazFkVDFyczNzME9vS3MxNHl3cW9xa29fQzRUQ1ExaHJnODh6c0NQVkp2amR3cEN0bXZhSy1sY3U0aDhjeHIyUk5mRzM0aXl0QXozcWlTTEUyN0JPNVBjcEN2SzFNT3BUdlpfS2dWS1NQTG1RQ3BKeXhCaXM2azVGYkhYbjhKVk1zcVBYMURGUFQ5MEdUN0VQSGhvOXltNTJNNHVOVTJ1YVpJRl9PVF8tWnhPVTFnbkcxSFhOczk1TTczMmtiT0lfbmFxRWZONFNlTkUybWhuRmg5TQ?oc=5",
+      "snippet": "Banks raise cyber cover, but sub-limits and exclusions could leave fraud losses uninsured: Experts bfsi.economictimes.indiatimes.com",
+      "publishedAt": "2026-12-28T03:09:07.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Booking.com Faces More Questions Over Scams as Summer Travel Season Ramps Up - TechStory",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV3dldjdIbE4tejMzcF9SUTRSNHdHUzFVSG1vdktObThDcS1KUFYtVUhUT0lhQUdLNF9EZWhsZ2lwdnpEMHRPU2xrZEowUHBPRHVFaWlLbE9EQzV5dlFaRGhuY3QzQ2w4a1NuR1NNY28tSFBZRHhQb29HY25CTDRhVGpwdlVSSnNNdnhHTVVtYUYzVjRaSGtHeGtSM2pkanM?oc=5",
+      "snippet": "Booking.com Faces More Questions Over Scams as Summer Travel Season Ramps Up TechStory",
+      "publishedAt": "2026-12-27T19:40:20.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Bunnings Warns Online Customers of Wider Data Breach - www.suaralandak.co.id",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oWHNjOHZualBsTkx6b0hFMm9YVTFzSURpQWFlQ0xCNy1vcWRCSV8yMHdpUkVYLWZvOHlYVHk3cDA5eGpVenNvcFVBWHlyMGZNZjJtLU9qdV95X0d3d3hUR2RwcHdfQ3RoU21yU2JfbXlMM0tYQXc?oc=5",
+      "snippet": "Bunnings Warns Online Customers of Wider Data Breach www.suaralandak.co.id",
+      "publishedAt": "2026-12-28T02:31:39.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Maybank Singapore's banking platform hit by cyberattack, resulting in S$227,000 in unauthorised fund transfers - The Edge Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45UzdWNS1yNzdseEpwMU5ZVVdJQXMwM1hqNklOem5XUFlsOHNuV0FpdXdyNGNFZEFZLWg2VjlYSGpxMlRXc19ZMEE2VDBibWxI?oc=5",
+      "snippet": "Maybank Singapore's banking platform hit by cyberattack, resulting in S$227,000 in unauthorised fund transfers The Edge Malaysia",
+      "publishedAt": "2026-12-28T01:05:18.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Rogers Communications reports data breach affecting customer information - SC Media",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObWVtLUx2ODNNZTBNT2h0TklrYmZHdVF4OFR3MXFwVjNIc3g4bURQa3NZbnJoU3ppbUZyNEFFRUhzNHpaWXJqai01LTY0RDlmc0FEbE9DZm8wNnR6X21qT2Jzc2YyaGhDYkFqcnh0RnZ6bzZiLXRSelNYRUpZM0Zla1dsaHphQ1lJQmk4X0c4VkdRbXlvYW1tOXN5czRSS2d3MENUcQ?oc=5",
+      "snippet": "Rogers Communications reports data breach affecting customer information SC Media",
+      "publishedAt": "2026-12-27T23:50:55.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Linktree Warns Users of Data Breach After Unauthorised Access To Intercom Customer Information - LinkedIn",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV2txOG0wOWhPbW9pSDJkaENDQ28zRFNmb0xvaUNXOXNjYnVHbjJTazhtYVM1bERIbG53SEprV1VIYUFjVGJFZXBHTzRjaDloQ1NRU0tTNGIxNi02NU92dEZkVXY1bFU3LUNQUkl0eDIyVnhtNV9XUEdNdFZGcUo5NmdBZll5anUtVDRRa0JZc0hpQQ?oc=5",
       "snippet": "Linktree Warns Users of Data Breach After Unauthorised Access To Intercom Customer Information LinkedIn",
       "publishedAt": "2026-12-27T23:34:43.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "MyHome.ie suspends website access as wave of national cyber attacks continues - Irish Independent",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVWV0ajNkdDZobHZ0VDhfa0lkZWxqaUpoRlBNSi1oR18wYmg2OXNwc3lJbzBjS2Jkdm00Q29JRVBwUDBnWDRoclpvMEpQLVItbkp3Z2RZMUJpRFRBNjlacHNLOEJqWmlKT1NNVTNFQzNub3BNYjZabGNTOWlKS2JKSDZDTklrNnFWbHN2dy1OdW93am9vQ2dvMEl2aUoxNWFLVWN2UXd2b2EzRFN3Tk5nY25pVkozREVyMEZHaTVGT0VEbXRpZWtVb1VR?oc=5",
+      "snippet": "MyHome.ie suspends website access as wave of national cyber attacks continues Irish Independent",
+      "publishedAt": "2026-12-27T21:23:00.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",

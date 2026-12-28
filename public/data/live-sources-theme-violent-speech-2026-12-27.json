@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:40:38.416Z",
+  "generatedAt": "2026-12-28T05:57:02.627Z",
   "snapshot": true,
   "date": "2026-12-27",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 4
+    "total": 5
   },
   "message": null,
   "sourceStatus": [
@@ -29,8 +29,8 @@
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "online",
-      "itemCount": 63
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -43,8 +43,8 @@
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "online",
-      "itemCount": 100
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Fact Check (India)",
@@ -85,8 +85,8 @@
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
-      "status": "online",
-      "itemCount": 77
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Illegal Goods (India)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 81
+      "itemCount": 80
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "online",
-      "itemCount": 61
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -148,8 +148,8 @@
       "label": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
-      "status": "online",
-      "itemCount": 77
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Fraud and Impersonation",
@@ -191,6 +191,21 @@
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "violence",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Israeli PM denies claims of media censorship, abandoning Syrian Druze, warns against incitement amid protests - Dailyhunt",
+      "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQdExLUlA0b2xGOG1QXzFqUVk5WDZWY0F0ZlREemhmSUhEWHFZdDlHbTg3QklVQnZfZVJxcEdYT2RHaU1YWTJCLU8yeFNvYUdGNGQxbEtNWVZZSmk1cG5vMVpsQUN5Y0JLM0t0aEFqOGJhS2hoY29yeHBLdGFMV1VJRFl3WkhFX0UzSEdIR2ItaU9nWHJIRW1sV1h0WURzQmZIS3BWRDNWb0JkcXA3NUtldWJZZXJ1TFMzMHQyLS1Ga2VMUVRVTjJpcTh5ZTBIMDVNanVna1d3LU9HNVMwdy04OE15MmU5SkRtd3RmMExuT1NtakNPYVFUbGR2Ymh2VldXWGFZMFBjQkQtV01ueGRVeVhsYUt0d2RWS1AxQ3JyZVFGd054NHBrTzNkXy1CSHRBRGNha21DdGZmb2FuV3NJSlJRVjdfOE1CVnhaSU9IVmpFZFRJUEpxYWJndFFQQnFzeG5nUEtBVktxd3ozeWdjZ1dzNndfOG9qQXVCeXJXWTFsOEFURWEw?oc=5",
+      "snippet": "Israeli PM denies claims of media censorship, abandoning Syrian Druze, warns against incitement amid protests Dailyhunt",
+      "publishedAt": "2026-12-26T22:26:55.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
       "riskScore": 44,
       "confidence": "Low",
       "severity": "Medium",

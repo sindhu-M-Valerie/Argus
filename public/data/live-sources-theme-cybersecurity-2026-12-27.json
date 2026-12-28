@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:40:38.416Z",
+  "generatedAt": "2026-12-28T05:57:02.627Z",
   "snapshot": true,
   "date": "2026-12-27",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 23
+    "total": 25
   },
   "message": null,
   "sourceStatus": [
@@ -29,8 +29,8 @@
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "online",
-      "itemCount": 63
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -43,8 +43,8 @@
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "online",
-      "itemCount": 100
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Fact Check (India)",
@@ -85,8 +85,8 @@
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
-      "status": "online",
-      "itemCount": 77
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Illegal Goods (India)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 81
+      "itemCount": 80
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "online",
-      "itemCount": 61
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -148,8 +148,8 @@
       "label": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
-      "status": "online",
-      "itemCount": 77
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Fraud and Impersonation",
@@ -291,6 +291,21 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd2VBUmc3X2NlTnhYY1JoNVVqMVFYMnhhMDBIak04TF9vZHhJUVM2ekg2QkUxbUtFdm9qOXJXNEI4OEVHY3FIVC1PVGJhZnJfZ0ZjNThuY3dMQTZrWldWYzk5dkFLazVfNVFWbWRrZVppSjNXSmpDQzlpQ0Z2VEdkLXBOQ3MzeUw1ZTJrOUJIMkJpcTBZNkN4ZDZKR1NUQQ?oc=5",
       "snippet": "Christmas Cyberattacks Hit China, South Korea and New Zealand, Millions in Funds and Sensitive Data at Risk https://ascendants.in/",
       "publishedAt": "2026-12-27T12:13:43.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Yonsei University Data Breach Exposes National ID Numbers - TechStory",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRHF0b0hXdGlJbGpLZGJPcjJEc09VaHNDSWY3VlVSMTlsSkNpSHdCMEcwWFBFUWtPODY4YjRrQTVZc0taVTVVUmRkTEEtSGthenBjTHhMb0xtWUFrSVFqUE0zN0NZbWZTNVMtaGNDUkVDcXVJTThmX0kwWTlJaHdINERqZHc1UQ?oc=5",
+      "snippet": "Yonsei University Data Breach Exposes National ID Numbers TechStory",
+      "publishedAt": "2026-12-27T12:09:35.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
@@ -455,6 +470,21 @@
       "title": "What to know after Rogers reports recent cybersecurity incident - CP24",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaS12cVRuT2U1X0lrdFY2T0tacm1kakdaVXBzZUxkaHZHcHFMeEVWME5VUmJ5NG5tbUd4TmJBYllQUUktUVBaTWVsbHZleEx0U29PVFBLYW1IaTI5aUdCclQ0QjcxS0xPam12QXRBOVBMa2lCMkEzN05UZzNOM0pWald4VDFrQThIQ2Y2YW9UY0RUTWdGZFdtand4MHpyYnRGN1g1Mlg3aE1nTl9LRy1SMHRrOC1aT3k0bWVOT1I3LWotenc?oc=5",
       "snippet": "What to know after Rogers reports recent cybersecurity incident CP24",
+      "publishedAt": "2026-12-27T01:01:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "What to know after Rogers reports recent cybersecurity incident - BNN Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUGpvSjlsd1VQYmpyczhaaGVXMkhYUl9BTDdBbGl4TE5tN2FwSjd2MnNaWjQwTVlvbmVKUFNTeUFYa1JtU1FHcVE3UE9wRTNkcHU2R1M2ZWtOVFhLdDNJdnhOa0ptNXlETWkzUmg3bGN5bzVpNnJpdWpPTzg5bjNGQVk3Q2RkYjdyVmJRWENueE9uT2pSTGIzcUw4WDRhZTVScGxBMlUxSGpuR3I0QUhIbW5OcU40ZWYwMXRXMGkyLTdTTU8xN1NjSnp4YU93TkhrTmo0bkR0WFR6QQ?oc=5",
+      "snippet": "What to know after Rogers reports recent cybersecurity incident BNN Bloomberg",
       "publishedAt": "2026-12-27T01:01:00.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",

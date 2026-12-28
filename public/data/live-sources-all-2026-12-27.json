@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:40:38.416Z",
+  "generatedAt": "2026-12-28T05:57:02.627Z",
   "snapshot": true,
   "date": "2026-12-27",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 56
+    "total": 60
   },
   "message": null,
   "sourceStatus": [
@@ -29,8 +29,8 @@
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "online",
-      "itemCount": 63
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -43,8 +43,8 @@
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "online",
-      "itemCount": 100
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Fact Check (India)",
@@ -85,8 +85,8 @@
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
-      "status": "online",
-      "itemCount": 77
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Illegal Goods (India)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 81
+      "itemCount": 80
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "online",
-      "itemCount": 61
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -148,8 +148,8 @@
       "label": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
-      "status": "online",
-      "itemCount": 77
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Fraud and Impersonation",
@@ -317,6 +317,21 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Fact check: Did Emma Watson oppose Arabella Stanton's casting as Hermione in the Harry Potter reboot? Here's the truth - Dailyhunt",
+      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNTXFrVTlndldxanhLZTlKdWpiS3hFQ3c0bHFuNFBBTkR4aUtEWllDU0Y3UEYwLVdrRzU5V1ZkUjFpbWtzT3lacUtPaEtmS0lzNlBzYWFlRFZ5MGpDcDdFMktmcUVuOVF1Xzh4dVAtdG5mVmFFSkl4VUpJRVFUNkJmTkdqenpaS3l3T181V0IyVEdveENpTGJhRnZrZWNGeGRPWFhnVDdCS2FGN0hVOXpRVGY4TC14cXpqMkdqa3pVYWV5cFZzWS1aQ205SGlaZ2oza1dBbm4xV2p0WVpGazR0VUJBckJCVlMwdk1xdzR2S0dxWWtLamY4ZmVqRTRiT3c1cWpMaDlpSFZrUzlkSDk1dDVfZ2dsYlFjOXhWd0hFWDBaZlNQNnIybg?oc=5",
+      "snippet": "Fact check: Did Emma Watson oppose Arabella Stanton's casting as Hermione in the Harry Potter reboot? Here's the truth Dailyhunt",
+      "publishedAt": "2026-12-27T02:51:42.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Who are James Brady and Shelby McKneely? American couple's Jaipur NGO connection and alleged grooming of minor boys under police investigation - Indiatimes",
       "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPVXVaX19keUxtdThZSjg0SmJwS0ZOd24xV0RiN2J3ejEwU29Tb0tQRzZqZTVhTXU4SlN3a1VESU8wQTFueEZoekxmRmtBWGhPYTh5T3ZkQXZzNzhVZTBjMi1ub1NUa0pqcFJHOGZaN3FBTTZCV3Blek56cEMtMTh2TU9pMHFSblU1emc3clZVZ3NWbE0zdndlLUt1RVdhT3M5aTJHcTliR1NDVTVlbDBkUUdUMzZhR2w4dTNndkR5NGxSQzk0eFdMdDZUR1FGQVRLcm9NVXp4UDdvMTlZenhwRDhCLWoxWmQwVkJYdTZqV1gzOTAtVEMwOVhrWHUtWDlsQkZQMTlZT0tSeC16NEMyTU9KU3dPOU9LN2hMQmZ0WXFzYkc3bmNZc3p3VdIBsAJBVV95cUxONTlSWmlSV2Q3Wm9PdWhGOVVrQzBDa1NOdEtCaEpPR1NvX2w2VlJaTExwZWFwOG9HblRIZ29tQTIxLU1aMm5BcjhxMk1RTC1yekFXbTF3ZjNHTnh0NXRMWnJNOHFsSWJFZHUyQnVxbjVYQldBQ3NSNFdpUXVmYzBuMzFhNnVoTVFHSjlsa1ZsOTFuMEt5dXdjN2w4YmE3b1d5T0NoNjdWaGdRMXJiMUV2X0pJdVFoOFdLLWxMdzZVZjZTbVhBSTk3SExZT0JGXzN2TTUtemJPQTJuNjAtT0JneC1ZOU9KTUVwNXpSSVNmWm9pUXVkUmNMQ21zUnpjbHcycmEtaDFUd19Ubm0zMjNCNTVvSnFDMWZXd1ZDSVV2cVFMWDdZVlBhMkN1T3BOa2tY?oc=5",
       "snippet": "Who are James Brady and Shelby McKneely? American couple's Jaipur NGO connection and alleged grooming of minor boys under police investigation Indiatimes",
@@ -336,21 +351,6 @@
       "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOQkx6OC03NzFBcGo5NVplX2pmWjdIUlNYTm9OeTBhZi1lX0h2d0ZSSG1HYm9hek9YenByLW5XVUtiVXA5TFFGc05sUUh5ZnhPdXZrSlBkWVlmRVk3VUFZVHVLU2ZhV280NDRpNl90WVFkTlR5YXR6MWZ3c1pMcmF3eUJSMFpsUjhLNDQxT1NOcGdOTEprM0ZUNm5rR1paeHFxWmRCSVB5Umw1NUhkeEk0WF9KOEVwM2hrSXhlMHJJeWtwQ01uZXdTd0VHVkxXM19EaEtpRVdNU2FxMHljNExGSi1uTTZYd3hWX0pSNjJRbkhfOW1BZGctN2NpZ19iZ3dnU0ZZdkhTbHZDLTlyWFQzYXI3Sm5fNGFUbVQ4Ymx6RGJDakUzalFVWmpCd3Z6eVlNemF2c21QM1luclJq?oc=5",
       "snippet": "Fact Check: Did Tom Felton say Alan Rickman would be 'turning in his grave' over Paapa Essiedu's Severus Snape in Harry Potter reboot? Dailyhunt",
       "publishedAt": "2026-12-27T00:34:13.000Z",
-      "source": "Google News • Fact Check (India)",
-      "theme": "dangerous-misinformation",
-      "type": "News",
-      "provenance": "historical-archive",
-      "feedTheme": "dangerous-misinformation",
-      "riskScore": 52,
-      "confidence": "Low",
-      "severity": "Medium",
-      "corroboratedBy": 1
-    },
-    {
-      "title": "Fact check: Did Emma Watson oppose Arabella Stanton's casting as Hermione in the Harry Potter reboot? Here's the truth - Dailyhunt",
-      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNTXFrVTlndldxanhLZTlKdWpiS3hFQ3c0bHFuNFBBTkR4aUtEWllDU0Y3UEYwLVdrRzU5V1ZkUjFpbWtzT3lacUtPaEtmS0lzNlBzYWFlRFZ5MGpDcDdFMktmcUVuOVF1Xzh4dVAtdG5mVmFFSkl4VUpJRVFUNkJmTkdqenpaS3l3T181V0IyVEdveENpTGJhRnZrZWNGeGRPWFhnVDdCS2FGN0hVOXpRVGY4TC14cXpqMkdqa3pVYWV5cFZzWS1aQ205SGlaZ2oza1dBbm4xV2p0WVpGazR0VUJBckJCVlMwdk1xdzR2S0dxWWtLamY4ZmVqRTRiT3c1cWpMaDlpSFZrUzlkSDk1dDVfZ2dsYlFjOXhWd0hFWDBaZlNQNnIybg?oc=5",
-      "snippet": "Fact check: Did Emma Watson oppose Arabella Stanton's casting as Hermione in the Harry Potter reboot? Here's the truth Dailyhunt",
-      "publishedAt": "2026-12-26T22:51:42.000Z",
       "source": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
@@ -426,6 +426,21 @@
       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQRHdXZGFpVWRNQnRxQjN3QVFBejhTY2dSRUJxNDVzanVGQ19ZVHFiS3ZEdW9HWlJETU9GTmZpUjlMakxvVXpKU3BORUtieUhpUTZVbVBpSUdqNnBUQl9DQ3BjVlNDOXR2MWd0NDNfMk9PNV8yY2lVZ1RCbndHWjN5QUxubUYyb2U5ODdjaVdXc2h5N1FJdXJrYlVnXzNJM1dFX3BldW45QzQ5TlR0MlZ5eWctTUY2ZDE3dUFRTFowMjBXS0Fxb2l6Z3RBelA0dmpqelBpUFZCakdBNkNEazlJSFctWm1BZ2RWaXh1Um1iUFlONVNoeXprOEU5NEJEZEJyVE9uZ1pB0gGLAkFVX3lxTE1zRG9rOXQzT0lnaUhmZ2xJWHZDdUw5OV80Q3hlYW9DVU5CeV9lcElTVVhwUWNaOGVTdS1iZWoxRmJTelFIVGhDUWpyZTdnUGx6d0lyS1FhN2FIQm9aM0xEM0cwQ1BkMWRrUnJpanZNNExvcTByUnVjYVZJSWVkb3BHdDltb1NzVGRMeDFSMmdJYlExa3VHTFVDNWlaT2RUN2ZadlZYUE1GbVRZQjBIWDJqbmdpeUFWM1QzejhOTDU3UGJBczlBdmJOSWxQVThRM3JhUTFYSURlaWRhU0M1Ym02ZW9qWHFOdFVSWENtYkl3QldiRWE5bzktSENST0ViczRFLVVrWnFIRmNrZw?oc=5",
       "snippet": "Indian-origin teen dies by suicide in US; probe reveals 'inappropriate relationship' with teacher The Times of India",
       "publishedAt": "2026-12-27T10:06:00.000Z",
+      "source": "Google News • Suicide and Self-Harm (India)",
+      "theme": "suicide-self-harm",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "suicide-self-harm",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Indian-origin student, 17, dies by suicide amid alleged inappropriate relationship with teacher - Udayavani",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNG9QcmpBVmx5TTRJMkVEV2VJemxiVVdLNk1BZ1F0a3E5ZEdCLVUxbllhV0FONENHNGhIRTg1aDFGMzlVak1yLW5zQ0NWeE5HdUJpcHlqS1ZhdjIyY3NPd0FXT1NjV09nVjc5N2xvZ0llZlN2dzJOVmJBUG9ucVB3WWpVZ3I1WE9Ib0E0eWYzZnpMT25WOF8tMm5SdDJtT0ExLV84dGNJaXNvcDdMMGk0eDRlYmwwaGUwdHpza2YtNGFtSFE4djVuUW9qeDFhTFVub2FRdjRUNA?oc=5",
+      "snippet": "Indian-origin student, 17, dies by suicide amid alleged inappropriate relationship with teacher Udayavani",
+      "publishedAt": "2026-12-27T09:35:35.000Z",
       "source": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
@@ -632,6 +647,21 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Israeli PM denies claims of media censorship, abandoning Syrian Druze, warns against incitement amid protests - Dailyhunt",
+      "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQdExLUlA0b2xGOG1QXzFqUVk5WDZWY0F0ZlREemhmSUhEWHFZdDlHbTg3QklVQnZfZVJxcEdYT2RHaU1YWTJCLU8yeFNvYUdGNGQxbEtNWVZZSmk1cG5vMVpsQUN5Y0JLM0t0aEFqOGJhS2hoY29yeHBLdGFMV1VJRFl3WkhFX0UzSEdIR2ItaU9nWHJIRW1sV1h0WURzQmZIS3BWRDNWb0JkcXA3NUtldWJZZXJ1TFMzMHQyLS1Ga2VMUVRVTjJpcTh5ZTBIMDVNanVna1d3LU9HNVMwdy04OE15MmU5SkRtd3RmMExuT1NtakNPYVFUbGR2Ymh2VldXWGFZMFBjQkQtV01ueGRVeVhsYUt0d2RWS1AxQ3JyZVFGd054NHBrTzNkXy1CSHRBRGNha21DdGZmb2FuV3NJSlJRVjdfOE1CVnhaSU9IVmpFZFRJUEpxYWJndFFQQnFzeG5nUEtBVktxd3ozeWdjZ1dzNndfOG9qQXVCeXJXWTFsOEFURWEw?oc=5",
+      "snippet": "Israeli PM denies claims of media censorship, abandoning Syrian Druze, warns against incitement amid protests Dailyhunt",
+      "publishedAt": "2026-12-26T22:26:55.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Israel's latest anti-government protest turns violent as new leader warns against incitement - The Tribune-Democrat",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNR1h4Ny04N0E2QjBVNFJOcFQ5V3d5emJaUm42WjNWbm8zenNtVlNNVnFIS3NoX3hxaHJHNTlTVF9Lb2h4NXc0T2NubExVR2xNWVNwM1V3T20ya3FnY1A4aXZJYTMzbDd3QXN1RHg3RUZ3cWtMSlE2ZERxWlV2Yk4tdU9oMGFpZ3RNUUNjSGdrbTdkS0Z6ck85WGFwa0Q4UWR2amdGWjFYMUJzNnE1VWFvUUh1amRBdTBMSWtPMk1sRHJQMHduTmFjSEhsYmprUzBfRVh4YThUZ2p4SnNMdVF4MVJmSlBhZFlObnRvU1gzUEVfWjdvR3VwWmhyWWg1cGM?oc=5",
       "snippet": "Israel's latest anti-government protest turns violent as new leader warns against incitement The Tribune-Democrat",
@@ -771,6 +801,21 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd2VBUmc3X2NlTnhYY1JoNVVqMVFYMnhhMDBIak04TF9vZHhJUVM2ekg2QkUxbUtFdm9qOXJXNEI4OEVHY3FIVC1PVGJhZnJfZ0ZjNThuY3dMQTZrWldWYzk5dkFLazVfNVFWbWRrZVppSjNXSmpDQzlpQ0Z2VEdkLXBOQ3MzeUw1ZTJrOUJIMkJpcTBZNkN4ZDZKR1NUQQ?oc=5",
       "snippet": "Christmas Cyberattacks Hit China, South Korea and New Zealand, Millions in Funds and Sensitive Data at Risk https://ascendants.in/",
       "publishedAt": "2026-12-27T12:13:43.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Yonsei University Data Breach Exposes National ID Numbers - TechStory",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRHF0b0hXdGlJbGpLZGJPcjJEc09VaHNDSWY3VlVSMTlsSkNpSHdCMEcwWFBFUWtPODY4YjRrQTVZc0taVTVVUmRkTEEtSGthenBjTHhMb0xtWUFrSVFqUE0zN0NZbWZTNVMtaGNDUkVDcXVJTThmX0kwWTlJaHdINERqZHc1UQ?oc=5",
+      "snippet": "Yonsei University Data Breach Exposes National ID Numbers TechStory",
+      "publishedAt": "2026-12-27T12:09:35.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
@@ -950,6 +995,21 @@
       "title": "What to know after Rogers reports recent cybersecurity incident - CP24",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaS12cVRuT2U1X0lrdFY2T0tacm1kakdaVXBzZUxkaHZHcHFMeEVWME5VUmJ5NG5tbUd4TmJBYllQUUktUVBaTWVsbHZleEx0U29PVFBLYW1IaTI5aUdCclQ0QjcxS0xPam12QXRBOVBMa2lCMkEzN05UZzNOM0pWald4VDFrQThIQ2Y2YW9UY0RUTWdGZFdtand4MHpyYnRGN1g1Mlg3aE1nTl9LRy1SMHRrOC1aT3k0bWVOT1I3LWotenc?oc=5",
       "snippet": "What to know after Rogers reports recent cybersecurity incident CP24",
+      "publishedAt": "2026-12-27T01:01:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "What to know after Rogers reports recent cybersecurity incident - BNN Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUGpvSjlsd1VQYmpyczhaaGVXMkhYUl9BTDdBbGl4TE5tN2FwSjd2MnNaWjQwTVlvbmVKUFNTeUFYa1JtU1FHcVE3UE9wRTNkcHU2R1M2ZWtOVFhLdDNJdnhOa0ptNXlETWkzUmg3bGN5bzVpNnJpdWpPTzg5bjNGQVk3Q2RkYjdyVmJRWENueE9uT2pSTGIzcUw4WDRhZTVScGxBMlUxSGpuR3I0QUhIbW5OcU40ZWYwMXRXMGkyLTdTTU8xN1NjSnp4YU93TkhrTmo0bkR0WFR6QQ?oc=5",
+      "snippet": "What to know after Rogers reports recent cybersecurity incident BNN Bloomberg",
       "publishedAt": "2026-12-27T01:01:00.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
