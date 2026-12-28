@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T05:57:02.627Z",
+  "generatedAt": "2026-12-28T16:15:20.106Z",
   "snapshot": true,
   "date": "2026-12-28",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 1
+    "total": 2
   },
   "message": null,
   "sourceStatus": [
@@ -29,8 +29,8 @@
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 66
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -43,8 +43,8 @@
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Fact Check (India)",
@@ -72,7 +72,7 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -85,15 +85,15 @@
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 77
     },
     {
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 78
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -120,8 +120,8 @@
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 63
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -193,6 +193,21 @@
       "feedTheme": "violent-speech",
       "riskScore": 52,
       "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Keralam Police to act against those spreading communal hate over K Jayakumar’s death - Onmanorama",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVzdyY1lXaV8yV0hCMHBZNzM1VFlwMzI3MzlFZTRFWENKdk02MDRMdUF4c0FUYUc0eVJnTzUyaUZOQ2FUaUxuaGxKbkF6ZklKd1hkc0hlTkVJN3FLT1haNGs4aW9wckFFejVKdndfTldkdjVQc0hJbjVRa2VFSHJEUkNmSWd3aHJTZnhsS0t6aWEtcWxMVHR0cVlFMzRaYVRidTNIMWU5R0dDYU54eF84c3dEWTN1Q00yemtKcHlYeUhMUQ?oc=5",
+      "snippet": "Keralam Police to act against those spreading communal hate over K Jayakumar’s death Onmanorama",
+      "publishedAt": "2026-12-28T07:24:49.000Z",
+      "source": "Google News • Online Hate (India)",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violent-speech",
+      "riskScore": 44,
+      "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
     }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T05:57:02.627Z",
+  "generatedAt": "2026-12-28T16:15:20.106Z",
   "snapshot": true,
   "date": "2026-12-27",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 12
+    "total": 13
   },
   "message": null,
   "sourceStatus": [
@@ -29,8 +29,8 @@
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 66
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -43,8 +43,8 @@
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Fact Check (India)",
@@ -72,7 +72,7 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -85,15 +85,15 @@
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 77
     },
     {
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 78
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -120,8 +120,8 @@
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 63
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -261,6 +261,21 @@
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ1BmbzVkUnltT2VoNjgwMWthZEwxZXRheDBjSzBZbk1hWmdqeVZhdWIwNVNYWGk4eU1wQmtkck1KSHRTQUhmWmFMMENCZTJDZE9qbkRZTXcwcHVBWlN4SG1fSTNDOElTTXp0ZTBWTng5LUdzQ3Z2RU51bEVibGpmTWQwVllGSXRSLS1iUS15YmVORHZSazNmTUkwQ25wek9zZkwyMTM0X0Z6NTQxRGJVU0hqaWpHZldzM1p1RNIBwgFBVV95cUxQSkdZelZHTGJ4SjZrWnZSdWFKOHVCWmkyLU0tb29ZQ3lvWThyVTVTWnFhUnEzVTcyelNuQ2htSFI5ZUZMaWJkc1JQTnpQbjc2WG92SDBCR2tOS0w4Z2MyaDhEaUtqSy0wemlHWE44VW54SFpsTXpVbkozbmhJdEZneDVQZ0lqQVlzbjhpdEhpcTJMRFVHXzVoNGZfMENISzc1NThTd3lXcEU0LUE5VTJSODRtcHBVZlk1cERIc2s4UFdPdw?oc=5",
       "snippet": "India sees 66 lakh digital arrest complaints, ₹55,000 crore losses in 5 years; Centre plans crackdown CNBC TV18",
       "publishedAt": "2026-12-27T16:22:51.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Beware investment scams, securities regulator warns - Trinidad Guardian",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaFlOYnpCdk5FdDNJdUFLWHJjeVFYSlJ6MFhvV1JWWGNoWnBjU0E3anNFcTZzT1d1ZjlwcHlCR05acWYyS19oNW5fbU5uZlhndXRMaXpVWUhocDM2ZGlsMHdleFFXbFE3WTV3TGxYT1dBRXZIa0otY2dSNlU2ZlhrR195UW44a0txd2JJTnBkcFI1ZGY5d3VheW9IT2FVOVJaSWRoMkxfWjk0UWtD?oc=5",
+      "snippet": "Beware investment scams, securities regulator warns Trinidad Guardian",
+      "publishedAt": "2026-12-27T15:01:06.000Z",
       "source": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",

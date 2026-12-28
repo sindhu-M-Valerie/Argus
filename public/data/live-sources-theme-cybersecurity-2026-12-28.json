@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T05:57:02.627Z",
+  "generatedAt": "2026-12-28T16:15:20.106Z",
   "snapshot": true,
   "date": "2026-12-28",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 7
+    "total": 21
   },
   "message": null,
   "sourceStatus": [
@@ -29,8 +29,8 @@
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 66
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -43,8 +43,8 @@
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Fact Check (India)",
@@ -72,7 +72,7 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -85,15 +85,15 @@
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 77
     },
     {
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 78
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -120,8 +120,8 @@
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 63
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -182,6 +182,21 @@
   ],
   "data": [
     {
+      "title": "Rs 92 crore fraud, dark web data leak: Why Indian banks are facing cyberattacks - Firstpost",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb3FhUUZzXzE4NGtGckJndjZ2WXUxOE5XcDB2UnhENmZVYlFGTTgyWGo1aExPQ3haZWozeU9YSEhWbmVpM3JXc3czMTRudm5NTktjdmNUS2JTYkFyRTZOUEpqMllkREpGVmR1VWpUUXFhN2RkZEkzRkV6cFIxUklYbGJseklZRkRSMm5pUWR2aUVpY0IwX1hxXzJta2VSR25iZVhmQjk1dV9seVdLZ1kxSkR1ZVpybkJNZWJtbEVFY9IBxAFBVV95cUxNSWdYOEVNVjluM3hzTmFlbmJEUDFxVHJsRENaWjZkbE9NdjZGcEFPcEJfSnJhcW52QnlJNndCT2lfMXVuM1pSdG9DLXozZVQ5QW5uRUttc3JCRWswcmJPdmNzcTQwOGFhQzV0b3hTNVlmZFFHa25uM2tidjVORWNuc05ja2JaMTZaaGZUb29NZDNqY1BCcjBPeWZxY1dIOVpGeUpyMmg0VzFoNkZMLXV6cHBQcWdvcmt4OUo1RE9US1dVVUxs?oc=5",
+      "snippet": "Rs 92 crore fraud, dark web data leak: Why Indian banks are facing cyberattacks Firstpost",
+      "publishedAt": "2026-12-28T07:29:28.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Axis Bank Reports Cyber Security Incident: Is Your Money Safe? What Customers and Investors Should Know - Dalal Street Investment Journal",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRmw4Sl9TcFc5VzdDNE9rcXdtNWRMTnN0LUhfWkIxZTdyWGY3TXNfWWY1RFM3Vl9yWURpNE5OLVlRQnhiNXNhcWlwSl9HOWJhbTJ1TFpmYk9vSWV2WTVORmpqZ3Q4Yzdtb1NiNlQ2cXlBOGp2YXpXR2N0U21SUXVSdy1MVkVKSk9aSUthTTRIb1hSWUNkVS0tOU41bGZOOUdXYTh4eXZHN2VHY3dJam15cTdoTG1tUXY5LWp5RWU3SGIxMkdiNzZsQUR1TVZUUzdmTGhzdDFPazkySTJNQXRrYmRld0w?oc=5",
       "snippet": "Axis Bank Reports Cyber Security Incident: Is Your Money Safe? What Customers and Investors Should Know Dalal Street Investment Journal",
@@ -212,6 +227,186 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Bank of India Shares Fall Nearly 5% After Suspected Cyberattack - The 420.in",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpNW43Y0VZRHlySm1GNnVvaW9Ed29oNHVtOWQ5YTd2S1ZxRlI2Ym1LWThyNUthNjY1alUzb2xhcTlUOHQ0azJPakQzQUltY19FdlVCLXBuU0RlenpQNmlKUHgzNFludW8?oc=5",
+      "snippet": "Bank of India Shares Fall Nearly 5% After Suspected Cyberattack The 420.in",
+      "publishedAt": "2026-12-28T07:22:54.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Alstom: risk of bank data leak via Basware - FrenchBreaches",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSncwZ2ROdmJYVFFIYUxoUDU2SUUtOVVfa0h2VkZfRHdjSmxZVElqNVN1UzlEMzA1MnRqenZKY09tYVZyaU51ejMyN2NySG1SQ1F0bF9LVW9SSnIwZFlNQzd2Y3ppZlRuYWNCVEotMGdlR3ZwQ0o2Um1MWnFzSV9CeXhpcUR4LWJmZVVMV2tHTVBZekFTMURYallHM3lXdzFwRkVsWU55RHRyUDZ4?oc=5",
+      "snippet": "Alstom: risk of bank data leak via Basware FrenchBreaches",
+      "publishedAt": "2026-12-28T15:52:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Cyberattacks expose growing vulnerabilities for India - ET Entrepreneur",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWEhwb29tS0otTUs1eXdhZXJnOGxjVl9JYlRJcW95Z0lNWHlTeEV6WmJsZXhPV0xUcUdQZEJtLWNPWTFJSnNZeDhqSTV2VkNCR0ZtRnhNSFVwcW9xaS14Yy1jUFhod3hCU2JQOHlQTnlXOEpQZ3MxWXRhcTRKaWFhREQxYmRwVllKRWVZNEZVZklxSGNGNnRDUTBfSU43U2hsRkZldmROVHY0Mjd3VEZYWExTV0M1TWJBTkHSAb8BQVVfeXFMTzM0NVZxVjdtUVlwTktmX29pSGtuWlVXR01HU1oyNEp0LUlrSzZMUjBzblhsN2VyY09BeE4xbGpsZ2JrMzhvcTIwT3F1SGo4RDVzTDhqbV9BWTN6aHp6QnBBMll1Q1FSZ2Mtb243Z3VrUm5vQmVHNTZ6eFhVQmdmZnFsdjJHZG1BQ19XZXBRUFFrcHBNaEZaVzFlMTZ6UHhBczFKOVJSTUIxSzlVRE5iNlRHUHJMdHNqR0g3TW13cDg?oc=5",
+      "snippet": "Cyberattacks expose growing vulnerabilities for India ET Entrepreneur",
+      "publishedAt": "2026-12-28T15:08:54.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Holiday Cybersecurity Checklist: Stay Safe While Travelling - Brandsynario",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5nWXkxRm1mR3Y1UmFfdnhCbGZySkpuNHg1dVJSRmtQVVVYZXFXZ3dBU0xyMzlTZ1Q3OXY3VTQtQVJRNFBkU05wMzdRNnJtY2tyakR1NGRFUFBiWUVjcVFOYVNnOGx1T29zd3d6eUVZYlQxZVJHZVhSdGs1UmQ?oc=5",
+      "snippet": "Holiday Cybersecurity Checklist: Stay Safe While Travelling Brandsynario",
+      "publishedAt": "2026-12-28T13:00:10.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Springer Nature Cybersecurity Incident Disrupts Journal Access and Submissions; No Evidence of Customer Data Impact - Windows Forum",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTU5MTFFLMGZFeFBqNDNKendUTENHTmx4NHM2VkpNSFFtMlNNMldxR1dHdlY2SE5PZXJqUUQzZEZCRXlPWmhlSmVBTHBxRndNenlSREtYempYbm1nSE5RamZ0YlZxSWFNSlIwT0FIOXFlVzJVWTNLZGx0a2VHTUwxM1dOQUhFazJ0V3g5UnFVTXU2ZndwLV9yUFBUdFNobkh6SG5QWkJfM0FkTWs2c0JpXzVRTHoxamV5U09xek1ZZjZDWkd6VGxlMGIxZmxVRW9TcG1FT1dlUjctSXA2V01CVGY0dktPN3c?oc=5",
+      "snippet": "Springer Nature Cybersecurity Incident Disrupts Journal Access and Submissions; No Evidence of Customer Data Impact Windows Forum",
+      "publishedAt": "2026-12-28T12:39:48.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "SA retailer confirms loyalty platform data breach that may affect 1.57 million customers - Bizcommunity",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdzJkM2V6QWJMLUFwYnV3MDVScW52NTdmcWNDNnEzRTI5U245V2xqZk5YUDc1U2gwb3Zja2xpME1mX1hxNGprSjEwZ0xVNHRJU0J0ZE5yQ2FOWlBVX1JsUjdjc2UxaW5od25qS2t1b3gteEphQUpLSEJtRjROX1BHNWJmZl9ZV2VIa2JrVjEtclpTb2ZDMnlFdTNJR0JqaXQ1N2hOR1p5R1RkLTNENDhLb1I1TEFnR3I3TlZON2xqZXpvRXc1YjRUR3JwclA?oc=5",
+      "snippet": "SA retailer confirms loyalty platform data breach that may affect 1.57 million customers Bizcommunity",
+      "publishedAt": "2026-12-28T12:33:45.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "MyHome.ie Down: Cyberattack, 6,600 Phishing Emails - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRzJISmNsdlJEUjY0Q3ZZRnpMNWdjMmF6c0lGQ2FNcVlCdy1LUXF0Q2RZR0xlbTk3MkpJRWl1U2VIMVotd251UEF0d1RmRGN3V2RwSVpyMU9QNFlTVE1HZGtmdlRoc3ljTXpiMlIzdmI5cnpBNEhSZnBybEVLcUxnZWE1cU04dw?oc=5",
+      "snippet": "MyHome.ie Down: Cyberattack, 6,600 Phishing Emails shattered.io",
+      "publishedAt": "2026-12-28T09:08:53.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Banking Cybersecurity: ASSOCHAM Flags Risks at Nine Bank - TICE News",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaHJ6dTVraTJDR3ZEaDNBZTNmYm5aS1A3OGg4YUdTbTAwUGMzWjVJN3ZOVDFMa1Axb3A1OExVaC1OdkhMODYwYmZIbmZOQVp1Z1dHY29TTzYxaWVHdkN4ck9VZUo3dkt3RkpGekFrbjhOM29rSFRaVnE4M2RRR2djQ2s0V0VWU3F1Zl9wUHhmRkx0MV96WWJuOWFSWjlMZV8yN1F2NXdRSkpweTJoSE9HZWJUQ1J4dmRHTVJIUzFfLVrSAcABQVVfeXFMTmhyenU1a2kyQ0d2RGgzQWUzZmJuWktQNzhoOGFHU20wMFBjM1o1STd2TlQxTGtQMW9wNThMVWgtTnZITDg2MGJmSG5mTkFadWdXR2NvU082MWllR3ZDeHJPVWVKN3ZLd0ZKRnpBa244TjNva0hUWlZxODNkUUdnY0NrNFdFVlNxdWZfcFB4ZkZMdDFfellibjlhUlo5TGVfMjdRdjV3UUpKcHkyaEhPR2ViVENSeHZkR01SSFMxXy1a?oc=5",
+      "snippet": "Banking Cybersecurity: ASSOCHAM Flags Risks at Nine Bank TICE News",
+      "publishedAt": "2026-12-28T07:49:47.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Singapore: Maybank Says Cybersecurity Incident Hit Web Banking, With $174,699 (S$227,000) in Unauthorised Transfers - Howl.link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA3ZnlOX3ZQRDlTdnBXX2lpNnZlSjFVOGZVU3R5cWdPUkUwQVlTVEJBVUpGUS1oZGowdVVV?oc=5",
+      "snippet": "Singapore: Maybank Says Cybersecurity Incident Hit Web Banking, With $174,699 (S$227,000) in Unauthorised Transfers Howl.link",
+      "publishedAt": "2026-12-28T06:10:25.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Cyberattacks at Indian banks: What happened at Axis Bank, Kotak and 6 others in 14 days? - Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQkR6QmxjYmZhTjZra1dwSHloOVE3MTY2aXp6VjQtQzdPSkdLeEtiWmQ2YnF6eERlcS1DR0o1U2UwZjZVWFJrVU5PMlJsclZVTEZ2TXQ2T2hpOWRNbU8zNUNWUG8ycXNVTkxfMXlUSmJPSUlrRU9MWDlqUGVtZ0J5WGdJZUdTdUtkTEZKZHl5aHB5RzA1ODE4cHZuTE0wbXh6ODNXZE42dm9mVGVLczNrakJpNWt0S016RHY2dThnakQyMnlJd3VNSFREVktxYUhDT3l2bXdGcjFsU2ZNSmFYZFBRLWlvQlJwY2xF0gHwAUFVX3lxTE9Zd2UzYVhvVkNKcmYzN2Z3elk2WWpQbTdJQWkwTTJBRDg1T2ZLdVA5TUMzWW9zZW9fbXdpaTNJZE1tSEx3VktUM2JEMzlGdDdUNUVyX3lOS0NBTEZ2ZzFVaXhJaWZsTXlkSmlFWkVSckJmbWZHXzdtazlHMWwydG1WSm55NnNmMW9qUUpmSmN4S1hEVEo1aUtVd1Atdl9Ob28tb2hWZ0VLdXpkblYwSU1VNHNXUnFjazBJWEdSMWJULVJrVzFiSS1NQ3ZzQ3BWcXhrOGhaOXlXdzFqNzd6TGVlRlE4S25jRFd4YThvSlhKVw?oc=5",
+      "snippet": "Cyberattacks at Indian banks: What happened at Axis Bank, Kotak and 6 others in 14 days? Moneycontrol.com",
+      "publishedAt": "2026-12-28T06:03:14.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Axis Bank cyber attack: 9 Indian lenders report breaches in 2 weeks. Are your money and data safe? - Firstpost",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONFk5b3RVVHduT25WZFJSRlh4cDhCWnlURXVOOGdsVVB1U0ZIT1YwbDVYSmo0V1dFZFhXYlVwNkFYOWVSdU5va2JnMUozUlB4RG91U2dvMEhDY2xSeWg1RVhhYXBBX0NMSmc1RGpuTjc2NG9FbWZVS2g4cW9qTERmOVU1YmE0aHFaT20tS2ZETXBoSm94VlNhV0NJNXh2NmRzOF9fdVBzOHQ3M1VYNVJaYkpEQmxBVl9RQkZTQnIxT29qaG1QSEdqWkZEdkIxZ3REb2UyM3hPR2dDcGkxNlHSAeMBQVVfeXFMT1FUTHhqWUlHQ3M3MmE5MC16cEh6dnZIdlRNNE5VazBETG1nQ3c1Z2V1NDZ3cXBqdlRKTmRCSlJReTBObEl5SlhTLWEyblFfdXFadzhkd1JUaDc3MjJxb18wNFpHZzFOQXBjaGhObnJrUDE2czl0Ulp5ckVtNXk4RnpoZ0ZrZXBzZ0M4anV1WmI2MnloU3RzWTlza1lVV3Q0czdsMEt1eGRYazRKaHFpZzlnSGdnbGplTGJTZHRxQWtHSUxhYWlsZ0lNSlZYX2VlVDRiY1FEYnJjNnNpbmlhZHc2Vjg?oc=5",
+      "snippet": "Axis Bank cyber attack: 9 Indian lenders report breaches in 2 weeks. Are your money and data safe? Firstpost",
+      "publishedAt": "2026-12-28T05:59:10.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Maybank Singapore to refund S$227,000 lost in cyberattack - Nation Thailand",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwdHlsNEE0ZDdETUNWelZsYkhqMGtMYjFSczNHVEp4OHJsNWZhNkZTcm5rRXNhS0ZmbnZGUWp4MUR4dTFNd1RILWJwSm9jb3MtdG1FVVpvOUhYdllBMlhB?oc=5",
+      "snippet": "Maybank Singapore to refund S$227,000 lost in cyberattack Nation Thailand",
+      "publishedAt": "2026-12-28T04:11:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Bunnings Warns Online Customers of Wider Data Breach - www.suaralandak.co.id",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oWHNjOHZualBsTkx6b0hFMm9YVTFzSURpQWFlQ0xCNy1vcWRCSV8yMHdpUkVYLWZvOHlYVHk3cDA5eGpVenNvcFVBWHlyMGZNZjJtLU9qdV95X0d3d3hUR2RwcHdfQ3RoU21yU2JfbXlMM0tYQXc?oc=5",
       "snippet": "Bunnings Warns Online Customers of Wider Data Breach www.suaralandak.co.id",
@@ -231,6 +426,21 @@
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45UzdWNS1yNzdseEpwMU5ZVVdJQXMwM1hqNklOem5XUFlsOHNuV0FpdXdyNGNFZEFZLWg2VjlYSGpxMlRXc19ZMEE2VDBibWxI?oc=5",
       "snippet": "Maybank Singapore's banking platform hit by cyberattack, resulting in S$227,000 in unauthorised fund transfers The Edge Malaysia",
       "publishedAt": "2026-12-28T01:05:18.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Springer Nature Cyberattack: Nature Offline Since Dec 24 - explainx.ai",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa2U4SFU2Mzl1TDlYbUUtT3NkRVRGYS1JS1IxMnZJdW9WYkRRQndSbnlXUm1kRm9aQ3BoRS1mNlRycGhPeXF3ajdmaFdLTThWVW5pM0FDMHJNNGlvdHBVV180b19zMnN0TUd3aXRBMkQtTFZ4elpiMTl3bjU1eGgzd3hEM1ZSaGo4ZllqNnNwLVNObnNPLWZoM0xB?oc=5",
+      "snippet": "Springer Nature Cyberattack: Nature Offline Since Dec 24 explainx.ai",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",

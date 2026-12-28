@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T05:57:02.627Z",
+  "generatedAt": "2026-12-28T16:15:20.106Z",
   "snapshot": true,
   "date": "2026-12-27",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 60
+    "total": 62
   },
   "message": null,
   "sourceStatus": [
@@ -29,8 +29,8 @@
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 66
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -43,8 +43,8 @@
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Fact Check (India)",
@@ -72,7 +72,7 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -85,15 +85,15 @@
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 77
     },
     {
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 78
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -120,8 +120,8 @@
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 63
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -542,6 +542,21 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Beware investment scams, securities regulator warns - Trinidad Guardian",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaFlOYnpCdk5FdDNJdUFLWHJjeVFYSlJ6MFhvV1JWWGNoWnBjU0E3anNFcTZzT1d1ZjlwcHlCR05acWYyS19oNW5fbU5uZlhndXRMaXpVWUhocDM2ZGlsMHdleFFXbFE3WTV3TGxYT1dBRXZIa0otY2dSNlU2ZlhrR195UW44a0txd2JJTnBkcFI1ZGY5d3VheW9IT2FVOVJaSWRoMkxfWjk0UWtD?oc=5",
+      "snippet": "Beware investment scams, securities regulator warns Trinidad Guardian",
+      "publishedAt": "2026-12-27T15:01:06.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "US targets firms behind Southeast Asia scam centers - thephilbiznews",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVkVHUnZxZ2Rqakp0ek5SMFlsYXk0Z3diel9jZk5UWGlLLXB1Rmc2MDctZDYyVFAybGVYSmo5SHIxa2NBclEtczJ0VXhSaFItNVU1dUF6VGROOElEdVkwUXlkNkItd2pLWHNreWxOMVMwWkpwQlZrdkk1Z2pNZS1VS0Jqa3UwT3RGTlB4ZEdIODVMeVpO?oc=5",
       "snippet": "US targets firms behind Southeast Asia scam centers thephilbiznews",
@@ -711,6 +726,21 @@
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMmVVNXU0V3AtUHFQck85YTd0Z3M1ZnRKVVVvTm5hTDFXdjhXRVFlbjJnREJhSXJxa2pBbnZWZEc3M1lnMUpXNnlTRHpvNjNvWnZBdURodVlHS0RSWnBSZVNTeG15VkdLai1JWEk4WEZVd0lrWEl6TWpkSEJNeHE3Yk1IZ1lsbURYSG41Mjl1MlVZbnc?oc=5",
       "snippet": "‼️ UK's Largest Mobile Network Vodafone Hit By Cyber Attack LinkedIn",
       "publishedAt": "2026-12-27T18:00:05.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Crypto Security Under Pressure: WalletConnect Data Breach and Paribu’s $13.6 Million Hack Expose Growing Threats - Tekedia",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLW1HbGlhdnV6emhQcEdmd253eUY4cEU3eDBVdU93UW0wWEtzaUVvRmpXS0RnMWlVREU0LURnREJhUHZkSElKeU5oODBFOFFUUzhrRkNna3ZKTXNkT1czcUJoWnRSOEVTeDhYNWYwSVMtakxiYWx5V09fZFRoYV82ckQzUzk1TUVuYjVTUEpTcm5TSTlhSFVZX2pBcmZIb19jNURNWUZ0b0tKMUJjUzRLSlBxSVlCWWFBVm1FbU5wUDlTX0tib19CQllQNkNMbU0?oc=5",
+      "snippet": "Crypto Security Under Pressure: WalletConnect Data Breach and Paribu’s $13.6 Million Hack Expose Growing Threats Tekedia",
+      "publishedAt": "2026-12-27T17:19:44.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",

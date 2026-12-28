@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T05:57:02.627Z",
+  "generatedAt": "2026-12-28T16:15:20.106Z",
   "snapshot": true,
   "date": "2026-12-28",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 1
+    "total": 11
   },
   "message": null,
   "sourceStatus": [
@@ -29,8 +29,8 @@
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 66
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -43,8 +43,8 @@
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Fact Check (India)",
@@ -72,7 +72,7 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -85,15 +85,15 @@
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 77
     },
     {
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 78
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -120,8 +120,8 @@
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 63
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -181,6 +181,156 @@
     }
   ],
   "data": [
+    {
+      "title": "Fact check: Viral video of Sheikh Hasina at Kolkata airport amid reported Bangladesh return is AI-generated - The Express Tribune",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQWhYbFRlTE5XZnc5dlBjNm1NLTdrOUZpTE5mTXl1dkFvMEI4RVJ4NHVWRGpaZ0hUZWNvN0hqTGZfQXk4M29ucUUwZlVXU1VrandrbFpRbWJtWTJBS2FVdUpjSkxQWGZ3N2VpUDM0anRCVXQ3N3F3SjdKT1J2dldneW4zT2FRZDlUbHdZeXBnWi0yVDZuMUVBclZHc0xEVGZKT2x0UUN6TUhidEZqRndBN0prQUZPbG5uUkdxeUFZZzRNYnU4MGpBX1IzVFZHemQ4S3fSAdoBQVVfeXFMTUxVMW1nSHhoQVRkLTM3WVNOZHBfWldIZkstNTVfQU1PLXNSNFFXQ2lBTnBsZGJrMlRuaklYdTUyTDhoNENCRDd2SmhwelN6Z1hOLTNyOGNtVU5mTVlLbGN3c3JkS0FDVHNLYWwzQ2c1LS16U2RBUVVwbDVJRE9GSTAyeTZnbTd1anNJMlo0WnFFSkJVVVNOR3JqZkNOT3dZSWJWdDlYSnNXczZwU2FaODZIWWxwdEQtYnczV0pqZHMxaVJnUUxydnFIaVZ1WEpFeEw3aUhaTEpmYVE?oc=5",
+      "snippet": "Fact check: Viral video of Sheikh Hasina at Kolkata airport amid reported Bangladesh return is AI-generated The Express Tribune",
+      "publishedAt": "2026-12-28T14:08:36.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "BanglaFact debunks Zee 24 fake news on BGB firing in Narail - Somoy News",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6Yi1RN1NQWlNaaHB4TkwwYkh4cmgtMGZaQmdFbjZPOENla1dGcUlWQkhHSjlUVDNfVUR6ZjVrS3kwWkt2QWtWU0tIYy1GWDlqa0F6N3EwdXFBMWZJdENJYkNyU1NYZFZVSWFmNGJB?oc=5",
+      "snippet": "BanglaFact debunks Zee 24 fake news on BGB firing in Narail Somoy News",
+      "publishedAt": "2026-12-28T06:31:22.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 56,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: Sheikh Hasina spotted at Kolkata Airport? No, AI-generated and old videos are viral - NewsMeter",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeUZLYjVsS0FScTJ0M3hXX3ZSX29DRVV4ekl0dlp4TUM0bHdtWXp2WjVWamhISXZaemxrWVROU0laeGY1ZjY4dDE3YVBEejNUY1lGdzJac1BZanBEVGlUT0NUNFpJQThQbzZpNEtwZFMwd0FtOU5Sc1M4Rm5LRmhvRnhRZ1NNX2NPUFJ0S3FzOTFTLWV3a09nMFpNMkxKbmZmZmVfX3lhVDdESHdtbUZfekt5MEdJSlc0al9RQw?oc=5",
+      "snippet": "Fact Check: Sheikh Hasina spotted at Kolkata Airport? No, AI-generated and old videos are viral NewsMeter",
+      "publishedAt": "2026-12-28T11:55:34.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact check: Old video of a burning Christmas tree in China shared as recent from UK - Lighthouse Journalism",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT3dMMjZMYWx5QnNvT21OYzFKaDJIcWZZU2ZaU3VQVTZxQ3ZteHdaRzRObmZ0QXRkdHJHaWh6OWNzLXltUjVKdzFuX2hIQmFGZW9EWDlYQlpweksyUVJxMEVqdzRWYWpOc3JUcGNvQlp2ZGdqbEw4UUNlZXpPSzA4NFc3OE5ZNFk3UnpBOVZzQzJ2Y3JobDVFcDZXQWl4WVQ4WDRWUFljaE5ValFFdVhzdGxrTWJSS3QzNUdQMG0wUjg4TTVvZVFGc2t2TQ?oc=5",
+      "snippet": "Fact check: Old video of a burning Christmas tree in China shared as recent from UK Lighthouse Journalism",
+      "publishedAt": "2026-12-28T11:42:14.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Does The Video Show Awami League Members Arriving In Kolkata To Receive Sheikh Hasina? Here’s The Fact Check. - FactCrescendo",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOWI3VzA3b3NpNmRfX0dldW9ISlkyaVRQZjQtSkJFcmJvV0RaMjI1ZFhYeVdOX0tJVEFGRXVMY2NMeHFJMXJpbExNaVF4aTd4aEJhblNZU20zTnVPVTBuLUZqc3Q4YTl3bkZMNUVTQW5LcjRaWEx3UGdZU08tbFdBSEQwSWxsVUJVblp6NldXOUotNUpQNDVERVZjMTZxVTlnXzNydzl3VFd5em9uUmM0N3BQX2dzVkVYdktR?oc=5",
+      "snippet": "Does The Video Show Awami League Members Arriving In Kolkata To Receive Sheikh Hasina? Here’s The Fact Check. FactCrescendo",
+      "publishedAt": "2026-12-28T08:36:06.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: Brad Pitt, Zayn Malik And Tom Holland At Ananya Panday's Birthday: Orry's Viral Pics Real Or AI - News18",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZTlWU3FDUGVvdG1iYjBMM1RDc1JFcEtfaGFMZ3JIdlU1MTduSWdYeG43RUNRMmY4dUpNMTNaMDlqdS04ai1ZUGUyQnJlVzRKUkVjbmx3NDQzNDI0aFo5clREc010ZTZMNnRwd2dSYmw5MFRCR3FROXowU1pEeElvUWk2TUJmbGNQekZzZEZUSTRHb25sRVBob1QwU0pPYVZ3anRyQmROTW9COWRWeTZMY09mUHZRcFIxUkh6dzlMM0xtSmJSNVMzLVNlMG9sLTdpbk1TcERYLXIzU0xFcVcyTXpncVRMTHIzNG1kbFpfSHV3MkQyRzZlN2dCWkV1U0ljTklR0gGIAkFVX3lxTE5sa01yOW5NZWVmUUVIeHU5YnhpejJLTG1TOFNIWFphR1BQM0hoa2RuUlFZaHZ6T1BxdWpCZHZiMHpDWF9CN2lwbDVQTkhKT0JDRkY4aFh2VHh3LXhuM2N3a1JXc0VzS0U4QTM1bEZFdlE1WWx3Y0pqb3lhOC16LUVJVlRDa3p6ZFZsdGpGMFVjbGdsNlRKSGR5ZkUzbVhCcHQ5X09hc0ZUUjRPdkFRYnVnRVFaTU9TeG1mMFY0WTlyNHQtVTZXMFZXd0dqRVg2ZTlvcjRKeUdVdXlsMnBRRnFyZTBaQTlTR0YwaG0xSVl2azZfNE9yck9JX2tESlFEZGoyWTBNVFcyag?oc=5",
+      "snippet": "Fact Check: Brad Pitt, Zayn Malik And Tom Holland At Ananya Panday's Birthday: Orry's Viral Pics Real Or AI News18",
+      "publishedAt": "2026-12-28T05:54:50.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Indian Army debunks fake videos claiming Bangladeshi troop movement towards border - The Tribune",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRzZ1NHBNMzJZdHdnVFJmSTNHaXh5eDBVclV3a0FRdEJIX1g1ZWVvQ19sZG1JdHlkaHRodGlGU2p3Rm44ZXRld1NOaHRQVkdvNEhyQjVBM3Z3dUJJQnZGSE9TeGtLcWNNUmw1Z2t3SE9hbTJtaG84UVJ1NER2VnI2czZSdHpLZzBSUHVUeDdHMmtROC1tbWxrZ2hHeFM2dmNrU2NGbUFEb2VBOWVlUWRmVEhOSDY1dlphRkFlMUMySTUteDDSAccBQVVfeXFMT0hqOXJIMUE5VjVPWmtsNV85UUxHNmw5ZFN1dVc5R08yWVBCdTFXOFIzTTNuWWZOa281YjcwNmh1VUpraHZsY3UxcVNJVXZHXzNDVC04R1N0TlBZRzBwSWdyaUV5SWQyLUdTYTlBZDUwQVE4MzZuTnF5dmtERThTMnlvemRnQW5ZelkyUnVid0FTQ2pIdDdMajZ5TVNFMk9BVFNLTm03aGFMNUlZeWpaNUF2dGQ5N096X3JWZW9NMmlTTF9JaEs2VQ?oc=5",
+      "snippet": "Indian Army debunks fake videos claiming Bangladeshi troop movement towards border The Tribune",
+      "publishedAt": "2026-12-28T13:50:56.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "No Free Pass for Deepfakes: India Tells AI Firms to Own Product Safety - Pragativadi",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSm1pUDdRLUowbmlFYV9pdmh1STJYdnNCWGJ1TzJBTXZkRW1HVHNBRTRMN3hMOVIycTNHS3poa3cxa3Bla1JtZl94R0YwR2habVpZREF4QmdId0xCQnZXRlNEREZTWnVrUjA4M3VvV245M2U5MVRYdUIzNi14dzFEVkd6LTFwRUhOYThqS24xYkpobEZyUWJDdzNiUU5IU1pVMzNwNHRn?oc=5",
+      "snippet": "No Free Pass for Deepfakes: India Tells AI Firms to Own Product Safety Pragativadi",
+      "publishedAt": "2026-12-28T13:18:45.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: How India-Linked Propaganda Misrepresented Sheikh Hasina’s Return to Bangladesh - WE News English",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUGFxOWUxUndFbS1fUkhoTk8xRWVpSzlLbU95Z3pKb1R0b3FQRDJDZC1PWDZiYTN3WG5sVkdQRDRDREpZN0NHdGphYm5RNFBXOEp5ZU1tSE5Ma1ktZ0lFZzRTNVI2V29XVkdqUkR6LWswN0J3Q1lhN2ZfOW1CTmo4T09GVVlESjVtQzJRa3ZRWVpMS0l1VnREYTcyMC1ES2RIQkJHTDhrMDRBOUpZbU9xZWxOOWczelk?oc=5",
+      "snippet": "Fact Check: How India-Linked Propaganda Misrepresented Sheikh Hasina’s Return to Bangladesh WE News English",
+      "publishedAt": "2026-12-28T12:05:38.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Arafat, Mauritius’ IT minister for strategic action to combat misinformation - New Age BD",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ER01LY2dRRW9CWHNzaVJDWndqU3RuMDYwaEFhTkJRNGpwYVFLVFV2cXpMMFlESjBzWmx3QXJIV1hSQ0dsV2l5OU1JaExwOGdneHYtQmlHZURObENJRGhjaGp5UHhEelJxZHhXZlNTSUpXTnk1bVNlX2I3SUs3Zw?oc=5",
+      "snippet": "Arafat, Mauritius’ IT minister for strategic action to combat misinformation New Age BD",
+      "publishedAt": "2026-12-27T23:58:47.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
     {
       "title": "'This is not me': The deepfake at the centre of a demerit points racket - ABC News & Headlines – Australian Broadcasting Corporation",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLXotUXF3NDJJSl9aOENKSFdfcmhUNk5wSXRock52SHl4R0hUbDUwQzNWeFVSMFBvUDdReHRySzZTNlhhMFFfNTVYcDdBS1B6N2xXdHBHQzZWTm93NThnR1drazFwRkRKOHRQVHZ3eVlFakhWRlZ6M1VQSXRMbGdDREtzVkViQldyX1QxVGw0ZE55RkdsVEVwdEZOaWdiQkZzSV9CMHNR?oc=5",

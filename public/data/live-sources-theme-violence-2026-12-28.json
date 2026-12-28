@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T05:57:02.627Z",
+  "generatedAt": "2026-12-28T16:15:20.106Z",
   "snapshot": true,
   "date": "2026-12-28",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 2
   },
-  "message": "No verified news was found for 2026-12-28 on violence.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -29,8 +29,8 @@
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 66
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -43,8 +43,8 @@
       "label": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Fact Check (India)",
@@ -72,7 +72,7 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 78
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -85,15 +85,15 @@
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 77
     },
     {
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 78
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -120,8 +120,8 @@
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 63
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -180,5 +180,36 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Sajeeb Wazed speaks on Sheikh Hasina's blocked return and border violence - India Today - India Today",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNczFEbV84dHNpM1Bndl9jRm4waGs2LURCaGxBYldoVi0zTS1KMVV1RFA2V0h3am9ST2M4REhnSk1fUVdMUDFkdmNVNE9jWmxaQVU5SEZZQ3VwTm03YlF2R0FBdmpqb2ZNUzV0SmRfOU9ZbmdLdE13UnYxZFdnR0tpSTgyQkswSDVsM1VlOUVHeFllLW5OYXZTclRqbTMtWXZSQk1tYTRRMWZHNWhYZnl4R1FNRXRUeDlyTmxBQTY4dzJPS2NGd1k0eTc3annSAdIBQVVfeXFMT1ZuUnZDSXdTYUl3UkhfOUNlckNZMmhvMUJSMHJLSGxCOG1CUUkwdVhKZlFjTksza0o4NTNsek5lazFMZHFLQThQY1VEc3VDUDRUZ2xTb3FZUG9Xa1pyYU4xZnFxUkhNQmc5dktyTG9EbURubEQtSUNDXzdsZEMtUFRfeUFZSXE4cWJmdmZYdmxXeG9WWks1OVlOUjE5cE0yOGRFejNZSDhlczV5akNmX2ZBSlkwVEl6ZWpsdElVcTFMX1h3c1NNXzI0SW1sZjVDZDVB?oc=5",
+      "snippet": "Sajeeb Wazed speaks on Sheikh Hasina's blocked return and border violence - India Today India Today",
+      "publishedAt": "2026-12-28T13:33:26.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "violence",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Sheikh Hasina blocked from entering Bangladesh after mob attack at border - India Today - India Today",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdEw1QWhWR1A0XzNMQmVtdmZrLUdPZlNubkNjV3Y3Y2RESXR2S0txX1Atcm9LTWJVMHU0VWVFS1ZybVVkN01iVkJEai1LeFB6MXN2MV9iVFdVdVh2WWhBeUYyWjJDRTgtWl91Y01kSXczQzhZazk4RUtiYkVjQmkwOGFBMDFWcG54TXJxcFNmaUNTWnkzdnIxTHNEREJjNnBJeDFHOVhHenVtMlJxNWZwdi0yZlpuSS1KSk05QkpMd1hvRUgwYmNwTVBjdEhwOUXSAdQBQVVfeXFMUGNvMkZ6bnNyYjBFVEwxSlg1X2hMcmxWM1QxMl9KdFgwd3BXZ1ZrcjUzdXNVcGZJaXlMV1ZTWFp1VXdKT1M2R1A1ZW1QVWJoLUxtWFRNRWlZc2VVb2dvMzl3SHJGYU83YW43Ylp4WTJuNGNZbWV6bHJ6bnpMT2JyNnBZb241WFdfNW5HYXBuNGhSQVpoQ2ZVS2Q3bTFTOVZYN3NmbTFBaFpXYUo1VDk4Z2pCQ2xKV1BKYmtDNTdWaklPS19IcVFlSW1xTEt1NTJzVXJhNXU?oc=5",
+      "snippet": "Sheikh Hasina blocked from entering Bangladesh after mob attack at border - India Today India Today",
+      "publishedAt": "2026-12-28T09:32:27.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "violence",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
