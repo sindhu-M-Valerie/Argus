@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:04:19.151Z",
+  "generatedAt": "2026-12-29T16:26:21.858Z",
   "snapshot": true,
   "date": "2026-12-29",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-29 on tvec.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 77
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -29,15 +29,15 @@
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 59
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 79
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -93,7 +93,7 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -113,22 +113,22 @@
       "label": "Google News • Dangerous Criminal Organizations",
       "theme": "dangerous-organizations",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 80
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 64
+      "itemCount": 65
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 68
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Indonesia Builds Tool to Assess Extremism Recovery for Children - JournalArta",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXJOUkw2TUhGenlIekVNUmNnNWJ4MmtHWVlfZ1A0SUlUM0ZoQ2JsVmNrUUMtVHpmOWU0ZUFLMm9XN1hNR1JRY1VQME5ONldUZEhZUFVRUEFlV3NpaUd0eVFoVFVTNEN2SE9Nd2JVY1FNX1drd1V1UHFzUFFmWWFfejlxbXliWVE2V0RtS3hYNjhNU2JJTGZhLW1B?oc=5",
+      "snippet": "Indonesia Builds Tool to Assess Extremism Recovery for Children JournalArta",
+      "publishedAt": "2026-12-29T11:21:00.000Z",
+      "source": "Google News • TVEC Terrorism (India)",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "tvec",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

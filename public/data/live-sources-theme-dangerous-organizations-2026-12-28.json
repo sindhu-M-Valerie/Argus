@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:04:19.151Z",
+  "generatedAt": "2026-12-29T16:26:21.858Z",
   "snapshot": true,
   "date": "2026-12-28",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-28 on dangerous-organizations.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 77
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -29,15 +29,15 @@
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 59
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 79
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -93,7 +93,7 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -113,22 +113,22 @@
       "label": "Google News • Dangerous Criminal Organizations",
       "theme": "dangerous-organizations",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 80
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 64
+      "itemCount": 65
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 68
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Australian businessman Zac Hayes kidnapped, tortured in Kenya, forced to pay $10,000; gang threatens to l - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNTWtnY2I4eTFxZ1JTM0V6cHhwRHg2djlSaTlGeDBPc1hWV1A1S1J3RTZMT0Y5V3FtTElQN1BDU0l0T1EtVnJYcWNodnBkVjdzNEpUbkp1YVlpQm1zcURUZThRQ1lYdVhPZFU2WEI4ZkZxUzNKYU9EYnFnd1pvdmN5ZnBhU1V2ZmJ1ZENob1ZocjNMVzE5WUhVZkxTQk9zclRYSGRwY2J1NzFnclBRYy1VTjJLXzUtRDVrRkcwOUtmQUV5VlFTUnFOakhrWURvMGxnVC13UDNGQ0p0MUI5bUxPQUd2VWxKLVhGcXFEdWtNVm9HaFdSbWRzSVliNDNzdE9rRlkwck1lRVY2QmpRWVAwVExMWm1pY3BuRW5lVnVrMFR4TGxVaHYwaXdVRVk5S2dlRzNIQzMxY9IBvAJBVV95cUxQMlE3NEJ4cTBieFR4RTA4UGRGUVFnZFNaNlVzNktiMV9iTWhIdGRoZi00TU5lYW5jcTBXcmhkb0Y2RTRfRVN2VFJlTzg0MENhWnJycnlndnAtX1hGR0ZmN2dPYi00Y0lJRnVwS0p2a0VxX25lTG1ndE5wZmJyT2JqS19BeGFTZTZMN0xGYUN3X1dDQVhXVnlEOGNGS0VnS0NENFZPRlM1YnV0andvQWtzVVBLMHFpYmVfajRVbzhCc18zOEFzdnMzTC1vU3dQaTh0Zlg0aFk2VHZwUkFDSkdBa0QwT0Z2X1RCckhWQnd2al9vcjZ3VFJuT2xOQ2NnUVUxRFBoR2FfamxRRkp0M053T1h4UDZRb0dzZVNwb0w4OEVTN3M1dzF1cGVuMnNZUEp6VzBZeGI2TUdHVjAw?oc=5",
+      "snippet": "Australian businessman Zac Hayes kidnapped, tortured in Kenya, forced to pay $10,000; gang threatens to l The Times of India",
+      "publishedAt": "2026-12-28T12:29:00.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-organizations",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

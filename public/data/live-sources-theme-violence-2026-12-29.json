@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:04:19.151Z",
+  "generatedAt": "2026-12-29T16:26:21.858Z",
   "snapshot": true,
   "date": "2026-12-29",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-29 on violence.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 77
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -29,15 +29,15 @@
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 59
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 79
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -93,7 +93,7 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -113,22 +113,22 @@
       "label": "Google News • Dangerous Criminal Organizations",
       "theme": "dangerous-organizations",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 80
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 64
+      "itemCount": 65
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 68
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Sheikh Hasina blocked from entering Bangladesh after mob attack at border - India Today - India Today",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdEw1QWhWR1A0XzNMQmVtdmZrLUdPZlNubkNjV3Y3Y2RESXR2S0txX1Atcm9LTWJVMHU0VWVFS1ZybVVkN01iVkJEai1LeFB6MXN2MV9iVFdVdVh2WWhBeUYyWjJDRTgtWl91Y01kSXczQzhZazk4RUtiYkVjQmkwOGFBMDFWcG54TXJxcFNmaUNTWnkzdnIxTHNEREJjNnBJeDFHOVhHenVtMlJxNWZwdi0yZlpuSS1KSk05QkpMd1hvRUgwYmNwTVBjdEhwOUXSAdQBQVVfeXFMUGNvMkZ6bnNyYjBFVEwxSlg1X2hMcmxWM1QxMl9KdFgwd3BXZ1ZrcjUzdXNVcGZJaXlMV1ZTWFp1VXdKT1M2R1A1ZW1QVWJoLUxtWFRNRWlZc2VVb2dvMzl3SHJGYU83YW43Ylp4WTJuNGNZbWV6bHJ6bnpMT2JyNnBZb241WFdfNW5HYXBuNGhSQVpoQ2ZVS2Q3bTFTOVZYN3NmbTFBaFpXYUo1VDk4Z2pCQ2xKV1BKYmtDNTdWaklPS19IcVFlSW1xTEt1NTJzVXJhNXU?oc=5",
+      "snippet": "Sheikh Hasina blocked from entering Bangladesh after mob attack at border - India Today India Today",
+      "publishedAt": "2026-12-28T22:34:00.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "violence",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
