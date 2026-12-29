@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:56:34.464Z",
+  "generatedAt": "2026-12-29T08:04:19.151Z",
   "snapshot": true,
   "date": "2026-12-29",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 2
   },
-  "message": "No verified news was found for 2026-12-29 on illegal-goods.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 75
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -29,15 +29,15 @@
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "online",
-      "itemCount": 63
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -72,7 +72,7 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -93,14 +93,14 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -113,8 +113,8 @@
       "label": "Google News • Dangerous Criminal Organizations",
       "theme": "dangerous-organizations",
       "type": "News",
-      "status": "online",
-      "itemCount": 79
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Harassment and Bullying",
@@ -128,7 +128,7 @@
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 76
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,36 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "UNSC flags rising narcotics and synthetic drug trade across Africa, urges crackdown on trafficking networks - ANI News",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbFI5cEh1cFIwSmlVOVlsc3ZZY1JyU3dfZ04xeUlWQU1qZkktSmZrU3QyOFVVWWhQU2lOd2w5ZVI2Z2xzYzAyclp6R0ZvUU9vUDNfczRaa2Q3ZmdWeW9qT1ljS042ZnhlUTRMaXh5Rnc1NGlHSlQ3Wnc2X2w5c3RlcFNMWTFFZkxzUTJJODkwOVgzc3dNUEd4dTltY1dWOWNNaTM4Y3FLbUthb3VrMFlrNVRzWmZ2TFh1d3ZHaHlsODJUaFpsbVE3TkcyUm5HU2N4Sk5STzJvSkRhaUUzU1V1ZkFVRzhPd0FlR0VXUnY0TQ?oc=5",
+      "snippet": "UNSC flags rising narcotics and synthetic drug trade across Africa, urges crackdown on trafficking networks ANI News",
+      "publishedAt": "2026-12-29T03:11:00.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "illegal-goods",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Smuggling syndicates use Zim-SA border as relay corridor: Probe - Herald.co.zw",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZVQ1TUVEemdBWTBzTDA3QzhBcnZlbGRxVzRNQm16YV9ibEYzNl9DQ3VldkdEWUE1S3lWSGVaZzFvVU9KZ25IMkJvZUZ3LUxkWUFSR2Zxb2RnN0psNmc1Q0hkM2pGUTFuZ3lPaUdzTDdXZ2NOeDc2b3FZLWVpXzI0YUtJY0dVZVpkWnd5OW9TenlFdHIzaWxmNG13?oc=5",
+      "snippet": "Smuggling syndicates use Zim-SA border as relay corridor: Probe Herald.co.zw",
+      "publishedAt": "2026-12-28T22:02:23.000Z",
+      "source": "Google News • Illegal Goods (India)",
+      "theme": "illegal-goods",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "illegal-goods",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

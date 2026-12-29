@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:56:34.464Z",
+  "generatedAt": "2026-12-29T08:04:19.151Z",
   "snapshot": true,
   "date": "2026-12-29",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-29 on violent-speech.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 75
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -29,15 +29,15 @@
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "online",
-      "itemCount": 63
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -72,7 +72,7 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -93,14 +93,14 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -113,8 +113,8 @@
       "label": "Google News • Dangerous Criminal Organizations",
       "theme": "dangerous-organizations",
       "type": "News",
-      "status": "online",
-      "itemCount": 79
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Harassment and Bullying",
@@ -128,7 +128,7 @@
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 76
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Why Are Prayer Spaces Under Threat In US? Inside Rise In Religious Hate Crimes And Radicalisation - Outlook India",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOanlHd1lBOGM0MW9zLXp0RGZOeGlfd0pBZVJwVTdMeWkwcFpLMlFuLXBIMGJfUUc2cmcwN3JwWndlSUFTMDRBRTF6cm5MYVlMWXBtOUQySXdkUXN3UFZBSURvcVNwaG94S0FnQ0toN0NFendHODFXaGRNS3BMZk1MWWMtSVY2eGlfem50UUZHNk9uQnpUcWd3QzdKdnRoNHZNdzFka1c3MUp4TG9mRDVCbHpfQmM4cUNMYXlDWGR4MnpCb01hLWpPXzJCdU5XeEY0dHB2NG1lX1BNZWxkTUZj0gHsAUFVX3lxTE5CQlZacjhVRzFsWm1iSENERUVRTERzbm1JWGhZUExpekRaUnVFSm1VeFJ0UXZhcFNhM202YkdNaFpwR2pUT0JrMEYyQjJXWlNINnFvWTZ4MWxJNWZRVkxkZzRLUGJwaWlEckpJN21aNjBlRU5DOXZveFBlS2laX05QaWZ6eWtTTzZsZ1FtZUtIbTY3YnZMZUxjUjVOeGJRZU9FYkZLdGFQS3dSVmwtQzBSeE03NC1BQ2JUNFpoVVU2bC1TVEZzN2ktT2NYNWluOGNmMFNka01pZmVBXzFISHVZU2FUQkdGTEpKVFNR?oc=5",
+      "snippet": "Why Are Prayer Spaces Under Threat In US? Inside Rise In Religious Hate Crimes And Radicalisation Outlook India",
+      "publishedAt": "2026-12-29T05:10:33.000Z",
+      "source": "Google News • Online Hate (India)",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violent-speech",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

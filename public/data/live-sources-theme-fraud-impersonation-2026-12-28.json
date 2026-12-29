@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:56:34.464Z",
+  "generatedAt": "2026-12-29T08:04:19.151Z",
   "snapshot": true,
   "date": "2026-12-28",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 14
+    "total": 15
   },
   "message": null,
   "sourceStatus": [
@@ -16,7 +16,7 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 75
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -29,15 +29,15 @@
       "label": "Google News • Sexual Exploitation Online",
       "theme": "sexual-exploitation",
       "type": "News",
-      "status": "online",
-      "itemCount": 63
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Exploitation Abuse",
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -72,7 +72,7 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -93,14 +93,14 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -113,8 +113,8 @@
       "label": "Google News • Dangerous Criminal Organizations",
       "theme": "dangerous-organizations",
       "type": "News",
-      "status": "online",
-      "itemCount": 79
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Harassment and Bullying",
@@ -128,7 +128,7 @@
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 77
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 76
     },
     {
       "label": "PIB Fact Check",
@@ -268,6 +268,21 @@
       "feedTheme": "fraud-impersonation",
       "riskScore": 52,
       "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Jio Payments Bank cyber fraud: ₹3.63 crore siphoned off in 17 minutes; are India's banks prepared for rising threats? - Livemint",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOeUtDMUZYeGoxc0lsb25qSm14ZGxlWGlucFdGZnNscDZ0TlNtTEN0a0MxeE05WTFOMl82U29MLTJvelNBU0d3Q3g4VVFVOUFLeE9BdmdIMFl2Wm84eFlubmExXzhSNFVjSEJ2bktNZnZ2MHR1dDU4Z1N0VUEzUENwdFEwRWx2RndOQzN2WDhtVkIxQ2NoMDgyVlZoSDFST3FILWJyb292UU91YXdXek1tT3ZaRmFhdDRQalBzYWx5VjRGenN5Y2pvME0zbFhGcDlFVVQtOThvbkMzTEpnT1JXMkVQNVhLZVVxYXVTaW16aEg4dHczMlFsNXJIUjJJNlJ5OEl3WnA4cUxWTUxh0gGSAkFVX3lxTFAybXpZTEFLVy1ndHE4R1dJQ2E3V2FkSk9SNWtXdUdaOHNjTk1nMDdJZkxUOTJJeVNDOHhJX3FEWmdxVC1TZmpjYTNlN1UwZS1ZMkUzWWd4UFRNWmx2YlFaclZ3TVRlXzJUUU80ZXc3c0c5UkJZTV9JVVROM1Nxb0NUWWlZMUU1SC1aSlJndUg3WFJwcVZ5TnkyaU5VdlpGRTBJSHZNaXEzeWdqOF9LRFVWdVhMNzdic0VPMG5uMXF0OWhuRUREVzUzLWlqN2N6UVVQNTFkZ3RzNDJubHVHT0s3UU53ZEVjSHRBZTEtMTdSWTZYM2Q2U3g0UmNPVjJ1ck5oZ25LVHV5ck1kb3NzRG5TTGc?oc=5",
+      "snippet": "Jio Payments Bank cyber fraud: ₹3.63 crore siphoned off in 17 minutes; are India's banks prepared for rising threats? Livemint",
+      "publishedAt": "2026-12-28T17:04:14.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 44,
+      "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
     },
