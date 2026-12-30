@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:27:47.296Z",
+  "generatedAt": "2026-12-30T11:45:51.374Z",
   "windowDays": 7,
   "endDate": "2026-12-30",
   "collectedDays": 7,
@@ -7,12 +7,12 @@
     {
       "theme": "cybersecurity",
       "label": "Cybersecurity",
-      "totalArticles": 186,
-      "distinctSources": 4,
+      "totalArticles": 202,
+      "distinctSources": 5,
       "highRiskArticles": 0,
-      "trend": "Falling",
-      "changePercent": -30,
-      "reason": "Last 3 days averaged 21.3/day vs 30.5/day before.",
+      "trend": "Stable",
+      "changePercent": -13,
+      "reason": "Last 3 days averaged 26.7/day vs 30.5/day before.",
       "daily": [
         {
           "date": "2026-12-24",
@@ -36,11 +36,11 @@
         },
         {
           "date": "2026-12-29",
-          "count": 33
+          "count": 34
         },
         {
           "date": "2026-12-30",
-          "count": 1
+          "count": 16
         }
       ],
       "topArticles": [
@@ -113,12 +113,12 @@
     {
       "theme": "dangerous-misinformation",
       "label": "Dangerous Misinformation",
-      "totalArticles": 99,
+      "totalArticles": 104,
       "distinctSources": 8,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -30,
-      "reason": "Last 3 days averaged 11.3/day vs 16.3/day before.",
+      "changePercent": -20,
+      "reason": "Last 3 days averaged 13.0/day vs 16.3/day before.",
       "daily": [
         {
           "date": "2026-12-24",
@@ -142,11 +142,11 @@
         },
         {
           "date": "2026-12-29",
-          "count": 17
+          "count": 18
         },
         {
           "date": "2026-12-30",
-          "count": 1
+          "count": 5
         }
       ],
       "topArticles": [
@@ -175,10 +175,26 @@
           "corroboratedBy": 1
         },
         {
+          "title": "False information, deepfakes, bots and scam adverts: What MeitY’s online safety paper proposes - MediaNama",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON0liUlBEbTdkUXR5a3RFZlpZZjNmUjFFZjJCdFR0VTduZFJBNVlLSlp1MG0zLTJzN0xzZGtldll6Z0o4enZGaTRSNEt3SmpKbzN5MW1JN2hDaTl4Vko5VDJ1XzVkT05jYXJIeWI0d2syc08yMDROaV9maHF5LXhqTG9NMlVoMEM4amZWa29EZw?oc=5",
+          "source": "Google News • Fraud and Impersonation",
+          "publishedAt": "2026-12-30T10:08:02.000Z",
+          "riskScore": 56,
+          "corroboratedBy": 1
+        },
+        {
           "title": "Slopaganda Goes Mainstream, As AI Takes Over Disinformation in India In 2026 | BOOM - BOOM Fact Check",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM1hoR3lKYWN1NGRzQUFVbDFrUnZjWlE5Q1VWb1hzQV9wcWsyS2JTTjJ6eS1zRWpuWTU5RFhJaVBkV09rX1IyMDh5WHdINGhvTGtBWkNEYXJJaDlmQ0dKcEMzeHUxSHNjeE5qWWpWNWJpNVpTNlR5Y2FUTkVsWGhIQjFDb3k4eUJaeUVBZno0Ym9wYTNE0gGaAUFVX3lxTE9HTTlRdmdEOXR4Qy1OZ1JEOGZoZWk4NTlRaHBSMlBxSXlWRms4bExqZm5iOUh3NDdZWUxNbkNWUGpHV3dYdGNYRDRkVEJOeWZicmhJOWRZZ0Y1OUdTN0NGdUNRSWV0aG01UGsxM3NENERWdVBLUHhiWWVjMllNNE5kMFd0Si1WeDJ5ZXR5QzJISDFLczBHNHlDdFE?oc=5",
           "source": "Google News • Misinformation (India)",
           "publishedAt": "2026-12-29T13:59:48.000Z",
+          "riskScore": 56,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "2026 in Misinformation: What the Year’s Viral Fake News Revealed | - FactCrescendo",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMl9RcmU0aWtCZko3Slp1azR2dlc2WFJwSUNZbERBVU83dVRJSUlYYzhPQWRKaTNSWEN4VGVTRFBHdXVoOHhaUEotd0YzQTlXbFl5c1ZNUjF0VDJoZENHQTNNRUxMbEszZWR3VFZ2VWdrOU5zRW1faEk4RkhveFRGUEJnVTdCcmZBTDQtMmNPM0Jadw?oc=5",
+          "source": "Google News • Misinformation (India)",
+          "publishedAt": "2026-12-29T06:23:32.000Z",
           "riskScore": 56,
           "corroboratedBy": 1
         },
@@ -197,34 +213,18 @@
           "publishedAt": "2026-12-28T17:12:00.000Z",
           "riskScore": 56,
           "corroboratedBy": 1
-        },
-        {
-          "title": "BanglaFact debunks Zee 24 fake news on BGB firing in Narail - Somoy News",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6Yi1RN1NQWlNaaHB4TkwwYkh4cmgtMGZaQmdFbjZPOENla1dGcUlWQkhHSjlUVDNfVUR6ZjVrS3kwWkt2QWtWU0tIYy1GWDlqa0F6N3EwdXFBMWZJdENJYkNyU1NYZFZVSWFmNGJB?oc=5",
-          "source": "Google News • Misinformation (India)",
-          "publishedAt": "2026-12-28T06:31:22.000Z",
-          "riskScore": 56,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Bust Fake News With Bangalore Mirror: MEA debunks claims of meeting between NSA Doval and Bangladesh Arm - Bangalore Mirror",
-          "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQbVlyZ3ZjRWZ0Y24xTERlc2NvbFdsRWYyY2xWbEFVT0xsb2pqWmRHaDJJMUJfLWVQTEQ4SGxZRHA0MmVmTlRuc2tfVVlweXVjUExZa2lzNEU2Y1RiQmdMRTR0OVZ5ZFJaLThxdmRVRVYwcFlrNjFNUmp6LTZ2MEFVYkluNjRpM2dybkMtREJwcHdSTUktZTcwWjQwaGFCckdSSUNzOEVqbGxLTU5kZGlhVG1vN0ROMURZQUk1cnlxMEdrMDNCSFdWUlF0Vmo1bFNxMjdIQ2xnQm5SUjlEcXpCS3Z4NEZuRWVZOHd6S3pwaTlRamszbGhBVF9BYm9tRjYxOFlfMmdIbWlLMEE3N1prQlh1aUVDMHhyOWFGb0tINUQ2c0w4NlpxUjllT3Vpd9IBswJBVV95cUxQemRidENOWW9QNWhzNVI1N0R6OF9xLTl1QXNTYV9SSzM2YnVOQ0JUM1VCTFFfX202bTUtOU5pSHFDSlByb2toLWNveUpmOGRDc3d1bVFIYmItTzh5SU9wUUNSZ3VELVRPTUZNNllMZVFpSmhuYW5nbTNiWGhmVVd6b0poWVk2WGRId0xlUW91M3ZHbEh3N2RCYXhwSXN6TnJRd3JLNW5kY2k4V0ljWGh6blk5LVQ5WTI5LTVkai01X214di12TjBwVWJDaS0xY25Zdko4TXZhX0RKRzJJN2YxZzltMEdHLUNIc1FNbnhxR0JCbmxlc1lWRnZTbTJMcVRPLU1jbkZ0OGk3UWd2VnlURXBuVFQwd3FIVUV3U1g1VldCOExaeHk2RWdOWW0xYVNrbVdJ?oc=5",
-          "source": "Google News • Misinformation (India)",
-          "publishedAt": "2026-12-27T01:21:00.000Z",
-          "riskScore": 56,
-          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "fraud-impersonation",
       "label": "Fraud & Impersonation",
-      "totalArticles": 90,
-      "distinctSources": 8,
+      "totalArticles": 102,
+      "distinctSources": 9,
       "highRiskArticles": 0,
-      "trend": "Stable",
-      "changePercent": 12,
-      "reason": "Last 3 days averaged 13.7/day vs 12.3/day before.",
+      "trend": "Rising",
+      "changePercent": 44,
+      "reason": "Last 3 days averaged 17.7/day vs 12.3/day before.",
       "daily": [
         {
           "date": "2026-12-24",
@@ -248,11 +248,11 @@
         },
         {
           "date": "2026-12-29",
-          "count": 24
+          "count": 28
         },
         {
           "date": "2026-12-30",
-          "count": 2
+          "count": 10
         }
       ],
       "topArticles": [
@@ -537,12 +537,12 @@
     {
       "theme": "sexual-exploitation",
       "label": "Sexual Exploitation",
-      "totalArticles": 13,
+      "totalArticles": 14,
       "distinctSources": 4,
       "highRiskArticles": 0,
-      "trend": "Stable",
-      "changePercent": 14,
-      "reason": "Last 3 days averaged 2.0/day vs 1.8/day before.",
+      "trend": "Rising",
+      "changePercent": 33,
+      "reason": "Last 3 days averaged 2.3/day vs 1.8/day before.",
       "daily": [
         {
           "date": "2026-12-24",
@@ -566,7 +566,7 @@
         },
         {
           "date": "2026-12-29",
-          "count": 1
+          "count": 2
         },
         {
           "date": "2026-12-30",
@@ -587,6 +587,14 @@
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9scUVLamUxUS1kRDN5TGNVRmhEX0dqQzRCbXlnekV5RmgtRFlMNmJBaUc4UjkzUU10WjloYS1xNU1hajE2a05fN3EzWERfS09zdkVHelAwM0RhRUVlblNEczJ4b2IteEU?oc=5",
           "source": "Google News • Sexual Exploitation Online",
           "publishedAt": "2026-12-28T22:21:14.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Pennsylvania man held without bail in connection with multi-state child exploitation investigation - ABC27",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTmQzN2ozNmxtVkgxTVNObEhVOVpoUEZlY3V5Z3MteGtKcnRtSWlLYnB6dFl0TmhQZnd1aGFXV1BSaHo0QVRSeTVvd2RzRTk1S0NiU0JLOU9lMDVFel9tRTdLWmVwSkZmQm8tREpKNlhUTnZQNDBzbmtLdGNLaXM5cEpwUWljZERZcUNNcW9HaXc1eWtidXpUSDZ2X0hsTUdUVThQU21UYXJlSTBKZXlSN2FBTWFDSk94UTkySU9vSjd1eEZHeDRocURWNHI3QmZGMHJiTtIB1AFBVV95cUxOTmQzN2ozNmxtVkgxTVNObEhVOVpoUEZlY3V5Z3MteGtKcnRtSWlLYnB6dFl0TmhQZnd1aGFXV1BSaHo0QVRSeTVvd2RzRTk1S0NiU0JLOU9lMDVFel9tRTdLWmVwSkZmQm8tREpKNlhUTnZQNDBzbmtLdGNLaXM5cEpwUWljZERZcUNNcW9HaXc1eWtidXpUSDZ2X0hsTUdUVThQU21UYXJlSTBKZXlSN2FBTWFDSk94UTkySU9vSjd1eEZHeDRocURWNHI3QmZGMHJiTg?oc=5",
+          "source": "Google News • Child Abuse and Nudity Safety",
+          "publishedAt": "2026-12-28T18:41:25.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
         },
@@ -629,26 +637,18 @@
           "publishedAt": "2026-12-27T02:40:45.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
-        },
-        {
-          "title": "US Couple Held In Jaipur Over Child Exploitation Videos - Rediff.com",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTHk4ZFFJbjFPSDlBcnl3cE1tUlBmUzV4LXEyVGU0cGI4eEM1MllOSkF4R0I0M3R0V3czWG9iRGxRaXJ5RUJRdzJMcnJjTGxhSHpXRmdUdnNkdWZhejZ5VDg1YUhBeEE5bHRpWl9sakdKMVc1ZDVNUTBwWUkyQmxGWG9lMjlENVExY2pCQ094WXJJMkdXNU9qX2liWmdYS2hmRmRTQTBVQVjSAasBQVVfeXFMTmJ0THRTMUJkS3lTYXNuZEY5RGJWQk1sSUo0Ny1wZEpRNkpCRnpQcVdhbU8yLUlCM2t4UDdmdEdXb0c1ZWV1QUIySXdkbUdKNElwTlRvOS00UVJuSWZrdTVubUE1SllFYTRyZjVyV0lQd3BHNTZUTllzLUtqYmpWQVR2Tkx6Y1FXcWZkU09XampqQnV4X3JFYVVPVExlQmI4VE1haTFnY0QtNFVv?oc=5",
-          "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-12-26T18:21:58.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "tvec",
       "label": "Terrorist & Violent Extremist Content",
-      "totalArticles": 12,
+      "totalArticles": 14,
       "distinctSources": 4,
       "highRiskArticles": 0,
       "trend": "Rising",
-      "changePercent": 33,
-      "reason": "Last 3 days averaged 2.0/day vs 1.5/day before.",
+      "changePercent": 78,
+      "reason": "Last 3 days averaged 2.7/day vs 1.5/day before.",
       "daily": [
         {
           "date": "2026-12-24",
@@ -676,7 +676,7 @@
         },
         {
           "date": "2026-12-30",
-          "count": 2
+          "count": 4
         }
       ],
       "topArticles": [
@@ -713,6 +713,14 @@
           "corroboratedBy": 1
         },
         {
+          "title": "UAE Orders Trial Of Flydubai Hijacking Accused After Investigation Reveals Alleged Terrorist Plot Against - Free Press Journal",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYkZsbjU3OHZPZXptQzNHN1p4NzhPX2xnY3VZUWZBVndTZnZYd3dlRV8xUmpDUmR1NjE1SGVHSnNWcVA2SUxzbjM0eVNMb0lGTkZ5MUJmX2dPM2hQczIzdFNEQ183SUNudnNFNHdTWlFsYTdmQTRXUENMQ2JpZXR2ZGQyV3JUUnA0TEZZSkpnaTJRUjF0YmM4YkdZM1pmbDVwb0NaWlM5RkdhVm1vVGtfMGtaUWNpOTd1ZWtueXB5NjZuLUM0UWxMMTU4dzVSbmlmeTFndFB0czdfMzMyaEpUZjd6VlE3c3dZclBrZUFEeWHSAfYBQVVfeXFMTl9hUlJ5ci1TSDhGMzZQRHpEMm02NU8wbEtnRTFJTmJNTVpvNzZtdFdhWndjYzE2RVFvWTRJNzRYMUZxd2FqbWdHTnh0eERmOGdwS1oxZGw0Ui10QUVkNXNmX0ZkS1BhcUw2TGdRNEh1UXhKV0QtcjRFbUJwaEtUeEQyT2w0TldrNFQwRlRRWnRmZGN3U281a3VLVWF4cS01QnZ2Vm5xOFl5SVgxWEFIbnFNUld5dm91R0M0OHFBTlBrbTFwQ3h2YzlhY2Y5S2hiNXkzOVVUSU1RRVNpblNmdmtSWGEtVUxOWkpvVjNJQkxkQ3NCdFB3?oc=5",
+          "source": "Google News • TVEC Terrorism (India)",
+          "publishedAt": "2026-12-30T10:45:29.000Z",
+          "riskScore": 56,
+          "corroboratedBy": 1
+        },
+        {
           "title": "Ministers said to believe Jewish ‘terrorists’ from West Bank driving rioting in Israel - The Times of Israel",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY0lSY21oVkdwV2FnVHA2OXRYby1uWUFOSkJVVWxxZ1ZrMHpWQm0yWldBREwzU2xVTW1nLU9lc1U4S3VtT0dHM2E0d1h4UGZzWGhXSEJTRENfU2kwblVFN1BiVGJuaXV0MWNOZ00xWG56Z3QzQVIydi1zdEtGeHhnbWRtSVI4NTNWczJySWRGeFlXcnl3NW5fZ1RaOHVURlc3cTUzM2RhNF8wbjFMVWdfNTN0MndhQdIBuwFBVV95cUxNMGJGd21DTF9XUy1WSFVXcnhUTzdGTWJUOWNZczhsTTdGb2NkMDg3Y2VSbVFLdzd4TXlPUGhNaUNyTXZfbVVMakR6Uy1GMlJKY0JiTkV1LWJQamtaS0dJXy12elp0dG5GenVmUHRoMjdUZkpMSTFpV05CWlNaSFNqc0luZ0hOS2t3b2dFZGpZUzJkZ0Y2dExLRG5GdDJ5N0dtQmozbG8zdDl4Q2ZBS0ttX1pnRjhYUzM5Vmw4?oc=5",
           "source": "Google News • Violence and Violent Crime",
@@ -729,18 +737,10 @@
           "corroboratedBy": 1
         },
         {
-          "title": "JeM network planned terror training camp in Gujarat: NIA - The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc2E0c0ZLUF9FSUhCQ2ZuRlphUDBHemU5czBSRFRVTWswRlFBczNvLUx4R3l1LTZJNzFLR1Bud1dZaW1vQi15QlFmbUo5cGZmdlZKNVFSajF5ZkNVd01OdFFDTXpfQWZPMEFMX21vYjNvaWF5cFo1R09nNVhQNFI1cjhoQ0ZSSURNVC1SNGRUMWpfZ1pZOGlrSzVrZUozaTNQdkxvZDlBYUg5M256R1dBVzN2MG5YNTZGdVB5VnRVQUU4TXFlNnZ3WG9NOF_SAdIBQVVfeXFMTk1uUjJmbjNNT0ZGRnAtTm5ydENGU2xxWVpQb0RrNkZBUEVqTG5ubXJvVjItbWdPSFBCMDZOWUZLaVExMWdTTUxzLXhQN3RrNS1SMjUyblZoNWNjTDVaRnVxdTYyZi1PNU5MNXNYcldRODdISUdPYl9Tb1hjVGQ3WTlXTGwxWkhPcDVfSkRuR1hIR0dMNmVnbTgyVDZTakR6NFJvZk9pWmVmX2MzelpyTGQ4eWwzS3hfVlpTbWtINTVxM0FEcjE4UTRLX2U1NURkSExB?oc=5",
+          "title": "NIA Charges 13 In Jaish Module Case, Alleges Recruitment Drive And Terror Camp Plan - Outlook India",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOHhDcl8ybDdScjVyVEJ6endadm5NNnpqbnpydGFfZ2VJMWlxbC1qaHdEbXhVSUhpYUttSXVsWHNtRTU4LXNrMjBXSVVwRGY4ZmdTd0k2V1Vib1VZcHE5bjVhWS1GMHROYy1VLXN6R0ZMQ3lJVHFWR1NpaFViTGdrMUY1YVprVGl2SnN1Q3BZOEN0UWZEZ3g5bmNQajNicmtTRTlfem5FQmJMMzhpUDhIenBpVzRjSGF2R2p4SNIBygFBVV95cUxOQjU5M0dDOXo3TFZzTkVSOFNxYmFvY1pFX08xdHR0UlFoUUxuQUkxcmRZcGZjODQ5dENCU0k0WURoeGtiSVFqdnQ3U3lzd1plTUlMR1pPWGFNSl96Qjh3VmJBRy11YnRRaXpJQWNvbEtiejJiV2hVc1JXNlJhM09LbzJ0ZWs3X2twbzZDUG8zZy11WlFCcXlDRUpHOVdHdkN4YTlhNUx0VGlfSnpBanE3a0dYeTVMSmJuRDN4MWFKc3d6Q1RVaFR6eHFB?oc=5",
           "source": "Google News • TVEC Terrorism (India)",
-          "publishedAt": "2026-12-29T22:28:00.000Z",
-          "riskScore": 48,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Sidhpur terror case: NIA files first charge sheet against 13 accused in Ahmedabad court - The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQLTFSUGhoOHhHeVEtUXBHWDV4aUhTdl9GQjRLUlZlSW9jM0I2UnpkTlV5eWJ2Y1d2d3ZyNlU5T3FOTk1aVjgxUWtvMTJYanpkVzlOczM0Nkx1dlBQODdBQjBiRkRoY2tKOUFjdnhyd0JXaUZKU0RROG80UnFWaGFySXdMcWMxY09UY2dsblFRb0c4d29GODRxWTFBaFB5R2YtSm9GMTVSeHE3QV9CNThGM183Ti03TFNFQ1I5QkFzQjlnTnZjcU43YjZ2S0sweUt4Ylc1clU1ODM1ZjhfN2ExQ2VIZ2p6Z9IB6wFBVV95cUxOM2VzaHRZVVUwTzFkb19yeURYTmZfZ2s3SGl0dUhwNEhqNURHbzdka25HUHNGYmhuOHdiMWJDcVpZSlNMTXFnbXBTWFJyZlZUUnBjaXBzTXBYVUVBWHMzcXpjUnlObTU4UVZXMEV2TTI1VU95Uk44emI5MmtVMzFGV3VMZVhLX1BGSVpjREw0NzNKcGlQcVhqZlRucVJFZV9Wc2ZsdlZtWW9aQWwxc1hMZ3FzLU5ZWWtxTjlOZVVGYW1IMUJkLXIxZ3YzZnYtd0dEbFhJNUp3NVFTb3JRdW1JNU4xdmhyelVMd2Fv?oc=5",
-          "source": "Google News • TVEC Terrorism (India)",
-          "publishedAt": "2026-12-29T19:29:29.000Z",
+          "publishedAt": "2026-12-30T07:30:19.000Z",
           "riskScore": 48,
           "corroboratedBy": 1
         }
