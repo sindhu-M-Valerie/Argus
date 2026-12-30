@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:40:24.947Z",
+  "generatedAt": "2026-12-30T03:26:23.620Z",
   "snapshot": true,
   "date": "2026-12-30",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-30 on dangerous-misinformation.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 77
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 61
+      "itemCount": 59
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -65,14 +65,14 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 69
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -93,14 +93,14 @@
       "theme": "illegal-goods",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -128,7 +128,7 @@
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 79
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 73
+      "itemCount": 67
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Fact check: Did Cristiano Ronaldo send a condolence message to Julián Quiñones after wife Ana Gabriela Amato's death? Here's the truth - Dailyhunt",
+      "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOanRiWGNQNlhZQ0dPTDF6eHNoVUd3YjdURURDY2hiOGV3UU5aUDV6czB0SVc4di14eU5aSGdLY0pGdWJsdUhLN1M2dGpwelJVQlA3aHJNWlJiVnhyM29JRlNxTGtoOGN1clVsTWt0cXZzeVMzU3BZb1JyYnp0MG5jVUxVS2I0YU5ZQ2Fhb2V1VnFZR28wUkEyYzhBTU42eUw1SHltQUo0eXB3WGNFZ096Z29PS09Zc3hKMFQ5UVJVRlhlT3FhdGtUNGFKQVU0UElsd0hxQzRwS296d3hxLUJIZ3hzc24wdlZmZnk0X2NJZERPRkpacm80WXZDZFEyc1lIWG02WDJza045QjZ0LXpHdTgwVXJVZHhQTzlHdzdPcm9QQ3EyYUFDZ0thX2hRWG1XYXlBOTNNT2NEemc?oc=5",
+      "snippet": "Fact check: Did Cristiano Ronaldo send a condolence message to Julián Quiñones after wife Ana Gabriela Amato's death? Here's the truth Dailyhunt",
+      "publishedAt": "2026-12-30T00:24:59.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
