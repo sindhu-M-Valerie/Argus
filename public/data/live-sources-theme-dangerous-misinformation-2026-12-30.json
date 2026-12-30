@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:44:34.535Z",
+  "generatedAt": "2026-12-30T19:23:01.137Z",
   "snapshot": true,
   "date": "2026-12-30",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 5
+    "total": 15
   },
   "message": null,
   "sourceStatus": [
@@ -16,7 +16,7 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -72,7 +72,7 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -86,7 +86,7 @@
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 75
     },
     {
       "label": "Google News • Illegal Goods (India)",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 67
+      "itemCount": 68
     },
     {
       "label": "PIB Fact Check",
@@ -193,6 +193,36 @@
       "feedTheme": "fraud-impersonation",
       "riskScore": 56,
       "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Viral Video Of MEA Spokesperson’s Remarks On Sheikh Hasina’s India Stay Is Doctored - Newschecker",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcDdTTjFzTjM0cUhoRDRkTGlkUlRPbVdPVEkyMEQxVmhDQmxHUkp0WnpyaEMxX1hkVWZOQWhpMXBKWXBMbGEzVlBoMktGSHBCWDNmcnE4WTJ5QVBzQWJ3RGNteXY4bElwNUg3TnJFd1VGUFNBR3EwXzBZUEpBaU5VR1EyeXlaX21BZGdTVzVvT2hDYmY4SjV3cTRJWXdGRlNVZE9qNlRVNjBhWTZxS0p2WW9aeUN0dw?oc=5",
+      "snippet": "Viral Video Of MEA Spokesperson’s Remarks On Sheikh Hasina’s India Stay Is Doctored Newschecker",
+      "publishedAt": "2026-12-30T13:15:48.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Trump's '$1 Canal Deal' Dig Gets A Fact-Check From Panama President - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOV2RmYUdKUjRJUXdLdjRldjFjbjc2SktPMHZFa01kUGVnS1JfbnhnYUxrN2tVeXc3M1djWDZWT0N3djB0X095SGZ0MFJ0NktxU1R1SWhkajkxRlpvcW05NG5MbGtqTjBSTzV0enhEQTh1R2s5OFNaaFVBcFk1ZGlGMVVpUFVMbjU4WVVmTWRHWmJEUEItYVYzRFA5ZThSNkJscUMtcnFuc2Mtb0lYX0xydi1NNU5NbkpnRktWUUNqV24zZU9FUzRN0gHPAUFVX3lxTE4yV1VtblZOUmJJYmpJR0FxalJtZ1NISGFLQUZLbXZGdHZ3SUJTcGpHVzZFZWY0Y1hBZEZJNklSeFNxdlQ3dE5fR0FnZUNOQ1RIcnUyRmEwWmNwSExzQTZoRjVRb1JYTmYxV1lBUTBCU0dydHlUQUFpZWxfRVh2a29mN0NVaW4tOUFsd3JTTEJGX0ZHYmd1ZUNhckFWdExwdV83Si05R1FXcTFVLWxYdUlaMUpuZUkwOGtaazFJLW9RdzdZam1MUmtfSU1DbzNEdw?oc=5",
+      "snippet": "Trump's '$1 Canal Deal' Dig Gets A Fact-Check From Panama President NDTV",
+      "publishedAt": "2026-12-30T11:50:55.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
     },
@@ -252,6 +282,126 @@
       "provenance": "historical-archive",
       "feedTheme": "dangerous-misinformation",
       "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "'Oppn spreading misinformation on CM Kamal Yojna, grant won't be taken back': UP BJP chief - The New Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPazBicGhiNjJGVEY5cnJuN3hOSUlYNy1FbFFBRjRGOS0wQXRTTXl3dld2VHJLbFBWOFVuOGdfMk00Y2w5eTZweUJmSTVPNHliNE5BdXRxTWRmQ2hLTEdxVWFQSlo5c1FXbzJwNFJ2N2dyNUlGcy1YLWNjNUZBWU9ydEZlRU0yLUxfZUtYVTdsRk1yOGk5SXhqTUE4NEFudE5JejdkMmtYcHFlZ0tWbks4SlFfSEF5UjFsN0F2dzF3QlpHb1RxY0paeHJScUFtanhKclEzREtwM1hDdzZtcXMtVDYyTW1YQdIB8wFBVV95cUxNM2NRR2w5eVllY092ZFVHMnpfLU1rOWhHQUt4YzQ4dmFmQjFReTZ6eFBxZ01wNHFoaGY5bDE1Q1RjQV96eU9DZ1FxZVZGMWZERkx0M2MydzJzZ2hvcUVPOC1ySkJZOEJ4VUxVR2FrZW53TUFUTWVUc1lCd1NYbDJTZWJGOGRqeUx3RUFfbVlaSmxqMWR5S1RFVG5abUg3LTEzeXJPa1BFTzAxaXFHOV9FeWdvazBKSEZFWWZ3YkNsM193MkZrWXkwUUJ4U0FmM2czRnR2bkIyQ0JObFNuNHRaQUhOb0pKOUpnNEl5WUJ0RjJnY1k?oc=5",
+      "snippet": "'Oppn spreading misinformation on CM Kamal Yojna, grant won't be taken back': UP BJP chief The New Indian Express",
+      "publishedAt": "2026-12-30T15:57:53.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Sexualising, shaming and discrediting women: AI misinformation in 2026 - NewsMeter",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbEZ3RnFtOEVtNHAzZ2NhbnllZVpJRUNSNkRwNnpEOEVJUE1iZDdHZktrcGRKUmtfU2xIQmg4RGRpQllDMUlQNFcxS2FZN24zMjVKQ0NidWFSYnRsekZCMmVjSEpydkJ6T1hBaFpBdjlsQUtULTk4ZnY2Q1QycHdSbHNSSHZsRmFPYTZUdlZGd2szQ2RJakJQTkpzYXJSOVpJTjdhT1JRS3pmOWM?oc=5",
+      "snippet": "Sexualising, shaming and discrediting women: AI misinformation in 2026 NewsMeter",
+      "publishedAt": "2026-12-30T15:10:00.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "'Completely Fake News': Netanyahu Denies Sharing Israeli Intel On Cuba Threat With Trump - News18",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSTNBTk9rMjBHdDY0UXBab083ZlZmUFFRVElyODZGblF2dThRWk1Zd01WNzlCX2dCRVRpM01NSzJ5RVR6MFdzSWUtY1lYTkJOWmJURGZhUFVmYXZSMGtmblhsdzR5THBXaGJITVdpZmZCcTd0LWptMkFsXzJWTXZmZTRac1hfQkJCVUtnRklkTC1tNlVoZU9IRXVUc2d5VzdEVkYwWVRZTTdrSUJuUGRxeXB30gG3AUFVX3lxTE9EQS1EckxHU2w1ZUI0cFlrZmsyaUQydTdYSG9oY19iRHR4ZkYwR2dacU5aNG9UeS11WkdvbUNYMGFydlRvSFpTN2x2OHRDUTFtZ2dBV0sybWpTempXaXNFbFN2Z0dpTWdkeDFnajh4M3pnWUZxVWxCcS13dFB1bHBCeGM2aVZFVnNKTnNaOWNPY0NIaWxpaTBiSl9hbkxQdVV0MEpWbF9ZY1FhcG14QzdwZWxaaHQ5dw?oc=5",
+      "snippet": "'Completely Fake News': Netanyahu Denies Sharing Israeli Intel On Cuba Threat With Trump News18",
+      "publishedAt": "2026-12-30T14:27:17.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Over 40,000 Sexualised Deepfake Posts Targeting K-pop Group LE SSERAFIM Removed as Agency Pursues Legal Action - www.techtimes.co.uk",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN0Y2ckUxTHQ3cDJ1R0kyTWx0UEpOYzRNRDRHUm9BSll3ZWIxMlcwbDhpYlNqTDgwR1U5cVVGSWg4SkJaQS1ITExPbndLLWlrcXAwN05wZEhMa2VHMjdsdURYUThRQ2dmLXEyN0ZCUUItbU1SSHZ6dy1QZl8yTzFQTl9HaEw3OHljaklV?oc=5",
+      "snippet": "Over 40,000 Sexualised Deepfake Posts Targeting K-pop Group LE SSERAFIM Removed as Agency Pursues Legal Action www.techtimes.co.uk",
+      "publishedAt": "2026-12-30T13:51:40.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "New NCERT book lists social media misinformation, economic sanctions as threats to sovereignty - CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZVdHTENyWXhMWmNrZ18xTWFBSHJ0TDFPaDE4Ql82S1BLVmRJaHVwSGNSaGRNbmRiY3p6aVhwbU1HSTFPTDJfTEdSZGlCWC1CeHZ5T0Q3a0Q2dlJNZXgtaE1zUjFtaGZJV2hzN2FUXy1laml0bGhLbGdvN3ptdlJOZktVX2ttYVBKV3JKd3M5ZzZnR2h1enEtQTBLeW5DeEJLSDM0bnNpU3VYVUZqeU5BcENadkNqOHRUdy1xc214dUdZREZMQWNXbDZPcXZ3VnE4OFln0gHYAUFVX3lxTE9DWGxsWFZER2JmQVVBWjhuSjN2ZUQ2RU1ITmxmWkpJOTYyNDRkQlZFZ29mMW1UZ09FWEFQZ0l1U3ZLT0M5bkJUNWk3MGEzcFkwQk1xVEIyZ19SUldkWGh3cmxzNHU1TkRDZVdRNVd2TXU1UDNqU3lkYjRYSnBnLWRpajVNWVRlWjlEQTJBaENqSV9mSFNXZDN6VUFsWVhZRnhCNUQ1OE5oS2tvNC05MFZCSkdUc3JCaGNoT2ZHc3lIekZHdWpxeDl4Z1dySVc5aTJ3N29PWktveQ?oc=5",
+      "snippet": "New NCERT book lists social media misinformation, economic sanctions as threats to sovereignty CNBC TV18",
+      "publishedAt": "2026-12-30T13:42:17.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "NCERT Class 10 textbook flags cyberattacks, fake news, economic sanctions as threats to India's sovereignty - EdexLive",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNd2FlNDFpUm52QUdoQ2pDbi1teHB3RDFQTTYyN2M0ekxXeTU1SXlKMmZyMDU3YmVhekl6UHhYZnNNZGdJZG80cXZFWGNlUnIycG53Zm11Nzg2eXNxcExDV2NGLV8tRmUzUUVoN0hHM1gxbjNRZzlPUzh0Z0RDdW9Gd09fR25hSDZ6TmV0UVRpRG1CRmhGNWlaUEwwRlBvU3drMWtKQW8wZ1NGM2JteTJKV2l1SlRvNXZaRmpEUHJQc1ItcEN2WFRodTFTdHVnazjSAdwBQVVfeXFMT2VSZEdsOTRaZ1EtdmhhaFBxY0J6M09aQjhQSHNxdk1uZmlOUEhNQjdodjJVMS1VcG03MkYydXBpUV9XbEZyV2dEVDBjMllwMTl4MjJSYm5pbms3TGtPVDg2MkpKVjB1QVNDa0JWR042WjZSUWRWVDZTWENRN1N6UmVHM2pmbUpXVzZKRDhucHRHTkhIUHcwYWlOam5SbnlKdTBoVUJHX2JTblF6X2xacm16aXQ1NG9NTjAxejE2QTVYSHhaNWJaZjl6YTlXSG1DYXUwVWpsRlFyY3pocw?oc=5",
+      "snippet": "NCERT Class 10 textbook flags cyberattacks, fake news, economic sanctions as threats to India's sovereignty EdexLive",
+      "publishedAt": "2026-12-30T12:35:24.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "New NCERT book lists social media misinformation, economic sanctions as threats to sovereignty - ThePrint",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeXVrei1STTAxdmpPSEhpOHl1U2hISDVOQkI0bmRFQTdTa1dBU1ZUM2w5WENaRDRaVS1lT2FGaFF4bTc4MXNoYUU0MUhuT192WHZ2ZjBKTWJxd3pxeVdQc1BnTnJIazl0WVUwQUVoMWtqRDRPU1EzcnJIWHRxTDVSX1lIRkF4dDNHa1gtUlpCT3lDcDNMcHBvbXpNRE9fVUVfZkRubEdtMjd5MDU2Vms4c1NHa2dFZ2NHTjBSbmRBb2lCaktrSXNr0gHMAUFVX3lxTE0zSGlQZW8tUVhfdElpTEo0NFVjS0h1Q1NCNmNBRDZqOTV4UV8xWjdtb0Q2eHFDNG5OOUtrZTA4ZEdkaEgwaTczY0dLenk3NmswSE5ZeDhPeXIyN29kVzFMeDNiRHJWQjRaUDJPenVmekNiM1BmODdIU2pXelZBV3ctWGdKb29JaVlfMFI3TDlEWFRuS3luZFJLSHF0VFA1MktrSFdzS3YwUTdhQ2U3QXpyMkNtaXpyRWl6ekNnMUt3TGZCdTJBNWlPNmZSZQ?oc=5",
+      "snippet": "New NCERT book lists social media misinformation, economic sanctions as threats to sovereignty ThePrint",
+      "publishedAt": "2026-12-30T11:47:49.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "AI and technology law in 2026: How Indian courts, regulators and lawmakers responded to fake citations, deepfakes and AI training - SCC Online",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SZE9PZHByS1BQaThPQkU2bjJYM2V1Mm1oV29UTFpYY0I3RERHdWVpRkhyV0J2QnZCZ0FlaEdrU1M1dHZkTnMydWdWTzR4REcyam1RVWxsYTAwTks1bUdtTDRlbmtVZnBoRG15ZjREMjJ2STFuWE45cHAxRzc5T2M?oc=5",
+      "snippet": "AI and technology law in 2026: How Indian courts, regulators and lawmakers responded to fake citations, deepfakes and AI training SCC Online",
+      "publishedAt": "2026-12-30T04:30:48.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
       "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1

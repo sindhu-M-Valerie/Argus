@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:44:34.535Z",
+  "generatedAt": "2026-12-30T19:23:01.137Z",
   "snapshot": true,
   "date": "2026-12-30",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 2
   },
-  "message": "No verified news was found for 2026-12-30 on harassment-bullying.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -72,7 +72,7 @@
       "theme": "suicide-self-harm",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • Violent Speech (India)",
@@ -86,7 +86,7 @@
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 75
     },
     {
       "label": "Google News • Illegal Goods (India)",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 67
+      "itemCount": 68
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,36 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Punjab: ECI assures ‘intimidation-free’ polls, directs vigilance against inducements - The Hawk",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMmdFWnFic2d5bEJyT0liZTh6U2kxc1VNUnc0SVhBTThGNlZKSzJHUy1qRFk5a1ZRR3A5X0pxNnhVYi1rMTVQME9BNHVwSGJzUGZKd05jNVJ1Rm5FNzVQYnowYkFHQ2tEUFJNXzVRYlFuSGk0SUJKS0ViYTFJS1dSZXp0TzVrWmc1OG8xcjR1VldqR0lKRmVxUmluRnl3YUdpYUQ0ajBBX3ZWdHFvV0lhSndQNU1XYlk3NTQwNWRtcmptODJPSmZVUjZn?oc=5",
+      "snippet": "Punjab: ECI assures ‘intimidation-free’ polls, directs vigilance against inducements The Hawk",
+      "publishedAt": "2026-12-30T13:57:39.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "harassment-bullying",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "MeitY’s online safety paper: Five forms of targeted online abuse - MediaNama",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONFVsUmlfRUtaUWZpLVRaMTM1YXp5MjJwcjJHbFZfZUx4NjRTVzRkVUJFcmNHU21sVUk2X2ZDNXV1cUQtX2xpUG9tam9sTUNESEJ2Ynk4QVNTOTlqX21Ob0JOVXJPZ2ZIckphRmpWT3B5bXRPd3Njc2ltbWhWemN2LUg0cDQ3UDRYdkpZYllWYnJzQVlEOUYwaTR3dGNnbnAz?oc=5",
+      "snippet": "MeitY’s online safety paper: Five forms of targeted online abuse MediaNama",
+      "publishedAt": "2026-12-30T12:06:15.000Z",
+      "source": "Google News • Harassment and Bullying",
+      "theme": "harassment-bullying",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "harassment-bullying",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
