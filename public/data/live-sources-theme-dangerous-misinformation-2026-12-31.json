@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:51:25.106Z",
+  "generatedAt": "2026-12-31T16:16:08.094Z",
   "snapshot": true,
   "date": "2026-12-31",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 11
+    "total": 18
   },
   "message": null,
   "sourceStatus": [
@@ -16,7 +16,7 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 73
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 62
+      "itemCount": 61
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -50,8 +50,8 @@
       "label": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "online",
-      "itemCount": 100
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Online Hate (India)",
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 69
+      "itemCount": 68
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -78,8 +78,8 @@
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "online",
-      "itemCount": 79
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -92,15 +92,15 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 76
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
-      "status": "online",
-      "itemCount": 78
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -120,8 +120,8 @@
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "online",
-      "itemCount": 64
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -134,8 +134,8 @@
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
-      "status": "online",
-      "itemCount": 48
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 67
     },
     {
       "label": "PIB Fact Check",
@@ -197,6 +197,21 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Deepfake Threats to National Security and Democratic Institutions: The Growing Challenge of Digital Disinformation - DD India",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNLTF2VjlPM19BWmxwQ2NVbFpGVDM5QVNRSlJfXzZtdEd5ekw2RWhRZkZrTzVQdy1HbFNtTmh5NmVFOENFSjQwSWdEUFB4LXRPLUxmSFNFdU4tOS1FYmNzOFE1TnByV0VNOGxjcFZQcUszTmZCXzFhN29kNDM5MmRidy02SVQxNUZYakZLSVBkZnpxX3dIV0dBU1djREN4OHpzMEhyTkZpb1ZxSloteFdkSGNZUHl5SlZTNlNPVHRNVnRMM2hQaTByUW9NZW9QbmdhMVllaEJWNGpPa0tN?oc=5",
+      "snippet": "Deepfake Threats to National Security and Democratic Institutions: The Growing Challenge of Digital Disinformation DD India",
+      "publishedAt": "2026-12-31T10:33:27.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 56,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "‘Strategic Blunder’ Over Hasina? MEA Debunks Viral Video Attributed To Spokesperson As AI-Generated - ABP Live English",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ2lqSFNZdkZ1Q3ZMb2ltd0s0VVlBRGIxRzFXTVdPd1lqMEotZ3YtamtDbzlNT0E2SjgxaGpVQW5OWkJwd2lwWlBJXzZZb3JUdGF5Y3BSUS1BQVlyOEk0RjByVmV3eFdvTHc2bGJRbHl1NmJLcVQwb3drdkY5SzluUjVOWVdCODJuNVhqMGYxUWdJUzlIWTY1bVltLTR2dVlnUEV3Smw1eGFlVHdZSnI3TXdzelR5WEhscFd0VXRxWTREUUE0TElZZHM4S0phbVV0dTVnRldXRXp5Z9IB3wFBVV95cUxNdUZSQ1lIX3ZLdWNRLTJ6TURfMERKUkFRbzZCNmcwczgxTkF1b0xGN0prU002cjUwSks2M2NqR1I2cGhJUDVIRWxtMlpfTFRmRW5YYlF1eTJaNU5Fd2tVcGlWRzlJenQwd1BmZ0NBcHR6QmNCZVVON0tJOXcxYXl4OFdvRUZ0ckZTd09ZdElDVDk4NjdlQ0JrZXg4UlR0Rk1uTk5NZExMeWtwVGZaQnRZamEwWU9fa212Nlk1M0I1aENlRFl4S0JRdUJaY1UwTDdjSUF1QU1mNWN2aUVEU0hV?oc=5",
       "snippet": "‘Strategic Blunder’ Over Hasina? MEA Debunks Viral Video Attributed To Spokesperson As AI-Generated ABP Live English",
@@ -227,10 +242,40 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Fact Check: This video DOESN'T show burqa-clad women arrested with RDX in Assam - India Today",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUmVpQjk0U2RyYVNOQ0E5Q1JzOE5aQ3pXV01jaEhadkJvbXFzN1I4SkZjQzlaNDY0OTdxZWRZbDBSeWQyZjNNWVpRWXI0LU1oOW1wNFE3cXNhMHR3NGxKLXg0M2xWRlNCRzVhRFU1SnBNRHFBYm9CaVVSMHItZnViTW5xMFQ1WkFMUmxrRl9nX2ljSFZKZC1CMTVsT2tXejNRaWp1bXlyVVRTOWZYM2NDRS00bWQ4Q3JiSDZhWUFzNXVUNkHSAcgBQVVfeXFMTUZuVTJ5Y0Zxa2FydlBMVUhoRWlpc1lOaS1BM2xiRW9YNGxKaFpuVFdWNE1tZVZTZ0Y3cl9rcUQyTW1XQTdhWjFfTUZQWnJZSzhhVVVObV9xakN4YmZ3WGJOUlhmYnYxRUplVWFKcWF1c2h0bklfUUsxUlhYNWh5ZXE2R3BTUHhmUU9sdVRiOHJ0b1RiSG52UmtNUTcycTZtdVhWeDhRcFVyaTBvXzB1MmdyYzFFTi1WUExjR3RHTHJPcEdpdTdobks?oc=5",
+      "snippet": "Fact Check: This video DOESN'T show burqa-clad women arrested with RDX in Assam India Today",
+      "publishedAt": "2026-12-31T12:47:27.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Audio of EU ambassador Jean-Eric Paquet criticising India is AI-generated - Soch Fact Check",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdldoclZSMFZBVnpZT2hnWXNpSzZpQU1HQ0RRVzRCejhGTGZOMlRvY2FjMy1lVzkxRHpqWE4wb0NxLU8wcGR2Z2pYQk8xc1FPd3FCS1VtUHZaLWJZenNwWWQ0RjBVX1ZiTmJ0OWZRVzZHdEJmRUVLcXZCRTVVcHNsMDdxSXMxaFNWbF9hLVVHaWpQcGU2amJmMkpUN2RUaU9BMUdYQUdMbw?oc=5",
+      "snippet": "Audio of EU ambassador Jean-Eric Paquet criticising India is AI-generated Soch Fact Check",
+      "publishedAt": "2026-12-31T11:27:56.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Manipulated videos falsely portray cricketers criticising Indian Premier League - AFP Fact Check",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56OThPeTFqNzhJMmhxWC0xSUp2akZGa29SZUtHbEcxVUo2M0hhNEdvYjNjTnRQaDJLTXNaNE1uX0FTVDMyaG41LUFaZXBXQkk3ZGplbjZZYng?oc=5",
       "snippet": "Manipulated videos falsely portray cricketers criticising Indian Premier League AFP Fact Check",
-      "publishedAt": "2026-12-31T07:49:53.000Z",
+      "publishedAt": "2026-12-31T07:49:58.000Z",
       "source": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
@@ -312,6 +357,66 @@
       "provenance": "live-feed",
       "feedTheme": "dangerous-misinformation",
       "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "This is merely misinformation: Mohammed Shami backs CM Kamal Yojana, dismisses claims of funds being taken back - The Tribune",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOTdWcXVFRlJueUNCa21zekxnMVZsemM0Z19YcEoyM05wVDlONEFVMDlGRDEzenAtNTRmQkJKUTZNaTRGdmt5MVhjWEJTT0lBUUFuMmRDcUVmOFlQMjJDN0NqdHo4MG42Nkp4NWJDeHM2RVdWSmFQTmhBY2pOSU00ZUczZDlMaWlUYTFwZ25aTExFeDVrWE1ITWcxbUx4SHBwanVoUjRLeW1wOWI2NDlXaDE2a2RnUFlPZjVmazhXclM0MTEtQmZUS3J3eWRNY2N6cDFhWkdheTFEalZoV3lFQXFfU3pmUdIB6gFBVV95cUxOakVtSGJkVllhRzZkeXp6MVJKeUdzaXZ5clZ6UGF6R19GMHl6Wms0MGllYjhLaThHelQyMmFhT2kxT3Z4NmJncHhUMHhHbE1RS1N0QXpDc01KMlk3US1McU5xTFpFVmo5Tm91Y3JpLTZkUXdZckRiTFlyU2g4T1BEVTNvc21NejJPbmJtaURZT21rdndmUUxzdFEtTFluTXhaZ3BKWmI2SHZBOUI5TTdXRi01bDM2TXZuTW04d0lCbFEydktzWjNneGJDcVI1dGFwc3F5QTVfMGhaRUZQOWMxUEY1c19YQXhRZ2c?oc=5",
+      "snippet": "This is merely misinformation: Mohammed Shami backs CM Kamal Yojana, dismisses claims of funds being taken back The Tribune",
+      "publishedAt": "2026-12-31T14:57:30.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "This is merely misinformation: Mohammed Shami backs CM Kamal Yojana, dismisses claims of funds being taken back - The Tribune",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQUXl1NGtOQzdhdE4wanpuMGFnTC05ZkRKV0lwWVlheXdEYktWd3ZKNkh2MTdsT1ZMaWxyVTBXYjVxMHpOWnYzZVFqWG5mU3k4Y3ZaMldvWkVBQkRQTW4yRGdUN1VPSkh4eThwd1g0dVNSd1BITU1EaEwtdjhfUTB2UzJpUkRyRWZKZUZlZXUtanY2SnJUb3lTbkhEUUNFRDBxODNSd09pN0hwd2llM3hQX0lCZDk1dUxiWVF1TVFzWnVPX2YwX2J5dlhjTnQ0TkRRUGc3Y2xMSUdxc1hTdWg3QWx5ZEtvYXZjWDJrVGJ6bTNvYnpQaVJLYnRyWUwzYWxkanBKTE930gGGAkFVX3lxTFBReXU0a05DN2F0TjBqem4wYWdMLTlmREpXSXBZWWF5d0RiS1Z3dko2SHYxN2xPVkxpbHJVMFdiNXEwek5adjNlUWpYbmZTeThjdloyV29aRUFCRFBNbjJEZ1Q3VU9KSHh5OHB3WDR1U1J3UEhNTURoTC12OF9RMHZTMmlSRHJFZkplRmVldS1qdjZKclRveVNuSERRQ0VEMHE4M1J3T2k3SHB3aWUzeFBfSUJkOTV1TGJZUXVNUXNadU9fZjBfYnl2WGNOdDRORFFQZzdjbExJR3FzWFN1aDdBbHlkS29hdmNYMmtUYnptM29ielBpUktidHJZTDNhbGRqcEpMT3c?oc=5",
+      "snippet": "This is merely misinformation: Mohammed Shami backs CM Kamal Yojana, dismisses claims of funds being taken back The Tribune",
+      "publishedAt": "2026-12-31T14:57:30.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "579 Pieces of Misinformation Identified in December - Rumor Scanner",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcTNSSm10a0ZhVkdLUUxGVldqS2ROQjM4LW95LWFyaVJfalRsdGlBRlJvbnJ5azVUUUhjZ21QOXdLU2pKSEh2clpXZmFwb2N2MlFUeEZKN0NtNDVSdEhyYkVtc1YxaUpOako1YXc3WkpuSkJTbkVfSTQzdEY1b3VtQUFZVFR5ZVl5eEVmaXRVUDI1SnFYQ3c4ZElLNWw?oc=5",
+      "snippet": "579 Pieces of Misinformation Identified in December Rumor Scanner",
+      "publishedAt": "2026-12-31T14:29:15.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Could AI-generated fake news put your health at risk? Experts warn of dangers lurking in medical records - Female First",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRmRDbHQyT18wbkpQdjhhemYxUVB0Yi1US3Q0cmRFTjctOGg4MVdoMEhZWFEwZTU0M1UzVDA3ZFp0cW8xTmo4RW5SdXB6cDNGSko3d2I0aUFXTzJfZk02a0J1QXhJQUN6VHA2LU1wN3loRkF3Y0ZIV0NXN2R2b2NFTDdjWVZUdUdRaGQ0VE93c3FvUVo5TFUtWHdGbGtZVUJQSUp2cGpHdDhuMHhhWG5sUGZNb1RCaFZYMVVwTUhoSlB0ZWxxV0NjeUln?oc=5",
+      "snippet": "Could AI-generated fake news put your health at risk? Experts warn of dangers lurking in medical records Female First",
+      "publishedAt": "2026-12-31T10:51:09.000Z",
+      "source": "Google News • Dangerous Misinformation Endangerment",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
       "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1

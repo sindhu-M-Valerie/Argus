@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:51:25.106Z",
+  "generatedAt": "2026-12-31T16:16:08.094Z",
   "snapshot": true,
   "date": "2026-12-30",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 37
+    "total": 39
   },
   "message": null,
   "sourceStatus": [
@@ -16,7 +16,7 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 73
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 62
+      "itemCount": 61
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -50,8 +50,8 @@
       "label": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "online",
-      "itemCount": 100
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Online Hate (India)",
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 69
+      "itemCount": 68
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -78,8 +78,8 @@
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "online",
-      "itemCount": 79
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -92,15 +92,15 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 76
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
-      "status": "online",
-      "itemCount": 78
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -120,8 +120,8 @@
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "online",
-      "itemCount": 64
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -134,8 +134,8 @@
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
-      "status": "online",
-      "itemCount": 48
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 67
     },
     {
       "label": "PIB Fact Check",
@@ -261,6 +261,21 @@
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DXzZEVGlqalRRNmFscUlPODJnVzdVVktGZFlHQVR2RmFEYk1FRVpNNGctQkxsTm90SzdxdzVnbkdsMkJuLUNLRXl2Q1VXbUNzaFQ0THR2YzU4UGl0QzlnendNX1d6a0lqV3ZWWW1XbElJX1F5QkYw?oc=5",
       "snippet": "Indian Financial Firms Face 3,697 Cyberattacks Each Week on Average: Check Point The 420.in",
       "publishedAt": "2026-12-30T14:01:26.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Cyberattacks Leave Indian Financial Institutions With ₹419 Crore in Losses - The 420.in",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jUHlxaW9OSEpoTFItb2dWQVdpcjBrZmYtdkJHdnpZczdGcVZXR0RvNmdFT3V3Wks3ZnNzQTRLckk4Tm9jYkthUnNBQUV0UjhJTGdzTDVXYk9NTVZXVWRZZl9DblF2MEduV2dHMC1MOW9ta3c?oc=5",
+      "snippet": "Cyberattacks Leave Indian Financial Institutions With ₹419 Crore in Losses The 420.in",
+      "publishedAt": "2026-12-30T04:28:13.000Z",
       "source": "Google News • Fact Check (India)",
       "theme": "cybersecurity",
       "type": "News",
@@ -386,6 +401,21 @@
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "dangerous-misinformation",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "UCHealth Notifies Individuals of Data Security Incident - UCHealth",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUFExclJ4cFJoemRHd092dkFtamVaZjhUb3phcF9jcmtPZC02WW5jUGtnYnBHQmlac1NpSEIzdXJENHdBMGpXRUUteTVrOFJBcFRKZUlfMTFGTDV5ek1pUm93U2hvckRYOXBkRzkwUFlVR2JndmxJSG5QYlRHemwwTVRMSHU2NFgycXRaR0NNS2d2OXM4M05ZdTJCSQ?oc=5",
+      "snippet": "UCHealth Notifies Individuals of Data Security Incident UCHealth",
+      "publishedAt": "2026-12-30T11:13:45.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
       "riskScore": 40,
       "confidence": "Low",
       "severity": "Medium",

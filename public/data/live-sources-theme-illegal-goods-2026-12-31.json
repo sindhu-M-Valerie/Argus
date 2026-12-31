@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:51:25.106Z",
+  "generatedAt": "2026-12-31T16:16:08.094Z",
   "snapshot": true,
   "date": "2026-12-31",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-31 on illegal-goods.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 73
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 62
+      "itemCount": 61
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -50,8 +50,8 @@
       "label": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "online",
-      "itemCount": 100
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Online Hate (India)",
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 69
+      "itemCount": 68
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -78,8 +78,8 @@
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "online",
-      "itemCount": 79
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -92,15 +92,15 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 76
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
-      "status": "online",
-      "itemCount": 78
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -120,8 +120,8 @@
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "online",
-      "itemCount": 64
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -134,8 +134,8 @@
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
-      "status": "online",
-      "itemCount": 48
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 67
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Nvidia employee 'paid off' to ignore evidence of Chip smuggling to China: Report - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNDJQb3pCamh3cGVlc2gtX3E2X1RSRGRRajVydEdwTzU3MUhUNGZacHhLclJSazV5eFQwdVN3bTZoOHBDd1dmZUgwVlVGaG4wTVlmM2hVTEx2MWVwUi1KRF9rMldqdWpXT05TYzhKd3ROYWtvYjN3UmdiVFVialdfNFlNY0ZVMFJ2QVV1SW9ZVlhDZnVmNWxaQzFfeXlYOUNPVnI0OHRRZDUzbzdrZllmNFlLNEZKZG5BUmZwUW5rR1RLbGhmTldJOEI1SURWTkg3TllhQzBHRzB5OU1hcXN2VVNyR2JBX3RUMjByZE9lWVPSAfYBQVVfeXFMTUk0VWFWdFdlZi01b2tpYzZ1ZmdpRkNYclBRMEpMbEZOYk1RN3R4NHNCOWVTc0hMUlNRTl9Wd2szY1ItV2kzbUJYOVVwaUY5MXpuejRJdmtsTDA2SVhoUGpjS0gxeVlUNFlMdUhVS0dDTW8xYmZvV0pzNHVrM2hPU0xCbEFnYmt5TloxckdtbDU3MUdyUFphSWFPVDgxZnV6N0xlY0ZHd1kzbVJOdlY3SlBHaTVYTUNzVmVLNFNHaVBVOXl4NllJSlRldWFKV2R6T1FVQVVoWmFObFdLQXo3eFlxUW1RU2IyR09zTElqTWs3UFZrX0JR?oc=5",
+      "snippet": "Nvidia employee 'paid off' to ignore evidence of Chip smuggling to China: Report The Economic Times",
+      "publishedAt": "2026-12-31T03:13:21.000Z",
+      "source": "Google News • Human Trafficking (South Asia)",
+      "theme": "illegal-goods",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "human-trafficking",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:51:25.106Z",
+  "generatedAt": "2026-12-31T16:16:08.094Z",
   "snapshot": true,
   "date": "2026-12-31",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 11
+    "total": 17
   },
   "message": null,
   "sourceStatus": [
@@ -16,7 +16,7 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 73
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 62
+      "itemCount": 61
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -50,8 +50,8 @@
       "label": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "online",
-      "itemCount": 100
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Online Hate (India)",
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 69
+      "itemCount": 68
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -78,8 +78,8 @@
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "online",
-      "itemCount": 79
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -92,15 +92,15 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 76
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
-      "status": "online",
-      "itemCount": 78
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -120,8 +120,8 @@
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "online",
-      "itemCount": 64
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -134,8 +134,8 @@
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
-      "status": "online",
-      "itemCount": 48
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 67
     },
     {
       "label": "PIB Fact Check",
@@ -192,6 +192,96 @@
       "provenance": "historical-archive",
       "feedTheme": "dangerous-misinformation",
       "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "15 Latest Cyber Threat Trends Shaping Cybersecurity in 2026 - CloudSEK",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pb252dVRvdE50N3l5OXVvRWFqVk0wN2M5akF5Z3hudWxQblYyZjhLb3N0d05Mb2NZdll4OWY0QUgzaFZveW9ua3VhU2lPdDBibU1NWDR5c1BSeUxaa0FROGU0NnJSdlJfaF9B?oc=5",
+      "snippet": "15 Latest Cyber Threat Trends Shaping Cybersecurity in 2026 CloudSEK",
+      "publishedAt": "2026-12-31T13:51:05.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Kenya braces for sophisticated cyberattacks as AI raises stakes - Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUjlDZ1hMalhCd0xiRHFoSVRTYmxNdTR1cmdRcmNSYUJuTHhrLUx6NHBRRWpiSmxNclJBdzEycGZvUGlWYkJ1anFNc3R5dFdrUElYcmRsSDZ3RVNtY3ExQ2Rpa05paElOR2U1bGFDb2xtOG5qMldMUkhUZkVvczlTRl9HMk9LQ0N0MEVFdWltUTZKUGlLM1R0NDl4U0IzbTFKMzAyclQ3NU5HSE14dXc1aXBocE96enRLWTM3WGlHeDZLNDJCMFhZRnc3eXQ?oc=5",
+      "snippet": "Kenya braces for sophisticated cyberattacks as AI raises stakes Business Daily",
+      "publishedAt": "2026-12-31T13:30:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Galeries Lafayette warns customers of data breach exposing personal details and purchase histories - Escudo Digital",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQczBaT2RvMzJaZnpFSThOTW5pQUo4dFdBRlducXhQcFFaZTMxMHJiMk9PbklPZWpvVWNaX1Rvdi05NGNseHJQR2IxS2dHWkc3SFNuZ3BseUhaR1Nxd09laWZ3YW43NGNMX1FGUEs0Z0FwdkpNdlhwY0dZVUduZUpmWmxvZEF4WTBwUHIzN0Q3dlVFai00cnNNaUZ5aVJEWmJXdnM0UnFBejhFdXk5amR0Ul9jcUNPaVpsZm8yZk1mX2JzZE9ERThfXzgyeHQ1eGVrNHhVclFhYVJnSE43RVVyVkl5aWw?oc=5",
+      "snippet": "Galeries Lafayette warns customers of data breach exposing personal details and purchase histories Escudo Digital",
+      "publishedAt": "2026-12-31T12:29:17.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Crypto.com Warns Customer Transaction Data May Be Exposed After ScyllaDB Hack - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pRllIMjBqNlp6X2I5bmhhb3ZJUkNoQVlZQWhXRjJjdUVHOEk5WkpOT01tRUZ5Unk4VmI4NURLbEcwSlRsVXBiTXlmMkZERnRDVmJrTmVXaEZJbEVjYXR1Rzh4aFo2Z9IBa0FVX3lxTE1oV2lKcE1kTHFhUGdaTmVPRGVyaHZ6Nnptdmx2YlVYSDN5eW9qTW9oZW1Ga2VFTXBSQkFrajl6RkUtVHpMc3ljZTV2SDdDQzlzY2p3OF9VUGp5U0dBcTFEV2JIazEzRi1PNmY4?oc=5",
+      "snippet": "Crypto.com Warns Customer Transaction Data May Be Exposed After ScyllaDB Hack CyberSecurityNews",
+      "publishedAt": "2026-12-31T12:17:33.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Basecamp and HEY data breach exposes details of 76,000 accounts - Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSWpJT0E3M04zMkk4aVF3ejFCYkg5bG52SWRGRDRhUEdnMUg5SWNpTXcxLXRBeHRxNTFoNHpDM3BEbXNfcDNUb1BWWDNmUGZVazJkLVU4YWh1bXBYR3l4WEhjZEw2N1hqREZqNjZrRUNfeXpQaVNNQUdhN1F0T2p0bk45eTBpaFhSa3Rz?oc=5",
+      "snippet": "Basecamp and HEY data breach exposes details of 76,000 accounts Pasquale Pillitteri",
+      "publishedAt": "2026-12-31T08:47:56.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Springer Nature Cybersecurity Incident: 1,000+ Journals - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY1hHaU5KSkpqRnFiRU5JeDVzcGRna0dOX3JfUHdWSmpFaDBmdi11eGJ0QWFmaUVWa09WVmVZZlMxNTc3alVKenBZMDk0OXduVWpJdFNUN1BnUjIwdHl5Rnd0MkVEeDVBbUs2S2xMM0stbm1rV0tuOXhmTUVfUEs4ZkRBcEtPN0d5TmJINFJRZTNtTUpjbW1LYlctX3FjdFRmT1dBSXRn?oc=5",
+      "snippet": "Springer Nature Cybersecurity Incident: 1,000+ Journals shattered.io",
+      "publishedAt": "2026-12-31T08:36:25.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
       "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
@@ -288,6 +378,21 @@
     },
     {
       "title": "Businesses urged to tighten cybersecurity for supply chains - KLSE Screener",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdUQ4WG81eEluM1lOZnZGa094ZmJUQkpQdnh0VldYVGJZUkp1dTlLVDFOOE9ZTnJ2Sm1tVjJJRElpMUxidVNDckllSl9UNVNjZzZRRFU3S21pZlhmd1N2SXdXa0s3bkJsZ0ZITGVCeHZONUZBWE9UMDk1eWNYVTFyYXl6c1NmQmlXVnZDVXpGQVdkNnp4dk1ac0hjVDVJOEt5N1ZSWDJMSGR0djMtWWc?oc=5",
+      "snippet": "Businesses urged to tighten cybersecurity for supply chains KLSE Screener",
+      "publishedAt": "2026-12-30T22:39:01.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Businesses urged to tighten cybersecurity for supply chains - KLSE Screener",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYWdqQzZTb2cyM2M2dUhybkh5V1RDMXRPdDBBZVJjREhyQTBScDVmUW9DeklBTThUMFd5T1htOHVydlpaaWJfVUpiLUhpaHVnWXo5UTRacnlsdzJRTHhUTWdMTnZCQ21LaUZhSnJiV1g3X2x4R1ZwSWcxdUZBcnpUaWhUSnVJSGtSQUQwTWhtN0tjZGpnSUE0QklPdy10a21wQlczZ0dYWV9IWWk0Q3c?oc=5",
       "snippet": "Businesses urged to tighten cybersecurity for supply chains KLSE Screener",
       "publishedAt": "2026-12-30T22:39:00.000Z",
@@ -306,21 +411,6 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb2ZJZWxJUDR6d0laakZHbEtOYjRkejl2cU44bGltQ0JYSndXYXdlbmpJcFJ0TURrWDY2TWUzTEQ1YzdwbWF5R3F0TC1SMnVuS2d5c1RKbTAxYXY2cUpGcHJLeFV0d3kyWVc5Q3JfOTFqUWZRQVN5Mk5TSzdFM3UxOVUzdTYxT20tZHhXd3czcFNRQkdTb3JFb0x4aDNFcURaeGVXa3JxV1p0a0loSE9B0gG0AUFVX3lxTFBuS0EtMnVJTE5aN2N6OEdfWE40bVBnanN4Y1VvWmtRUy1ObFM5NldyVmVCM3hlOW5CLVBaQXFEYWI0c3VQSk1hdlNxaHpGT25JRGlfaU13OFdtekQyMWk2Vld3Z0NFNUNvUzlOME1LMk13b2x6MUd6SlpsYjZCOGpjQmhRV2hTN3NlMTRUazlZSlY0QVFQckF0YzJQWWd2VXVuZzctZFBncmptcUpsVjY1RkdDcQ?oc=5",
       "snippet": "Businesses urged to tighten cybersecurity for supply chains NST Online",
       "publishedAt": "2026-12-30T22:30:28.000Z",
-      "source": "Google News • Cybersecurity Incidents",
-      "theme": "cybersecurity",
-      "type": "News",
-      "provenance": "historical-archive",
-      "feedTheme": "cybersecurity",
-      "riskScore": 40,
-      "confidence": "Low",
-      "severity": "Medium",
-      "corroboratedBy": 1
-    },
-    {
-      "title": "Springer Nature Cybersecurity Incident: 1,000+ Journals - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY1hHaU5KSkpqRnFiRU5JeDVzcGRna0dOX3JfUHdWSmpFaDBmdi11eGJ0QWFmaUVWa09WVmVZZlMxNTc3alVKenBZMDk0OXduVWpJdFNUN1BnUjIwdHl5Rnd0MkVEeDVBbUs2S2xMM0stbm1rV0tuOXhmTUVfUEs4ZkRBcEtPN0d5TmJINFJRZTNtTUpjbW1LYlctX3FjdFRmT1dBSXRn?oc=5",
-      "snippet": "Springer Nature Cybersecurity Incident: 1,000+ Journals shattered.io",
-      "publishedAt": "2026-12-30T20:31:46.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",

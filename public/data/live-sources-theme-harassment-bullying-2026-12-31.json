@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:51:25.106Z",
+  "generatedAt": "2026-12-31T16:16:08.094Z",
   "snapshot": true,
   "date": "2026-12-31",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 5
+    "total": 11
   },
   "message": null,
   "sourceStatus": [
@@ -16,7 +16,7 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 73
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 62
+      "itemCount": 61
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -50,8 +50,8 @@
       "label": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "online",
-      "itemCount": 100
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Online Hate (India)",
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 69
+      "itemCount": 68
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -78,8 +78,8 @@
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "online",
-      "itemCount": 79
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -92,15 +92,15 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 76
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
-      "status": "online",
-      "itemCount": 78
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -120,8 +120,8 @@
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "online",
-      "itemCount": 64
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -134,8 +134,8 @@
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
-      "status": "online",
-      "itemCount": 48
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 67
     },
     {
       "label": "PIB Fact Check",
@@ -181,6 +181,21 @@
     }
   ],
   "data": [
+    {
+      "title": "India records over 1,200 cyberstalking and cyberbullying cases annually; govt seeks stronger online safeguards - Big News Network.com",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeEVzWmRkdlBCSW9iZ0pFZU1SSGVEVWZTbXh2ZHVvR0tzRFlrRzk1TEdUNzdEZV9CenZpWUplN2ZBWnpfWGNZNk50YnVRUXBIZmJfNVlGUWFib1ZYZ056LVFCODlxMU43ZWFWNWxzU0JmeVFXa3lYbmxvY2VMSWI5T3pEYnM5ZmRNaVprOVNWSnNKU1VBdXllNFVZVVlKS21LU282UVM5ZlZHOHRQZER2bG1KR2ZDR2ZneVMwVzAxbDdlTzlBZHF2cGNxTEJwcTR4MHFXZGZqV0ZMM0tmM1g3WlpTQ2ZmczFLY1E?oc=5",
+      "snippet": "India records over 1,200 cyberstalking and cyberbullying cases annually; govt seeks stronger online safeguards Big News Network.com",
+      "publishedAt": "2026-12-31T10:11:00.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "harassment-bullying",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
     {
       "title": "InDepth | From Gaming Addiction To Cyberbullying: New Rules To Protect Children Online - Outlook India",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWl9lcjVtdkV2aEVEaWZOUUxPWlcweElXbmRUM2F1bFNCbld6UXBOa0ZCa24yQlB5ajFmalo0aTBLYWVSQVV6eG5xYXZyNmN3WXB1YWMwOENTZ3ZZN2ZWWHc4Wk42WnVqd1JXenZOcC1xaXpqbG4xY1FXTlFPSXZqVE40bm12aXZzenNOcWZ5bzFzNlozdlBKRUdwS0pfUldjWm05djBCc243NWFGUmtxZlQ1T2lxck1uM2ZmU2lB0gHLAUFVX3lxTE5QUDk4eFBBQ0xpN01uYzc0MXg0VlFQcVd0dkJKcmQxLXMxMFl6RVNEZTY3Ynk0WTh3dmZvYVJTMjFOc0hta3VvTk1IVnZLb21IYUhhQ1NRYWVTYjFmN2F4ZUdCSzB1azVUOHJDdTMzRjZwYl9TQUhfQ0UyN1hDd20yMDFWRF94a2FzR2x3cE5QMGprT3BVSWN6TWVCaVBTS2JrTnc1LXNDQnJobFVIdHpOaldfaVFWM2RHZDE3M1FEREhma0k1Tnlva2tR?oc=5",
@@ -225,6 +240,81 @@
       "confidence": "Medium",
       "severity": "Medium",
       "corroboratedBy": 2
+    },
+    {
+      "title": "Union Minister Shri Ashwini Vaishnaw Calls for Stronger Safeguards Against Cyberstalking and Online Harassment - Press Information Bureau",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2RnphSHR5R1p4OWxjUE1XaVJZQTBvR19sWE52dHp1NnJqMWtsek12a0xJRGRka3dMdUR1X3NXWUViTmhZdWxUbjJZdWYyNl9VLXpGWGlBdWpDeEJPamtESkF2QVllMHI4?oc=5",
+      "snippet": "Union Minister Shri Ashwini Vaishnaw Calls for Stronger Safeguards Against Cyberstalking and Online Harassment Press Information Bureau",
+      "publishedAt": "2026-12-31T06:38:00.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "harassment-bullying",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 47,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 2
+    },
+    {
+      "title": "Union Minister Shri Ashwini Vaishnaw Calls for Stronger Safeguards Against Cyberstalking and Online Harassment - Press Information Bureau",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16RXFhRXMxNUlrU3pMSFEyQUtONkwwLURwVTRrM0llOVRpdzhCcXNNZjVNTXZOeFRua1AxQWNmb2J2MERodkQ2UXRjaVEtcVlqZWFaZnoyRGJaX3pLaHVGZXdnLTctcWpudC1LbGMxbmo3NjFoaURtYUlfQWo?oc=5",
+      "snippet": "Union Minister Shri Ashwini Vaishnaw Calls for Stronger Safeguards Against Cyberstalking and Online Harassment Press Information Bureau",
+      "publishedAt": "2026-12-31T06:38:00.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "harassment-bullying",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 47,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 2
+    },
+    {
+      "title": "Children are spending time in digital spaces where Kenya's protections against online abuse remain contested - TechTrendsKE",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTlE1Z3J5QjF5MWhVWV80cE1ET3BoX0RMejhFRDFMeEk2UW50UUlTUjNqeEZPdVhmR1JXeHNzeWpaTkJwZ1NGSzdzUllWY1hOMEs5VzdmdGVYcVR1U3ZtNUhPVUNualJBM25IMFpTdU9QVkRJb2lCbUh5WlJObHJEUGN1Ynh6V21DY2ctdHl3LXl1ckl3WlBndGptOUowZw?oc=5",
+      "snippet": "Children are spending time in digital spaces where Kenya's protections against online abuse remain contested TechTrendsKE",
+      "publishedAt": "2026-12-31T12:44:48.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "harassment-bullying",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "MeitY flags cyberstalking and online abuse as growing safety concerns - Indian Television Dot Com",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZmRzTTNXLW5zbFVEYkZkcUxINlVieC1uZXhaZ094NVRYa2RuUjR3SkhTNlpSUzJQMlh1dkFCZDRvU3VuSDB2bm5fZFJKTWdjdy1pTzRxY284dWplUjBxMEMxT2JWYXVXblRXUGpFVFVRTDJ0QlFjRlVIaDlTcWFrWHkxcTgzOEo0TFJrSVBERWI5SGZfQzctYWpzZHo3aURlNTRaT3Y1ZEkxdw?oc=5",
+      "snippet": "MeitY flags cyberstalking and online abuse as growing safety concerns Indian Television Dot Com",
+      "publishedAt": "2026-12-31T12:18:49.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "harassment-bullying",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Cyberstalking, online harassment: Vaishnaw flags digital harms, backs self-regulation and three-tier grievance system - Fortune India",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdHVibUp2eWdadHg3LS03NE5zcnV1UldqQmtZajRGcGlrUFdlTGxEMklqSU4xX2x5NXR5eWVJVXZSU3QyZTA1SU1ieE12bk91NElKV3h3ZWg4dkJTMkYwSVVjVmJnR3FqekFVQUNPSy1jTUFVeDNpazFTYVp0M0VLNExKTVh5XzlPbExNTHJpaG9JQmFjQThUbW9razNXUDdBdEFtVUNfdWhLOGt4RUN3cHlva2RvbERhZ3dIMnNGa1U2SXJ3dW9GWjNQTEhRYVdXX3VJYXBGYmF0d0ZqSTNteGRsaHFLR0d6aFdGZDlKVU9fNmtRNDdB0gGEAkFVX3lxTE01Y01YMmRaQ3pWeUt1V2NJVU5uWm52ZDJyVkZXREdaSHBXSTlsSDdKa0k0SEl5RUpOeEdaWWk0LWl5akVmbHI3aG13Vk1Mc2FWeTJMbFJkM0FHMjNCV1RGSFIwMEhCRnFib2R3RFd4eFQzSjNaSmE0cl9FZV9TdEhQQ0dndEZmeWlTYUJ6QUdHOHRDZFZNTWczYm1zcm8zTmUtWENiaEl2Q0NpWmtCRWQwblRtVlgtWFNLcnNFbWtuX19BV0Rvb0VTRlRKN2VfYkgtMUthSmJtbWdDNHpvdHNKLWNERmhYeTNsOUhxWEdjM2d1bGhvc1ZGakRhbDBWWFFCM3ZM?oc=5",
+      "snippet": "Cyberstalking, online harassment: Vaishnaw flags digital harms, backs self-regulation and three-tier grievance system Fortune India",
+      "publishedAt": "2026-12-31T08:25:27.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "harassment-bullying",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
     },
     {
       "title": "Centre proposes three-tier online grievance system, stronger safeguards against cyberstalking and online harassment - Revoi.in",

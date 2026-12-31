@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:51:25.106Z",
+  "generatedAt": "2026-12-31T16:16:08.094Z",
   "snapshot": true,
   "date": "2026-12-31",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 1
+    "total": 2
   },
   "message": null,
   "sourceStatus": [
@@ -16,7 +16,7 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 73
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 62
+      "itemCount": 61
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -50,8 +50,8 @@
       "label": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "online",
-      "itemCount": 100
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Online Hate (India)",
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 69
+      "itemCount": 68
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -78,8 +78,8 @@
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "online",
-      "itemCount": 79
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -92,15 +92,15 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 76
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
-      "status": "online",
-      "itemCount": 78
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -120,8 +120,8 @@
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "online",
-      "itemCount": 64
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -134,8 +134,8 @@
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
-      "status": "online",
-      "itemCount": 48
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 67
     },
     {
       "label": "PIB Fact Check",
@@ -181,6 +181,21 @@
     }
   ],
   "data": [
+    {
+      "title": "Mob lynching, political clashes and violence against women killed more than 228 in Bangladesh in 2026: Rights group - The Meghalayan Express",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZjZRMEtPSUtCRVhiLVYtRUtWQ0E1ZGo4MUgzcWlfaG1ReGhGTmpjRDV2QzZ6dTk1UnVBdmljdVcxY3dETzNkTDhPY2w3ZkRYQnI1TjdQQWx4MXREa2I4U3l3RmZCdmhJbkx5bkF2VTRkTk10RUxydWlERDM5OGlQYjk5T1NwR1ZhYWczVmw4VEZ2VmdxS0Z1RzE4ZENUWjNhcEtqNDJPckd4Wi1sVndJV3BMNzQ0Y1R3QUU1NHJ2d09wb1d4Ylg0YklZUGJDSzhzOWh5eGJYRC0xSnBWVmxoMA?oc=5",
+      "snippet": "Mob lynching, political clashes and violence against women killed more than 228 in Bangladesh in 2026: Rights group The Meghalayan Express",
+      "publishedAt": "2026-12-31T13:38:43.000Z",
+      "source": "Google News • Violence and Violent Crime",
+      "theme": "violence",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violence",
+      "riskScore": 52,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
     {
       "title": "CEC assures violence-free and fear-free Punjab assembly elections - Rediff.com",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX0xWTUJYcE1sUUtETUQ1eU1CUnh0bUxHUncyMm05V29Zc2puNzU5T0RnZEdGZmhaNzFHUG1LMGRUc0NzQXdNbWY5RzZPU2pWSXB0bkhKWC1QdHJsck44OG9lbGYzazhYMkhBYTdnQXhwVGhEYkVuN0NJZzFILWZiNEI5QmJtbVpDTmhfTmNwZGpOM2Z1NUt4Vi1yWUZNOHNESGNpS2E0MlBSMHI1Yk9fVlZtVdIBtgFBVV95cUxQU0pWMWdYZTBBNWlMbmZuZFZyaTVlNDV5dUNZMGdtVzJKRG1FTXBOMzQyQXFuOUlVVkRjRHRhem1EamEyZzZpZVNmWjQzTk5rbElKWHlNTDlJUVVWdXlKbWxjZUlyMXRhRjIxcVc5NzZhb2Vpd1kxNU51cXFPSGtQSlZiSGZpMkZWZkxENUc4TTAxN1ZKUUE4Y1AxMF83MVAtQnJGR0szWUV3N0YySWV5OWNFNlNDUQ?oc=5",

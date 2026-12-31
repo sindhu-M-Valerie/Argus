@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:51:25.106Z",
+  "generatedAt": "2026-12-31T16:16:08.094Z",
   "snapshot": true,
   "date": "2026-12-31",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 5
   },
-  "message": "No verified news was found for 2026-12-31 on tvec.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 73
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 62
+      "itemCount": 61
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -50,8 +50,8 @@
       "label": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "online",
-      "itemCount": 100
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Online Hate (India)",
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 69
+      "itemCount": 68
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -78,8 +78,8 @@
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "online",
-      "itemCount": 79
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -92,15 +92,15 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 76
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
-      "status": "online",
-      "itemCount": 78
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -120,8 +120,8 @@
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "online",
-      "itemCount": 64
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -134,8 +134,8 @@
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
-      "status": "online",
-      "itemCount": 48
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 67
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,81 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Analysis - With Zero Local Terror Recruits in J&K in 2026, Pakistan Turns to Foreign Terrorists and Online Radicalisation - Defence.in",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQY3E1MXM3NUJoUjhqbnkySVdkV2EtTHlycVBZNkkwSG5QdF9rRWFRVFhHOVB5bXdPdUxjMDdJSHM1WmlvaWxLYVhpSlY5QkpJUExTRDdNT2VqOWNpckQyRnVkd3JuMW5IYXlUb29aTDM4dUtTeFVjOFltR1dyZDZ1QXlVcmo0SGN2Q2I3OGQwQXk3Q1pKazJReTZhSk1rWVJLMWxVUm41LWxQX1BHRTdiMXJRcFdQY1V6YlBESUk1UXZVeWNMVHdPMGdfTFlRbUlsOENNell6U19CZC03OThna21EN3ZtRXJp?oc=5",
+      "snippet": "Analysis - With Zero Local Terror Recruits in J&K in 2026, Pakistan Turns to Foreign Terrorists and Online Radicalisation Defence.in",
+      "publishedAt": "2026-12-31T08:41:41.000Z",
+      "source": "Google News • TVEC Terrorism (India)",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "tvec",
+      "riskScore": 64,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Who Is Martha Root? Hacker Who Deleted 75,000 Secret Videos of Women Has History of Targeting Extremists - www.techtimes.co.uk",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNEhGMEdRWi1NUGtuRFJFTjZxVkUxTlFGUHEtSGxoeEZyN3p0b1Zsb3VpLWh2andVQnFwLUhwLXphSmsyTjB4WWdtbWRTdzItNzJuclQ3M0FxSWtkZWUtYTN2bDVXMDJ6U3pLQzk5VlJZbmtTX0t5MHltQzJBYXA4cWZJbERVSmtqbUdLbTd6NA?oc=5",
+      "snippet": "Who Is Martha Root? Hacker Who Deleted 75,000 Secret Videos of Women Has History of Targeting Extremists www.techtimes.co.uk",
+      "publishedAt": "2026-12-31T13:36:08.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Pakistan-Based Terror Groups Eye South India - The Wave Andaman",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYzdNUGZEVV85cUFlZEluVHZhSUVwcWJnRnhuN0VRbmMxR0dBMkxtY05NRjl1V29NYmZqNk1QZjNnZTJkYnFxOFNTblRNS3FSMGpvZWE3RlQ4U0V5empPUGYtb2RJeGNxMVB4ZkMxclRyXzR4Tk1VWWFiVDNHTjNyNURpWjFzNld0eWYzLTNZcw?oc=5",
+      "snippet": "Pakistan-Based Terror Groups Eye South India The Wave Andaman",
+      "publishedAt": "2026-12-31T10:28:12.000Z",
+      "source": "Google News • TVEC Terrorism (India)",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "tvec",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Analysis - Pak-Backed Terror and Online Propaganda Outfits Eye South India Amid Heightened Security in Northern, Western States - Defence.in",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdG1FNE1Lc2hEanhiSHJYdmJkcWpyUndpV3BNQ2hISlJ3ZmdZd2c1SUEyOEdGemJ2dzZIdzB1ZldacjlPQkROUUVkWmxseXg0b3czWE0zYTY0VFNzTnVUQTdYajRxNU4zOUZxYUIxNGEwSUZGazROWVowT1h3X3Zvd1paTGRZR1pHZEZlTjJOd0diN3lvZVNRelZjLXJqWmlCZV93MUdJRWVqZzNVSy14UDNlOWFoTGlndXV0akt4MmFBUnFaWW9TUEZhRjhWQ21pdkpmV2doVmhYZGFSd2k2QnVIQ3Ywc2I4UEFESFV0R3Y?oc=5",
+      "snippet": "Analysis - Pak-Backed Terror and Online Propaganda Outfits Eye South India Amid Heightened Security in Northern, Western States Defence.in",
+      "publishedAt": "2026-12-31T08:36:27.000Z",
+      "source": "Google News • TVEC Terrorism (India)",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "tvec",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "How Modi Govt's Dialogue, Security, and Coordination Strategy Near-Eliminated Left-Wing Extremism Across India - Defence.in",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRThEMVY1cDRDVWtuWHlGd3c1OXlYUUh3NkJvZ1lHTVdTdzUxbjdCWEIxeWpoWFU5R0ZzR1Rsc3NqTWNCTUc1RVlDZkJ2T3prNDlHWjJlT08zM3BVUkFCSEhJTDFXRjlUZ0RhTjBnaHVzMV9Ra1JUUlRPVlJmenVYVWxMLTFCc0k2Rkxkcl9IejZYN1VKbm0wQzlKdTZiMDA2bzRXSWJRbzIyY0FBM0lMejJ2dGlLdmhuMWtNZWJuOXBCY1VFVUViWWp2WnVXVG9oako0VmZOYXg?oc=5",
+      "snippet": "How Modi Govt's Dialogue, Security, and Coordination Strategy Near-Eliminated Left-Wing Extremism Across India Defence.in",
+      "publishedAt": "2026-12-31T08:22:26.000Z",
+      "source": "Google News • TVEC Terrorism (India)",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "tvec",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

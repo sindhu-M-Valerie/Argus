@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:51:25.106Z",
+  "generatedAt": "2026-12-31T16:16:08.094Z",
   "snapshot": true,
   "date": "2026-12-31",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 6
+    "total": 11
   },
   "message": null,
   "sourceStatus": [
@@ -16,7 +16,7 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 78
+      "itemCount": 73
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 62
+      "itemCount": 61
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -50,8 +50,8 @@
       "label": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "online",
-      "itemCount": 100
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Online Hate (India)",
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 69
+      "itemCount": 68
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -78,8 +78,8 @@
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "online",
-      "itemCount": 79
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -92,15 +92,15 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 76
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
-      "status": "online",
-      "itemCount": 78
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -120,8 +120,8 @@
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "online",
-      "itemCount": 64
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -134,8 +134,8 @@
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
-      "status": "online",
-      "itemCount": 48
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 67
     },
     {
       "label": "PIB Fact Check",
@@ -181,6 +181,21 @@
     }
   ],
   "data": [
+    {
+      "title": "Jaipur Child Grooming Arrest Exposes India’s Booming Online Child Sexual Abuse Material (CSAM) Market and Global Demand - Tfipost.com",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObWVFa1NTQXRmSzJCSnEzMEdMUkdRVl9MN2xOMlQyMUNzZnVuQkhWcUE5dDNpWklvUGFIQkNWb2QwU0VjSWR1cG0zMGhZOWx2UWFPQ0h6akhuNGZsUDN1QUl5djhZSGxRUHh1REZlZ25Xd3oxQ1hhQWlKSTl5RmpiRExpTEFDY3BZNVp0S21YVFpIMmZfd1HSAZsBQVVfeXFMUEVlaWpCODBxajZVV01jUGpEdC1JcW9WY2N0Vmd1TXFZajYyZ0dDSjdqcEwxdlMwYThoQUM1ekw4dU5xTEJpSkk0bWZHZGRuZ0x1QWhXMGdyMWladzlHd3BLdVpPcC1uVWxYRFh2ZzBvY3BQekVxR1lEcG1aeXVYWjJpdGFFcmFfWlpPRmxvc2pWblp6R0RybDhwODQ?oc=5",
+      "snippet": "Jaipur Child Grooming Arrest Exposes India’s Booming Online Child Sexual Abuse Material (CSAM) Market and Global Demand Tfipost.com",
+      "publishedAt": "2026-12-31T09:52:52.000Z",
+      "source": "Google News • Online Exploitation (India)",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 68,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
     {
       "title": "Docs: Indiana man charged with 28 counts of exploitation after trading child sex abuse material online - Fox 59",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNjdfMTZMbFFQdXp5YjBFU1d0dmJLSklXMFhVYjJiUHlReFNpX3pPd05uRTNtTU5XMUNWaDJteHJnbTExcVN0TlAwTHdocW9MV1lxMVhhNU5oWXpKY2M3emZmZ1l6Q1ZxbWlvc290b1ZITXBDclNuNmI0OHNrVi1LeERQUUcxZkEwajdBcE8tYThMbzdadzJRaEl0c3dIMVdwc3Uxc0hjaHZsS0xnUkRLSk5sdnA3T2YzS0JsbmFfdFk5amPSAcgBQVVfeXFMTmdYX05KNk50SkVITDJJZkNIak0wR1hBLXdCQ3pERmFpczg1bmZDYmduLWtOeEJabWhCYmVlRkE4UE9zUWI0Z3VDbERfd3FobnBoVFZnUzA5ekw5b0dQN2xDTUxzNzVYSWtHMWdIUlczaUp1Zm9RMURTSzlvOEdVYkhxVlFnZkQwOTM2VVBMZjUxRjVVMFU3akhBeC1LQ0plamNDOGNORlNvVmtpSFZwdEJtV0FLNjF0SUFnWEwzbHFlYkJkX0RNalo?oc=5",
@@ -210,6 +225,66 @@
       "confidence": "Medium",
       "severity": "Medium",
       "corroboratedBy": 2
+    },
+    {
+      "title": "AP Child Rights Panel Seeks Amendments To Pocso Act - Deccan Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa2RQRlFzVWRFQU4za3cxZWxMSVY0RUhnSHlsZmx1ay1xenFLUkNFdXpsZUphWmdwdTlzaVhRYXBoRW15MzBFOXBGOHhWQlFINTZhSmZadWZaaVQwNFVHMW1ONFAyZ0hTVDExb1hHRXFnOVdua1NJTWZzVzBkcXlJeE5laVJGYnRTYVlrSm1WOE54UXUzTk1CRFhVUlJOU3VFcjJEQmVsMTg0NzJfWnhhVTJWUm1JRUQ3ZWdTbVk0d9IBxAFBVV95cUxNMF8yek5xUU1UMFYtUVhJYTRGT1p5bl9TLWFVZG5sZnJqc1U4TjBUMThUV2htSG1vQzRac2hDVWtlUGlPalZyenV6YWNIbllCWWNIZTVfRFRuRE0tbTFuX181UkZYeTVSN0hoS2JEV3RvTl9Yd3dSOFBHbTZobFYzOG01cG5MN0xoc0ZZTnZxeWNZZEUyOEpXZjVuYXBPaGg2aWZvWHRkd0Vrelp1Ul9rWlIzX096R1I1YThYSFdwZUNZWVQ4?oc=5",
+      "snippet": "AP Child Rights Panel Seeks Amendments To Pocso Act Deccan Chronicle",
+      "publishedAt": "2026-12-31T16:03:25.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Andhra Commission for Protection of Child Rights make recommendations to strengthen POCSO Act - The Hawk",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSlhNUGg0SmM1aVVHbHhVaUt4QUUyMGZXQXdKMEZXYmE5TlZnS3BvQmJ6VGNMSTVRTU5BMkpRc0R6T3BWVC00N0NKamFzQm5lcWE0M2Y3YlZXMWtMN0V2NGJvMWYtWFRxclVoeEVVZDJ2d0YtenB2UUNBWHFDVnhwazNfTC1YQlJOVERVTU9KT0RQc1IteURoaXp4U1BoS2Z2LS1uWHZOWXBHenpFU3c3d0prcGgwY0RiZmF2Z2kwN0tNbkFFTjRDWGlyNXo1Yll3VVZpREpQdW9zWGJxdnd2d1ZVTXlMdw?oc=5",
+      "snippet": "Andhra Commission for Protection of Child Rights make recommendations to strengthen POCSO Act The Hawk",
+      "publishedAt": "2026-12-31T15:50:06.000Z",
+      "source": "Google News • Online Exploitation (India)",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Andhra Commission for Protection of Child Rights make recommendations to strengthen POCSO Act - tennews.in",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNmZ5eERxSUwtb2NXZEU3OEdlYTloZE96dDg1dHBYc2k4VDBHcGNFUkRxZV9tTGxwS2lBME5URzctQkIxek15NTFNUk5qRzkwaEFpbHFBbzFRSm4xZTZZT0hXbzRHbUIzQTFkMlg3bFBSLTNzbnJmSUhRREtqX2JxdVVhOWZKdXd4MGZJekZsbUpqRlJBUGs4MjhIbkFCcDdMbXZ6elRFcWpwNWVONDVXd0ktQQ?oc=5",
+      "snippet": "Andhra Commission for Protection of Child Rights make recommendations to strengthen POCSO Act tennews.in",
+      "publishedAt": "2026-12-31T15:50:04.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Andhra Commission for Protection of Child Rights make recommendations to strengthen POCSO Act - Social News XYZ",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcjlTcXVfQ0lFQng3OWp0ZlB0ZTFDSGpVWE5WLTZJU25EYkZKVDFMZ3k2aXdlbV9PZ2tpaTdzbkdHQ1dtV1c1b18xb2JPWFVIUUtmYXV2aXIyRUczakRsQ3lmMER1djg2aEVmd1RPYzlsNzhRbFZQNC1uWm0yLXk1bFFTVVpGTnUtR0l6QzBIQzN0RFhuTmJUZks1VXFlNzUxSU83eWZ3U05LT0VMUEJqbHJ3UnhXWWJEbjJlNXQzTmsyRUsyZmYyVnpwX3TSAcwBQVVfeXFMTXI5U3F1X0NJRUJ4NzlqdGZQdGUxQ0hqVVhOVi02SVNuRGJGSlQxTGd5Nml3ZW1fT2draWk3c25HR0NXbVdXNW9fMW9iT1hVSFFLZmF1dmlyMkVHM2pEbEN5ZjBEdXY4NmhFZndUT2M5bDc4UWxWUDQtblptMi15NWxRU1VaRk51LUdJekMwSEMzdERYbk5iVGZLNVVxZTc1MUlPN3lmd1NOS09FTFBCamxyd1J4V1liRG4yZTV0M05rMkVLMmZmMlZ6cF90?oc=5",
+      "snippet": "Andhra Commission for Protection of Child Rights make recommendations to strengthen POCSO Act Social News XYZ",
+      "publishedAt": "2026-12-31T15:41:57.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
     },
     {
       "title": "Jaipur Child Abuse Case: US Data Uncovers Multiple Users, Police Begin Global Hunt - Times Now",
