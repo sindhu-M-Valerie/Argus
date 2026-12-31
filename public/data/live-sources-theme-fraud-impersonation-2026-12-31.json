@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T16:16:08.094Z",
+  "generatedAt": "2026-12-31T22:36:22.866Z",
   "snapshot": true,
   "date": "2026-12-31",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 13
+    "total": 15
   },
   "message": null,
   "sourceStatus": [
@@ -16,7 +16,7 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 73
+      "itemCount": 77
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -50,8 +50,8 @@
       "label": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Online Hate (India)",
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 69
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -78,29 +78,29 @@
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 74
+      "itemCount": 76
     },
     {
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 76
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 77
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 82
+      "itemCount": 81
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 64
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -134,8 +134,8 @@
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 48
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 67
+      "itemCount": 68
     },
     {
       "label": "PIB Fact Check",
@@ -207,6 +207,21 @@
       "provenance": "historical-archive",
       "feedTheme": "fraud-impersonation",
       "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Digital arrest and cyber frauds cause Rs 55,000 crore losses in five years; government urges citizens to stay alert - DD India",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRVZXeHBkbHdPUUI2cVF2cTNRZGZDTEQ1dmtxV3l5Q0hiQ2k5azdjRW02bnJHWmJ5RE9VME5pTHJSUk1QNUNPLVlwSTJ6TWIySWtGd2ZlblVMTS1GQ0YxNkZBcUZGZzNCdW1KcXdTWXVoVFpKRUhPQkpqTTR5WXdGcjZsbEk5VnVVRmJ5N3dlRTIwZEN6S29xQ3Y2YTgxQk9SVXJuYndUVFBhQmJlQXViYUs1YkxPQ01HTFkwVm04UXYyTHV1S0diN18tUVRQT01tNjJ5TW5FODNnSHhQ?oc=5",
+      "snippet": "Digital arrest and cyber frauds cause Rs 55,000 crore losses in five years; government urges citizens to stay alert DD India",
+      "publishedAt": "2026-12-31T16:42:58.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 52,
       "confidence": "Medium",
       "severity": "Medium",
       "corroboratedBy": 1
@@ -326,6 +341,21 @@
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Bank of India Cyber Fraud: Why Indian banks face more attacks - OpIndia",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNWRTcTFocTlxZzNXb1d1R2JwcVpGaUF6VEZwem5LQkIyaHNFWW1JbHdhZHJjT3R6OU1MYU9FUkVYQ25fa3JPQUhvNkVXekxmVlRrLXNaU1Q4V3BuSlBkMDFjSDNDV2M5STF3MlhsalZaOVUxVTRwM015U01FYm9qMW1LZUJ4d1pqaElPNGUzVElGUnhkZUpwcEFMMmFyemdZQ2tEZDJwR0dmaHZfb1lrQWtyMGpPc3JVRFV0dQ?oc=5",
+      "snippet": "Bank of India Cyber Fraud: Why Indian banks face more attacks OpIndia",
+      "publishedAt": "2026-12-31T08:23:32.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
       "riskScore": 44,
       "confidence": "Low",
       "severity": "Medium",

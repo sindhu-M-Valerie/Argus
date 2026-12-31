@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T16:16:08.094Z",
+  "generatedAt": "2026-12-31T22:36:22.866Z",
   "snapshot": true,
   "date": "2026-12-31",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 80
+    "total": 95
   },
   "message": null,
   "sourceStatus": [
@@ -16,7 +16,7 @@
       "theme": "violence",
       "type": "News",
       "status": "online",
-      "itemCount": 73
+      "itemCount": 77
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -50,8 +50,8 @@
       "label": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Online Hate (India)",
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 69
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -78,29 +78,29 @@
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 74
+      "itemCount": 76
     },
     {
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 76
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
       "theme": "human-trafficking",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 77
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 82
+      "itemCount": 81
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 64
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -134,8 +134,8 @@
       "label": "Google News • Spam and Inauthentic Behavior",
       "theme": "spam-inauthentic",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 48
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -156,7 +156,7 @@
       "theme": "fraud-impersonation",
       "type": "News",
       "status": "online",
-      "itemCount": 67
+      "itemCount": 68
     },
     {
       "label": "PIB Fact Check",
@@ -290,12 +290,27 @@
       "title": "Deepfake Threats to National Security and Democratic Institutions: The Growing Challenge of Digital Disinformation - DD India",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNLTF2VjlPM19BWmxwQ2NVbFpGVDM5QVNRSlJfXzZtdEd5ekw2RWhRZkZrTzVQdy1HbFNtTmh5NmVFOENFSjQwSWdEUFB4LXRPLUxmSFNFdU4tOS1FYmNzOFE1TnByV0VNOGxjcFZQcUszTmZCXzFhN29kNDM5MmRidy02SVQxNUZYakZLSVBkZnpxX3dIV0dBU1djREN4OHpzMEhyTkZpb1ZxSloteFdkSGNZUHl5SlZTNlNPVHRNVnRMM2hQaTByUW9NZW9QbmdhMVllaEJWNGpPa0tN?oc=5",
       "snippet": "Deepfake Threats to National Security and Democratic Institutions: The Growing Challenge of Digital Disinformation DD India",
-      "publishedAt": "2026-12-31T10:33:27.000Z",
+      "publishedAt": "2026-12-31T11:41:00.000Z",
       "source": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "dangerous-misinformation",
+      "riskScore": 56,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Hackers Steal Customer Data in Cyberattack on Xchanging Affecting 30 Italian Financial Firms - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yRHk5eUVkRmcwX1lBRzZnNk9NR0xRcGt2blhPQUhKM1Q0ZHVNUUNmdWJXeGFPX09DUjZBaFAyOUZQVmxLenNYY1pneVE5UWVtVXNoWWtmZzY3SHNSaXVEVlFn0gFnQVVfeXFMT0x1bm5HMXJPc0ZzSlJKcUFrTWw4WmJjWFRSVzNaWWZpYTRFMlJlMENBWmI3c3FOMXlqc0g3cWlpRUZoZjlhM2RzWWRFdzNiUXFqVFFVZHJyNVduWHcxSV9OWmFJNzA5cw?oc=5",
+      "snippet": "Hackers Steal Customer Data in Cyberattack on Xchanging Affecting 30 Italian Financial Firms CyberSecurityNews",
+      "publishedAt": "2026-12-31T10:37:33.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
       "riskScore": 56,
       "confidence": "Medium",
       "severity": "Medium",
@@ -320,13 +335,28 @@
       "title": "Delhi’s Misinformation Campaign: 49 Fake News Reports on Hasina’s Return Published by 29 Indian Media Outlets - The Daily Inqilab",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdk5zcDBXZkE0QVFQR0N5ZWdOQ3owQlZleEVCYldUNjRTRW83cE4zMXZGalRtMV9tVUJyU3o3Si1QVlJxc2RmdVp2aGt0b2kyQTg4Vl9RN1FScThpWnhHNEhfZkE3dk94aWhkc0lnTDk5VC1kMnlBRjdiVmpydW94M2I2TjVEOUF3Nkl4VXJWRDFnS0dVb2VGMHdPbzE5Q0xIRVNSSTFKcElxOGVfcHQtVGRRMGZ5N0tGR21jbldfd0VEZ09xZ0NNUVVzWXFsMFBN?oc=5",
       "snippet": "Delhi’s Misinformation Campaign: 49 Fake News Reports on Hasina’s Return Published by 29 Indian Media Outlets The Daily Inqilab",
-      "publishedAt": "2026-12-30T18:54:47.000Z",
+      "publishedAt": "2026-12-30T21:40:55.000Z",
       "source": "Google News • Misinformation (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
-      "provenance": "historical-archive",
+      "provenance": "live-feed",
       "feedTheme": "dangerous-misinformation",
       "riskScore": 56,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Digital arrest and cyber frauds cause Rs 55,000 crore losses in five years; government urges citizens to stay alert - DD India",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRVZXeHBkbHdPUUI2cVF2cTNRZGZDTEQ1dmtxV3l5Q0hiQ2k5azdjRW02bnJHWmJ5RE9VME5pTHJSUk1QNUNPLVlwSTJ6TWIySWtGd2ZlblVMTS1GQ0YxNkZBcUZGZzNCdW1KcXdTWXVoVFpKRUhPQkpqTTR5WXdGcjZsbEk5VnVVRmJ5N3dlRTIwZEN6S29xQ3Y2YTgxQk9SVXJuYndUVFBhQmJlQXViYUs1YkxPQ01HTFkwVm04UXYyTHV1S0diN18tUVRQT01tNjJ5TW5FODNnSHhQ?oc=5",
+      "snippet": "Digital arrest and cyber frauds cause Rs 55,000 crore losses in five years; government urges citizens to stay alert DD India",
+      "publishedAt": "2026-12-31T16:42:58.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 52,
       "confidence": "Medium",
       "severity": "Medium",
       "corroboratedBy": 1
@@ -422,6 +452,21 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Audio of EU ambassador Jean-Eric Paquet criticising India is AI-generated - Soch Fact Check",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdldoclZSMFZBVnpZT2hnWXNpSzZpQU1HQ0RRVzRCejhGTGZOMlRvY2FjMy1lVzkxRHpqWE4wb0NxLU8wcGR2Z2pYQk8xc1FPd3FCS1VtUHZaLWJZenNwWWQ0RjBVX1ZiTmJ0OWZRVzZHdEJmRUVLcXZCRTVVcHNsMDdxSXMxaFNWbF9hLVVHaWpQcGU2amJmMkpUN2RUaU9BMUdYQUdMbw?oc=5",
+      "snippet": "Audio of EU ambassador Jean-Eric Paquet criticising India is AI-generated Soch Fact Check",
+      "publishedAt": "2026-12-31T13:12:24.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Fact Check: This video DOESN'T show burqa-clad women arrested with RDX in Assam - India Today",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUmVpQjk0U2RyYVNOQ0E5Q1JzOE5aQ3pXV01jaEhadkJvbXFzN1I4SkZjQzlaNDY0OTdxZWRZbDBSeWQyZjNNWVpRWXI0LU1oOW1wNFE3cXNhMHR3NGxKLXg0M2xWRlNCRzVhRFU1SnBNRHFBYm9CaVVSMHItZnViTW5xMFQ1WkFMUmxrRl9nX2ljSFZKZC1CMTVsT2tXejNRaWp1bXlyVVRTOWZYM2NDRS00bWQ4Q3JiSDZhWUFzNXVUNkHSAcgBQVVfeXFMTUZuVTJ5Y0Zxa2FydlBMVUhoRWlpc1lOaS1BM2xiRW9YNGxKaFpuVFdWNE1tZVZTZ0Y3cl9rcUQyTW1XQTdhWjFfTUZQWnJZSzhhVVVObV9xakN4YmZ3WGJOUlhmYnYxRUplVWFKcWF1c2h0bklfUUsxUlhYNWh5ZXE2R3BTUHhmUU9sdVRiOHJ0b1RiSG52UmtNUTcycTZtdVhWeDhRcFVyaTBvXzB1MmdyYzFFTi1WUExjR3RHTHJPcEdpdTdobks?oc=5",
       "snippet": "Fact Check: This video DOESN'T show burqa-clad women arrested with RDX in Assam India Today",
@@ -448,21 +493,6 @@
       "feedTheme": "fraud-impersonation",
       "riskScore": 52,
       "confidence": "Medium",
-      "severity": "Medium",
-      "corroboratedBy": 1
-    },
-    {
-      "title": "Audio of EU ambassador Jean-Eric Paquet criticising India is AI-generated - Soch Fact Check",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdldoclZSMFZBVnpZT2hnWXNpSzZpQU1HQ0RRVzRCejhGTGZOMlRvY2FjMy1lVzkxRHpqWE4wb0NxLU8wcGR2Z2pYQk8xc1FPd3FCS1VtUHZaLWJZenNwWWQ0RjBVX1ZiTmJ0OWZRVzZHdEJmRUVLcXZCRTVVcHNsMDdxSXMxaFNWbF9hLVVHaWpQcGU2amJmMkpUN2RUaU9BMUdYQUdMbw?oc=5",
-      "snippet": "Audio of EU ambassador Jean-Eric Paquet criticising India is AI-generated Soch Fact Check",
-      "publishedAt": "2026-12-31T11:27:56.000Z",
-      "source": "Google News • Fact Check (India)",
-      "theme": "dangerous-misinformation",
-      "type": "News",
-      "provenance": "historical-archive",
-      "feedTheme": "dangerous-misinformation",
-      "riskScore": 52,
-      "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
     },
@@ -797,6 +827,21 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Zoho Hacked. Customer Data Exposed After Employee Accounts Were Compromised. Data Breach Raises An Uncomfortable Question. How Safe Is The Information Businesses Store In The Cloud? - Inventiva",
+      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNY1ROUXZ1TDg4cS1fU19IVUs2eW1KVF9CN3E1M09MVzQ0TmFPSlVqM1drd2RPMFE3NTJKMnRYRUdyVldXUWF3X1FLOXV6dkFva1EwUE1iSWdPLTgtcjZxRmhFcDIzMno0SDdBMWhCY2szUGFxYld2a0l5MHFFVldzSDBxRFBIUHFieEpBX1V0ZF9DbjRrNVdEdVBNUFFxMkRnempwM0hUTWZBR0N0Y2NfbEFuWUJXem10a19zYzJ1dXpEZTFReFI4djA2cmlQUGxGUU9idzhkUlB2U2x6OFZIMk5rUnU5S1Z3cm9VN0wwdjJUYlNKQXhjY0Frb0g3R0h1NFlyekVWN1BzQ2RDdDlFUnI3dEwzVHpDbjlWbkRocVBlS19oWjczMHB1VW8tRTR2VTlEX2VZWmI?oc=5",
+      "snippet": "Zoho Hacked. Customer Data Exposed After Employee Accounts Were Compromised. Data Breach Raises An Uncomfortable Question. How Safe Is The Information Businesses Store In The Cloud? Inventiva",
+      "publishedAt": "2026-12-31T07:36:17.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "InDepth | From Gaming Addiction To Cyberbullying: New Rules To Protect Children Online - Outlook India",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWl9lcjVtdkV2aEVEaWZOUUxPWlcweElXbmRUM2F1bFNCbld6UXBOa0ZCa24yQlB5ajFmalo0aTBLYWVSQVV6eG5xYXZyNmN3WXB1YWMwOENTZ3ZZN2ZWWHc4Wk42WnVqd1JXenZOcC1xaXpqbG4xY1FXTlFPSXZqVE40bm12aXZzenNOcWZ5bzFzNlozdlBKRUdwS0pfUldjWm05djBCc243NWFGUmtxZlQ1T2lxck1uM2ZmU2lB0gHLAUFVX3lxTE5QUDk4eFBBQ0xpN01uYzc0MXg0VlFQcVd0dkJKcmQxLXMxMFl6RVNEZTY3Ynk0WTh3dmZvYVJTMjFOc0hta3VvTk1IVnZLb21IYUhhQ1NRYWVTYjFmN2F4ZUdCSzB1azVUOHJDdTMzRjZwYl9TQUhfQ0UyN1hDd20yMDFWRF94a2FzR2x3cE5QMGprT3BVSWN6TWVCaVBTS2JrTnc1LXNDQnJobFVIdHpOaldfaVFWM2RHZDE3M1FEREhma0k1Tnlva2tR?oc=5",
       "snippet": "InDepth | From Gaming Addiction To Cyberbullying: New Rules To Protect Children Online Outlook India",
@@ -902,6 +947,21 @@
       "corroboratedBy": 2
     },
     {
+      "title": "FCRF Launches India’s Premier AI-Integrated Certified Ethical Hacker (F-CEH) Program - The 420.in",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUllxVEtRX1VuU1FaV1ItTnNjTnlzUDBZWDVjd0I5MkJsSnlvdVZoTzVVM2MxMWNiSDliUjd4UW9VSWRSLU1KVW9Jek84Y0RWTUl1Z0xnNlhJMlg0ajJkQk9jaERCalR6UVJjcTkxYldUbU1sYWNwdF9OSVRLbjZha1lIeTEtNkcyVGhIbVJ0VWZyV21kTEs2bEhXRTRNRnZuckhwaGtBaw?oc=5",
+      "snippet": "FCRF Launches India’s Premier AI-Integrated Certified Ethical Hacker (F-CEH) Program The 420.in",
+      "publishedAt": "2026-12-31T15:32:31.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "AI-Powered Payment Fraud: 9 Ways Cybercriminals Could Exploit Digital Payments - Artificial Intelligence News & Cryptocurrency News: Latest Trends | Analytics Insight",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNX3JiNk9nakxVUnRrY2FfT1d3RUNTOHF3Y0RPUWhYNzhVM01LSGpBTnlmamlnN0pXbkhYLUtNM09ROHl6aFhkaVM2c1dwQ1BFZU1NMGNMbHA1bUQ0QnlDUmFsRnUybTlTT2pOYVZIbWx3YUJfTmlGNGpZcHcwTGRkaGRvZEZJdWxVcEdaRmxTZDJKbFlKQU9GZDNGTXdtNkRMMEVya01GTDBwbzNtT0N5OTBWVXJnQ3FPRWYteU5TcEc1aVg2ajBDMi1qWEQ4QTRNWEVLb3lISkhCdE1KMFHSAd4BQVVfeXFMTV9yYjZPZ2pMVVJ0a2NhX09Xd0VDUzhxd2NET1FoWDc4VTNNS0hqQU55ZmppZzdKV25IWC1LTTNPUTh5emhYZGlTNnNXcENQRWVNTTBjTGxwNW1ENEJ5Q1JhbEZ1Mm05U09qTmFWSG1sd2FCX05pRjRqWXB3MExkZGhkb2RGSXVsVXBHWkZsU2QySmxZSkFPRmQzRk13bTZETDBFcmtNRkwwcG8zbU9DeTkwVlVyZ0NxT0VmLXlOU3BHNWlYNmowQzItalhEOEE0TVhFS295SEpIQnRNSjBR?oc=5",
       "snippet": "AI-Powered Payment Fraud: 9 Ways Cybercriminals Could Exploit Digital Payments Artificial Intelligence News & Cryptocurrency News: Latest Trends | Analytics Insight",
@@ -956,6 +1016,21 @@
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Bank of India Cyber Fraud: Why Indian banks face more attacks - OpIndia",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNWRTcTFocTlxZzNXb1d1R2JwcVpGaUF6VEZwem5LQkIyaHNFWW1JbHdhZHJjT3R6OU1MYU9FUkVYQ25fa3JPQUhvNkVXekxmVlRrLXNaU1Q4V3BuSlBkMDFjSDNDV2M5STF3MlhsalZaOVUxVTRwM015U01FYm9qMW1LZUJ4d1pqaElPNGUzVElGUnhkZUpwcEFMMmFyemdZQ2tEZDJwR0dmaHZfb1lrQWtyMGpPc3JVRFV0dQ?oc=5",
+      "snippet": "Bank of India Cyber Fraud: Why Indian banks face more attacks OpIndia",
+      "publishedAt": "2026-12-31T08:23:32.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
       "riskScore": 44,
       "confidence": "Low",
       "severity": "Medium",
@@ -1052,10 +1127,70 @@
       "corroboratedBy": 1
     },
     {
+      "title": "UCHealth Notifies Individuals of Data Security Incident - UCHealth",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUFExclJ4cFJoemRHd092dkFtamVaZjhUb3phcF9jcmtPZC02WW5jUGtnYnBHQmlac1NpSEIzdXJENHdBMGpXRUUteTVrOFJBcFRKZUlfMTFGTDV5ek1pUm93U2hvckRYOXBkRzkwUFlVR2JndmxJSG5QYlRHemwwTVRMSHU2NFgycXRaR0NNS2d2OXM4M05ZdTJCSQ?oc=5",
+      "snippet": "UCHealth Notifies Individuals of Data Security Incident UCHealth",
+      "publishedAt": "2026-12-31T16:16:13.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "15 Latest Cyber Threat Trends Shaping Cybersecurity in 2026 - CloudSEK",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pb252dVRvdE50N3l5OXVvRWFqVk0wN2M5akF5Z3hudWxQblYyZjhLb3N0d05Mb2NZdll4OWY0QUgzaFZveW9ua3VhU2lPdDBibU1NWDR5c1BSeUxaa0FROGU0NnJSdlJfaF9B?oc=5",
       "snippet": "15 Latest Cyber Threat Trends Shaping Cybersecurity in 2026 CloudSEK",
-      "publishedAt": "2026-12-31T13:51:05.000Z",
+      "publishedAt": "2026-12-31T15:03:44.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Zoho confirms customer records were copied in cyberattack; app data and logins unaffected - Gizmo Times",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWWJTb0R6bi1sN2RzZG5ZMVBrMFBRQmpBWG9ERlI2bWlIYS1yZGczSVFWWnhQQVl3akwyMWl2R0Rnc3RxdzZYc3A2WVoxZmpCQU5fb0ZwUzlmT3NQdW50S2NVR1Y5b0lyTFE1ZGV4bEFDMFpGQ3dzX2NnMi1NMW80ZkxiZDJXOHdwTEtLd3Nn?oc=5",
+      "snippet": "Zoho confirms customer records were copied in cyberattack; app data and logins unaffected Gizmo Times",
+      "publishedAt": "2026-12-31T14:31:28.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Properstar hacked: user data threatened - FrenchBreaches",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwcnpBMUxyY2dtemdfbnMyMjQtTFMybWhhT3NCUDd4S1h6X3NZVjA5UUtfaHRDOGhXd05hdjRoRU8yMi1qNHRzdDJaTjlVZl9qbFppMFRMQXJmaGJiOFdiZERLQXV1T3V2Y2Y0QThicFZxaDA?oc=5",
+      "snippet": "Properstar hacked: user data threatened FrenchBreaches",
+      "publishedAt": "2026-12-31T14:14:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "ICICI Bank, Zoho report cybersecurity incidents amid rising digital security concerns – Salar News - Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1PazhqcGRhUHhSQ3FlRC1aNl9Kb2tGSXhqemo5dlJfUW1SMFJQYXZ2aGRNaHEzX25WTk13?oc=5",
+      "snippet": "ICICI Bank, Zoho report cybersecurity incidents amid rising digital security concerns – Salar News Howl.Link",
+      "publishedAt": "2026-12-31T13:43:25.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
@@ -1082,6 +1217,21 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Crypto.com Customer Transaction Data at Risk Following ScyllaDB Cyberattack - GBHackers News",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85YklOdlQyZ1JzZ3ZYZEtOMFVYaVNzdjZUMUFWczV2MTF1WFBRZEV1RXpoTlFESWJ2M1gyRk5ta3FDeWY0aDFHRmtyYmZCNFNUNXZieGRtNFk3U1Z6VUU3MHNLYmNST1k5am5MNG9jWkhMUnlrWkHSAXtBVV95cUxQQi1aMXBxSHFkOS03M213NDB0X2xQUlBLbkJXcEtXMG5GNVZ1aVlwMk1BTzhrRlRBQlJYaEZQNU9MOGtpNGh5dzNpUlpPVjlFcmpuN1dxdHNFd09UeDdpNnRTWFdmQnl6VXFkOW50ci0xY3oxWmJyaExiYjA?oc=5",
+      "snippet": "Crypto.com Customer Transaction Data at Risk Following ScyllaDB Cyberattack GBHackers News",
+      "publishedAt": "2026-12-31T13:06:14.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Children are spending time in digital spaces where Kenya's protections against online abuse remain contested - TechTrendsKE",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTlE1Z3J5QjF5MWhVWV80cE1ET3BoX0RMejhFRDFMeEk2UW50UUlTUjNqeEZPdVhmR1JXeHNzeWpaTkJwZ1NGSzdzUllWY1hOMEs5VzdmdGVYcVR1U3ZtNUhPVUNualJBM25IMFpTdU9QVkRJb2lCbUh5WlJObHJEUGN1Ynh6V21DY2ctdHl3LXl1ckl3WlBndGptOUowZw?oc=5",
       "snippet": "Children are spending time in digital spaces where Kenya's protections against online abuse remain contested TechTrendsKE",
@@ -1091,6 +1241,21 @@
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "sexual-exploitation",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "TUI customers warned passport and banking details may have been exposed in cyber attack - www.systemtek.co.uk",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORFdrWlFPQUkzUW1XemtzbXFJUm5vQkxjWXFjRmxLY1htQVhvNTc1RmNXT19XVk1pTkpHUEhvcjNjYm93V21kbHRhTmRNZXZpSzdsSTJ3WmxXN1pySnJxUGt5d3ZSTDdtUVdyVzR3R2xhVThkeF9nQ0Z6RkZWN0s0RzhMbFREbHBEblFhaE1lRkRBbXJiT0FTT2VDUjhvU1BjUnR5SVpmM09lS1UyU1d3R001aTZyYjNuUmszc3hYWmh3dw?oc=5",
+      "snippet": "TUI customers warned passport and banking details may have been exposed in cyber attack www.systemtek.co.uk",
+      "publishedAt": "2026-12-31T12:39:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
       "riskScore": 40,
       "confidence": "Low",
       "severity": "Medium",
@@ -1131,6 +1296,51 @@
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pRllIMjBqNlp6X2I5bmhhb3ZJUkNoQVlZQWhXRjJjdUVHOEk5WkpOT01tRUZ5Unk4VmI4NURLbEcwSlRsVXBiTXlmMkZERnRDVmJrTmVXaEZJbEVjYXR1Rzh4aFo2Z9IBa0FVX3lxTE1oV2lKcE1kTHFhUGdaTmVPRGVyaHZ6Nnptdmx2YlVYSDN5eW9qTW9oZW1Ga2VFTXBSQkFrajl6RkUtVHpMc3ljZTV2SDdDQzlzY2p3OF9VUGp5U0dBcTFEV2JIazEzRi1PNmY4?oc=5",
       "snippet": "Crypto.com Warns Customer Transaction Data May Be Exposed After ScyllaDB Hack CyberSecurityNews",
       "publishedAt": "2026-12-31T12:17:33.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "ICICI Bank Services Face Disruption as Cyberattacks on Indian Banks Raise Security Concerns - Nagpur Today",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FT2R6djVKcUs4cEJ4QmVqY0xYX2s2YjNhS0Rpd1J5S0p6WW1OTGh5VVAzMEdZU0hEdV9kd0NRLVg3dDZkTFVmT3hQZEtrOElaZHFRa25kQURvRWpyOTV6Mnh1WmhTVHU3b0tnWHBLU2IxazZyMWhqRVgyQ2w?oc=5",
+      "snippet": "ICICI Bank Services Face Disruption as Cyberattacks on Indian Banks Raise Security Concerns Nagpur Today",
+      "publishedAt": "2026-12-31T11:14:16.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Mobiliar: Data breach affecting nearly 700,000 customers - SecNews.gr",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OYkt2cmVMM0dGNTNGd2hxNGVtRVZIOGhYNWdvTUtkdmFYcTM2eDFSdWd3OHBpajc5a3JmcWJ5Z1Qwd2lKZ3R0WDJKQ2lwUms4WjdNeUFPTWt1N05RX2xRTTVPYlVRRU4xclVzVDlDWXp4YlluQ1E?oc=5",
+      "snippet": "Mobiliar: Data breach affecting nearly 700,000 customers SecNews.gr",
+      "publishedAt": "2026-12-31T10:53:01.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "AI Encryption Scare Raises Fresh Cybersecurity Concerns For Nigeria, Africa - LEADERSHIP Newspapers",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb2RxN3RfZXVoZHlOZmNvZFNUNFJYVW9HM3ZpUm1MZ05jS0NoWWU4elhPRUF4QzRsOHphZEEzdjRCSmRiMUt2QWU0Rk93VTVPRWoxVHd4NmNZMHRUZTNKWklOTEMtRUswVXdfeHkydGlHUXQyVndmSDNiUnJ2YTB2a0lBckxJWmNEUGdhbjJqWkJvR2ZWTV9yQ1VUSFhoUQ?oc=5",
+      "snippet": "AI Encryption Scare Raises Fresh Cybersecurity Concerns For Nigeria, Africa LEADERSHIP Newspapers",
+      "publishedAt": "2026-12-31T10:10:23.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
@@ -1256,6 +1466,21 @@
       "type": "News",
       "provenance": "historical-archive",
       "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "NCERT Class 10 social science textbook covers Operation Sindoor, cyberattacks and India's economic positi - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOZ0lmalJTb1EzMFBYWndkeDRya0ZieGtlVm1qRWlpaFFoV2xkcGg2Q1J3alA4a21BVXNJdTZIQ2VTSXZuY0o2WjdtUmxpWTZMczA0NVJZeWM5djhhTTA3RjM5c3NWRFFwX2ZlaVJncFB2ZXlRWjljQjVTT29lWUdlTHRPX2RiTTdkb093MVpKV3NRT1pPSjRJdmVQakxfNHVrbllrMFRVYnR3clF2V19mREVMcUlFdGxoUkFqTEFhb1RyaXJncG9yRWdsNlN2ZEdrZ1Q0bDJMRGVzdEUybmJValdncURQUmZXQWMyaGJTMmJwbzIwbDJLMkpHTXJJUnR3VXpUYlJjelpjUUc0c2k0YmNnNkxzcjRGWnh4RU15LWhBYU9yNFFJNEQyY3plZmVMcEpB0gG4AkFVX3lxTE9Od2NJUGQxa1BENGpMRHdXT3VVU1JfQjRGX0Y5LTZFRkxLU0RyQTl0TXRVYzJQaE1XZzNrWUNRNjRsVVJ2Um9sbG5wS19sWlN1VXdLTlJ6eUc2RWxvQXg0X2luZW5hWHRieGMtRzB6ZlFVcEF2SGxPWjFST0YwWmhJSlJqZ093UHZOelVUV2V4bTlSYUtfSnhINVBkRldQd3dBaXpTRl8yWDdqdWx3YjRSb3lTTmFGOC05SDJvdzRkZlk0VjVHNWxCNERqUU94algyQnJjM2hZTWpoMWZYTjVoZktQS0R2bFhLZXV4QmRaQlB4SDFWYkw0alBKMFN1V1NrRWltUlVYVmFObG1HaXFkeE50WmRjN2pjMG5zOTFxRDNVQVJ0SWFUMXlWM0k5TDcwVFd4THhTUw?oc=5",
+      "snippet": "NCERT Class 10 social science textbook covers Operation Sindoor, cyberattacks and India's economic positi The Times of India",
+      "publishedAt": "2026-12-31T04:14:00.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
       "riskScore": 40,
       "confidence": "Low",
       "severity": "Medium",
