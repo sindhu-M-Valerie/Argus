@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:24:22.043Z",
+  "generatedAt": "2026-12-31T01:00:00.647Z",
   "windowDays": 7,
   "endDate": "2026-12-31",
   "collectedDays": 7,
@@ -7,12 +7,12 @@
     {
       "theme": "cybersecurity",
       "label": "Cybersecurity",
-      "totalArticles": 184,
+      "totalArticles": 189,
       "distinctSources": 5,
       "highRiskArticles": 0,
-      "trend": "Falling",
-      "changePercent": -22,
-      "reason": "Last 3 days averaged 22.7/day vs 29.0/day before.",
+      "trend": "Stable",
+      "changePercent": -16,
+      "reason": "Last 3 days averaged 24.3/day vs 29.0/day before.",
       "daily": [
         {
           "date": "2026-12-25",
@@ -36,14 +36,22 @@
         },
         {
           "date": "2026-12-30",
-          "count": 32
+          "count": 36
         },
         {
           "date": "2026-12-31",
-          "count": 2
+          "count": 3
         }
       ],
       "topArticles": [
+        {
+          "title": "Five cybersecurity predictions for 2027 - Hacked.com",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ubDhOc1lxaU50dmpxRXFQSVdjTHVsR1A2RmxSSzMtVElIUzcwVTA5NGkwTUJhVGVRNHRnc3I0YU10UUtxZnY5T3pGVzg0SWp0ckZjRnl5ZGNncU1nblZYaw?oc=5",
+          "source": "Google News • Cybersecurity Incidents",
+          "publishedAt": "2026-12-30T16:49:13.000Z",
+          "riskScore": 48,
+          "corroboratedBy": 1
+        },
         {
           "title": "Two French parliament websites hacked days after massive land registry data breach - Beinsure",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JeG9vQ3hpNlppWFNzZk1faFpScnQ0STZ0U3dlT3NkOWFuUUJfQldSTXhPNEhFcjhhQUxUa1RMMGR1UnBWRFYxaktwcFJEc3VyRWNrRTVPcTdSN0dTQVJXdzhPYVlSNWhfSVJfd2tUVVVOQQ?oc=5",
@@ -99,13 +107,111 @@
           "publishedAt": "2026-12-29T05:00:31.000Z",
           "riskScore": 48,
           "corroboratedBy": 1
+        }
+      ]
+    },
+    {
+      "theme": "dangerous-misinformation",
+      "label": "Dangerous Misinformation",
+      "totalArticles": 90,
+      "distinctSources": 7,
+      "highRiskArticles": 0,
+      "trend": "Stable",
+      "changePercent": -3,
+      "reason": "Last 3 days averaged 12.7/day vs 13.0/day before.",
+      "daily": [
+        {
+          "date": "2026-12-25",
+          "count": 17
         },
         {
-          "title": "Rs 92 crore fraud, dark web data leak: Why Indian banks are facing cyberattacks - Firstpost",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb3FhUUZzXzE4NGtGckJndjZ2WXUxOE5XcDB2UnhENmZVYlFGTTgyWGo1aExPQ3haZWozeU9YSEhWbmVpM3JXc3czMTRudm5NTktjdmNUS2JTYkFyRTZOUEpqMllkREpGVmR1VWpUUXFhN2RkZEkzRkV6cFIxUklYbGJseklZRkRSMm5pUWR2aUVpY0IwX1hxXzJta2VSR25iZVhmQjk1dV9seVdLZ1kxSkR1ZVpybkJNZWJtbEVFY9IBxAFBVV95cUxNSWdYOEVNVjluM3hzTmFlbmJEUDFxVHJsRENaWjZkbE9NdjZGcEFPcEJfSnJhcW52QnlJNndCT2lfMXVuM1pSdG9DLXozZVQ5QW5uRUttc3JCRWswcmJPdmNzcTQwOGFhQzV0b3hTNVlmZFFHa25uM2tidjVORWNuc05ja2JaMTZaaGZUb29NZDNqY1BCcjBPeWZxY1dIOVpGeUpyMmg0VzFoNkZMLXV6cHBQcWdvcmt4OUo1RE9US1dVVUxs?oc=5",
-          "source": "Google News • Cybersecurity Incidents",
-          "publishedAt": "2026-12-28T07:29:28.000Z",
-          "riskScore": 48,
+          "date": "2026-12-26",
+          "count": 8
+        },
+        {
+          "date": "2026-12-27",
+          "count": 11
+        },
+        {
+          "date": "2026-12-28",
+          "count": 16
+        },
+        {
+          "date": "2026-12-29",
+          "count": 18
+        },
+        {
+          "date": "2026-12-30",
+          "count": 16
+        },
+        {
+          "date": "2026-12-31",
+          "count": 4
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "Fact check: Viral video of Sheikh Hasina at Kolkata airport amid reported Bangladesh return is AI-generated - The Express Tribune",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQWhYbFRlTE5XZnc5dlBjNm1NLTdrOUZpTE5mTXl1dkFvMEI4RVJ4NHVWRGpaZ0hUZWNvN0hqTGZfQXk4M29ucUUwZlVXU1VrandrbFpRbWJtWTJBS2FVdUpjSkxQWGZ3N2VpUDM0anRCVXQ3N3F3SjdKT1J2dldneW4zT2FRZDlUbHdZeXBnWi0yVDZuMUVBclZHc0xEVGZKT2x0UUN6TUhidEZqRndBN0prQUZPbG5uUkdxeUFZZzRNYnU4MGpBX1IzVFZHemQ4S3fSAdoBQVVfeXFMTUxVMW1nSHhoQVRkLTM3WVNOZHBfWldIZkstNTVfQU1PLXNSNFFXQ2lBTnBsZGJrMlRuaklYdTUyTDhoNENCRDd2SmhwelN6Z1hOLTNyOGNtVU5mTVlLbGN3c3JkS0FDVHNLYWwzQ2c1LS16U2RBUVVwbDVJRE9GSTAyeTZnbTd1anNJMlo0WnFFSkJVVVNOR3JqZkNOT3dZSWJWdDlYSnNXczZwU2FaODZIWWxwdEQtYnczV0pqZHMxaVJnUUxydnFIaVZ1WEpFeEw3aUhaTEpmYVE?oc=5",
+          "source": "Google News • Fact Check (India)",
+          "publishedAt": "2026-12-28T14:08:36.000Z",
+          "riskScore": 60,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Fact Check: Indian army forcibly seizing civilian vehicles in J&K? Centre debunks fake video by Pak-based handles - ET Now",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVXdXdnJTenc5Rm1WN296VVJ5ZTliRTBZUEVxTWFPdzVmdjFWeTFQc1E2Wnl0VHVKeEdLZFFodW5Mdk90ZFFWZWFCV2owb3M4QklHU0VubVg1emdWeTlLUGdxY09uZk5iU1dMTlN4N1dleXVlZ04ydllwcVJWTUNBYk82Z01vZ1BMcE1WdGhtR0dNYXN0ZFZuenV4Nkk3ZTJGaG1OV2NTeE1PZUpFUjNfR0xwbFl3RVlwVkhFZzJHaUZVMmI2OHptbWNfemE4UlctazRIeGl1Z3VKZ1FVdTdQODE1bGFIaVNXY1BWZ1pTNlnSAfYBQVVfeXFMTnQ2OGJqZXdiYXpJeDZMNEJSVVNTc1BCOVFVX2VvTlV0TlpaTE1zQ3I4S2lBTzV6WXNNazFBWHlBcFBiNE4ycHZuQndiRnJ0YUxUM2lJVnJ6UlVFS1V0clVKeG52XzBHRWh0N09hTTdjQnI3ckxlTDRRc1BkdFdGOEt6eHhYQ2E4WW9ueGhCRHJGbEJZYkZQSmhKMy1BNzNrRmxxUktXci1wT3RzZ0w0NUN3U0lhaWdxQTVQTmdkVnVtSVExekxJUC01eUJOMl9HMnVheVAwZTZ1c1dGejJFei12dGNvRkZwcmF0V2JDUmppanRrNmxn?oc=5",
+          "source": "Google News • Fact Check (India)",
+          "publishedAt": "2026-12-25T08:37:30.000Z",
+          "riskScore": 60,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Fact Check: Centre debunks claims of E20 petrol damaging engines, cites automobile industry data - Organiser",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQb0Z6MFZ2WVF0NWk2d1VMbTFlSlV2WU83VkMtMnJCSWt3T1BMbThNcTBQdGZObkI4X2pmbXA4bmkteVZJRE1aZ1ppNW9KckJSZnJ5NnNTdk9zWmdMRm93NzVLWEFSOEd6azZ1UDJ5eEtDMG41WDJRZGRBRVhsb1UyMWJ0NkJqXzZlSW1FVUVtamppdUZBczNSQVpodlluSW5JSnVLcjJKYVlIVjZQYk4tVF9PaEJYS0F3VWxZQ1Njb3VFYmhjcUhNdlFPNXl6Y1I0OS1PQlN4Skp3UdIB3wFBVV95cUxNR1pWejlHT1ZpWDZSUmRPVFdnN25mTUFiU203WHpmeVNHSzRuRnVIcTF5UnpqWjBaQ2Y0dFhBSXRaeTltS0s3cGQtQWZndnc2Y05aRWtzNDFiX1h6RTd5c3FJejdPbThaMFlXdDBKQWNIWlkxTGd5OUN1LWduMDZiZUJYTmc2VHF1eTlZTUs1UlUzZ1lqRjBrdGdtQVA4SU5Ealh5OFVIckMtSWpZNC1HMXhpRkp2M19PbDk5OHpydnhVY2EzTmpDZ2RVbFZMMlZ0SlU0VF8xM1o0bTF2YkJz?oc=5",
+          "source": "Google News • Fact Check (India)",
+          "publishedAt": "2026-12-25T03:35:02.000Z",
+          "riskScore": 60,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Delhi’s Misinformation Campaign: 49 Fake News Reports on Hasina’s Return Published by 29 Indian Media Outlets - The Daily Inqilab",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdk5zcDBXZkE0QVFQR0N5ZWdOQ3owQlZleEVCYldUNjRTRW83cE4zMXZGalRtMV9tVUJyU3o3Si1QVlJxc2RmdVp2aGt0b2kyQTg4Vl9RN1FScThpWnhHNEhfZkE3dk94aWhkc0lnTDk5VC1kMnlBRjdiVmpydW94M2I2TjVEOUF3Nkl4VXJWRDFnS0dVb2VGMHdPbzE5Q0xIRVNSSTFKcElxOGVfcHQtVGRRMGZ5N0tGR21jbldfd0VEZ09xZ0NNUVVzWXFsMFBN?oc=5",
+          "source": "Google News • Misinformation (India)",
+          "publishedAt": "2026-12-30T18:54:47.000Z",
+          "riskScore": 56,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "False information, deepfakes, bots and scam adverts: What MeitY’s online safety paper proposes - MediaNama",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON0liUlBEbTdkUXR5a3RFZlpZZjNmUjFFZjJCdFR0VTduZFJBNVlLSlp1MG0zLTJzN0xzZGtldll6Z0o4enZGaTRSNEt3SmpKbzN5MW1JN2hDaTl4Vko5VDJ1XzVkT05jYXJIeWI0d2syc08yMDROaV9maHF5LXhqTG9NMlVoMEM4amZWa29EZw?oc=5",
+          "source": "Google News • Fraud and Impersonation",
+          "publishedAt": "2026-12-30T10:08:02.000Z",
+          "riskScore": 56,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Slopaganda Goes Mainstream, As AI Takes Over Disinformation in India In 2026 | BOOM - BOOM Fact Check",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM1hoR3lKYWN1NGRzQUFVbDFrUnZjWlE5Q1VWb1hzQV9wcWsyS2JTTjJ6eS1zRWpuWTU5RFhJaVBkV09rX1IyMDh5WHdINGhvTGtBWkNEYXJJaDlmQ0dKcEMzeHUxSHNjeE5qWWpWNWJpNVpTNlR5Y2FUTkVsWGhIQjFDb3k4eUJaeUVBZno0Ym9wYTNE0gGaAUFVX3lxTE9HTTlRdmdEOXR4Qy1OZ1JEOGZoZWk4NTlRaHBSMlBxSXlWRms4bExqZm5iOUh3NDdZWUxNbkNWUGpHV3dYdGNYRDRkVEJOeWZicmhJOWRZZ0Y1OUdTN0NGdUNRSWV0aG01UGsxM3NENERWdVBLUHhiWWVjMllNNE5kMFd0Si1WeDJ5ZXR5QzJISDFLczBHNHlDdFE?oc=5",
+          "source": "Google News • Misinformation (India)",
+          "publishedAt": "2026-12-29T13:59:48.000Z",
+          "riskScore": 56,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "2026 in Misinformation: What the Year’s Viral Fake News Revealed | - FactCrescendo",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMl9RcmU0aWtCZko3Slp1azR2dlc2WFJwSUNZbERBVU83dVRJSUlYYzhPQWRKaTNSWEN4VGVTRFBHdXVoOHhaUEotd0YzQTlXbFl5c1ZNUjF0VDJoZENHQTNNRUxMbEszZWR3VFZ2VWdrOU5zRW1faEk4RkhveFRGUEJnVTdCcmZBTDQtMmNPM0Jadw?oc=5",
+          "source": "Google News • Misinformation (India)",
+          "publishedAt": "2026-12-29T06:23:32.000Z",
+          "riskScore": 56,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Opinion | Pakistan's Disinformation Network (Part 2) - Real Faces, Fake Voices: Pak-Linked Deepfakes Against India’s Military Leadership - News18",
+          "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPc3VTQ1ZweVQ5ZTRUNUxVMkIwQ3liRWw1UXNweGpNQzVlVTI3QVVMZHFpYXk5azRqSGpPa3Q1OXJMT3dTVTJycjBfdkxSYmt5alh4QlpGaTZkR3JkOENPNDZvdjJqU0dYTjhRdDZHWkhua0VwQkhSOE1OWEZZWnZNWFd1UnBUbll1dGJ4SHNqMWxWWkFjMDlPcmNIWGc2Zzh2dTloVkY3NUJZX1NYZlo5WnNfNDV6Z2E5SHZadWJSaUFRMHpoX1YyY3dpZW9iQ3oyMklVUGlrVWFkSlFJbUVUZG9FZ2FReC1NVXBCalZKQ0xteVpCeDFVT3pDMlJKdllPdW5tUF81V255ZlJRQ1R4MDd1WnBpQTBZRWl3dHlIeWhHS3VsYWVRbHVhcnYyOW5jN2hIMVgxY0VlVGdJVGpGTTV1b2hLdmVSRF9kUWtYemk0SUwyYVF1eXN3?oc=5",
+          "source": "Google News • Misinformation (India)",
+          "publishedAt": "2026-12-28T17:12:00.000Z",
+          "riskScore": 56,
           "corroboratedBy": 1
         }
       ]
@@ -217,120 +323,14 @@
       ]
     },
     {
-      "theme": "dangerous-misinformation",
-      "label": "Dangerous Misinformation",
-      "totalArticles": 87,
-      "distinctSources": 7,
-      "highRiskArticles": 0,
-      "trend": "Stable",
-      "changePercent": -10,
-      "reason": "Last 3 days averaged 11.7/day vs 13.0/day before.",
-      "daily": [
-        {
-          "date": "2026-12-25",
-          "count": 17
-        },
-        {
-          "date": "2026-12-26",
-          "count": 8
-        },
-        {
-          "date": "2026-12-27",
-          "count": 11
-        },
-        {
-          "date": "2026-12-28",
-          "count": 16
-        },
-        {
-          "date": "2026-12-29",
-          "count": 18
-        },
-        {
-          "date": "2026-12-30",
-          "count": 15
-        },
-        {
-          "date": "2026-12-31",
-          "count": 2
-        }
-      ],
-      "topArticles": [
-        {
-          "title": "Fact check: Viral video of Sheikh Hasina at Kolkata airport amid reported Bangladesh return is AI-generated - The Express Tribune",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQWhYbFRlTE5XZnc5dlBjNm1NLTdrOUZpTE5mTXl1dkFvMEI4RVJ4NHVWRGpaZ0hUZWNvN0hqTGZfQXk4M29ucUUwZlVXU1VrandrbFpRbWJtWTJBS2FVdUpjSkxQWGZ3N2VpUDM0anRCVXQ3N3F3SjdKT1J2dldneW4zT2FRZDlUbHdZeXBnWi0yVDZuMUVBclZHc0xEVGZKT2x0UUN6TUhidEZqRndBN0prQUZPbG5uUkdxeUFZZzRNYnU4MGpBX1IzVFZHemQ4S3fSAdoBQVVfeXFMTUxVMW1nSHhoQVRkLTM3WVNOZHBfWldIZkstNTVfQU1PLXNSNFFXQ2lBTnBsZGJrMlRuaklYdTUyTDhoNENCRDd2SmhwelN6Z1hOLTNyOGNtVU5mTVlLbGN3c3JkS0FDVHNLYWwzQ2c1LS16U2RBUVVwbDVJRE9GSTAyeTZnbTd1anNJMlo0WnFFSkJVVVNOR3JqZkNOT3dZSWJWdDlYSnNXczZwU2FaODZIWWxwdEQtYnczV0pqZHMxaVJnUUxydnFIaVZ1WEpFeEw3aUhaTEpmYVE?oc=5",
-          "source": "Google News • Fact Check (India)",
-          "publishedAt": "2026-12-28T14:08:36.000Z",
-          "riskScore": 60,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Fact Check: Indian army forcibly seizing civilian vehicles in J&K? Centre debunks fake video by Pak-based handles - ET Now",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVXdXdnJTenc5Rm1WN296VVJ5ZTliRTBZUEVxTWFPdzVmdjFWeTFQc1E2Wnl0VHVKeEdLZFFodW5Mdk90ZFFWZWFCV2owb3M4QklHU0VubVg1emdWeTlLUGdxY09uZk5iU1dMTlN4N1dleXVlZ04ydllwcVJWTUNBYk82Z01vZ1BMcE1WdGhtR0dNYXN0ZFZuenV4Nkk3ZTJGaG1OV2NTeE1PZUpFUjNfR0xwbFl3RVlwVkhFZzJHaUZVMmI2OHptbWNfemE4UlctazRIeGl1Z3VKZ1FVdTdQODE1bGFIaVNXY1BWZ1pTNlnSAfYBQVVfeXFMTnQ2OGJqZXdiYXpJeDZMNEJSVVNTc1BCOVFVX2VvTlV0TlpaTE1zQ3I4S2lBTzV6WXNNazFBWHlBcFBiNE4ycHZuQndiRnJ0YUxUM2lJVnJ6UlVFS1V0clVKeG52XzBHRWh0N09hTTdjQnI3ckxlTDRRc1BkdFdGOEt6eHhYQ2E4WW9ueGhCRHJGbEJZYkZQSmhKMy1BNzNrRmxxUktXci1wT3RzZ0w0NUN3U0lhaWdxQTVQTmdkVnVtSVExekxJUC01eUJOMl9HMnVheVAwZTZ1c1dGejJFei12dGNvRkZwcmF0V2JDUmppanRrNmxn?oc=5",
-          "source": "Google News • Fact Check (India)",
-          "publishedAt": "2026-12-25T08:37:30.000Z",
-          "riskScore": 60,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Fact Check: Centre debunks claims of E20 petrol damaging engines, cites automobile industry data - Organiser",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQb0Z6MFZ2WVF0NWk2d1VMbTFlSlV2WU83VkMtMnJCSWt3T1BMbThNcTBQdGZObkI4X2pmbXA4bmkteVZJRE1aZ1ppNW9KckJSZnJ5NnNTdk9zWmdMRm93NzVLWEFSOEd6azZ1UDJ5eEtDMG41WDJRZGRBRVhsb1UyMWJ0NkJqXzZlSW1FVUVtamppdUZBczNSQVpodlluSW5JSnVLcjJKYVlIVjZQYk4tVF9PaEJYS0F3VWxZQ1Njb3VFYmhjcUhNdlFPNXl6Y1I0OS1PQlN4Skp3UdIB3wFBVV95cUxNR1pWejlHT1ZpWDZSUmRPVFdnN25mTUFiU203WHpmeVNHSzRuRnVIcTF5UnpqWjBaQ2Y0dFhBSXRaeTltS0s3cGQtQWZndnc2Y05aRWtzNDFiX1h6RTd5c3FJejdPbThaMFlXdDBKQWNIWlkxTGd5OUN1LWduMDZiZUJYTmc2VHF1eTlZTUs1UlUzZ1lqRjBrdGdtQVA4SU5Ealh5OFVIckMtSWpZNC1HMXhpRkp2M19PbDk5OHpydnhVY2EzTmpDZ2RVbFZMMlZ0SlU0VF8xM1o0bTF2YkJz?oc=5",
-          "source": "Google News • Fact Check (India)",
-          "publishedAt": "2026-12-25T03:35:02.000Z",
-          "riskScore": 60,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "False information, deepfakes, bots and scam adverts: What MeitY’s online safety paper proposes - MediaNama",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON0liUlBEbTdkUXR5a3RFZlpZZjNmUjFFZjJCdFR0VTduZFJBNVlLSlp1MG0zLTJzN0xzZGtldll6Z0o4enZGaTRSNEt3SmpKbzN5MW1JN2hDaTl4Vko5VDJ1XzVkT05jYXJIeWI0d2syc08yMDROaV9maHF5LXhqTG9NMlVoMEM4amZWa29EZw?oc=5",
-          "source": "Google News • Fraud and Impersonation",
-          "publishedAt": "2026-12-30T10:08:02.000Z",
-          "riskScore": 56,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Slopaganda Goes Mainstream, As AI Takes Over Disinformation in India In 2026 | BOOM - BOOM Fact Check",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM1hoR3lKYWN1NGRzQUFVbDFrUnZjWlE5Q1VWb1hzQV9wcWsyS2JTTjJ6eS1zRWpuWTU5RFhJaVBkV09rX1IyMDh5WHdINGhvTGtBWkNEYXJJaDlmQ0dKcEMzeHUxSHNjeE5qWWpWNWJpNVpTNlR5Y2FUTkVsWGhIQjFDb3k4eUJaeUVBZno0Ym9wYTNE0gGaAUFVX3lxTE9HTTlRdmdEOXR4Qy1OZ1JEOGZoZWk4NTlRaHBSMlBxSXlWRms4bExqZm5iOUh3NDdZWUxNbkNWUGpHV3dYdGNYRDRkVEJOeWZicmhJOWRZZ0Y1OUdTN0NGdUNRSWV0aG01UGsxM3NENERWdVBLUHhiWWVjMllNNE5kMFd0Si1WeDJ5ZXR5QzJISDFLczBHNHlDdFE?oc=5",
-          "source": "Google News • Misinformation (India)",
-          "publishedAt": "2026-12-29T13:59:48.000Z",
-          "riskScore": 56,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "2026 in Misinformation: What the Year’s Viral Fake News Revealed | - FactCrescendo",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMl9RcmU0aWtCZko3Slp1azR2dlc2WFJwSUNZbERBVU83dVRJSUlYYzhPQWRKaTNSWEN4VGVTRFBHdXVoOHhaUEotd0YzQTlXbFl5c1ZNUjF0VDJoZENHQTNNRUxMbEszZWR3VFZ2VWdrOU5zRW1faEk4RkhveFRGUEJnVTdCcmZBTDQtMmNPM0Jadw?oc=5",
-          "source": "Google News • Misinformation (India)",
-          "publishedAt": "2026-12-29T06:23:32.000Z",
-          "riskScore": 56,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Opinion | Pakistan's Disinformation Network (Part 2) - Real Faces, Fake Voices: Pak-Linked Deepfakes Against India’s Military Leadership - News18",
-          "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPc3VTQ1ZweVQ5ZTRUNUxVMkIwQ3liRWw1UXNweGpNQzVlVTI3QVVMZHFpYXk5azRqSGpPa3Q1OXJMT3dTVTJycjBfdkxSYmt5alh4QlpGaTZkR3JkOENPNDZvdjJqU0dYTjhRdDZHWkhua0VwQkhSOE1OWEZZWnZNWFd1UnBUbll1dGJ4SHNqMWxWWkFjMDlPcmNIWGc2Zzh2dTloVkY3NUJZX1NYZlo5WnNfNDV6Z2E5SHZadWJSaUFRMHpoX1YyY3dpZW9iQ3oyMklVUGlrVWFkSlFJbUVUZG9FZ2FReC1NVXBCalZKQ0xteVpCeDFVT3pDMlJKdllPdW5tUF81V255ZlJRQ1R4MDd1WnBpQTBZRWl3dHlIeWhHS3VsYWVRbHVhcnYyOW5jN2hIMVgxY0VlVGdJVGpGTTV1b2hLdmVSRF9kUWtYemk0SUwyYVF1eXN3?oc=5",
-          "source": "Google News • Misinformation (India)",
-          "publishedAt": "2026-12-28T17:12:00.000Z",
-          "riskScore": 56,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Opinion | Pakistan's Disinformation Network (Part 2) - Real Faces, Fake Voices: Pak-Linked Deepfakes Against India’s Military Leadership - News18",
-          "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNNVJBNVgzR3RuT2F2WXdmS05nR0dGSFJwclBwQnRoektIdTFqSXVuWExIaWRBQXB1eHUyV2tBZm0zMWI3N01ZWldVMjZoMWxEcTJITWQ5T0RJYnhRc1h6a1FsQmN6UlhWZTBDc0xiQ1ZzMVhsczM0c1E3dkpaaTEtMGs4QVJNSWtRNHJyNUVYTUhESXk2MUozVy1tR0N0UVQ4dF9XLWN2eDI5RXQyOWN4R3FLMnQ3bFh3MENFemxuYmNfX3A4Z2J4bWlPYWYzOGs0QndycWNtenFYRkxPcTZEbEZ1ekZoak1CN1NJVTl6X2RSVlZxV1lFMHhrR1dCcUhpbkZZS0NRdWJjdUJMSG5fdHRHbUc2NTFDcmIxN3lNTGlzMmpwaHBGSWZKVnYtTXotYTFuWnNIMWRxWTVyd284NU9TdzhkLWJKdTNESXREbFhtcDF4MmZSdEpmT0g?oc=5",
-          "source": "Google News • Misinformation (India)",
-          "publishedAt": "2026-12-28T17:12:00.000Z",
-          "riskScore": 56,
-          "corroboratedBy": 1
-        }
-      ]
-    },
-    {
       "theme": "child-abuse-nudity",
       "label": "Child Abuse / Nudity",
-      "totalArticles": 17,
+      "totalArticles": 21,
       "distinctSources": 4,
       "highRiskArticles": 0,
-      "trend": "Stable",
-      "changePercent": -7,
-      "reason": "Last 3 days averaged 2.3/day vs 2.5/day before.",
+      "trend": "Rising",
+      "changePercent": 47,
+      "reason": "Last 3 days averaged 3.7/day vs 2.5/day before.",
       "daily": [
         {
           "date": "2026-12-25",
@@ -354,11 +354,11 @@
         },
         {
           "date": "2026-12-30",
-          "count": 2
+          "count": 4
         },
         {
           "date": "2026-12-31",
-          "count": 0
+          "count": 2
         }
       ],
       "topArticles": [
@@ -403,26 +403,26 @@
           "corroboratedBy": 1
         },
         {
-          "title": "8,000 encrypted child abuse files found on US National’s phone in Jaipur case, police probe online links - News9live",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTWlYaFFCYk0wbE1UcGpSQjRmb2tmMjRSLThCRUdIR1pfZmlZRDkxR3dUeEVqLVRveFI4aXJYTF9UTWEzQ2N2TDAzU1VHZXlXa0JrTDRYbHpzZDdFSTlZdndZTzNjeWlsZllkblpWTko4bndEbFQ1cmM4OXFPOGh4SHVkLXhKNGpjbmFyZUZ1ZXEtbDNaSm5NSkNrbVM4aGN5bTMxRTU2bEc4MFR6aE5mOUU4T09EVW9RMTRpMGtiUkxUVVMwZGhzV1BYTkMtYUk0azNDRVFRU1LSAd4BQVVfeXFMT19ZVnBITmdHdmFKanp4YVF4enV3Ni1aalV5c0pkOGlVRmxMUjZrMFpMNm5YR1JOZXc5bTBZcjFtcWJ5OW55d3diSm5NLW9iN3dwSmZNRVlheXBMSUZVd053R0ZzVDEwQW1oOERFdHhZNHR2eEVGZ2FLRzFnal96NzNEX1czZkZrS19CdTNjdVhKUk1OV2Y3ZHlYcHZaSjFUV2pES1p2RmtmNGVqbERveGR0dWRxM1o0a0tqUFI4cU1IOFJBdUttTWRtd0w5Q2NLOW9QcGxqZ2x0ek11akFB?oc=5",
+          "title": "Docs: Indiana man charged with 28 counts of exploitation after trading child sex abuse material online - Fox 59",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNjdfMTZMbFFQdXp5YjBFU1d0dmJLSklXMFhVYjJiUHlReFNpX3pPd05uRTNtTU5XMUNWaDJteHJnbTExcVN0TlAwTHdocW9MV1lxMVhhNU5oWXpKY2M3emZmZ1l6Q1ZxbWlvc290b1ZITXBDclNuNmI0OHNrVi1LeERQUUcxZkEwajdBcE8tYThMbzdadzJRaEl0c3dIMVdwc3Uxc0hjaHZsS0xnUkRLSk5sdnA3T2YzS0JsbmFfdFk5amPSAcgBQVVfeXFMTmdYX05KNk50SkVITDJJZkNIak0wR1hBLXdCQ3pERmFpczg1bmZDYmduLWtOeEJabWhCYmVlRkE4UE9zUWI0Z3VDbERfd3FobnBoVFZnUzA5ekw5b0dQN2xDTUxzNzVYSWtHMWdIUlczaUp1Zm9RMURTSzlvOEdVYkhxVlFnZkQwOTM2VVBMZjUxRjVVMFU3akhBeC1LQ0plamNDOGNORlNvVmtpSFZwdEJtV0FLNjF0SUFnWEwzbHFlYkJkX0RNalo?oc=5",
           "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-12-29T15:02:50.000Z",
+          "publishedAt": "2026-12-31T00:22:51.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
         },
         {
-          "title": "Meta's troubled 2026 in India: From Instagram's CSAM controversy to AI scrutiny - Storyboard18",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdkdKaHJYWFpSV3poTmx5MU1ieUZqZkxCaE10ejlFN1llT1ZkaHFpYkU5R1BaSWR0WXdkaU1Nbk9hdXNEMl9Xc3RDdVlxX1g3cDNGeG1MYzBkVy1PQXlRMHdPLURqSGVtQzVvQng5N2YwWjNJNDljTE5BVkJLTmFSZjRvNUZBTUVBTjdMZzdCMmx4dW1FSjFLMkFTUWFmLTJRSVBxeTBJeUZVbXZjdHZCUk5rN1JWbHPSAbwBQVVfeXFMTmcyUldneXNOZmlfSlh5ajNFQjNpUmwycUFzekg4bHVlbUJsSDZBa2lsazI4WnZYMTVqUXNiNHpzbDBlcTRQT2xya1ZBRXlZY0c2SkMyWlRiRXRyZVVyd2NwOUR6aHpsWTdWRzhTU2YzY1FxTzRBNDM0WFZTYWZrOTlOMVhCMVF3RWtpWEdyUlBZUnN4bXBEa1JESHg4bkpTZ2M0N05CU21wR0ZiMGl5SVBGTHA0NnZSRVo5Wjg?oc=5",
+          "title": "3 ways to fight back against CSAM - Mashable",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QMWJSczFpZUN4VzBHRVdBUEdIdVFYUWhqS1dWOTFHeDVKb3BRMUVfUlpwanN4WHU1THg1UHROWUM3TzR3cXNuaDZZd3k4OXVhYjVoNlFueWVLakZYTzhPaUxiUGprNXlTb1FqTVJSN2Z0Zw?oc=5",
           "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-12-29T12:11:02.000Z",
+          "publishedAt": "2026-12-30T20:35:36.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
         },
         {
-          "title": "1,099 Cases, One Familiar Trap: How Offline Trust Fuels India’s Online Child Abuse Economy - The Daily Jagran",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRzZvb2RNV3JjdHVHblV6SkFsSWEycFlqdmU2NktkRC1Ga18wWkVxVUN0NGlxUHVLM2FEdUpsS0g3U2FkNWQwQVQzZl9oY0NUTVdDMEJZbEFXNXpTRWlTcnBPSzVKN0cyMnVBbGRwN1M2NEYzUTg3ckxaNGFRQlc1bXlGZ1lKa2lHcFl5TWw1WU5LME94SzNzV2x3bHhlUG5YS1lnWC14Zi1YRUdGMkJ4TjhoVndjLVBzdjllWE1ZUmVBMnZOZnA2SXZJU3XSAdMBQVVfeXFMTkpaTDRrdmJwMUJlMjY5ejBsc3A2WFRTMTJ5Y3BaREN4SkdvWmNGM0REeUx3dUlTbDJkaXgtVlNyTEY1ZTZhTWhBcGtTQnJwQWQ0ZndQTUJab2ZFcF9xaU1TUTJoZnY3LVpzQ3ZoTHhZdUlxLUJ4NkhWM3c4TUZLbXkyS2ZjY3BRejdHN3o2QXRlYk8wTVlna19nSlp0RC1zTk9MTHoydlNBOUVudXNDbjJFdFA2d0tmbjU0YVpHUGtna2VuX0cwcE9BWmhLWENUR3N4cw?oc=5",
-          "source": "Google News • Online Exploitation (India)",
-          "publishedAt": "2026-12-29T11:27:00.000Z",
+          "title": "Mahopac man faces federal child pornography charge - Halston Media Group",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZWRXQjlCelB1d1VOTnpnM1BSVktQWHBvcmJKQVlCb0hWSTNTZFBTaF9GdlZxVDJZbEhJd2RuSzR0ZzQ0b1NLQzg2aWJYaVc3Z3RpYy1XbnM1LW1ISTNnWlpiVTQ5SldPZmZwVjF0RUVxQ0FzRmF6bklkNVJXNWkxblF0amdEMEhWa3RwQzBZclJIR05GS0dxT003OEdpNEJ1LW1vbzZtSmdkN1NUeEpTQXhUdklRa0E?oc=5",
+          "source": "Google News • Child Abuse and Nudity Safety",
+          "publishedAt": "2026-12-30T18:01:46.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
         }
@@ -643,12 +643,12 @@
     {
       "theme": "sexual-exploitation",
       "label": "Sexual Exploitation",
-      "totalArticles": 10,
+      "totalArticles": 11,
       "distinctSources": 4,
       "highRiskArticles": 0,
       "trend": "Falling",
-      "changePercent": -43,
-      "reason": "Last 3 days averaged 1.0/day vs 1.8/day before.",
+      "changePercent": -24,
+      "reason": "Last 3 days averaged 1.3/day vs 1.8/day before.",
       "daily": [
         {
           "date": "2026-12-25",
@@ -672,7 +672,7 @@
         },
         {
           "date": "2026-12-30",
-          "count": 1
+          "count": 2
         },
         {
           "date": "2026-12-31",
@@ -680,6 +680,14 @@
         }
       ],
       "topArticles": [
+        {
+          "title": "Attorney General Jeff Jackson Reaches Settlement with Snapchat to Protect Children from Online Predators; Up to $500 Million for States - NCDOJ (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZkllS0gwYWNTakZQZHAzN2lIdHBtcmJacmIyb2toZTZGZjZ6SVdVd3hENDFEMlZueUl5bUlFXzBVZVRsdEkzZklFNmdDallqNmx1OXQyV3pjb011b1Nvc1cxQ25xbVBldEFrYUdMdm1fNXBCTWt1SHRvQkFHMDZRVVNOQmRUMkwzTkk4UlNUejl5TkNCVXh0S3hiR3oxMTB6elB5cGdfaVdBM2R0d0tOSE02VWpKRlNSR2l1SUVvbjJabjJ0YS1NdVFEelRKd01MQ0JvNmhfTURialZDS3RlMTdtMExqNjQ?oc=5",
+          "source": "Google News • Child Abuse and Nudity Safety",
+          "publishedAt": "2026-12-30T18:13:12.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
         {
           "title": "EXCLUSIVE: Mom’s Disturbing Discovery on 15-Year-Old Daughter’s Phone Exposed Online Predator Who Just Lost Bid to Overturn Nearly 17-Year Prison Sentence - RadarOnline",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOHpYM1NKTTFYamVLNWtYQ25GY0IzTnhocDEwYmtTNzNZakx5Z3FWZDdvb1FzVGxiOE1RWFRRX0NhRENKUDAxNW5sVllvN3lsbnptTlV1ZVZpZHY4QzFJVDJKWFQ4VTRsSU5CUHA1WWZ3THFvcU5kaFgySGU5alZ3b1MzOFppOEw2cXh2aHdSYnlMeldn?oc=5",
@@ -733,14 +741,6 @@
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ2V4WWxMSkpqcS10TFpXcXNXazJ2aHVWNUdXZnMwU2c1N2x3dDBjbjludVhaRUp3eDI0RURXT1BKay1FTVB2Smxudy1wdkN3ZndpUDJvcVktSWhIbEJqdlhkYV93Q1JLbTRxN3B2eTZQNUdNLUs4Q21yRnZqUVUzZHhWdzZRb1dKRkg4LXJkWUZ3ZkJsYmhWbVVlVXBacFI2Q3JyYjFYN3JEUQ?oc=5",
           "source": "Google News • Child Abuse and Nudity Safety",
           "publishedAt": "2026-12-28T13:01:43.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Who are James Brady and Shelby McKneely? American couple's Jaipur NGO connection and alleged grooming of minor boys under police investigation - Indiatimes",
-          "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPVXVaX19keUxtdThZSjg0SmJwS0ZOd24xV0RiN2J3ejEwU29Tb0tQRzZqZTVhTXU4SlN3a1VESU8wQTFueEZoekxmRmtBWGhPYTh5T3ZkQXZzNzhVZTBjMi1ub1NUa0pqcFJHOGZaN3FBTTZCV3Blek56cEMtMTh2TU9pMHFSblU1emc3clZVZ3NWbE0zdndlLUt1RVdhT3M5aTJHcTliR1NDVTVlbDBkUUdUMzZhR2w4dTNndkR5NGxSQzk0eFdMdDZUR1FGQVRLcm9NVXp4UDdvMTlZenhwRDhCLWoxWmQwVkJYdTZqV1gzOTAtVEMwOVhrWHUtWDlsQkZQMTlZT0tSeC16NEMyTU9KU3dPOU9LN2hMQmZ0WXFzYkc3bmNZc3p3VdIBsAJBVV95cUxONTlSWmlSV2Q3Wm9PdWhGOVVrQzBDa1NOdEtCaEpPR1NvX2w2VlJaTExwZWFwOG9HblRIZ29tQTIxLU1aMm5BcjhxMk1RTC1yekFXbTF3ZjNHTnh0NXRMWnJNOHFsSWJFZHUyQnVxbjVYQldBQ3NSNFdpUXVmYzBuMzFhNnVoTVFHSjlsa1ZsOTFuMEt5dXdjN2w4YmE3b1d5T0NoNjdWaGdRMXJiMUV2X0pJdVFoOFdLLWxMdzZVZjZTbVhBSTk3SExZT0JGXzN2TTUtemJPQTJuNjAtT0JneC1ZOU9KTUVwNXpSSVNmWm9pUXVkUmNMQ21zUnpjbHcycmEtaDFUd19Ubm0zMjNCNTVvSnFDMWZXd1ZDSVV2cVFMWDdZVlBhMkN1T3BOa2tY?oc=5",
-          "source": "Google News • Online Exploitation (India)",
-          "publishedAt": "2026-12-27T02:40:45.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
         }
@@ -845,6 +845,104 @@
       ]
     },
     {
+      "theme": "violence",
+      "label": "Violence",
+      "totalArticles": 7,
+      "distinctSources": 4,
+      "highRiskArticles": 0,
+      "trend": "Falling",
+      "changePercent": -47,
+      "reason": "Last 3 days averaged 0.7/day vs 1.3/day before.",
+      "daily": [
+        {
+          "date": "2026-12-25",
+          "count": 3
+        },
+        {
+          "date": "2026-12-26",
+          "count": 1
+        },
+        {
+          "date": "2026-12-27",
+          "count": 0
+        },
+        {
+          "date": "2026-12-28",
+          "count": 1
+        },
+        {
+          "date": "2026-12-29",
+          "count": 1
+        },
+        {
+          "date": "2026-12-30",
+          "count": 0
+        },
+        {
+          "date": "2026-12-31",
+          "count": 1
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "Iran ‘inciting violence’ amid Israel riots warns Shin Bet - The Australian",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQX0NzS0lFSEtNVGRpUjFyakFhdGZ4U0dhMW92TmhySTNLV1I5N2VTRmRva2UxSXB4LVJtYl9ZLWE2ZE1oSU5SMHY2V1h3dFFmbC1sWFpYc2NFa2dHSUJwZkxTMHVtZEdIRTgzQ2p3MnhRenVnUEVHMGRTVjhNX0tVRFF4VlNicHRHUUR0TkFLelZ5c2d5SldJVGotV3k2Q0ppd2p3dGlUYUs4NlliZGoxSng2WmJHSmxoZkdyQlNHRlFtWVRIbGRwM1JXMVRhNWlnUF9GT2VMYzg?oc=5",
+          "source": "Google News • Violence and Violent Crime",
+          "publishedAt": "2026-12-25T01:59:56.000Z",
+          "riskScore": 60,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Sheikh Hasina blocked from entering Bangladesh after mob attack at border - India Today - India Today",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdEw1QWhWR1A0XzNMQmVtdmZrLUdPZlNubkNjV3Y3Y2RESXR2S0txX1Atcm9LTWJVMHU0VWVFS1ZybVVkN01iVkJEai1LeFB6MXN2MV9iVFdVdVh2WWhBeUYyWjJDRTgtWl91Y01kSXczQzhZazk4RUtiYkVjQmkwOGFBMDFWcG54TXJxcFNmaUNTWnkzdnIxTHNEREJjNnBJeDFHOVhHenVtMlJxNWZwdi0yZlpuSS1KSk05QkpMd1hvRUgwYmNwTVBjdEhwOUXSAdQBQVVfeXFMUGNvMkZ6bnNyYjBFVEwxSlg1X2hMcmxWM1QxMl9KdFgwd3BXZ1ZrcjUzdXNVcGZJaXlMV1ZTWFp1VXdKT1M2R1A1ZW1QVWJoLUxtWFRNRWlZc2VVb2dvMzl3SHJGYU83YW43Ylp4WTJuNGNZbWV6bHJ6bnpMT2JyNnBZb241WFdfNW5HYXBuNGhSQVpoQ2ZVS2Q3bTFTOVZYN3NmbTFBaFpXYUo1VDk4Z2pCQ2xKV1BKYmtDNTdWaklPS19IcVFlSW1xTEt1NTJzVXJhNXU?oc=5",
+          "source": "Google News • Fact Check (India)",
+          "publishedAt": "2026-12-28T22:34:00.000Z",
+          "riskScore": 48,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Sajeeb Wazed speaks on Sheikh Hasina's blocked return and border violence - India Today - India Today",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNczFEbV84dHNpM1Bndl9jRm4waGs2LURCaGxBYldoVi0zTS1KMVV1RFA2V0h3am9ST2M4REhnSk1fUVdMUDFkdmNVNE9jWmxaQVU5SEZZQ3VwTm03YlF2R0FBdmpqb2ZNUzV0SmRfOU9ZbmdLdE13UnYxZFdnR0tpSTgyQkswSDVsM1VlOUVHeFllLW5OYXZTclRqbTMtWXZSQk1tYTRRMWZHNWhYZnl4R1FNRXRUeDlyTmxBQTY4dzJPS2NGd1k0eTc3annSAdIBQVVfeXFMT1ZuUnZDSXdTYUl3UkhfOUNlckNZMmhvMUJSMHJLSGxCOG1CUUkwdVhKZlFjTksza0o4NTNsek5lazFMZHFLQThQY1VEc3VDUDRUZ2xTb3FZUG9Xa1pyYU4xZnFxUkhNQmc5dktyTG9EbURubEQtSUNDXzdsZEMtUFRfeUFZSXE4cWJmdmZYdmxXeG9WWks1OVlOUjE5cE0yOGRFejNZSDhlczV5akNmX2ZBSlkwVEl6ZWpsdElVcTFMX1h3c1NNXzI0SW1sZjVDZDVB?oc=5",
+          "source": "Google News • Fact Check (India)",
+          "publishedAt": "2026-12-28T13:33:26.000Z",
+          "riskScore": 48,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "CEC assures violence-free and fear-free Punjab assembly elections - Rediff.com",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX0xWTUJYcE1sUUtETUQ1eU1CUnh0bUxHUncyMm05V29Zc2puNzU5T0RnZEdGZmhaNzFHUG1LMGRUc0NzQXdNbWY5RzZPU2pWSXB0bkhKWC1QdHJsck44OG9lbGYzazhYMkhBYTdnQXhwVGhEYkVuN0NJZzFILWZiNEI5QmJtbVpDTmhfTmNwZGpOM2Z1NUt4Vi1yWUZNOHNESGNpS2E0MlBSMHI1Yk9fVlZtVdIBtgFBVV95cUxQU0pWMWdYZTBBNWlMbmZuZFZyaTVlNDV5dUNZMGdtVzJKRG1FTXBOMzQyQXFuOUlVVkRjRHRhem1EamEyZzZpZVNmWjQzTk5rbElKWHlNTDlJUVVWdXlKbWxjZUlyMXRhRjIxcVc5NzZhb2Vpd1kxNU51cXFPSGtQSlZiSGZpMkZWZkxENUc4TTAxN1ZKUUE4Y1AxMF83MVAtQnJGR0szWUV3N0YySWV5OWNFNlNDUQ?oc=5",
+          "source": "Google News • Misinformation (India)",
+          "publishedAt": "2026-12-30T19:23:12.000Z",
+          "riskScore": 44,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "'Endless string of scenes of abuse and violence': Robert Eggers' Werwulf sparks backlash over childhood abuse, sexual assault scenes in controversial horror film - Indiatimes",
+          "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPSE1oaTlGNHh2VFNqRnVsNE9ydTVkcmIzSks0M0JoYWJ2d01lanVrTUJ3aUEtTlduX2NFN085dDc2UTItbW40bXNyOUZ3bjB2LXFMUVI0U1JrbS1WRjJrTFdBa0ZVVGxoZHFqekFOQUNzcTlubVQtVXJ2WWJmdWtnWnl0TGRhUTlDOGtjUnpseXItNEF2TGpaTDlYYTlNbTczTWdPZjF1U2lKZGJaSm1ZQ05WUWQtQUd5U1UybFFGNm1OMEt0ejFQbXo4cUR1OEdmT1ZTc3JBQkpkOHlheG9YUnVRbHU4Uy1tY1UxRzNET1pLZHZ5UDc0djJCRWlfSzlyYjRRcmFBcUY1R2tuU09FcHF2NU5YSVJjcHdPUVZfYW1CS1pjVi1sUkhUbFIwRHUwX05RSVBsVkFJLXNnNmd4R9IBxgJBVV95cUxNbmwzU3ltajVLN0lkaDA4MlZHd3VoZkZEdDdNM2s4d0htVjNyMkJTOGQ2YjIzblBqSmJ3X0d6Z2lTNGpUR1JJMFB4dUkyWlhnVmZmZjZ1aHFmTEZ2dFctWlIwQ0VVcHhnNXQwbE1BdzFHZ3I3dl9IYUd1ZDJidlNqN29JYXZLQUpLUExqbGFBVFJOZHg5RzlEcGh3OFgzZ1p6WG1ubFJsbUNtbFZpMk44NkdyMWhjQ3dPRXg0WTdyMU5IUGhNaDdKbXJqYy1aNFEzT29FQ2g0QzBaNkNXUXVOODg5bW5pQTVONkNDMVFWeWVveXQ1S2w5aE9NNjljcFJNZzFLejlEelVGazBSaGZ3aUlvSHZQUkF6VXNZc0t0Ukg0UVBqVmhWZWw2dG9DRm5JbWFqY2ROMW12b1hKcTByaG8yUkVsdw?oc=5",
+          "source": "Google News • Sexual Exploitation Online",
+          "publishedAt": "2026-12-25T21:01:08.000Z",
+          "riskScore": 44,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Iran EXPLOITS Israel's Political Chaos! Shin Bet Warns of Online Incitement and Street VIOLENCE - Mid-Day",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZlEyUFJTY05lazFzMnBmX2ptT2xoUUJTMDlzZjlueXpVV2dXVTJaZ0NKOHJ6WmNFeVpza1diWWlfekNFRC1QNHhWbXBKNTRaQ3ZrMEVIUFhoVko5dkwwcnZvOVQyUjhBdFFCdmNlSnVNdFExQmVBX2hDQVlYM0tJYlo1NTJCMTRCSVFNYUJvWlpTOUhva2xHYXlPSV9qUjRpMzJsRnJ1MHM5QjRJTUtMRFpSa05TVjZwOUJ2a2hfdFFpakk5YTdkZmZVYkNfUUEybEJGSHNLN1JNQ1llQjIyQg?oc=5",
+          "source": "Google News • Violence and Violent Crime",
+          "publishedAt": "2026-12-25T08:02:00.000Z",
+          "riskScore": 44,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "Shin Bet warns Iran is exploiting Israeli protests to incite violence - World Israel News",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLTJqaFozX3JIMTEtMGtYRXpNQkp0WTZBY0swZUd3aG9lQ1NXdVlrNTY4eXpKa1ZOel90VTNHc1UzUkw4MkpRRDRGSktNT0JIWV81QWxkRDlkcHdBU2pqUWZQYTI4TEltLXVwbmdNbE9jVW1RUkY2X1JVVDRYNTRHdWwzdlFNQXhQUE52T0VMNEdVZGVDM3NEZG1ROUp3MEXSAaQBQVVfeXFMUF9MRncxNG5lcDgycENCc0FjeW1lOFZxaDAwMEZOemJVMEpzNnNPWTFYR2RCZTNITHdfYUI4Q3RpVUZ3TGllU2MySWttMWdfSHJuVmVBUlc5a2RlclpZQ2pibl9QU0N3YkE0cVdaUVRsVDkzcDVXRjFSbDUtTGZDWUlTUlB0RmhROWI2a25RQ21lSmhMbmtnNEFzT0Vmd3dvUkh0eGM?oc=5",
+          "source": "Google News • Violence and Violent Crime",
+          "publishedAt": "2026-12-25T04:48:51.000Z",
+          "riskScore": 44,
+          "corroboratedBy": 1
+        }
+      ]
+    },
+    {
       "theme": "harassment-bullying",
       "label": "Harassment & Bullying",
       "totalArticles": 6,
@@ -930,96 +1028,6 @@
           "source": "Google News • Sexual Exploitation Online",
           "publishedAt": "2026-12-25T00:58:42.000Z",
           "riskScore": 40,
-          "corroboratedBy": 1
-        }
-      ]
-    },
-    {
-      "theme": "violence",
-      "label": "Violence",
-      "totalArticles": 6,
-      "distinctSources": 3,
-      "highRiskArticles": 0,
-      "trend": "Falling",
-      "changePercent": -73,
-      "reason": "Last 3 days averaged 0.3/day vs 1.3/day before.",
-      "daily": [
-        {
-          "date": "2026-12-25",
-          "count": 3
-        },
-        {
-          "date": "2026-12-26",
-          "count": 1
-        },
-        {
-          "date": "2026-12-27",
-          "count": 0
-        },
-        {
-          "date": "2026-12-28",
-          "count": 1
-        },
-        {
-          "date": "2026-12-29",
-          "count": 1
-        },
-        {
-          "date": "2026-12-30",
-          "count": 0
-        },
-        {
-          "date": "2026-12-31",
-          "count": 0
-        }
-      ],
-      "topArticles": [
-        {
-          "title": "Iran ‘inciting violence’ amid Israel riots warns Shin Bet - The Australian",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQX0NzS0lFSEtNVGRpUjFyakFhdGZ4U0dhMW92TmhySTNLV1I5N2VTRmRva2UxSXB4LVJtYl9ZLWE2ZE1oSU5SMHY2V1h3dFFmbC1sWFpYc2NFa2dHSUJwZkxTMHVtZEdIRTgzQ2p3MnhRenVnUEVHMGRTVjhNX0tVRFF4VlNicHRHUUR0TkFLelZ5c2d5SldJVGotV3k2Q0ppd2p3dGlUYUs4NlliZGoxSng2WmJHSmxoZkdyQlNHRlFtWVRIbGRwM1JXMVRhNWlnUF9GT2VMYzg?oc=5",
-          "source": "Google News • Violence and Violent Crime",
-          "publishedAt": "2026-12-25T01:59:56.000Z",
-          "riskScore": 60,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Sheikh Hasina blocked from entering Bangladesh after mob attack at border - India Today - India Today",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdEw1QWhWR1A0XzNMQmVtdmZrLUdPZlNubkNjV3Y3Y2RESXR2S0txX1Atcm9LTWJVMHU0VWVFS1ZybVVkN01iVkJEai1LeFB6MXN2MV9iVFdVdVh2WWhBeUYyWjJDRTgtWl91Y01kSXczQzhZazk4RUtiYkVjQmkwOGFBMDFWcG54TXJxcFNmaUNTWnkzdnIxTHNEREJjNnBJeDFHOVhHenVtMlJxNWZwdi0yZlpuSS1KSk05QkpMd1hvRUgwYmNwTVBjdEhwOUXSAdQBQVVfeXFMUGNvMkZ6bnNyYjBFVEwxSlg1X2hMcmxWM1QxMl9KdFgwd3BXZ1ZrcjUzdXNVcGZJaXlMV1ZTWFp1VXdKT1M2R1A1ZW1QVWJoLUxtWFRNRWlZc2VVb2dvMzl3SHJGYU83YW43Ylp4WTJuNGNZbWV6bHJ6bnpMT2JyNnBZb241WFdfNW5HYXBuNGhSQVpoQ2ZVS2Q3bTFTOVZYN3NmbTFBaFpXYUo1VDk4Z2pCQ2xKV1BKYmtDNTdWaklPS19IcVFlSW1xTEt1NTJzVXJhNXU?oc=5",
-          "source": "Google News • Fact Check (India)",
-          "publishedAt": "2026-12-28T22:34:00.000Z",
-          "riskScore": 48,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Sajeeb Wazed speaks on Sheikh Hasina's blocked return and border violence - India Today - India Today",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNczFEbV84dHNpM1Bndl9jRm4waGs2LURCaGxBYldoVi0zTS1KMVV1RFA2V0h3am9ST2M4REhnSk1fUVdMUDFkdmNVNE9jWmxaQVU5SEZZQ3VwTm03YlF2R0FBdmpqb2ZNUzV0SmRfOU9ZbmdLdE13UnYxZFdnR0tpSTgyQkswSDVsM1VlOUVHeFllLW5OYXZTclRqbTMtWXZSQk1tYTRRMWZHNWhYZnl4R1FNRXRUeDlyTmxBQTY4dzJPS2NGd1k0eTc3annSAdIBQVVfeXFMT1ZuUnZDSXdTYUl3UkhfOUNlckNZMmhvMUJSMHJLSGxCOG1CUUkwdVhKZlFjTksza0o4NTNsek5lazFMZHFLQThQY1VEc3VDUDRUZ2xTb3FZUG9Xa1pyYU4xZnFxUkhNQmc5dktyTG9EbURubEQtSUNDXzdsZEMtUFRfeUFZSXE4cWJmdmZYdmxXeG9WWks1OVlOUjE5cE0yOGRFejNZSDhlczV5akNmX2ZBSlkwVEl6ZWpsdElVcTFMX1h3c1NNXzI0SW1sZjVDZDVB?oc=5",
-          "source": "Google News • Fact Check (India)",
-          "publishedAt": "2026-12-28T13:33:26.000Z",
-          "riskScore": 48,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "'Endless string of scenes of abuse and violence': Robert Eggers' Werwulf sparks backlash over childhood abuse, sexual assault scenes in controversial horror film - Indiatimes",
-          "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPSE1oaTlGNHh2VFNqRnVsNE9ydTVkcmIzSks0M0JoYWJ2d01lanVrTUJ3aUEtTlduX2NFN085dDc2UTItbW40bXNyOUZ3bjB2LXFMUVI0U1JrbS1WRjJrTFdBa0ZVVGxoZHFqekFOQUNzcTlubVQtVXJ2WWJmdWtnWnl0TGRhUTlDOGtjUnpseXItNEF2TGpaTDlYYTlNbTczTWdPZjF1U2lKZGJaSm1ZQ05WUWQtQUd5U1UybFFGNm1OMEt0ejFQbXo4cUR1OEdmT1ZTc3JBQkpkOHlheG9YUnVRbHU4Uy1tY1UxRzNET1pLZHZ5UDc0djJCRWlfSzlyYjRRcmFBcUY1R2tuU09FcHF2NU5YSVJjcHdPUVZfYW1CS1pjVi1sUkhUbFIwRHUwX05RSVBsVkFJLXNnNmd4R9IBxgJBVV95cUxNbmwzU3ltajVLN0lkaDA4MlZHd3VoZkZEdDdNM2s4d0htVjNyMkJTOGQ2YjIzblBqSmJ3X0d6Z2lTNGpUR1JJMFB4dUkyWlhnVmZmZjZ1aHFmTEZ2dFctWlIwQ0VVcHhnNXQwbE1BdzFHZ3I3dl9IYUd1ZDJidlNqN29JYXZLQUpLUExqbGFBVFJOZHg5RzlEcGh3OFgzZ1p6WG1ubFJsbUNtbFZpMk44NkdyMWhjQ3dPRXg0WTdyMU5IUGhNaDdKbXJqYy1aNFEzT29FQ2g0QzBaNkNXUXVOODg5bW5pQTVONkNDMVFWeWVveXQ1S2w5aE9NNjljcFJNZzFLejlEelVGazBSaGZ3aUlvSHZQUkF6VXNZc0t0Ukg0UVBqVmhWZWw2dG9DRm5JbWFqY2ROMW12b1hKcTByaG8yUkVsdw?oc=5",
-          "source": "Google News • Sexual Exploitation Online",
-          "publishedAt": "2026-12-25T21:01:08.000Z",
-          "riskScore": 44,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Iran EXPLOITS Israel's Political Chaos! Shin Bet Warns of Online Incitement and Street VIOLENCE - Mid-Day",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZlEyUFJTY05lazFzMnBmX2ptT2xoUUJTMDlzZjlueXpVV2dXVTJaZ0NKOHJ6WmNFeVpza1diWWlfekNFRC1QNHhWbXBKNTRaQ3ZrMEVIUFhoVko5dkwwcnZvOVQyUjhBdFFCdmNlSnVNdFExQmVBX2hDQVlYM0tJYlo1NTJCMTRCSVFNYUJvWlpTOUhva2xHYXlPSV9qUjRpMzJsRnJ1MHM5QjRJTUtMRFpSa05TVjZwOUJ2a2hfdFFpakk5YTdkZmZVYkNfUUEybEJGSHNLN1JNQ1llQjIyQg?oc=5",
-          "source": "Google News • Violence and Violent Crime",
-          "publishedAt": "2026-12-25T08:02:00.000Z",
-          "riskScore": 44,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Shin Bet warns Iran is exploiting Israeli protests to incite violence - World Israel News",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLTJqaFozX3JIMTEtMGtYRXpNQkp0WTZBY0swZUd3aG9lQ1NXdVlrNTY4eXpKa1ZOel90VTNHc1UzUkw4MkpRRDRGSktNT0JIWV81QWxkRDlkcHdBU2pqUWZQYTI4TEltLXVwbmdNbE9jVW1RUkY2X1JVVDRYNTRHdWwzdlFNQXhQUE52T0VMNEdVZGVDM3NEZG1ROUp3MEXSAaQBQVVfeXFMUF9MRncxNG5lcDgycENCc0FjeW1lOFZxaDAwMEZOemJVMEpzNnNPWTFYR2RCZTNITHdfYUI4Q3RpVUZ3TGllU2MySWttMWdfSHJuVmVBUlc5a2RlclpZQ2pibl9QU0N3YkE0cVdaUVRsVDkzcDVXRjFSbDUtTGZDWUlTUlB0RmhROWI2a25RQ21lSmhMbmtnNEFzT0Vmd3dvUkh0eGM?oc=5",
-          "source": "Google News • Violence and Violent Crime",
-          "publishedAt": "2026-12-25T04:48:51.000Z",
-          "riskScore": 44,
           "corroboratedBy": 1
         }
       ]
@@ -1168,6 +1176,64 @@
           "source": "Google News • Sexual Exploitation Online",
           "publishedAt": "2026-12-26T14:39:32.000Z",
           "riskScore": 48,
+          "corroboratedBy": 1
+        }
+      ]
+    },
+    {
+      "theme": "human-trafficking",
+      "label": "Human Trafficking",
+      "totalArticles": 2,
+      "distinctSources": 1,
+      "highRiskArticles": 0,
+      "trend": "Low volume",
+      "changePercent": null,
+      "reason": "2 articles in 7 collected days.",
+      "daily": [
+        {
+          "date": "2026-12-25",
+          "count": 0
+        },
+        {
+          "date": "2026-12-26",
+          "count": 0
+        },
+        {
+          "date": "2026-12-27",
+          "count": 0
+        },
+        {
+          "date": "2026-12-28",
+          "count": 1
+        },
+        {
+          "date": "2026-12-29",
+          "count": 0
+        },
+        {
+          "date": "2026-12-30",
+          "count": 0
+        },
+        {
+          "date": "2026-12-31",
+          "count": 1
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "Florida plumber pleads guilty to child sex trafficking while working in Antarctica - KGAN",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb3hKQ0lEWUl3ck5IUXlVeTQyVGNkMGQ4NVlvbGVya0lMcDVzMm5tQXpBOHpNRVJtaVBiQXVMYW5tNXAtVUNqSDAyS0NLNFJjQ3UwVjNrTE9iQk1meFFhVExLRGZTV0xHRXllZnRES2NfLW91d1lDRlBrMDBqU2xLYjhHTXdoZTdsQmlLbjNKUzdrMnBaQ245LXpQUHRpbWdOMTQyck11MHlxWnd5RUdtYWhKQjRWdXJ1NFJFT2dn?oc=5",
+          "source": "Google News • Human Trafficking (South Asia)",
+          "publishedAt": "2026-12-30T20:12:19.000Z",
+          "riskScore": 52,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "South Korean city official detained in Cambodia over suspected human trafficking - The Star",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZDl3SnBrdEhqTmstNG42TERmejNhMGdWdVBqMXZDR1drbWVxNHNsdlptYlBSQW04NlNCMWsxdVctbVFJMU51dG9SVlNxZVhvcFhoU0ljamU5TUZibUt2b0VIQWU0RlZ5NHZxYzVUQTREM2dTdlJOZ2NLWTdVSlVRQ2M4a1pNNE4yR3BzeUhZU3A0TDJvZTQ4THNVNmwzTm1oSEhFWGVCcGpDVUQyVzEtMENhYzFSZWpxRW1IY2FtaTZET1dNY3ZNN0xEZEdtb3gzTlZtdDltRi1yYUU?oc=5",
+          "source": "Google News • Human Trafficking (South Asia)",
+          "publishedAt": "2026-12-28T04:28:00.000Z",
+          "riskScore": 52,
           "corroboratedBy": 1
         }
       ]
@@ -1326,56 +1392,6 @@
           "source": "Google News • Human Exploitation Abuse",
           "publishedAt": "2026-12-26T21:40:44.000Z",
           "riskScore": 60,
-          "corroboratedBy": 1
-        }
-      ]
-    },
-    {
-      "theme": "human-trafficking",
-      "label": "Human Trafficking",
-      "totalArticles": 1,
-      "distinctSources": 1,
-      "highRiskArticles": 0,
-      "trend": "Low volume",
-      "changePercent": null,
-      "reason": "1 article in 7 collected days.",
-      "daily": [
-        {
-          "date": "2026-12-25",
-          "count": 0
-        },
-        {
-          "date": "2026-12-26",
-          "count": 0
-        },
-        {
-          "date": "2026-12-27",
-          "count": 0
-        },
-        {
-          "date": "2026-12-28",
-          "count": 1
-        },
-        {
-          "date": "2026-12-29",
-          "count": 0
-        },
-        {
-          "date": "2026-12-30",
-          "count": 0
-        },
-        {
-          "date": "2026-12-31",
-          "count": 0
-        }
-      ],
-      "topArticles": [
-        {
-          "title": "South Korean city official detained in Cambodia over suspected human trafficking - The Star",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZDl3SnBrdEhqTmstNG42TERmejNhMGdWdVBqMXZDR1drbWVxNHNsdlptYlBSQW04NlNCMWsxdVctbVFJMU51dG9SVlNxZVhvcFhoU0ljamU5TUZibUt2b0VIQWU0RlZ5NHZxYzVUQTREM2dTdlJOZ2NLWTdVSlVRQ2M4a1pNNE4yR3BzeUhZU3A0TDJvZTQ4THNVNmwzTm1oSEhFWGVCcGpDVUQyVzEtMENhYzFSZWpxRW1IY2FtaTZET1dNY3ZNN0xEZEdtb3gzTlZtdDltRi1yYUU?oc=5",
-          "source": "Google News • Human Trafficking (South Asia)",
-          "publishedAt": "2026-12-28T04:28:00.000Z",
-          "riskScore": 52,
           "corroboratedBy": 1
         }
       ]

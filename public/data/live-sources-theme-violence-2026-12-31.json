@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:23:01.137Z",
+  "generatedAt": "2026-12-31T00:58:42.984Z",
   "snapshot": true,
   "date": "2026-12-31",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-31 on violence.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 63
+      "itemCount": 62
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -65,7 +65,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 69
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -86,7 +86,7 @@
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 75
+      "itemCount": 76
     },
     {
       "label": "Google News • Illegal Goods (India)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 80
+      "itemCount": 81
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 64
+      "itemCount": 65
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -135,7 +135,7 @@
       "theme": "spam-inauthentic",
       "type": "News",
       "status": "online",
-      "itemCount": 49
+      "itemCount": 48
     },
     {
       "label": "Google News • Malware and Abuseware Campaigns",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "CEC assures violence-free and fear-free Punjab assembly elections - Rediff.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX0xWTUJYcE1sUUtETUQ1eU1CUnh0bUxHUncyMm05V29Zc2puNzU5T0RnZEdGZmhaNzFHUG1LMGRUc0NzQXdNbWY5RzZPU2pWSXB0bkhKWC1QdHJsck44OG9lbGYzazhYMkhBYTdnQXhwVGhEYkVuN0NJZzFILWZiNEI5QmJtbVpDTmhfTmNwZGpOM2Z1NUt4Vi1yWUZNOHNESGNpS2E0MlBSMHI1Yk9fVlZtVdIBtgFBVV95cUxQU0pWMWdYZTBBNWlMbmZuZFZyaTVlNDV5dUNZMGdtVzJKRG1FTXBOMzQyQXFuOUlVVkRjRHRhem1EamEyZzZpZVNmWjQzTk5rbElKWHlNTDlJUVVWdXlKbWxjZUlyMXRhRjIxcVc5NzZhb2Vpd1kxNU51cXFPSGtQSlZiSGZpMkZWZkxENUc4TTAxN1ZKUUE4Y1AxMF83MVAtQnJGR0szWUV3N0YySWV5OWNFNlNDUQ?oc=5",
+      "snippet": "CEC assures violence-free and fear-free Punjab assembly elections Rediff.com",
+      "publishedAt": "2026-12-30T19:23:12.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "violence",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
