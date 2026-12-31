@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:58:42.984Z",
+  "generatedAt": "2026-12-31T07:51:25.106Z",
   "snapshot": true,
   "date": "2026-12-31",
   "filters": {
@@ -7,9 +7,9 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2026-12-31 on violent-speech.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
@@ -37,7 +37,7 @@
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 80
+      "itemCount": 79
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -86,7 +86,7 @@
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 74
     },
     {
       "label": "Google News • Illegal Goods (India)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 81
+      "itemCount": 82
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 65
+      "itemCount": 64
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Centre proposes disclosure of bot accounts to curb online manipulation, hate speech - Greater Kashmir",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVi04TkRaOHdsQm4xZVJJcGtIdmFDU0otM3pjTEZaTElhdVJzaDdpeGVxYi1TZFlNcGQ5YmlUUEtDX09oeS1jLVFkSGJqRlg5RjE1dkFZVmZUX19iV3ZJT3ZuSzlVQXZsZlVFSGc5MFM1VGJPb3lqeFNIRVNkVTduQTl5a1d6cXU4VWlmV3k5YnJEQ1RDSXQ5bDR2RDUzZlJ4d1BtOTFKODZZM0xpTXFEMUNDYkxGS1FTdjQyRE1wcUFpWjhYUVY2MXBKONIB0AFBVV95cUxPUFhZSThXVmpZU2dsdkI4NUNGZ2xYQm5Bc2VTR0pFZ0xyMWJoc0FqTDNCemI5WGJUWjQta3pNNVFWdVVCUk80ZWZ1b2ZkalVmRFIwZU1ORDl1RWFnX2JWX1J2alFucUpjSWFrb05WNFI3VFZMbkVHMGZNazU3ZFVEUWNYTFB6TlAwd2FaUVRxMG5QWWlzZEtRTG9vbXpFRGlEaDRiV0p6bTlpNnlVTTh2WC1DWUVNbGw2OHFvZEU5dmc1czJrd2hEMUYtZ1JNUkxw?oc=5",
+      "snippet": "Centre proposes disclosure of bot accounts to curb online manipulation, hate speech Greater Kashmir",
+      "publishedAt": "2026-12-31T02:31:49.000Z",
+      "source": "Google News • Online Hate (India)",
+      "theme": "violent-speech",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violent-speech",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

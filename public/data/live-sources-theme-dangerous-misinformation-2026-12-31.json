@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:58:42.984Z",
+  "generatedAt": "2026-12-31T07:51:25.106Z",
   "snapshot": true,
   "date": "2026-12-31",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 4
+    "total": 11
   },
   "message": null,
   "sourceStatus": [
@@ -37,7 +37,7 @@
       "theme": "human-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 80
+      "itemCount": 79
     },
     {
       "label": "Google News • Misinformation (India)",
@@ -86,7 +86,7 @@
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 74
     },
     {
       "label": "Google News • Illegal Goods (India)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 81
+      "itemCount": 82
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 65
+      "itemCount": 64
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -182,6 +182,36 @@
   ],
   "data": [
     {
+      "title": "Fact Check: Did Sam Pitroda Wish George Soros a Happy Birthday? Know the Truth Behind the Viral Video - DFRAC ORG",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON3gzQ3k1eTlnQ1d6N1RaR0Utb2VpaU1CeG1FZnowNUVkZlowRnMyLV9CaFNzT2c5X3otejNWMm5qLVFRYXNteGZHcmxEekRDbW9zandhbERvXzliRWJVU1FOSTUzQmRTRVVYdzRwSU4zeUtPckdBQlRhUmNkdFZIYk1IbThfWXZJZzhIcjgxUXljbHNSV2tZVEdyR2xJZm1HMmZPdmNqbU9TdVZwR19qWFEtQ3ZZanBWVEZxZFNlT1FqR1NQSngwMGxsSFY?oc=5",
+      "snippet": "Fact Check: Did Sam Pitroda Wish George Soros a Happy Birthday? Know the Truth Behind the Viral Video DFRAC ORG",
+      "publishedAt": "2026-12-31T07:34:24.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 60,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "‘Strategic Blunder’ Over Hasina? MEA Debunks Viral Video Attributed To Spokesperson As AI-Generated - ABP Live English",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ2lqSFNZdkZ1Q3ZMb2ltd0s0VVlBRGIxRzFXTVdPd1lqMEotZ3YtamtDbzlNT0E2SjgxaGpVQW5OWkJwd2lwWlBJXzZZb3JUdGF5Y3BSUS1BQVlyOEk0RjByVmV3eFdvTHc2bGJRbHl1NmJLcVQwb3drdkY5SzluUjVOWVdCODJuNVhqMGYxUWdJUzlIWTY1bVltLTR2dVlnUEV3Smw1eGFlVHdZSnI3TXdzelR5WEhscFd0VXRxWTREUUE0TElZZHM4S0phbVV0dTVnRldXRXp5Z9IB3wFBVV95cUxNdUZSQ1lIX3ZLdWNRLTJ6TURfMERKUkFRbzZCNmcwczgxTkF1b0xGN0prU002cjUwSks2M2NqR1I2cGhJUDVIRWxtMlpfTFRmRW5YYlF1eTJaNU5Fd2tVcGlWRzlJenQwd1BmZ0NBcHR6QmNCZVVON0tJOXcxYXl4OFdvRUZ0ckZTd09ZdElDVDk4NjdlQ0JrZXg4UlR0Rk1uTk5NZExMeWtwVGZaQnRZamEwWU9fa212Nlk1M0I1aENlRFl4S0JRdUJaY1UwTDdjSUF1QU1mNWN2aUVEU0hV?oc=5",
+      "snippet": "‘Strategic Blunder’ Over Hasina? MEA Debunks Viral Video Attributed To Spokesperson As AI-Generated ABP Live English",
+      "publishedAt": "2026-12-31T05:25:15.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 56,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Delhi’s Misinformation Campaign: 49 Fake News Reports on Hasina’s Return Published by 29 Indian Media Outlets - The Daily Inqilab",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdk5zcDBXZkE0QVFQR0N5ZWdOQ3owQlZleEVCYldUNjRTRW83cE4zMXZGalRtMV9tVUJyU3o3Si1QVlJxc2RmdVp2aGt0b2kyQTg4Vl9RN1FScThpWnhHNEhfZkE3dk94aWhkc0lnTDk5VC1kMnlBRjdiVmpydW94M2I2TjVEOUF3Nkl4VXJWRDFnS0dVb2VGMHdPbzE5Q0xIRVNSSTFKcElxOGVfcHQtVGRRMGZ5N0tGR21jbldfd0VEZ09xZ0NNUVVzWXFsMFBN?oc=5",
       "snippet": "Delhi’s Misinformation Campaign: 49 Fake News Reports on Hasina’s Return Published by 29 Indian Media Outlets The Daily Inqilab",
@@ -197,10 +227,40 @@
       "corroboratedBy": 1
     },
     {
-      "title": "Fact Check: Trump Did NOT Post On Truth Social That 'Governor Carney' Should 'Worry Less About Cuba's Sovereignty' -- It Came From Comedy Account - Lead Stories",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQSXBHRG45ZllSS01MLTVYdzFNXzl2UjRaNTlRTFVLbFdIUmlwZF8xTlFmT196NU11RjZhcXhEYkpreEdhYmk2QndSUXJfR2V1aFJIZm9DYy1Walh5RkZ5bmJaSGhjREtiVzhxRS1zT180MTNUdE1CZnFvMElDSWJ2b09tMVl5VmdiYVIzRU5SRDB3dks1dVhFME5JcEVXOXQ5aWJiMkFMWjktRWVsanVOcEg1LWUtLXg0TFMwOGVldWZYcWN6X01XT1JNQkF6UjBuLTdwZndNd3ZremYyQ0JyUGZQMjBfTlVUSS1DdWFVVHhpTkJuUjNfZ1d3LUJuZTg4V3hrbF9YZ3NNUXhINnpsTHJCcDF2ZGFz?oc=5",
-      "snippet": "Fact Check: Trump Did NOT Post On Truth Social That 'Governor Carney' Should 'Worry Less About Cuba's Sovereignty' -- It Came From Comedy Account Lead Stories",
-      "publishedAt": "2026-12-30T19:57:53.000Z",
+      "title": "Manipulated videos falsely portray cricketers criticising Indian Premier League - AFP Fact Check",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56OThPeTFqNzhJMmhxWC0xSUp2akZGa29SZUtHbEcxVUo2M0hhNEdvYjNjTnRQaDJLTXNaNE1uX0FTVDMyaG41LUFaZXBXQkk3ZGplbjZZYng?oc=5",
+      "snippet": "Manipulated videos falsely portray cricketers criticising Indian Premier League AFP Fact Check",
+      "publishedAt": "2026-12-31T07:49:53.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: Trump Did NOT Post On Truth Social That 'Governor Carney' Should 'Worry Less About Cuba's Sovereignty' -- It Came From Comedy Account - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTmI0aVNPbkxfV21WUlliSnBLcnctUC10eGpqb1cwYVdaNlR1cUJjelhaX2pQSl9UVjdpR3d6MjRhbk12LXB5Wmk5V2pEbUEya0U4TjJfZV82aGN2cHdJazk3TWZ5Y2tqNmRSaWUxQnhVSjk2cHU0Q2tuckFEajBhWG1ic1czcDJ2QzgzQg?oc=5",
+      "snippet": "Fact Check: Trump Did NOT Post On Truth Social That 'Governor Carney' Should 'Worry Less About Cuba's Sovereignty' -- It Came From Comedy Account Yahoo",
+      "publishedAt": "2026-12-31T02:57:00.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Rahul Gandhi News | PIB Took To Twitter To Do A Fact-Check On Rahul Gandhi's Tweet | English News - News18",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUWVFWGdsdHhGZDNEdzNxdkhBYzRvRDRFWnVuekc0RUxTLXFOWG02SU93Wi1xS3JqckRTbzd3c3hQNzhUWmtHTVkwQTNkZzRkV3Y4UGl2Q2p1OUtma1h5azNENllweldRR3BsMkNRVnVmRjRKZE9fSXo4SmRqRjI2UjVudGdIcHFiMFpQWm1Zdm9TTVc4MDJITGN4TGhRVE5PWjJtb1VkR1VNNzFtQk0zUDFXTTJCVURhTlZlWlFyeW5yMDFxOHJjdDVUZ3Vqcmp1Z29GYkxBdUlRcW5lanZZWTFkSm1OSGhreXdOZUFDT29QUGJZ0gH0AUFVX3lxTE9RZUVYZ2x0eEZkM0R3M3F2SEFjNG9ENEVadW56RzRFTFMtcU5YbTZJT3daLXFLcmpyRFNvN3dzeFA3OFRaa0dNWTBBM2RnNGRXdjhQaXZDanU5S2ZrWHlrM0Q2WXB6V1FHcGwyQ1FWdWZGNEpkT19JejhKZGpGMjZSNW50Z0hwcWIwWlBabVl2b1NNVzgwMkhMY3hMaFFUTk9aMm1vVWRHVU03MW1CTTNQMVdNMkJVRGFOVmVaUXJ5bnIwMXE4cmN0NVRndWpyanVnb0ZiTEF1SVFxbmVqdllZMWRKbU5IaGt5d05lQUNPb1BQYlk?oc=5",
+      "snippet": "Rahul Gandhi News | PIB Took To Twitter To Do A Fact-Check On Rahul Gandhi's Tweet | English News News18",
+      "publishedAt": "2026-12-31T01:37:13.000Z",
       "source": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
@@ -215,7 +275,22 @@
       "title": "Fact Check: Did Chris Hemsworth mock Alan Ritchson over Thor recast? Here's the truth behind Instagram story rumours - Dailyhunt",
       "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPTmNaaFI2b29wSk1mTG9LdUpITzNxSk9NVkw1aldlR0JRNEw0TFVMRGFRekJaeEdhbzd5VDZmeGhySDVPaUxHQnZoLWZFb1lVcDd0TWNLZlk3d0owSUhHTXVqejdJc3RTSUVHbWIyX2wxS0NwOVJkMGViNHA2OXR1c3cwaHZ4U19Xd2k1UDdyX28yQjFNLUNNMnpfcGg1MVR1RUZBeDhlNEhDLVlCeGcxSjZka1ZUelU0TGNxYk55TGxkNTBSSjZWdnFRQ1g0b0Jyc01QSWJJODFCXzFmMXNnY2V1MXpyclh4SGJDNWxoaUtVbFlvZkd0dmROX1hPNllIay1rWk0tVTBDeHltenhsNzAyUXRleG1acjhWcFRDTWhncWVEY0tz?oc=5",
       "snippet": "Fact Check: Did Chris Hemsworth mock Alan Ritchson over Thor recast? Here's the truth behind Instagram story rumours Dailyhunt",
-      "publishedAt": "2026-12-30T19:07:55.000Z",
+      "publishedAt": "2026-12-30T23:51:45.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fact Check: Trump Did NOT Post On Truth Social That 'Governor Carney' Should 'Worry Less About Cuba's Sovereignty' -- It Came From Comedy Account - Lead Stories",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQSXBHRG45ZllSS01MLTVYdzFNXzl2UjRaNTlRTFVLbFdIUmlwZF8xTlFmT196NU11RjZhcXhEYkpreEdhYmk2QndSUXJfR2V1aFJIZm9DYy1Walh5RkZ5bmJaSGhjREtiVzhxRS1zT180MTNUdE1CZnFvMElDSWJ2b09tMVl5VmdiYVIzRU5SRDB3dks1dVhFME5JcEVXOXQ5aWJiMkFMWjktRWVsanVOcEg1LWUtLXg0TFMwOGVldWZYcWN6X01XT1JNQkF6UjBuLTdwZndNd3ZremYyQ0JyUGZQMjBfTlVUSS1DdWFVVHhpTkJuUjNfZ1d3LUJuZTg4V3hrbF9YZ3NNUXhINnpsTHJCcDF2ZGFz?oc=5",
+      "snippet": "Fact Check: Trump Did NOT Post On Truth Social That 'Governor Carney' Should 'Worry Less About Cuba's Sovereignty' -- It Came From Comedy Account Lead Stories",
+      "publishedAt": "2026-12-30T19:57:53.000Z",
       "source": "Google News • Fact Check (India)",
       "theme": "dangerous-misinformation",
       "type": "News",
@@ -237,6 +312,36 @@
       "provenance": "live-feed",
       "feedTheme": "dangerous-misinformation",
       "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "NCERT Class 10 textbook flags misinformation, sanctions as threats to India's sovereignty - Onmanorama",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbjdHaThLN1BDWUtXdURNSllfanFaakl1aWZIWmVBSlJkRGNpeXl0N0NVOUkzM2ctWTNWM1ZCcmRNUVV3TXU2NnBENjVOTHVfZnFWa1dsUXJ6dGdHeDRyY2R1Ml9vejkzeE5QZmtWellQR0ZIQ2JwNHhFVnE4cFRWaGF0NVJPVnFrUkQxYUxOeF83Z1E4M3d4NFlCV013ZlZ6VXN0RTc0MWphX3BPd1E?oc=5",
+      "snippet": "NCERT Class 10 textbook flags misinformation, sanctions as threats to India's sovereignty Onmanorama",
+      "publishedAt": "2026-12-31T04:54:51.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Misinformation ‘on steroids’: what health slopaganda did to us in 2026 - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tX25ZUEhUM04xekZGM0FqanpLRms4YlBKTDNBNW4zMHRpTFczV3BxUDRaQmZnWW9EcnVtbnJVcEpRSEkwQUlocGRnYlp0N3d0LXBqaHZYUWZkcXloY1NuNFhiQnpGd3JsX3RnWWxqcGNIWGhmaXJzRQ?oc=5",
+      "snippet": "Misinformation ‘on steroids’: what health slopaganda did to us in 2026 The Guardian",
+      "publishedAt": "2026-12-30T19:20:00.000Z",
+      "source": "Google News • Dangerous Misinformation Endangerment",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "live-feed",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
       "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
