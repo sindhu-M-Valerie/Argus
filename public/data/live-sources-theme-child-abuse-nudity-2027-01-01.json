@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:31:37.544Z",
+  "generatedAt": "2027-01-01T20:47:27.259Z",
   "snapshot": true,
   "date": "2027-01-01",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 1
+    "total": 2
   },
   "message": null,
   "sourceStatus": [
@@ -15,8 +15,8 @@
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -57,8 +57,8 @@
       "label": "Google News • Online Hate (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Online Exploitation (India)",
@@ -78,8 +78,8 @@
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -92,8 +92,8 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 76
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -120,15 +120,15 @@
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 63
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 81
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
@@ -149,14 +149,14 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 67
     },
     {
       "label": "PIB Fact Check",
@@ -181,6 +181,21 @@
     }
   ],
   "data": [
+    {
+      "title": "3 ways to fight back against CSAM - Mashable",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QMWJSczFpZUN4VzBHRVdBUEdIdVFYUWhqS1dWOTFHeDVKb3BRMUVfUlpwanN4WHU1THg1UHROWUM3TzR3cXNuaDZZd3k4OXVhYjVoNlFueWVLakZYTzhPaUxiUGprNXlTb1FqTVJSN2Z0Zw?oc=5",
+      "snippet": "3 ways to fight back against CSAM Mashable",
+      "publishedAt": "2027-01-01T17:09:49.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
     {
       "title": "Visa lawsuit regarding child pornography profiting avoids dismissal - Top Class Actions",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcS1RWXFzWmU5Q1Ruak5zeDhCWjBIbl85LW9zMFRKWWpOLS1IcTJ6N1MzOGZKRUJPZGNKbmxYQ1VYdGtwaG9aQVR0cTRBZWhOTWNXNFc4Z3B6ZG5ieXk1dHZQc1JRZ0pmdG5KU3Z3QjNwMDFwQlFDcGppT1NFYUZMTzRqLTRYZ2NRczNpUWg1VWJha1pXc211UnN5M1BWVGxzbFEyQXI4NDV5SnRScE5LRDJYTlE5T2sxU19ONVhoTXhwWGdxTGZHeEx6UnRScEhWNlU4WGhROGRaTGtFbDRFVVBvSlJnazQ?oc=5",

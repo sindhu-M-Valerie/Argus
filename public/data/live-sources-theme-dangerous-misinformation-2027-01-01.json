@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:31:37.544Z",
+  "generatedAt": "2027-01-01T20:47:27.259Z",
   "snapshot": true,
   "date": "2027-01-01",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 4
+    "total": 7
   },
   "message": null,
   "sourceStatus": [
@@ -15,8 +15,8 @@
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -57,8 +57,8 @@
       "label": "Google News • Online Hate (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Online Exploitation (India)",
@@ -78,8 +78,8 @@
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -92,8 +92,8 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 76
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -120,15 +120,15 @@
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 63
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 81
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
@@ -149,14 +149,14 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 67
     },
     {
       "label": "PIB Fact Check",
@@ -183,6 +183,21 @@
   "data": [
     {
       "title": "Viral Video Of MEA Spokesperson’s Remarks On Sheikh Hasina’s India Stay Is Doctored - Newschecker",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcDdTTjFzTjM0cUhoRDRkTGlkUlRPbVdPVEkyMEQxVmhDQmxHUkp0WnpyaEMxX1hkVWZOQWhpMXBKWXBMbGEzVlBoMktGSHBCWDNmcnE4WTJ5QVBzQWJ3RGNteXY4bElwNUg3TnJFd1VGUFNBR3EwXzBZUEpBaU5VR1EyeXlaX21BZGdTVzVvT2hDYmY4SjV3cTRJWXdGRlNVZE9qNlRVNjBhWTZxS0p2WW9aeUN0dw?oc=5",
+      "snippet": "Viral Video Of MEA Spokesperson’s Remarks On Sheikh Hasina’s India Stay Is Doctored Newschecker",
+      "publishedAt": "2027-01-01T01:45:27.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Viral Video Of MEA Spokesperson’s Remarks On Sheikh Hasina’s India Stay Is Doctored - Newschecker",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbWRtekQyX0hPcnVQMzZZNmxvcDU0bUxlOUNsVDQ0eGtIRjYwcmlPRjBHNGVXUlo4TVdxM3NCWDhuMTQzZ185czBjMnNxQ1J1THZpT3p2UUlVWmwteWZOdFBzamFfNVZZbC03X0tjRTFZT3B2U1ZlS1NMV1RqTTdLX0RtdVBiMnZHaGRjdlppcnlDdUdXbjBRTWltUmd4MEhMdjhXVmo4NHRmeUdQcmFXbWp5WlJndFZLVTVUNXQyTkFrSWVi?oc=5",
       "snippet": "Viral Video Of MEA Spokesperson’s Remarks On Sheikh Hasina’s India Stay Is Doctored Newschecker",
       "publishedAt": "2026-12-31T19:07:30.000Z",
@@ -192,6 +207,36 @@
       "provenance": "historical-archive",
       "feedTheme": "dangerous-misinformation",
       "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Yogi deepfake spreads rumours about CM Kamal Yojana, cops file FIR against 86 - India Today",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM1pzb2dialZ2WExIMjFwSUduSkxld3pPaWFlUUJha2RFbjRMYWs1ZU9vNVlHbzFqb25Qa0JzWFVpNV9EOEg0Ty1oTmhjdzBXQ2hJeXpsSHNXUVJZMEZQbFlwM2JKR19yZEJST201YUZpWXFIM1VTSEVYUW9XRm85VWU3ZW1nZVo5ckRPSUpjZVloYW5nNkJicU1CempGQWI4eXY1YUgzb3hFRG90MEdDcko2dHdpNUZHMTRFMDFjeGhqcGtFNVhRcDY1OU9SVnlET0IwOU5ZUmozeWvSAeABQVVfeXFMTlNSbzF5OGU0aVp2cXdlVEZ0S2tMU0M1QkFOeXFYU3FWdWVTcm9NRUE3SElRVU10SWlTa05XcmphVlFrX1pTTmRTeXVBa1c4S3hXWmdPNnFXNWhuTHZwQlhFR1hxN0NsQmVLZ1RiSDltTXZiYUpYWHpUN3dnT0NUaEVEU1ktOVNjTjVnQ3pOUklQeUpHZnVvRWZOeTF3aVJybUFSeU5rR1lwbzBwY0NUSjhjUzctSkFScmxGb3FXNWRsa3VKeTNxNHNvWm05Qi1teXpKaWprNXBPU0Y4ellmQUQ?oc=5",
+      "snippet": "Yogi deepfake spreads rumours about CM Kamal Yojana, cops file FIR against 86 India Today",
+      "publishedAt": "2027-01-01T16:46:07.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Weekly Wrap: Misinformation On Dhruv Rathee, US Strikes On Cuba & More - Newschecker",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUDN5NWtZX1ZvbXp0RWtGMElxb2NZai1HUTBXZXlVUWZYQ2hLUnFoWlRzekdKM2RFSGNpVGE4UGtKN0lBVzNVZnFXdkg5cWxYaV9SUXh5eHpENGFfT1JSYmI0ZGN3Rnd2V1l5V0dXcEo5NF81M0lvUG5LWVRTZVVBQU5GOWtsbWNuQzVWWWc0dmJFR3p1XzdvUVhhTnFMUkRKcHc?oc=5",
+      "snippet": "Weekly Wrap: Misinformation On Dhruv Rathee, US Strikes On Cuba & More Newschecker",
+      "publishedAt": "2027-01-01T14:55:57.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
       "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1

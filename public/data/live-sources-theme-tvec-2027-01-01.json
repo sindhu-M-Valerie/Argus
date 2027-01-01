@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:31:37.544Z",
+  "generatedAt": "2027-01-01T20:47:27.259Z",
   "snapshot": true,
   "date": "2027-01-01",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 1
+    "total": 2
   },
   "message": null,
   "sourceStatus": [
@@ -15,8 +15,8 @@
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -57,8 +57,8 @@
       "label": "Google News • Online Hate (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Online Exploitation (India)",
@@ -78,8 +78,8 @@
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -92,8 +92,8 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 76
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -120,15 +120,15 @@
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 63
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 81
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
@@ -149,14 +149,14 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 67
     },
     {
       "label": "PIB Fact Check",
@@ -181,6 +181,21 @@
     }
   ],
   "data": [
+    {
+      "title": "Terrorism will turn against those who shelter it: India's pointed remark to Pakistan - The New Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaE4yejJwMkNOc1JBT1RvYzFJTTdkZ0U0UVJySEtYazRHTmJBV1oxTHRHTk9iNDNTMll1ZkpEeHFnejBMTkhDVHdWYmFVTldORDNMYmhiSnRPY3R3aGN3Uzk3N1BTT0ZRVHN6M2k5YnVkbmlLeWQ5QWVSV2FvVmpaX3dvNmwyZXMwb3p6d2JGb2tORlFKaUN6VjdhSWlpSnI0b0p6UlNLRkRiczVyMzJnZjBiMDdjOHNHcmd5TGVCYjhDT0RFd3Flc0pYUDRMZw?oc=5",
+      "snippet": "Terrorism will turn against those who shelter it: India's pointed remark to Pakistan The New Indian Express",
+      "publishedAt": "2027-01-01T14:19:28.000Z",
+      "source": "Google News • TVEC Terrorism (India)",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "tvec",
+      "riskScore": 56,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
     {
       "title": "State Attorney seeks to prosecute anti-Arab chants as incitement to terrorism - Israel National News",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40LUpFTW5nTjNlcXJPTElGTWFlOW5fWjlqWlBtam1PVFo2dnNxQUwzTE5HckdVTmYtUHhzc3czOTdoYkdOeXQ0aFBRTzZ6V0U3SWtwWkRIZWdRdw?oc=5",

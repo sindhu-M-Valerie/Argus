@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:31:37.544Z",
+  "generatedAt": "2027-01-01T20:47:27.259Z",
   "snapshot": true,
   "date": "2027-01-01",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 11
+    "total": 22
   },
   "message": null,
   "sourceStatus": [
@@ -15,8 +15,8 @@
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 78
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -57,8 +57,8 @@
       "label": "Google News • Online Hate (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 100
     },
     {
       "label": "Google News • Online Exploitation (India)",
@@ -78,8 +78,8 @@
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 79
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -92,8 +92,8 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 76
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -120,15 +120,15 @@
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 63
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 79
+      "itemCount": 81
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
@@ -149,14 +149,14 @@
       "theme": "cybersecurity",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 78
     },
     {
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
-      "status": "offline",
-      "itemCount": 0
+      "status": "online",
+      "itemCount": 67
     },
     {
       "label": "PIB Fact Check",
@@ -182,10 +182,40 @@
   ],
   "data": [
     {
+      "title": "Ai cyberattacks disrupt india's banks highlighting urgent need for advanced cybersecurity - India Today - India Today",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVDNKWlBjU09QekhQeWpoMVg2ZlMyMVprVnV4TGhpMlJqbFdJYTJaNHdVX21mbUFkRTZRRlY5WVBuSFluTXo0d0daeEtRQi1WSWVXR2pma0YyS2pZTzR6Tlp6S1V4Sm5qQno0MGJWeTV2eUh3SWdPdHg1dFVGYl9fdWRyVUdGeVJRMVpGWi1OLTFVelQ5V29LYnYtMFpXWUNaZExSX3VNQjF5d2hYQ3RtbmVJQXhjRUpIUno2NlJ1a3luMGNPOXV4RVlXNTVpSl94UDFjVGZValg3UFpIN0x6VUFia9IB6AFBVV95cUxQU3dmWng5N0oxSlRmR3NKMWQ4V0d0a1FPSy1BMzJ5eWdybDhRVW16NnBjSmI0QTR5RjBCOGtSYlFrQThEczlRRU5ucTdLSHRGOTUySWF1V0pHclpsYTlCZ09QaFpqUWlnV2RTaWtHNmo0R0I5eUoyZHFhUG16RDZoVkJBeXE2WTVBaEtJWThPUUl1d3lTeWktZU1GbURMZUpZNXVUbUtXTmd2VUNwSjh2TDBEc3hwbGlmTnptQzV3S3Z1ejA5aDBKemhiRE5qNTRvMG9xanlINDlJZ3ZlX3JhVzR0WjFwcEJx?oc=5",
+      "snippet": "Ai cyberattacks disrupt india's banks highlighting urgent need for advanced cybersecurity - India Today India Today",
+      "publishedAt": "2027-01-01T17:49:04.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "AI cyberattacks expose Dutch banks' vulnerability as ASN halts new account openings - ET CISO",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMl9naWtxWnBnR2FmdDdBZU5Yb0FhYy1qWG16dEdZM0Y4NW9RbWhDQ0s4YzlpVjhYNVViM1VnQ3d5R0ROZkFfX0dVV01qdXFvNVl3OVFtcDN0dU56TVUxcHkxTkVZNzBEc2k4bGhSU29OM0N4QV9oakdESVlTRXN6c1N2S1FZX3FLbUtVTXE4dmRuUVhQdE5aOUxvd2M0bWxaTDlMdFdrN0RKaGY2ZFNKNkpEcURnSDRpZGRKcldBNFpORUhEbVFYWHA2N3N2N3Vac3dzWHYzR3N4N2d5MGNwazlaVjhTTU9WdjdDMNIB8gFBVV95cUxOSmFZWURvLU5JMWI1N3JqSG4ySk9UN3FGeXhHdlRYNXFzbndWR1NPNElmRFFwTmN6MVoyemZMRUVIRWM3cGpXUGxScldydGd4XzQtYnBXcTdBVUNmTU9oS28wWnhqUGdnS3BMZC1sQWtONTJxVk9FaU9objBoR09SWkVtN2cyY2x5c3V2Nm1nQk1aVUZWWjRybUIyaDYxbEpkczkyM21VZHdXdW0tMnUtYjhiUW5QVExRbTA2d1lMR055NFdNSG5NUEVGZm84NHQzRTlXa3pYeHJVbmNfbG4tV21JTnRINTdVajBNczBNdmFidw?oc=5",
       "snippet": "AI cyberattacks expose Dutch banks' vulnerability as ASN halts new account openings ET CISO",
       "publishedAt": "2027-01-01T04:52:30.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "‼️ Zoho Confirms Data Breach After Hackers Compromise Employee Accounts In Social Engineering Attack - LinkedIn",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMkczMHpQQUw2eDhKTEVDZHJ0Z3V3cTdBX3FGam50bjBsZG5fS0tGRi0waDVEd3ZJUUkwUFlodkJPOGhyZDJNdHlRNWN2QnVmSU1RTm8xMy1iOThmdGFlQ2lMTTdWalFiWm1LZVNRSlpRQnJoUXJQYTdCanRyRlJ4R1lpVHJPNEI5RmQzbkttbzA?oc=5",
+      "snippet": "‼️ Zoho Confirms Data Breach After Hackers Compromise Employee Accounts In Social Engineering Attack LinkedIn",
+      "publishedAt": "2026-12-31T22:00:06.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
@@ -212,10 +242,115 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Experts discuss AI driven cyberattacks affecting Indian banks and security measures - India Today - India Today",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUFN4dEFJX0hKUzFSSl9STmlwdXVJal81TVJLRkU0QlpNQ1ZUMUVFY19uaDBrNUxOa1VPZl9TaE5BYWR3elhOWm41bnNpdVdqYS11QzZjOHVlOEVnVEpTR0xmSmZYcE5DZy1ob01SeGF6WC1KUlg3VDVOOWFlek1rMjQ1M0lTLWJXOEY5eG5TOFdpT21FVGFWcTRxSnhnOWZkLTlPTTV4N1JfZGs3ZDNnWGJKMnF0N29CZ2ljbm56Tzc1ZVF0V2RQUDc2LWF2X0pyVGJj0gHYAUFVX3lxTE1ldVJyaF9sd2UzZDZUamI1UFZYVldrRFVrcHhXZW1TSWdwVkFVVXJhMUt3a2xNUkh1VzEzX3dQSklpWDZpUWlHRDJGQjZnb2lZUmRBSVBDSGtUSkdXOTkza2xQYXFrNGtJS3hMUUh4a01UTFdJcGZnaDhCMFRLQVo2X1hYbE9nVzhXUmVZeW1xLWk4YnhYcU1JeEF2OFpYMmEwVDhIeXg3em9XRUk3LTZjdVJ5U2cwdGhidXdkaEtwb2dNbmIxQ2JvSkoxdXl3TWgwUTZmanBwWg?oc=5",
+      "snippet": "Experts discuss AI driven cyberattacks affecting Indian banks and security measures - India Today India Today",
+      "publishedAt": "2027-01-01T18:15:54.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Fraud and digital disruptions spotlight rising cybersecurity risks in indian banks - India Today",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeUJYVUZSc1ZTU1VQdzVTa2ZoNFhvamFXb2RnSjh4MDdrYWlpNWQtN0EtYlk5cXNnazlvajFWcXRzbXVvMVVfdFYtNTFaQVR3VHpveGlxRnZ2SnlyS2xlRWlpSW9MclBfYWhfUGt0YzNvTEZTXzVoMWtjUWU4NHhCdVF5UTVydTg5azl6THZzOWJMSFoxaHo4MjkwV3duaHdJRzBLQnZZdFJQdDZDLW1MWmJ2ZEVZTjY5MTNsdlE4X0pSX3FPSVFUSUwxMGU5QVFVTUZwYWthN1ZMNDFs?oc=5",
+      "snippet": "Fraud and digital disruptions spotlight rising cybersecurity risks in indian banks India Today",
+      "publishedAt": "2027-01-01T17:41:21.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Deloitte Hit by Major Cyberattack, Exposing Sensitive Data of Nearly 390,000 People - UG Diplomat",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaXVhYURFcTF4LXFuNGctYkZYeFd4Tzh4WndTRWszbzJKbUpieHl0UGVFdDFxNlpGWm83X0FsU19fZm56YzB0a0l1UWNyZ1lDRG8yRjA3N3l2dTd0U1c1V2E1TWlLcm84TjR5S3VCVkNBdlhHamhKcFpnQ1pEV1U5Mk1TMUdYUTJMOVpqanN3VFFnQk42bDJVYlFmejdxc254VlFHRU9FSnpYRFVUM05RdTNVMGNyQQ?oc=5",
+      "snippet": "Deloitte Hit by Major Cyberattack, Exposing Sensitive Data of Nearly 390,000 People UG Diplomat",
+      "publishedAt": "2027-01-01T15:58:50.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Haryana to train govt officers in cybersecurity, AI threats and digital fraud prevention - The Tribune",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOFJ0Wm9EdjZWWER6ZV9SaHlLYmx6SEFhSHJ4ZDZKeW1YLVFOcHU1SmF3NE5SZWF0SU5MdGwyQzZUU3B0blpSb1BrMmllTDNNRzI1bVZhUWJsMmxVeEd6TVllZUtudE5FWWlReHJsdDM1X2tkbjlZeWMyMlIyNFV5a1dxS2tydkFMU2g4UkhGX1FXcVUxTkpUa0NDSFFmZHhEaEVQOWRhOVlQblpCdko2NkNVVkw2UU5OVm83NmlnUGNIYllIZGpLamV30gHOAUFVX3lxTE1WRE5FUGNjcXpEb2dKR2RiYXk0dFlYa052YmJYall1WHhtbEpKZTZaMUJQYWdBQWZiMEZVLTlBS2dWenpoSEVvUHlqUlREQ1dyNkV5UHJ6RzIwSV94dHlWVGtKYWhvU3A1cEpIYXFnczV4TjZXdkp5WnlDdkZrVDRFYTlKb3c2S1dpMlVfVHotLS14VDRWYlN6RlJMY3IxTmhjX2tCdVZjUGo3SXphZm1PVk9rbjdZdUdKUGJUUVNfblZnYTZWeHBaV2ZhX2RB?oc=5",
+      "snippet": "Haryana to train govt officers in cybersecurity, AI threats and digital fraud prevention The Tribune",
+      "publishedAt": "2027-01-01T14:04:52.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "SBI Data Breach: Maharashtra Cyber Police Arrests 20-Year-Old Student, Telegram Link Under Probe - NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUkFBTU81Qy1KTnQyTnpmR3RCdU4zZDZEOGxtWXJhRlBLVHM1ckR6aFBvdzFQMGRnbkUxM0RVREJORTBVVTBwT0VPU0JXWVBPY2RaT1dMNkt5Zm9BdTRXQ3l2bUQzOHl6cUh5SW1sTUVrdlFfM3RkRkxsODJVdmk3MWd2MEtGeGZPMEtsb1N5djJURGQzZG1MUjh0REdYbVNvNFJxWjFyWFFlWHlzNHYzdTBxaTJWbGw2aUsxR0laTk1jLVRZWFdTQ1c2bDltcjd1Qnc?oc=5",
+      "snippet": "SBI Data Breach: Maharashtra Cyber Police Arrests 20-Year-Old Student, Telegram Link Under Probe NDTV Profit",
+      "publishedAt": "2027-01-01T13:51:23.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Haryana Government Launches Major Cybersecurity Training For Officers - Rediff.com",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNndOekh3X2FtQURCVU00ZmVyUGNINWRmY0Njb0VRREV5RC05WVF3aFM4LVg3dXRpZUJIU3lLQzFtVHVUSXBLak5lS1hwNnFHU3BGQ0VnRHRoblBHVVQ3Nm5BdGRuQXZCOXhYTGd3VXVnZjd5SWFOU1Q5czlsOFhBc2g3Y0o0YWUzLXNpRUhEYU10RzlKaTdoN2Q5U1Raa2k2V3VWNDhFTW0?oc=5",
+      "snippet": "Haryana Government Launches Major Cybersecurity Training For Officers Rediff.com",
+      "publishedAt": "2027-01-01T13:01:04.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "Mycar Confirms Cyber Attack Exposing Customer Payment Details - www.suaralandak.co.id",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91bDlfLThWVTR3cjVmZkt2aWdrQy1mV2ctTUJycmNuVmdtVGZheHQzTTcxOTNLd0p6ajItcjhpYUxGMVBLX05Dc09OOGI5NTVSeW4xRFg3UVVBT2tGakdZZEMyc1pjNW5nVW93SkNLSmNWU0E?oc=5",
       "snippet": "Mycar Confirms Cyber Attack Exposing Customer Payment Details www.suaralandak.co.id",
       "publishedAt": "2027-01-01T08:04:45.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Crypto Tax Calculator Platform Summ Discloses Security Incident - SMBtech",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcTMtYnVaSWlVS2tPLWRnSDFyRWE5cWxjZ21WMVUwZl9SSEJVc1B0a2RIcGZWQXhQTnFmdDJxS3gzR05uZVpwMEV3bGRSTWx3Sy0xWV9UbVlfa0Z4VzZNdEhnbTBTMjM0RkhJNG95MGFvNXJEbWMtWXFwZTFjQXNBYWJucHItZHIzSGktUkNhYjVnenZmZ0ZiVl9vc3NycVh6Q2daZ2FnQ0F4aEd2?oc=5",
+      "snippet": "Crypto Tax Calculator Platform Summ Discloses Security Incident SMBtech",
+      "publishedAt": "2027-01-01T07:46:19.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
@@ -302,10 +437,40 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Why the cyberattack on Maybank Singapore has security experts worried - South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTzhHUDI3MldycHlRckR1dEFKNDkyVFFJaWVYa0VyS2d6X21qekRVdGNObEVwYzNMOEtXWk5tU1dzd2N2TjBBUDU3Ni1DcDRDeTY2WFYwTTRUcnpnMGFESDF4S0NLUU5SMXVmZk1NVDE5QW1jZXRKREd2b2phRGxmSXk2eVhNdDI4ZHhQUnJhMVdlX2NQdVJjd1VJWUJqclptMTVORDNZUDZIT0NZUHppQnhzenQ3R2ZCa0FPZDB0aE1YeWpXZk9TUVdqZ3dpMGxZ0gHQAUFVX3lxTE1kV0tCaGNlQTl1a3R2MHRsLVdWb2ItNlFfZ0xVa2lDbjR5cjFfV1E0N2p2R1RRR0s1U1JFQXpMUG4yZ2JPSEEwN19oREMwSkdzeDlXT2ZqYWN1TXVmZkIzcE1jaXpMN2dlWHY0WHFBRlo1ak1hOEUzU2F6X0VMY0FEcE5WT1lkZTNOZDRucEtXb0dMTUpUZjgzeGQ3a2g5LU9ibXRiUU1YSE50WkZ2TE0wVzhaZVBqbTRIb0tiT1p4SFNzZXBQQ1d6dHNZS2NNSFM?oc=5",
+      "snippet": "Why the cyberattack on Maybank Singapore has security experts worried South China Morning Post",
+      "publishedAt": "2027-01-01T00:00:16.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "5 Ways To Protect Ourselves Against Financial Data Breaches In 2027 - DollarsAndSense.sg",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWW95VzgzdFBrREphSHB0WjZxVDVwa3lkc1Z6a2NncHk3RGRZWEFLNlhFLXhSVUNqeGsyLVZsN0tkamhCYjJUTlh1dHY4MGFUeF9XdzRJN3psc0RkNzllSS0yaktzZ21uRk5RWk1TTHJNMEk4aFdjYTBzeC02a1IyU0tVV1VyUUxkd3pGMkI3b2ljcFZ0ZFRvT2dXRQ?oc=5",
       "snippet": "5 Ways To Protect Ourselves Against Financial Data Breaches In 2027 DollarsAndSense.sg",
       "publishedAt": "2026-12-31T23:02:18.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Commentary: Thinking of stashing cash under your mattress amid cyberattacks? You're worrying about the wrong thing - CNA",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb2Y3eWhHU3UzSjVBbEJRbTNLODRWSUZCSGR4cFJFNV9ITXJYaGF5eVZsLThHZmFkTlNqZkFTNTR2X096bTZicDh0ZnZjSDUyakt5UnZ4YUtVQlcxcnVCM1M3bnJhYlVKU2VsWm1rTXY1Wm9tUS0tOTlvajEtMUtQck5BRHBMS204WVJkNTJQajlqNHZRci1hQjZxTDE?oc=5",
+      "snippet": "Commentary: Thinking of stashing cash under your mattress amid cyberattacks? You're worrying about the wrong thing CNA",
+      "publishedAt": "2026-12-31T22:00:00.000Z",
       "source": "Google News • Cybersecurity Incidents",
       "theme": "cybersecurity",
       "type": "News",
