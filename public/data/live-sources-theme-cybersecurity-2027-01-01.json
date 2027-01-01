@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:42:25.940Z",
+  "generatedAt": "2027-01-01T12:31:37.544Z",
   "snapshot": true,
   "date": "2027-01-01",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 4
+    "total": 11
   },
   "message": null,
   "sourceStatus": [
@@ -15,8 +15,8 @@
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
-      "status": "online",
-      "itemCount": 77
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -57,15 +57,15 @@
       "label": "Google News • Online Hate (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "online",
-      "itemCount": 100
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Online Exploitation (India)",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 69
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -78,8 +78,8 @@
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "online",
-      "itemCount": 79
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -92,8 +92,8 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 77
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 81
+      "itemCount": 82
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "online",
-      "itemCount": 64
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -155,8 +155,8 @@
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
-      "status": "online",
-      "itemCount": 67
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "PIB Fact Check",
@@ -182,6 +182,21 @@
   ],
   "data": [
     {
+      "title": "AI cyberattacks expose Dutch banks' vulnerability as ASN halts new account openings - ET CISO",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMl9naWtxWnBnR2FmdDdBZU5Yb0FhYy1qWG16dEdZM0Y4NW9RbWhDQ0s4YzlpVjhYNVViM1VnQ3d5R0ROZkFfX0dVV01qdXFvNVl3OVFtcDN0dU56TVUxcHkxTkVZNzBEc2k4bGhSU29OM0N4QV9oakdESVlTRXN6c1N2S1FZX3FLbUtVTXE4dmRuUVhQdE5aOUxvd2M0bWxaTDlMdFdrN0RKaGY2ZFNKNkpEcURnSDRpZGRKcldBNFpORUhEbVFYWHA2N3N2N3Vac3dzWHYzR3N4N2d5MGNwazlaVjhTTU9WdjdDMNIB8gFBVV95cUxOSmFZWURvLU5JMWI1N3JqSG4ySk9UN3FGeXhHdlRYNXFzbndWR1NPNElmRFFwTmN6MVoyemZMRUVIRWM3cGpXUGxScldydGd4XzQtYnBXcTdBVUNmTU9oS28wWnhqUGdnS3BMZC1sQWtONTJxVk9FaU9objBoR09SWkVtN2cyY2x5c3V2Nm1nQk1aVUZWWjRybUIyaDYxbEpkczkyM21VZHdXdW0tMnUtYjhiUW5QVExRbTA2d1lMR055NFdNSG5NUEVGZm84NHQzRTlXa3pYeHJVbmNfbG4tV21JTnRINTdVajBNczBNdmFidw?oc=5",
+      "snippet": "AI cyberattacks expose Dutch banks' vulnerability as ASN halts new account openings ET CISO",
+      "publishedAt": "2027-01-01T04:52:30.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "CommSec cyberattack exposes customer IDs after third-party data breach - Beinsure",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVmtMaVFma0REQ1NtSXd2SkJzdXd0TGRnVkgzX1hLTE9USVpZeTZVMWdfdlZ3UXg5VUtwX19pcWdXRUxKRXlBaFIzeUNhc0xkaW81TFJHX2pSVVhMX1FlbGxDcVNVTnlxRWc4bjFYc2p5d01OdVc3RVlneFltMzdseXhlcTVFUEd4ZUNXdXpxSXRLVDdtUkxVOXh3VlppQQ?oc=5",
       "snippet": "CommSec cyberattack exposes customer IDs after third-party data breach Beinsure",
@@ -193,6 +208,96 @@
       "feedTheme": "cybersecurity",
       "riskScore": 48,
       "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Mycar Confirms Cyber Attack Exposing Customer Payment Details - www.suaralandak.co.id",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91bDlfLThWVTR3cjVmZkt2aWdrQy1mV2ctTUJycmNuVmdtVGZheHQzTTcxOTNLd0p6ajItcjhpYUxGMVBLX05Dc09OOGI5NTVSeW4xRFg3UVVBT2tGakdZZEMyc1pjNW5nVW93SkNLSmNWU0E?oc=5",
+      "snippet": "Mycar Confirms Cyber Attack Exposing Customer Payment Details www.suaralandak.co.id",
+      "publishedAt": "2027-01-01T08:04:45.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Chemist Warehouse Data Breach: 4,300 Customers Affected - KarloBag.eu",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeWFBd09Oa0M4bkdCWURLM1hrTG9zRl9LbGxOc3NWZHlRM3VfUnBTQUNVbEcxWWtQRldScl9NRHh1SEstT2NwZ2N0dXM5eXVwSk9qeEVISVEzR09sVzZDd20wMjh4cjVpNXFIajBseWpTQW5nandxSk1zZlZRSWw5RUV6bjBQaFFkWFoyeEg1Vkdsc0FWWUlIeDVUV3RKdU16aXBZZ0dTRUwwY1Y0XzdscUYta19QNmNDeDQwcDZB?oc=5",
+      "snippet": "Chemist Warehouse Data Breach: 4,300 Customers Affected KarloBag.eu",
+      "publishedAt": "2027-01-01T07:11:37.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens - The Hacker News",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeUZTQmx1WC11RFdwTlVxS1NPWHhIblc2emlMOGRGZHFqWEt6UkRwckgwbHEtcWI5RW40Y2lhc19TcTQ3TkNZT3NiYWVuekNRZ2tnbTZwVTdyeVFLcmh3Smx3WjVlSXhCV0E3a2pvdVJPc1FSa0xHU2FqdXlQUEIyWG9xOA?oc=5",
+      "snippet": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens The Hacker News",
+      "publishedAt": "2027-01-01T06:54:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Mycar Tyre And Auto Hit By Cyber Attack With Customer Names And Partial Payment Details Accessed - SMBtech",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYWZfYjVjbTJXaGVNQVpWUUM4YTYzQTZBNnIxRDVhU0lGQXRGNEpveDRZZjhVeUZ3bDlTanY4ejJpV0pXaGNheGxpODB5TThlTGtqZWlVM1Rqd0xPdW9JbXFIT25fdTUxT2h2V0xxVlhuSmZqMXJrcVVZbWMzLTFTSEZsaDY0Qm8ySkcyOTZ4SmVZM28ySnRvc0E1bUZ1a2dnbzBFeTdzaVJNQlppRkFHUzN1NVZ3R2R2VzBuQ1JR?oc=5",
+      "snippet": "Mycar Tyre And Auto Hit By Cyber Attack With Customer Names And Partial Payment Details Accessed SMBtech",
+      "publishedAt": "2027-01-01T06:01:48.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Chemist Warehouse hacked: Personal details accessed, website shut down - NZ Herald",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcDBzRmZsdVRhTDByUGhxOFoyUGhlb3dSSno5aDNXV2lyNXNLOUZCTGdWd2FLLW1YZURzcGZjd3dEeFc4bGRBaTBPa3NJNXRIOUdDM01jSjJnMi1tWjlHcGpOQi1ULTRudnRPbC1GWlllZnVfYldtSVRkdjB6MHozWGstUEIxSUdLMXMyc1JQX0xvZW1JaTViNUxVUVJod0RLT3YtYnUzTTd0WUZzcnFic0o0N0RIdVNOV3puWjJWZ1hlR2R3V3E1RU9MUkM0bDZpZzZRamYwU05RNkVSNVdyT1VsNUZQdUFBZkQ0Q1dB?oc=5",
+      "snippet": "Chemist Warehouse hacked: Personal details accessed, website shut down NZ Herald",
+      "publishedAt": "2027-01-01T05:45:56.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach - ET CISO",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdGZvMVlWRVk2TmZRQW80NWhKalU2cU40Y2xjSjBpYXprZlJJSUZtRDc2S19KTkkzQUROblJReDVQS3pkQlZvTlpMNG1zQWdRUDVYcV9Hb3pkUU5IS0x5RGpRX3Y3THFvYWNOOFU1VUlXUTBYWkVWaWg4d2hKanU5NlFKMHcwQVlCcUp5S1N4UXFpTTZTRkxWbW9pd0t6blQ0TmhvUUdLLUlmclFsd1J6UlRxeEpjUm9ZWlRFWko0ZUR1Q2dDWVV2bDl0WmxocXJXUzA4ZnNrQTN3emtWYlkyNTFPamFBU3ZMNmfSAe8BQVVfeXFMT1IwQWtva3NROHk1M3hYeTBUOERJeE1LdmIxR3E3bGVkT1ZfWnRHazluV3dab3dJdHI0MmVSZi1tLVFLM1QwM3FtakY1SzNDYVBGejRaSlBCWEZfQTdseThWWnhlckRRcWJ1T2EtaGU5R3pocVJiY29leHowSXdCVl83c193blJZLTNtUkdmN1kyOUJ4OWhJZC1NX3dkN3JDQVhrWmpfQW1RR3Zud0lJODR4MGlUNlZxYndpaWk5RndRZDF0QzF3UU12eHVkSjRNWDlmdHZ3VS1kSjJEX3pheGYxRkZYTU1fVl9NTnY2TzA?oc=5",
+      "snippet": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach ET CISO",
+      "publishedAt": "2027-01-01T03:39:12.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
     },

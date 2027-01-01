@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:43:44.342Z",
+  "generatedAt": "2027-01-01T12:32:52.832Z",
   "windowDays": 7,
   "endDate": "2027-01-01",
   "collectedDays": 7,
@@ -7,12 +7,12 @@
     {
       "theme": "cybersecurity",
       "label": "Cybersecurity",
-      "totalArticles": 202,
+      "totalArticles": 208,
       "distinctSources": 5,
       "highRiskArticles": 0,
-      "trend": "Falling",
-      "changePercent": -23,
-      "reason": "Last 3 days averaged 24.7/day vs 32.0/day before.",
+      "trend": "Stable",
+      "changePercent": -17,
+      "reason": "Last 3 days averaged 26.7/day vs 32.0/day before.",
       "daily": [
         {
           "date": "2026-12-26",
@@ -36,11 +36,11 @@
         },
         {
           "date": "2026-12-31",
-          "count": 31
+          "count": 30
         },
         {
           "date": "2027-01-01",
-          "count": 4
+          "count": 11
         }
       ],
       "topArticles": [
@@ -50,6 +50,14 @@
           "source": "Google News • Cybersecurity Incidents",
           "publishedAt": "2026-12-31T10:37:33.000Z",
           "riskScore": 56,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "AI cyberattacks expose Dutch banks' vulnerability as ASN halts new account openings - ET CISO",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMl9naWtxWnBnR2FmdDdBZU5Yb0FhYy1qWG16dEdZM0Y4NW9RbWhDQ0s4YzlpVjhYNVViM1VnQ3d5R0ROZkFfX0dVV01qdXFvNVl3OVFtcDN0dU56TVUxcHkxTkVZNzBEc2k4bGhSU29OM0N4QV9oakdESVlTRXN6c1N2S1FZX3FLbUtVTXE4dmRuUVhQdE5aOUxvd2M0bWxaTDlMdFdrN0RKaGY2ZFNKNkpEcURnSDRpZGRKcldBNFpORUhEbVFYWHA2N3N2N3Vac3dzWHYzR3N4N2d5MGNwazlaVjhTTU9WdjdDMNIB8gFBVV95cUxOSmFZWURvLU5JMWI1N3JqSG4ySk9UN3FGeXhHdlRYNXFzbndWR1NPNElmRFFwTmN6MVoyemZMRUVIRWM3cGpXUGxScldydGd4XzQtYnBXcTdBVUNmTU9oS28wWnhqUGdnS3BMZC1sQWtONTJxVk9FaU9objBoR09SWkVtN2cyY2x5c3V2Nm1nQk1aVUZWWjRybUIyaDYxbEpkczkyM21VZHdXdW0tMnUtYjhiUW5QVExRbTA2d1lMR055NFdNSG5NUEVGZm84NHQzRTlXa3pYeHJVbmNfbG4tV21JTnRINTdVajBNczBNdmFidw?oc=5",
+          "source": "Google News • Cybersecurity Incidents",
+          "publishedAt": "2027-01-01T04:52:30.000Z",
+          "riskScore": 48,
           "corroboratedBy": 1
         },
         {
@@ -99,26 +107,18 @@
           "publishedAt": "2026-12-29T15:00:12.000Z",
           "riskScore": 48,
           "corroboratedBy": 1
-        },
-        {
-          "title": "Wave of cyberattacks on banks: Cybersecurity experts warn of risks from \"special personnel\". - Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM3UtVUVUVEI2V3JFMjg4Y1p6S3QxeVJ4SEU1blZ2bTZvZUszMkxyeFkzZTFDZ1dwWHBaU1N6RlEtUUxSbjI2Qzl4Uzg5cWgxRE1pNFo2bU9VRldKbmtFdHNzT2c5VGtraVA5TVQycFFZQlQ4Si1uMnFXSzVOVGxhd18zaTFCQU9zNjNwMVQtT3FHYkxodGZzNXNpRE8yNnY1ZDFtRjNIWUt2WXNsaFg0LXNGVTg4MW1MU0RUaDU0NA?oc=5",
-          "source": "Google News • Cybersecurity Incidents",
-          "publishedAt": "2026-12-29T12:31:43.000Z",
-          "riskScore": 48,
-          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "fraud-impersonation",
       "label": "Fraud & Impersonation",
-      "totalArticles": 95,
+      "totalArticles": 102,
       "distinctSources": 7,
       "highRiskArticles": 0,
-      "trend": "Falling",
-      "changePercent": -26,
-      "reason": "Last 3 days averaged 11.3/day vs 15.3/day before.",
+      "trend": "Stable",
+      "changePercent": -10,
+      "reason": "Last 3 days averaged 13.7/day vs 15.3/day before.",
       "daily": [
         {
           "date": "2026-12-26",
@@ -142,11 +142,11 @@
         },
         {
           "date": "2026-12-31",
-          "count": 15
+          "count": 16
         },
         {
           "date": "2027-01-01",
-          "count": 2
+          "count": 8
         }
       ],
       "topArticles": [
@@ -219,12 +219,12 @@
     {
       "theme": "dangerous-misinformation",
       "label": "Dangerous Misinformation",
-      "totalArticles": 88,
+      "totalArticles": 92,
       "distinctSources": 6,
       "highRiskArticles": 0,
       "trend": "Stable",
-      "changePercent": -12,
-      "reason": "Last 3 days averaged 11.7/day vs 13.3/day before.",
+      "changePercent": -2,
+      "reason": "Last 3 days averaged 13.0/day vs 13.3/day before.",
       "daily": [
         {
           "date": "2026-12-26",
@@ -252,7 +252,7 @@
         },
         {
           "date": "2027-01-01",
-          "count": 0
+          "count": 4
         }
       ],
       "topArticles": [
@@ -325,12 +325,12 @@
     {
       "theme": "child-abuse-nudity",
       "label": "Child Abuse / Nudity",
-      "totalArticles": 28,
+      "totalArticles": 30,
       "distinctSources": 4,
       "highRiskArticles": 0,
       "trend": "Rising",
-      "changePercent": 54,
-      "reason": "Last 3 days averaged 5.0/day vs 3.3/day before.",
+      "changePercent": 74,
+      "reason": "Last 3 days averaged 5.7/day vs 3.3/day before.",
       "daily": [
         {
           "date": "2026-12-26",
@@ -354,11 +354,11 @@
         },
         {
           "date": "2026-12-31",
-          "count": 11
+          "count": 12
         },
         {
           "date": "2027-01-01",
-          "count": 0
+          "count": 1
         }
       ],
       "topArticles": [
@@ -387,6 +387,14 @@
           "corroboratedBy": 2
         },
         {
+          "title": "Cornelius teen accused of distributing child sexual abuse material online, abusing dog - Queen City News",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdWlyZ2ZnRXBvU2NKVnlnMm95ak0xNWl2RUJ2UVZqb2xJTzd5N0FFSExTdDZtZ0E1OUtTYko1cWVUZDY4RVNEYTBrS2hNM2xWaFlTZUR1YVN3aGhQWFdLWDE0NUo0RHg1VE5TdnFUcUowZHY5czdmMG40SGQzMW5EckJZSi1BMU9XVWVheDNCREJCYTJOWFFMQkN2bV92YnVsT2U5M1NQdWZCQkpuUUpvRV9oSmU?oc=5",
+          "source": "Google News • Sexual Exploitation Online",
+          "publishedAt": "2026-12-31T16:58:39.000Z",
+          "riskScore": 60,
+          "corroboratedBy": 1
+        },
+        {
           "title": "Scott man reported child sexual abuse material on X. The investigation led to his own conviction. - The Advocate",
           "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNNWI5T1ZOWFU0N05taDI5NFZFZFEwb19hWnNNLU0tRHduZVV6eTVGYVJhRE9zQS1kYnpFN2VZdW50OGlLamxUV3ZiZ1BDMW1BYXBLdXBxT1lOMXQydU5xQ0lLLVh0bUdsTjN1eXBWSWxZVzJKSV9ERW5YbVpTQVdMLVpET0NQVng5Z0JyNXhpU011aG90N01fczNsWmZoR3VobVJ4LThWaWNIRXlLa2ZzR3FKVkVtemVLc29Zd29MQmNTWmk5d2hNX0JxTjFoVnUyRlA2LXJqY2NERHFZYWVVMUk1UjRnREN6TFRXemdCQjFHOTBrb2YwTkZCenlsLXV6TWRLenFaMTZoaVl3bW4zRA?oc=5",
           "source": "Google News • Child Abuse and Nudity Safety",
@@ -411,18 +419,10 @@
           "corroboratedBy": 2
         },
         {
-          "title": "AP Child Rights Panel Seeks Amendments To Pocso Act - Deccan Chronicle",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa2RQRlFzVWRFQU4za3cxZWxMSVY0RUhnSHlsZmx1ay1xenFLUkNFdXpsZUphWmdwdTlzaVhRYXBoRW15MzBFOXBGOHhWQlFINTZhSmZadWZaaVQwNFVHMW1ONFAyZ0hTVDExb1hHRXFnOVdua1NJTWZzVzBkcXlJeE5laVJGYnRTYVlrSm1WOE54UXUzTk1CRFhVUlJOU3VFcjJEQmVsMTg0NzJfWnhhVTJWUm1JRUQ3ZWdTbVk0d9IBxAFBVV95cUxNMF8yek5xUU1UMFYtUVhJYTRGT1p5bl9TLWFVZG5sZnJqc1U4TjBUMThUV2htSG1vQzRac2hDVWtlUGlPalZyenV6YWNIbllCWWNIZTVfRFRuRE0tbTFuX181UkZYeTVSN0hoS2JEV3RvTl9Yd3dSOFBHbTZobFYzOG01cG5MN0xoc0ZZTnZxeWNZZEUyOEpXZjVuYXBPaGg2aWZvWHRkd0Vrelp1Ul9rWlIzX096R1I1YThYSFdwZUNZWVQ4?oc=5",
-          "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-12-31T16:03:25.000Z",
-          "riskScore": 52,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "Andhra Commission for Protection of Child Rights make recommendations to strengthen POCSO Act - The Hawk",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSlhNUGg0SmM1aVVHbHhVaUt4QUUyMGZXQXdKMEZXYmE5TlZnS3BvQmJ6VGNMSTVRTU5BMkpRc0R6T3BWVC00N0NKamFzQm5lcWE0M2Y3YlZXMWtMN0V2NGJvMWYtWFRxclVoeEVVZDJ2d0YtenB2UUNBWHFDVnhwazNfTC1YQlJOVERVTU9KT0RQc1IteURoaXp4U1BoS2Z2LS1uWHZOWXBHenpFU3c3d0prcGgwY0RiZmF2Z2kwN0tNbkFFTjRDWGlyNXo1Yll3VVZpREpQdW9zWGJxdnd2d1ZVTXlMdw?oc=5",
-          "source": "Google News • Online Exploitation (India)",
-          "publishedAt": "2026-12-31T15:50:06.000Z",
+          "title": "Visa lawsuit regarding child pornography profiting avoids dismissal - Top Class Actions",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcS1RWXFzWmU5Q1Ruak5zeDhCWjBIbl85LW9zMFRKWWpOLS1IcTJ6N1MzOGZKRUJPZGNKbmxYQ1VYdGtwaG9aQVR0cTRBZWhOTWNXNFc4Z3B6ZG5ieXk1dHZQc1JRZ0pmdG5KU3Z3QjNwMDFwQlFDcGppT1NFYUZMTzRqLTRYZ2NRczNpUWg1VWJha1pXc211UnN5M1BWVGxzbFEyQXI4NDV5SnRScE5LRDJYTlE5T2sxU19ONVhoTXhwWGdxTGZHeEx6UnRScEhWNlU4WGhROGRaTGtFbDRFVVBvSlJnazQ?oc=5",
+          "source": "Google News • Sexual Exploitation Online",
+          "publishedAt": "2027-01-01T02:05:14.000Z",
           "riskScore": 52,
           "corroboratedBy": 1
         }
@@ -431,12 +431,12 @@
     {
       "theme": "tvec",
       "label": "Terrorist & Violent Extremist Content",
-      "totalArticles": 19,
+      "totalArticles": 20,
       "distinctSources": 5,
       "highRiskArticles": 0,
       "trend": "Rising",
-      "changePercent": 129,
-      "reason": "Last 3 days averaged 4.0/day vs 1.8/day before.",
+      "changePercent": 148,
+      "reason": "Last 3 days averaged 4.3/day vs 1.8/day before.",
       "daily": [
         {
           "date": "2026-12-26",
@@ -464,7 +464,7 @@
         },
         {
           "date": "2027-01-01",
-          "count": 0
+          "count": 1
         }
       ],
       "topArticles": [
@@ -501,6 +501,14 @@
           "corroboratedBy": 1
         },
         {
+          "title": "State Attorney seeks to prosecute anti-Arab chants as incitement to terrorism - Israel National News",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40LUpFTW5nTjNlcXJPTElGTWFlOW5fWjlqWlBtam1PVFo2dnNxQUwzTE5HckdVTmYtUHhzc3czOTdoYkdOeXQ0aFBRTzZ6V0U3SWtwWkRIZWdRdw?oc=5",
+          "source": "Google News • Violence and Violent Crime",
+          "publishedAt": "2027-01-01T12:18:54.000Z",
+          "riskScore": 56,
+          "corroboratedBy": 1
+        },
+        {
           "title": "UAE Orders Trial Of Flydubai Hijacking Accused After Investigation Reveals Alleged Terrorist Plot Against - Free Press Journal",
           "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYkZsbjU3OHZPZXptQzNHN1p4NzhPX2xnY3VZUWZBVndTZnZYd3dlRV8xUmpDUmR1NjE1SGVHSnNWcVA2SUxzbjM0eVNMb0lGTkZ5MUJmX2dPM2hQczIzdFNEQ183SUNudnNFNHdTWlFsYTdmQTRXUENMQ2JpZXR2ZGQyV3JUUnA0TEZZSkpnaTJRUjF0YmM4YkdZM1pmbDVwb0NaWlM5RkdhVm1vVGtfMGtaUWNpOTd1ZWtueXB5NjZuLUM0UWxMMTU4dzVSbmlmeTFndFB0czdfMzMyaEpUZjd6VlE3c3dZclBrZUFEeWHSAfYBQVVfeXFMTl9hUlJ5ci1TSDhGMzZQRHpEMm02NU8wbEtnRTFJTmJNTVpvNzZtdFdhWndjYzE2RVFvWTRJNzRYMUZxd2FqbWdHTnh0eERmOGdwS1oxZGw0Ui10QUVkNXNmX0ZkS1BhcUw2TGdRNEh1UXhKV0QtcjRFbUJwaEtUeEQyT2w0TldrNFQwRlRRWnRmZGN3U281a3VLVWF4cS01QnZ2Vm5xOFl5SVgxWEFIbnFNUld5dm91R0M0OHFBTlBrbTFwQ3h2YzlhY2Y5S2hiNXkzOVVUSU1RRVNpblNmdmtSWGEtVUxOWkpvVjNJQkxkQ3NCdFB3?oc=5",
           "source": "Google News • TVEC Terrorism (India)",
@@ -523,26 +531,18 @@
           "publishedAt": "2026-12-27T02:00:26.000Z",
           "riskScore": 56,
           "corroboratedBy": 1
-        },
-        {
-          "title": "Who Is Martha Root? Hacker Who Deleted 75,000 Secret Videos of Women Has History of Targeting Extremists - www.techtimes.co.uk",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNEhGMEdRWi1NUGtuRFJFTjZxVkUxTlFGUHEtSGxoeEZyN3p0b1Zsb3VpLWh2andVQnFwLUhwLXphSmsyTjB4WWdtbWRTdzItNzJuclQ3M0FxSWtkZWUtYTN2bDVXMDJ6U3pLQzk5VlJZbmtTX0t5MHltQzJBYXA4cWZJbERVSmtqbUdLbTd6NA?oc=5",
-          "source": "Google News • Sexual Exploitation Online",
-          "publishedAt": "2026-12-31T13:36:08.000Z",
-          "riskScore": 48,
-          "corroboratedBy": 1
         }
       ]
     },
     {
       "theme": "harassment-bullying",
       "label": "Harassment & Bullying",
-      "totalArticles": 16,
+      "totalArticles": 18,
       "distinctSources": 5,
       "highRiskArticles": 0,
       "trend": "Rising",
-      "changePercent": 833,
-      "reason": "Last 3 days averaged 4.7/day vs 0.5/day before.",
+      "changePercent": 967,
+      "reason": "Last 3 days averaged 5.3/day vs 0.5/day before.",
       "daily": [
         {
           "date": "2026-12-26",
@@ -570,10 +570,18 @@
         },
         {
           "date": "2027-01-01",
-          "count": 0
+          "count": 2
         }
       ],
       "topArticles": [
+        {
+          "title": "India records over 1,200 cyberstalking and cyberbullying cases annually; govt seeks stronger online safeguar.. - ET Manufacturing",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNY0wyZl9acjNOMTk4OHhKeUJzTVBFM0xNZ3JXVjl0czRVcWhsMjhEeXlQNTM5MGdqaXFNWV9jbUVtUDZpSVRWUGRfbDJhejQyMmxQXzl6ZUZfODZhX3k4bVZHZGRqdVFHZFZMMVZfMEgtZWRUWnBndndsbVBOS2g5aG1WenZ6Qk03WGF4dXg4RUNmVUFldUp3bnhXOEdxbDJ0ak9aRXpseEFpNGR1Y2c3eng3UXpTVWU2Mk1hYkFDZUNKenphbXk4QkdoVWpfelc4UHBJcy1tUm1lOWxBLXNuYzVFdmIxalE5ZHE3Tnhsdi05dEhmbXM5Z0Zjckc2Y3ZFc3hWR0ZmYjJ6Y1VUUEU00gGUAkFVX3lxTE1ycTE0MUotX1U5TTN5eDJBS1Jtc3ZVZFgwWTNDRWtZNExNRXNVOEpaREJ5OEdwdTg2TzlaWGJlTnBrdTBLWk9LdmY5NWNfX2JzVTlYY0t0dVozNEZqZmVhN3l4cW5NZWJRSjNlTWQzVnhJRVA0WXhlYzBfWVJITWxJTVJXY2Rtb0xxTHRyZk54QWVGQjVYWGxTSUg5c1JPZ3o1WnZxa2ZlWUhuZnQycXM4SFMyMFAycGdvOGplRWtqdDlHN1VGYWhYd3BpeWJxazA1T183b21wRFpCZFdqaTg0NXVDVUNlR2ljbXJaTUdiWmlaa0FEeWZMdzk0Q0NjWndWWXU5LTRILWFrV1FsUF9hVzVjcw?oc=5",
+          "source": "Google News • Harassment and Bullying",
+          "publishedAt": "2027-01-01T07:41:15.000Z",
+          "riskScore": 48,
+          "corroboratedBy": 1
+        },
         {
           "title": "India records over 1,200 cyberstalking and cyberbullying cases annually; govt seeks stronger online safeguards - Big News Network.com",
           "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeEVzWmRkdlBCSW9iZ0pFZU1SSGVEVWZTbXh2ZHVvR0tzRFlrRzk1TEdUNzdEZV9CenZpWUplN2ZBWnpfWGNZNk50YnVRUXBIZmJfNVlGUWFib1ZYZ056LVFCODlxMU43ZWFWNWxzU0JmeVFXa3lYbmxvY2VMSWI5T3pEYnM5ZmRNaVprOVNWSnNKU1VBdXllNFVZVVlKS21LU282UVM5ZlZHOHRQZER2bG1KR2ZDR2ZneVMwVzAxbDdlTzlBZHF2cGNxTEJwcTR4MHFXZGZqV0ZMM0tmM1g3WlpTQ2ZmczFLY1E?oc=5",
@@ -623,18 +631,10 @@
           "corroboratedBy": 2
         },
         {
-          "title": "Children are spending time in digital spaces where Kenya's protections against online abuse remain contested - TechTrendsKE",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTlE1Z3J5QjF5MWhVWV80cE1ET3BoX0RMejhFRDFMeEk2UW50UUlTUjNqeEZPdVhmR1JXeHNzeWpaTkJwZ1NGSzdzUllWY1hOMEs5VzdmdGVYcVR1U3ZtNUhPVUNualJBM25IMFpTdU9QVkRJb2lCbUh5WlJObHJEUGN1Ynh6V21DY2ctdHl3LXl1ckl3WlBndGptOUowZw?oc=5",
-          "source": "Google News • Sexual Exploitation Online",
-          "publishedAt": "2026-12-31T12:44:48.000Z",
-          "riskScore": 40,
-          "corroboratedBy": 1
-        },
-        {
-          "title": "MeitY flags cyberstalking and online abuse as growing safety concerns - Indian Television Dot Com",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZmRzTTNXLW5zbFVEYkZkcUxINlVieC1uZXhaZ094NVRYa2RuUjR3SkhTNlpSUzJQMlh1dkFCZDRvU3VuSDB2bm5fZFJKTWdjdy1pTzRxY284dWplUjBxMEMxT2JWYXVXblRXUGpFVFVRTDJ0QlFjRlVIaDlTcWFrWHkxcTgzOEo0TFJrSVBERWI5SGZfQzctYWpzZHo3aURlNTRaT3Y1ZEkxdw?oc=5",
+          "title": "Social media platforms to face stricter rules over cyber fraud, deepfakes and online abuse: Indian Minister Ashwini Vaishnaw - Connected to India",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNazBiREJ5WDlyV2UtTnluSnRncmVTN19NV1pyRUZUcjhmYnN5WmtWZjJRZ3FISlhTY2Zvay01M2NLZkoyUEdhY2p2V3FrMC1hVEJ5aVdmTWFlVi03bTdDSE9tbXZ1ZVJwZE1Sc3A0cmZXaXk5TmJYZGFTVXRYbkxXd1d5Wk1rMXJISHUwdzA1TkxWOGlPaWkzNFZ6Y1psX0NMd2tqanF6SXVtZy1TM2N3UWlqWkQxbXRzekNqN0lPd1VXVzN6QkxfOXFaMkhyQWRGcTZJaEI3OGIyakxkRGw0UHJiLVREOUJjUUx2Mw?oc=5",
           "source": "Google News • Child Abuse and Nudity Safety",
-          "publishedAt": "2026-12-31T12:18:49.000Z",
+          "publishedAt": "2027-01-01T04:09:37.000Z",
           "riskScore": 40,
           "corroboratedBy": 1
         }
@@ -855,12 +855,12 @@
     {
       "theme": "violence",
       "label": "Violence",
-      "totalArticles": 5,
+      "totalArticles": 6,
       "distinctSources": 4,
       "highRiskArticles": 0,
-      "trend": "Stable",
-      "changePercent": -11,
-      "reason": "Last 3 days averaged 0.7/day vs 0.8/day before.",
+      "trend": "Rising",
+      "changePercent": 33,
+      "reason": "Last 3 days averaged 1.0/day vs 0.8/day before.",
       "daily": [
         {
           "date": "2026-12-26",
@@ -888,7 +888,7 @@
         },
         {
           "date": "2027-01-01",
-          "count": 0
+          "count": 1
         }
       ],
       "topArticles": [
@@ -914,6 +914,14 @@
           "source": "Google News • Fact Check (India)",
           "publishedAt": "2026-12-28T13:33:26.000Z",
           "riskScore": 48,
+          "corroboratedBy": 1
+        },
+        {
+          "title": "How digital surveillance & online abuse fuel offline violence against Kenyan women - HapaKenya -",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb0drTW9GQTFPcjZ2YmtxQVRqS0o3Tk9UN3dZcXFqOHNYLWF4ZnFHUk96OE0weWdvTFJjaV9xZ0hLSVJ3cDItelR6d3ByQUw1YTRpYXgyd2ktNHpDOXY4Qm8ta3pxX2dCWWhvUzRLNTZyeXI5WUN0NlhkaXJfZkFER1ZoX1Zxc0VSbE1DbUp4V3ZWMjlYWGRLZmxzM0xVdU5CTWlrUEdweHhTcTNCRjlfb3RuTy0?oc=5",
+          "source": "Google News • Sexual Exploitation Online",
+          "publishedAt": "2027-01-01T07:48:19.000Z",
+          "riskScore": 44,
           "corroboratedBy": 1
         },
         {

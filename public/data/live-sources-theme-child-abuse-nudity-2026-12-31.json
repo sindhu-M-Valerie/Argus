@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:42:25.940Z",
+  "generatedAt": "2027-01-01T12:31:37.544Z",
   "snapshot": true,
   "date": "2026-12-31",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 11
+    "total": 12
   },
   "message": null,
   "sourceStatus": [
@@ -15,8 +15,8 @@
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
-      "status": "online",
-      "itemCount": 77
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -57,15 +57,15 @@
       "label": "Google News • Online Hate (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "online",
-      "itemCount": 100
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Online Exploitation (India)",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 69
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -78,8 +78,8 @@
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "online",
-      "itemCount": 79
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -92,8 +92,8 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 77
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 81
+      "itemCount": 82
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "online",
-      "itemCount": 64
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -155,8 +155,8 @@
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
-      "status": "online",
-      "itemCount": 67
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "PIB Fact Check",
@@ -192,6 +192,21 @@
       "provenance": "live-feed",
       "feedTheme": "sexual-exploitation",
       "riskScore": 68,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Cornelius teen accused of distributing child sexual abuse material online, abusing dog - Queen City News",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdWlyZ2ZnRXBvU2NKVnlnMm95ak0xNWl2RUJ2UVZqb2xJTzd5N0FFSExTdDZtZ0E1OUtTYko1cWVUZDY4RVNEYTBrS2hNM2xWaFlTZUR1YVN3aGhQWFdLWDE0NUo0RHg1VE5TdnFUcUowZHY5czdmMG40SGQzMW5EckJZSi1BMU9XVWVheDNCREJCYTJOWFFMQkN2bV92YnVsT2U5M1NQdWZCQkpuUUpvRV9oSmU?oc=5",
+      "snippet": "Cornelius teen accused of distributing child sexual abuse material online, abusing dog Queen City News",
+      "publishedAt": "2026-12-31T16:58:39.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 60,
       "confidence": "Medium",
       "severity": "Medium",
       "corroboratedBy": 1

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:42:25.940Z",
+  "generatedAt": "2027-01-01T12:31:37.544Z",
   "snapshot": true,
   "date": "2027-01-01",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 6
+    "total": 28
   },
   "message": null,
   "sourceStatus": [
@@ -15,8 +15,8 @@
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
-      "status": "online",
-      "itemCount": 77
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -57,15 +57,15 @@
       "label": "Google News • Online Hate (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "online",
-      "itemCount": 100
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Online Exploitation (India)",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 69
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -78,8 +78,8 @@
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "online",
-      "itemCount": 79
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -92,8 +92,8 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 77
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 81
+      "itemCount": 82
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "online",
-      "itemCount": 64
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -155,8 +155,8 @@
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
-      "status": "online",
-      "itemCount": 67
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "PIB Fact Check",
@@ -182,6 +182,36 @@
   ],
   "data": [
     {
+      "title": "State Attorney seeks to prosecute anti-Arab chants as incitement to terrorism - Israel National News",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40LUpFTW5nTjNlcXJPTElGTWFlOW5fWjlqWlBtam1PVFo2dnNxQUwzTE5HckdVTmYtUHhzc3czOTdoYkdOeXQ0aFBRTzZ6V0U3SWtwWkRIZWdRdw?oc=5",
+      "snippet": "State Attorney seeks to prosecute anti-Arab chants as incitement to terrorism Israel National News",
+      "publishedAt": "2027-01-01T12:18:54.000Z",
+      "source": "Google News • Violence and Violent Crime",
+      "theme": "tvec",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "violence",
+      "riskScore": 56,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Visa lawsuit regarding child pornography profiting avoids dismissal - Top Class Actions",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcS1RWXFzWmU5Q1Ruak5zeDhCWjBIbl85LW9zMFRKWWpOLS1IcTJ6N1MzOGZKRUJPZGNKbmxYQ1VYdGtwaG9aQVR0cTRBZWhOTWNXNFc4Z3B6ZG5ieXk1dHZQc1JRZ0pmdG5KU3Z3QjNwMDFwQlFDcGppT1NFYUZMTzRqLTRYZ2NRczNpUWg1VWJha1pXc211UnN5M1BWVGxzbFEyQXI4NDV5SnRScE5LRDJYTlE5T2sxU19ONVhoTXhwWGdxTGZHeEx6UnRScEhWNlU4WGhROGRaTGtFbDRFVVBvSlJnazQ?oc=5",
+      "snippet": "Visa lawsuit regarding child pornography profiting avoids dismissal Top Class Actions",
+      "publishedAt": "2027-01-01T02:05:14.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "TDCI, AG warn of licensed professional impersonator scams - Claiborne Progress",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRDMta2NuYzJNeUY5eEVWS1NWTDZFM3JHWUdoUDJmR0lCYzY4eWdhUTljVkN3OEhKbUNpNmc0TW5PR0lJVlVBcllOM096VDR0ODJKTU1oWDJjd1EzVjF2amtvU3E5VzMxam5tT3BMMlRDRS16ellXMFB2VU9qLXUzZ19NVUxWaXhSOFVQU1dOVnlfMEFvSTJ4ZHpKZmhCd0E?oc=5",
       "snippet": "TDCI, AG warn of licensed professional impersonator scams Claiborne Progress",
@@ -192,6 +222,96 @@
       "provenance": "historical-archive",
       "feedTheme": "fraud-impersonation",
       "riskScore": 52,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Viral Video Of MEA Spokesperson’s Remarks On Sheikh Hasina’s India Stay Is Doctored - Newschecker",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbWRtekQyX0hPcnVQMzZZNmxvcDU0bUxlOUNsVDQ0eGtIRjYwcmlPRjBHNGVXUlo4TVdxM3NCWDhuMTQzZ185czBjMnNxQ1J1THZpT3p2UUlVWmwteWZOdFBzamFfNVZZbC03X0tjRTFZT3B2U1ZlS1NMV1RqTTdLX0RtdVBiMnZHaGRjdlppcnlDdUdXbjBRTWltUmd4MEhMdjhXVmo4NHRmeUdQcmFXbWp5WlJndFZLVTVUNXQyTkFrSWVi?oc=5",
+      "snippet": "Viral Video Of MEA Spokesperson’s Remarks On Sheikh Hasina’s India Stay Is Doctored Newschecker",
+      "publishedAt": "2026-12-31T19:07:30.000Z",
+      "source": "Google News • Fact Check (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Trump Denies Pete Hegseth Shared Graphic US Strike Videos, Calls It ‘Fake News’ - News Mobile",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWkVxZGJxYkJqUnlOOTNqQS1ZSGc3RDN4bTVvVTh0cUoxbUw3WWNtZTNQcE0tYnZhSUdqOE9EMVZxUURaRW9ZWm1DeTBQUE9BVXlGWkY5aWljQ0x1bURrYzREck93OUtqMk5CWFNLdkwtVWNVc0FNSlZHZVpobFhMNmRpVVVFS19IdUVEWnpSbF9hWE9MYW9haXY4VktvSlpHOEpGRDVrSEswajVRanVCSFRUZUZzSFZfb1pxX0JB?oc=5",
+      "snippet": "Trump Denies Pete Hegseth Shared Graphic US Strike Videos, Calls It ‘Fake News’ News Mobile",
+      "publishedAt": "2027-01-01T11:00:21.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Cases registered against 86 over deepfake CM Adityanath video on welfare scheme - Vartha Bharati",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR0QtVTFuNkFUb3k5QjFuZS1uZ0ZFaFFSeVZpNlVrTGxIR3hOcVdCUm53b2RnOEo2LVpWb2xsN1dabGdneklXc2gyMFl6NEhGanhKUGJybjBEMzZ1VnlBNFFXTkdoRjdKZ1VCMEpSdnpUb1A3NWh2WnBrVGpWVUlvYU5aMkluMGZQRXNJRERveF9oSjU5YlJTa2pQSDhGY0tpVUEtUkRZVlBfSGUtT3BuazZpaXFoazllaTBlTXlEaFhRZlB10gHKAUFVX3lxTE5JTVRHSGtvQUVjZ0g1X203TDM3YWFtajlaZXN3bG12d2U4NDVyOE00LWxWS21vN2hvMnJTcHpCUjB5dThXdV9NOU5YSlVVTjFlNl82WVNDUEMxUUxDSXVpSXUwUWhyRWxUMER0ajJuLWhWNnNBR25oTy1DQ1dTczZzNHIzQjBBcGpoOWVMQ2o0VE5zbnV5amYzMzJUS2dtaVNaUGFPVnE2Z0hNbk40OVlBeHdzQ2dIeHpLY2lTQ0kxNG5MSjF2YVVLZ2c?oc=5",
+      "snippet": "Cases registered against 86 over deepfake CM Adityanath video on welfare scheme Vartha Bharati",
+      "publishedAt": "2027-01-01T09:29:51.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Old images used to spread disinformation against BNP: BanglaFact - Somoy News",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15aDR5d29FajdUdXl4TzVwWjN4SFVpZjdGQXlFRVVPcXVDcGdQbjRwR1c4NmFMRzZ0VkNTdTZDQzFiZVFKMXZGODhYRHVHa0ZvT2RRSTJBZzBSdjNzTXBWME1ZVno1aEZEcXo0?oc=5",
+      "snippet": "Old images used to spread disinformation against BNP: BanglaFact Somoy News",
+      "publishedAt": "2027-01-01T08:42:32.000Z",
+      "source": "Google News • Misinformation (India)",
+      "theme": "dangerous-misinformation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "dangerous-misinformation",
+      "riskScore": 48,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "India records over 1,200 cyberstalking and cyberbullying cases annually; govt seeks stronger online safeguar.. - ET Manufacturing",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNY0wyZl9acjNOMTk4OHhKeUJzTVBFM0xNZ3JXVjl0czRVcWhsMjhEeXlQNTM5MGdqaXFNWV9jbUVtUDZpSVRWUGRfbDJhejQyMmxQXzl6ZUZfODZhX3k4bVZHZGRqdVFHZFZMMVZfMEgtZWRUWnBndndsbVBOS2g5aG1WenZ6Qk03WGF4dXg4RUNmVUFldUp3bnhXOEdxbDJ0ak9aRXpseEFpNGR1Y2c3eng3UXpTVWU2Mk1hYkFDZUNKenphbXk4QkdoVWpfelc4UHBJcy1tUm1lOWxBLXNuYzVFdmIxalE5ZHE3Tnhsdi05dEhmbXM5Z0Zjckc2Y3ZFc3hWR0ZmYjJ6Y1VUUEU00gGUAkFVX3lxTE1ycTE0MUotX1U5TTN5eDJBS1Jtc3ZVZFgwWTNDRWtZNExNRXNVOEpaREJ5OEdwdTg2TzlaWGJlTnBrdTBLWk9LdmY5NWNfX2JzVTlYY0t0dVozNEZqZmVhN3l4cW5NZWJRSjNlTWQzVnhJRVA0WXhlYzBfWVJITWxJTVJXY2Rtb0xxTHRyZk54QWVGQjVYWGxTSUg5c1JPZ3o1WnZxa2ZlWUhuZnQycXM4SFMyMFAycGdvOGplRWtqdDlHN1VGYWhYd3BpeWJxazA1T183b21wRFpCZFdqaTg0NXVDVUNlR2ljbXJaTUdiWmlaa0FEeWZMdzk0Q0NjWndWWXU5LTRILWFrV1FsUF9hVzVjcw?oc=5",
+      "snippet": "India records over 1,200 cyberstalking and cyberbullying cases annually; govt seeks stronger online safeguar.. ET Manufacturing",
+      "publishedAt": "2027-01-01T07:41:15.000Z",
+      "source": "Google News • Harassment and Bullying",
+      "theme": "harassment-bullying",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "harassment-bullying",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "AI cyberattacks expose Dutch banks' vulnerability as ASN halts new account openings - ET CISO",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMl9naWtxWnBnR2FmdDdBZU5Yb0FhYy1qWG16dEdZM0Y4NW9RbWhDQ0s4YzlpVjhYNVViM1VnQ3d5R0ROZkFfX0dVV01qdXFvNVl3OVFtcDN0dU56TVUxcHkxTkVZNzBEc2k4bGhSU29OM0N4QV9oakdESVlTRXN6c1N2S1FZX3FLbUtVTXE4dmRuUVhQdE5aOUxvd2M0bWxaTDlMdFdrN0RKaGY2ZFNKNkpEcURnSDRpZGRKcldBNFpORUhEbVFYWHA2N3N2N3Vac3dzWHYzR3N4N2d5MGNwazlaVjhTTU9WdjdDMNIB8gFBVV95cUxOSmFZWURvLU5JMWI1N3JqSG4ySk9UN3FGeXhHdlRYNXFzbndWR1NPNElmRFFwTmN6MVoyemZMRUVIRWM3cGpXUGxScldydGd4XzQtYnBXcTdBVUNmTU9oS28wWnhqUGdnS3BMZC1sQWtONTJxVk9FaU9objBoR09SWkVtN2cyY2x5c3V2Nm1nQk1aVUZWWjRybUIyaDYxbEpkczkyM21VZHdXdW0tMnUtYjhiUW5QVExRbTA2d1lMR055NFdNSG5NUEVGZm84NHQzRTlXa3pYeHJVbmNfbG4tV21JTnRINTdVajBNczBNdmFidw?oc=5",
+      "snippet": "AI cyberattacks expose Dutch banks' vulnerability as ASN halts new account openings ET CISO",
+      "publishedAt": "2027-01-01T04:52:30.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 48,
       "confidence": "Medium",
       "severity": "Medium",
       "corroboratedBy": 1
@@ -212,6 +332,111 @@
       "corroboratedBy": 1
     },
     {
+      "title": "Bank Leumi stock seeks Supreme Court appeal over Meta scam ads - AD HOC NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcnlIWGlfZ2g0MFY0em9BOHpOTmJwN0d3MGN2TjdNcWFCdkdFSlI4V0RkbWxRLVhqNnNSOHNOcTN4aThxRjBZdlFBMEhYS2hybWN1cHpOZ1BJYUhHSlVkaDV0U1VhNFVtckQ1OGtnQjg2LUU1ODMxR1NiRy1aUVhvbG5ZMC1uWFdYYWNyc2xqWUg3azdHU29ZNTh0czJ2LW9VX2JTNHNBbF9IN19NVVlWaElYNk0zNFphNm5qbnQtNDNPa2s?oc=5",
+      "snippet": "Bank Leumi stock seeks Supreme Court appeal over Meta scam ads AD HOC NEWS",
+      "publishedAt": "2027-01-01T09:43:46.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "How digital surveillance & online abuse fuel offline violence against Kenyan women - HapaKenya -",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb0drTW9GQTFPcjZ2YmtxQVRqS0o3Tk9UN3dZcXFqOHNYLWF4ZnFHUk96OE0weWdvTFJjaV9xZ0hLSVJ3cDItelR6d3ByQUw1YTRpYXgyd2ktNHpDOXY4Qm8ta3pxX2dCWWhvUzRLNTZyeXI5WUN0NlhkaXJfZkFER1ZoX1Zxc0VSbE1DbUp4V3ZWMjlYWGRLZmxzM0xVdU5CTWlrUEdweHhTcTNCRjlfb3RuTy0?oc=5",
+      "snippet": "How digital surveillance & online abuse fuel offline violence against Kenyan women HapaKenya -",
+      "publishedAt": "2027-01-01T07:48:19.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "violence",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Cambodia Scam Factories Used ChatGPT And Gemini To Identify Vulnerable Social Media Users, AP Probe Reveals - News Mobile",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbUhXN0liV3lISGJtQkdRNTRwaFJTVVk4M09pczFxVW5mRmVaRk1nMFJ4WjNGd0djX1pYX2UwY0h1TU1kckdGdGVpSXVSZG5DYTViZWlSc25DaUlCV3RpVTZHbE8zSlN0eVFnanRxaXEtM0VHSjNieGlWa1l3U0stTm94VjlzY0JoZ3ZNem1PcjhpMTZORzZsNUlnSHlVU3QwdkhwWWtwS09zYWJ6TUxTRlpTZ0ZHYk5MV2JnZTZUMnZMa296VXRUb2JCcjF6akFtRnhtMHpfRnVVNllHVUVlcDNn?oc=5",
+      "snippet": "Cambodia Scam Factories Used ChatGPT And Gemini To Identify Vulnerable Social Media Users, AP Probe Reveals News Mobile",
+      "publishedAt": "2027-01-01T06:25:06.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "New Year 2027: 4 Cyber Scams You Need To Watch Out For - News Mobile",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnNybXItRm1lQTB0LTdlcktZcGpSUkhWNGdSbGdUSUhWeFhWWm9XQXg0dHRxbWNNUjZMdmZqNWEwSUxfdzRRcGRJZmtaSlhqNlZYUlRJMTZ0VkpFT1dfTVcycmlOT1FHWUhMeVIyT1NhRnFQU1NDaXhMbDU1c3pkdGR5UVB4NG5vOWg0dC1BQi1PLTFTaHZINUFnbw?oc=5",
+      "snippet": "New Year 2027: 4 Cyber Scams You Need To Watch Out For News Mobile",
+      "publishedAt": "2027-01-01T06:20:06.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "AI-Powered Fraud Forces Asian Banks to Tighten Transaction Security - The 420.in",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3Y2NrNUo3LXJGWm9aV21JejVlUk1zeWgxb2hpdXZqWUVoV2x6MnRWMkVUa2dlNXd4U3dGU1JhSllKUlpqME1uelVvTWVqNjN1STBIYndLdk00eWRKcmJCbXhsTmdFR1NxSzhTUTRWMnlJdTRJc1dv?oc=5",
+      "snippet": "AI-Powered Fraud Forces Asian Banks to Tighten Transaction Security The 420.in",
+      "publishedAt": "2027-01-01T05:17:03.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "20-Year-Old School Topper Arrested in Fake Challan Scam Targeting 30,000 People - The 420.in",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83TnZBd2NGVVZqX2JYZHhCa3NpNFFpM0hNenJwX1VlX2Z6Z3VFcWVHWVJvY25Da2lqY25WVUF2dEtUWU05VzRneExydlNJT2hKZDFiSVlVR1ZGb2xqTlhtd2RqcUQwX28tYnc?oc=5",
+      "snippet": "20-Year-Old School Topper Arrested in Fake Challan Scam Targeting 30,000 People The 420.in",
+      "publishedAt": "2027-01-01T05:13:36.000Z",
+      "source": "Google News • Fraud and Impersonation",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "fraud-impersonation",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Cyber incidents hit Asian banks and financial firms as AI-enabled fraud threats rise - ET CISO",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPYVotTWF5dl9xdUh3TXRFSWdLRnBMQjc1SzVyTWd1N2ZCNmtCenMya3d2QXk3MloxYjBuT2lWNXAweDNfZjdsb25vd2lIUGRwUk9Ja21iNmliWk1XWDdpaTNQVHppa2tHenZpelBXd2QtdF83OTl1bGVnOEZBalBYZ0stdGd5cVA2Q3kyaG93bjVaY1loaFJObmRkN1VtNTB6RWg3SDY4YVNJYnhCMFhoWjRxYVZPV201TVhqSDd0b09ONVR5S3dVU2Zlcy1UTnFLTEhtbGJ3RWZtcWEwRUhEeDd1WHQzcGF2QUNDamdiONIB9AFBVV95cUxNSlI2N3BnLVA0R2Nxa0tGZFNxZEhNYWtDWUs4emN5UUcxZTBEbjF5OTFjaTkzSlE4bm1qTHg1ZGh4VklObVNWOU9RRXZ6RnZEU2o0NzZCeTNiaEZla29xeWs5ZW9QVk96NXlMU0V2dGNRejZFWlFFRzc5QTB6QVZBTElRWDdiX0hYZDVGVW5pR25jMWVGVV9YdXlUZWxSZjhoNWNYMGV3LUJVTFd3SF9lMV9KSm1QMkItN3J2UnM4b1NYdktXVzFseWJTMmZMRXdOb0UtdlFRc1l0MzhpYXl6YV9SWHM5TTlsbmpTbXg0T0ZLdFF3?oc=5",
+      "snippet": "Cyber incidents hit Asian banks and financial firms as AI-enabled fraud threats rise ET CISO",
+      "publishedAt": "2027-01-01T04:52:30.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "fraud-impersonation",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
       "title": "South Africans Warned About Cloned Voice Scams - Business explainer",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQTliMEh1dTduRHVPUjd5TVB1WmZQZllKS0c2aVNKckZIV1BxYmlwaDlGVlBMaG1CRHpnSFpmQk4yd2hBMk1jaVhWYUhqTzN2U2NnS3lCakVHam9pMnk5QjRBbktqQ0c3T3RRV2czdkxJRFJFSE1Zd0pJNDFQeXlQQ3FzdnppdGM1N2NFeTQ0dUxJZElaSDlGMVpXN3ZVS0N3Z3c?oc=5",
       "snippet": "South Africans Warned About Cloned Voice Scams Business explainer",
@@ -222,6 +447,111 @@
       "provenance": "historical-archive",
       "feedTheme": "fraud-impersonation",
       "riskScore": 44,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Mycar Confirms Cyber Attack Exposing Customer Payment Details - www.suaralandak.co.id",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91bDlfLThWVTR3cjVmZkt2aWdrQy1mV2ctTUJycmNuVmdtVGZheHQzTTcxOTNLd0p6ajItcjhpYUxGMVBLX05Dc09OOGI5NTVSeW4xRFg3UVVBT2tGakdZZEMyc1pjNW5nVW93SkNLSmNWU0E?oc=5",
+      "snippet": "Mycar Confirms Cyber Attack Exposing Customer Payment Details www.suaralandak.co.id",
+      "publishedAt": "2027-01-01T08:04:45.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Chemist Warehouse Data Breach: 4,300 Customers Affected - KarloBag.eu",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeWFBd09Oa0M4bkdCWURLM1hrTG9zRl9LbGxOc3NWZHlRM3VfUnBTQUNVbEcxWWtQRldScl9NRHh1SEstT2NwZ2N0dXM5eXVwSk9qeEVISVEzR09sVzZDd20wMjh4cjVpNXFIajBseWpTQW5nandxSk1zZlZRSWw5RUV6bjBQaFFkWFoyeEg1Vkdsc0FWWUlIeDVUV3RKdU16aXBZZ0dTRUwwY1Y0XzdscUYta19QNmNDeDQwcDZB?oc=5",
+      "snippet": "Chemist Warehouse Data Breach: 4,300 Customers Affected KarloBag.eu",
+      "publishedAt": "2027-01-01T07:11:37.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens - The Hacker News",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeUZTQmx1WC11RFdwTlVxS1NPWHhIblc2emlMOGRGZHFqWEt6UkRwckgwbHEtcWI5RW40Y2lhc19TcTQ3TkNZT3NiYWVuekNRZ2tnbTZwVTdyeVFLcmh3Smx3WjVlSXhCV0E3a2pvdVJPc1FSa0xHU2FqdXlQUEIyWG9xOA?oc=5",
+      "snippet": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens The Hacker News",
+      "publishedAt": "2027-01-01T06:54:00.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Mycar Tyre And Auto Hit By Cyber Attack With Customer Names And Partial Payment Details Accessed - SMBtech",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYWZfYjVjbTJXaGVNQVpWUUM4YTYzQTZBNnIxRDVhU0lGQXRGNEpveDRZZjhVeUZ3bDlTanY4ejJpV0pXaGNheGxpODB5TThlTGtqZWlVM1Rqd0xPdW9JbXFIT25fdTUxT2h2V0xxVlhuSmZqMXJrcVVZbWMzLTFTSEZsaDY0Qm8ySkcyOTZ4SmVZM28ySnRvc0E1bUZ1a2dnbzBFeTdzaVJNQlppRkFHUzN1NVZ3R2R2VzBuQ1JR?oc=5",
+      "snippet": "Mycar Tyre And Auto Hit By Cyber Attack With Customer Names And Partial Payment Details Accessed SMBtech",
+      "publishedAt": "2027-01-01T06:01:48.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Chemist Warehouse hacked: Personal details accessed, website shut down - NZ Herald",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcDBzRmZsdVRhTDByUGhxOFoyUGhlb3dSSno5aDNXV2lyNXNLOUZCTGdWd2FLLW1YZURzcGZjd3dEeFc4bGRBaTBPa3NJNXRIOUdDM01jSjJnMi1tWjlHcGpOQi1ULTRudnRPbC1GWlllZnVfYldtSVRkdjB6MHozWGstUEIxSUdLMXMyc1JQX0xvZW1JaTViNUxVUVJod0RLT3YtYnUzTTd0WUZzcnFic0o0N0RIdVNOV3puWjJWZ1hlR2R3V3E1RU9MUkM0bDZpZzZRamYwU05RNkVSNVdyT1VsNUZQdUFBZkQ0Q1dB?oc=5",
+      "snippet": "Chemist Warehouse hacked: Personal details accessed, website shut down NZ Herald",
+      "publishedAt": "2027-01-01T05:45:56.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Social media platforms to face stricter rules over cyber fraud, deepfakes and online abuse: Indian Minister Ashwini Vaishnaw - Connected to India",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNazBiREJ5WDlyV2UtTnluSnRncmVTN19NV1pyRUZUcjhmYnN5WmtWZjJRZ3FISlhTY2Zvay01M2NLZkoyUEdhY2p2V3FrMC1hVEJ5aVdmTWFlVi03bTdDSE9tbXZ1ZVJwZE1Sc3A0cmZXaXk5TmJYZGFTVXRYbkxXd1d5Wk1rMXJISHUwdzA1TkxWOGlPaWkzNFZ6Y1psX0NMd2tqanF6SXVtZy1TM2N3UWlqWkQxbXRzekNqN0lPd1VXVzN6QkxfOXFaMkhyQWRGcTZJaEI3OGIyakxkRGw0UHJiLVREOUJjUUx2Mw?oc=5",
+      "snippet": "Social media platforms to face stricter rules over cyber fraud, deepfakes and online abuse: Indian Minister Ashwini Vaishnaw Connected to India",
+      "publishedAt": "2027-01-01T04:09:37.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "harassment-bullying",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach - ET CISO",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdGZvMVlWRVk2TmZRQW80NWhKalU2cU40Y2xjSjBpYXprZlJJSUZtRDc2S19KTkkzQUROblJReDVQS3pkQlZvTlpMNG1zQWdRUDVYcV9Hb3pkUU5IS0x5RGpRX3Y3THFvYWNOOFU1VUlXUTBYWkVWaWg4d2hKanU5NlFKMHcwQVlCcUp5S1N4UXFpTTZTRkxWbW9pd0t6blQ0TmhvUUdLLUlmclFsd1J6UlRxeEpjUm9ZWlRFWko0ZUR1Q2dDWVV2bDl0WmxocXJXUzA4ZnNrQTN3emtWYlkyNTFPamFBU3ZMNmfSAe8BQVVfeXFMT1IwQWtva3NROHk1M3hYeTBUOERJeE1LdmIxR3E3bGVkT1ZfWnRHazluV3dab3dJdHI0MmVSZi1tLVFLM1QwM3FtakY1SzNDYVBGejRaSlBCWEZfQTdseThWWnhlckRRcWJ1T2EtaGU5R3pocVJiY29leHowSXdCVl83c193blJZLTNtUkdmN1kyOUJ4OWhJZC1NX3dkN3JDQVhrWmpfQW1RR3Zud0lJODR4MGlUNlZxYndpaWk5RndRZDF0QzF3UU12eHVkSjRNWDlmdHZ3VS1kSjJEX3pheGYxRkZYTU1fVl9NTnY2TzA?oc=5",
+      "snippet": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach ET CISO",
+      "publishedAt": "2027-01-01T03:39:12.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
       "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1

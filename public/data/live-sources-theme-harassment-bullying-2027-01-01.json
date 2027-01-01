@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:42:25.940Z",
+  "generatedAt": "2027-01-01T12:31:37.544Z",
   "snapshot": true,
   "date": "2027-01-01",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 2
   },
-  "message": "No verified news was found for 2027-01-01 on harassment-bullying.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
-      "status": "online",
-      "itemCount": 77
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -57,15 +57,15 @@
       "label": "Google News • Online Hate (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "online",
-      "itemCount": 100
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Online Exploitation (India)",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 69
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -78,8 +78,8 @@
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "online",
-      "itemCount": 79
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -92,8 +92,8 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 77
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 81
+      "itemCount": 82
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "online",
-      "itemCount": 64
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -155,8 +155,8 @@
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
-      "status": "online",
-      "itemCount": 67
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,36 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "India records over 1,200 cyberstalking and cyberbullying cases annually; govt seeks stronger online safeguar.. - ET Manufacturing",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNY0wyZl9acjNOMTk4OHhKeUJzTVBFM0xNZ3JXVjl0czRVcWhsMjhEeXlQNTM5MGdqaXFNWV9jbUVtUDZpSVRWUGRfbDJhejQyMmxQXzl6ZUZfODZhX3k4bVZHZGRqdVFHZFZMMVZfMEgtZWRUWnBndndsbVBOS2g5aG1WenZ6Qk03WGF4dXg4RUNmVUFldUp3bnhXOEdxbDJ0ak9aRXpseEFpNGR1Y2c3eng3UXpTVWU2Mk1hYkFDZUNKenphbXk4QkdoVWpfelc4UHBJcy1tUm1lOWxBLXNuYzVFdmIxalE5ZHE3Tnhsdi05dEhmbXM5Z0Zjckc2Y3ZFc3hWR0ZmYjJ6Y1VUUEU00gGUAkFVX3lxTE1ycTE0MUotX1U5TTN5eDJBS1Jtc3ZVZFgwWTNDRWtZNExNRXNVOEpaREJ5OEdwdTg2TzlaWGJlTnBrdTBLWk9LdmY5NWNfX2JzVTlYY0t0dVozNEZqZmVhN3l4cW5NZWJRSjNlTWQzVnhJRVA0WXhlYzBfWVJITWxJTVJXY2Rtb0xxTHRyZk54QWVGQjVYWGxTSUg5c1JPZ3o1WnZxa2ZlWUhuZnQycXM4SFMyMFAycGdvOGplRWtqdDlHN1VGYWhYd3BpeWJxazA1T183b21wRFpCZFdqaTg0NXVDVUNlR2ljbXJaTUdiWmlaa0FEeWZMdzk0Q0NjWndWWXU5LTRILWFrV1FsUF9hVzVjcw?oc=5",
+      "snippet": "India records over 1,200 cyberstalking and cyberbullying cases annually; govt seeks stronger online safeguar.. ET Manufacturing",
+      "publishedAt": "2027-01-01T07:41:15.000Z",
+      "source": "Google News • Harassment and Bullying",
+      "theme": "harassment-bullying",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "harassment-bullying",
+      "riskScore": 48,
+      "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "Social media platforms to face stricter rules over cyber fraud, deepfakes and online abuse: Indian Minister Ashwini Vaishnaw - Connected to India",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNazBiREJ5WDlyV2UtTnluSnRncmVTN19NV1pyRUZUcjhmYnN5WmtWZjJRZ3FISlhTY2Zvay01M2NLZkoyUEdhY2p2V3FrMC1hVEJ5aVdmTWFlVi03bTdDSE9tbXZ1ZVJwZE1Sc3A0cmZXaXk5TmJYZGFTVXRYbkxXd1d5Wk1rMXJISHUwdzA1TkxWOGlPaWkzNFZ6Y1psX0NMd2tqanF6SXVtZy1TM2N3UWlqWkQxbXRzekNqN0lPd1VXVzN6QkxfOXFaMkhyQWRGcTZJaEI3OGIyakxkRGw0UHJiLVREOUJjUUx2Mw?oc=5",
+      "snippet": "Social media platforms to face stricter rules over cyber fraud, deepfakes and online abuse: Indian Minister Ashwini Vaishnaw Connected to India",
+      "publishedAt": "2027-01-01T04:09:37.000Z",
+      "source": "Google News • Child Abuse and Nudity Safety",
+      "theme": "harassment-bullying",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "child-abuse-nudity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }

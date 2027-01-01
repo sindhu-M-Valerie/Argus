@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:42:25.940Z",
+  "generatedAt": "2027-01-01T12:31:37.544Z",
   "snapshot": true,
   "date": "2027-01-01",
   "filters": {
@@ -7,16 +7,16 @@
     "type": "news"
   },
   "stats": {
-    "total": 0
+    "total": 1
   },
-  "message": "No verified news was found for 2027-01-01 on child-abuse-nudity.",
+  "message": null,
   "sourceStatus": [
     {
       "label": "Google News • Violence and Violent Crime",
       "theme": "violence",
       "type": "News",
-      "status": "online",
-      "itemCount": 77
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Child Abuse and Nudity Safety",
@@ -57,15 +57,15 @@
       "label": "Google News • Online Hate (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "online",
-      "itemCount": 100
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Online Exploitation (India)",
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 68
+      "itemCount": 69
     },
     {
       "label": "Google News • Suicide and Self-Harm (India)",
@@ -78,8 +78,8 @@
       "label": "Google News • Violent Speech (India)",
       "theme": "violent-speech",
       "type": "News",
-      "status": "online",
-      "itemCount": 79
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • TVEC Terrorism (India)",
@@ -92,8 +92,8 @@
       "label": "Google News • Illegal Goods (India)",
       "theme": "illegal-goods",
       "type": "News",
-      "status": "online",
-      "itemCount": 77
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Human Trafficking (South Asia)",
@@ -114,14 +114,14 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 81
+      "itemCount": 82
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
-      "status": "online",
-      "itemCount": 64
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
@@ -155,8 +155,8 @@
       "label": "Google News • Fraud and Impersonation",
       "theme": "fraud-impersonation",
       "type": "News",
-      "status": "online",
-      "itemCount": 67
+      "status": "offline",
+      "itemCount": 0
     },
     {
       "label": "PIB Fact Check",
@@ -180,5 +180,21 @@
       "itemCount": 0
     }
   ],
-  "data": []
+  "data": [
+    {
+      "title": "Visa lawsuit regarding child pornography profiting avoids dismissal - Top Class Actions",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcS1RWXFzWmU5Q1Ruak5zeDhCWjBIbl85LW9zMFRKWWpOLS1IcTJ6N1MzOGZKRUJPZGNKbmxYQ1VYdGtwaG9aQVR0cTRBZWhOTWNXNFc4Z3B6ZG5ieXk1dHZQc1JRZ0pmdG5KU3Z3QjNwMDFwQlFDcGppT1NFYUZMTzRqLTRYZ2NRczNpUWg1VWJha1pXc211UnN5M1BWVGxzbFEyQXI4NDV5SnRScE5LRDJYTlE5T2sxU19ONVhoTXhwWGdxTGZHeEx6UnRScEhWNlU4WGhROGRaTGtFbDRFVVBvSlJnazQ?oc=5",
+      "snippet": "Visa lawsuit regarding child pornography profiting avoids dismissal Top Class Actions",
+      "publishedAt": "2027-01-01T02:05:14.000Z",
+      "source": "Google News • Sexual Exploitation Online",
+      "theme": "child-abuse-nudity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "sexual-exploitation",
+      "riskScore": 52,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    }
+  ]
 }
