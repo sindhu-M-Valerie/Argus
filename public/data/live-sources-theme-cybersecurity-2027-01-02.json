@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T20:47:27.259Z",
+  "generatedAt": "2027-01-02T01:54:46.758Z",
   "snapshot": true,
   "date": "2027-01-02",
   "filters": {
@@ -7,7 +7,7 @@
     "type": "news"
   },
   "stats": {
-    "total": 3
+    "total": 6
   },
   "message": null,
   "sourceStatus": [
@@ -30,7 +30,7 @@
       "theme": "sexual-exploitation",
       "type": "News",
       "status": "online",
-      "itemCount": 62
+      "itemCount": 64
     },
     {
       "label": "Google News • Human Exploitation Abuse",
@@ -86,7 +86,7 @@
       "theme": "tvec",
       "type": "News",
       "status": "online",
-      "itemCount": 76
+      "itemCount": 75
     },
     {
       "label": "Google News • Illegal Goods (India)",
@@ -100,7 +100,7 @@
       "theme": "human-trafficking",
       "type": "News",
       "status": "online",
-      "itemCount": 77
+      "itemCount": 76
     },
     {
       "label": "Google News • NCII / Revenge Porn (APAC)",
@@ -114,21 +114,21 @@
       "theme": "dangerous-organizations",
       "type": "News",
       "status": "online",
-      "itemCount": 82
+      "itemCount": 83
     },
     {
       "label": "Google News • Harassment and Bullying",
       "theme": "harassment-bullying",
       "type": "News",
       "status": "online",
-      "itemCount": 63
+      "itemCount": 64
     },
     {
       "label": "Google News • Dangerous Misinformation Endangerment",
       "theme": "dangerous-misinformation",
       "type": "News",
       "status": "online",
-      "itemCount": 81
+      "itemCount": 80
     },
     {
       "label": "Google News • Spam and Inauthentic Behavior",
@@ -193,6 +193,51 @@
       "feedTheme": "cybersecurity",
       "riskScore": 48,
       "confidence": "Medium",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "One-time relief for bank-fraud victims as surge in cyberattacks puts lenders on alert - Dailyhunt",
+      "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPRXhiS1gyZUwtUE5fQWs3aXBxTFhmRjFDdDcyajlETXA1ai1LbVJEb2dJV0IyeHF1Ym15S1V0UFZSZzdxUFJtTlFNRTNBd1lPcU5LRkRrZnJwRXRrMHJCaEdWa2R5ZnZ6MldYOG9vSkphckl1b1RBd2dGUGplVHpmY3VubVpRRmxmSFBRSEZwbEZpcXhvcldmVzZZU2pLZ2lYcXAyb2xUN0gxUW85U2hfbHNNbkZZejNBajg3RVZ3MWJmSzJZWHprd2FIWmdQWFNNQ1dWMmxDaXQ1cEt5M1dRNU92OURfR1JvRy1paWF4ZE1jQVZtczF5YjVJa1lRaGpUczJkRVVxaGZVV0tQR0wtQmNfM0FQcTdvMmNyU3RQbHJ5UXRKcE9QQ19oNmJUNTlxWGFvU3V3ODRwQUN2R1JkcW5FZ2lydS10U091UlRENzdHUnZNcUFXRVoxQlFjeEU2Q04tLU54eVI2RS00?oc=5",
+      "snippet": "One-time relief for bank-fraud victims as surge in cyberattacks puts lenders on alert Dailyhunt",
+      "publishedAt": "2027-01-02T01:37:44.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "National Party platform hacked: Members sent fake password reset email - NZ Herald",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbHM1MHZJSXdNbDVRVXhqb1c2eUdDYjA5TVhkZjVtOG1QbTNQdnNENjNseHRhMUFvVzMwRWFycFNhVHQyNW1uQllVV3p1eGh4TzFuTzBweURucHVUUkQteHRic1lnRUh0b201U1JPbE8wdEpJR1JzTFkyaENIMGRfd1M1eEpIZ05tc3hpS0lhb2hqdHdWb2FkX05IYjNNWmxYZjFQUUd4aUFKMzVtZGdzUktDZHRGRlA1MHpmZWNJNEozQnE3NEhVNXJ6cUtqa2p3Wm5sdEFqbFl0eWRhUUQ2YWI1X0EwZExnaWc?oc=5",
+      "snippet": "National Party platform hacked: Members sent fake password reset email NZ Herald",
+      "publishedAt": "2027-01-02T01:35:41.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
+      "severity": "Medium",
+      "corroboratedBy": 1
+    },
+    {
+      "title": "​Binance Wallet Suspends Relay Protocol Services Following Security Incident - The 420.in",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQVBoTmhXc0Q3M2lpS2hiN2VUWTVxNko3N2ZILVo1OEwzcVZqdlcxVGVTRTRiRmtHZ2FTWVEwdm5tZ0hqcWxFbkV5MmZheWkxR1Q4cnFFWHdaSV9hdUUxd0RLb2VMVWYxUDVSd1FqYndVbkhwaFZVZ3ZGLXZpVTNYZWQ2WEYxekFMZHZ6RjVva0hZZDNyQnhuMTBn?oc=5",
+      "snippet": "​Binance Wallet Suspends Relay Protocol Services Following Security Incident The 420.in",
+      "publishedAt": "2027-01-01T23:52:59.000Z",
+      "source": "Google News • Cybersecurity Incidents",
+      "theme": "cybersecurity",
+      "type": "News",
+      "provenance": "historical-archive",
+      "feedTheme": "cybersecurity",
+      "riskScore": 40,
+      "confidence": "Low",
       "severity": "Medium",
       "corroboratedBy": 1
     },
